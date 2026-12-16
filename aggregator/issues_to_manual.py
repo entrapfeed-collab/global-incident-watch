@@ -46,9 +46,12 @@ def main():
     for i in issues:
         f = fields(i.get("body"))
         feed = FEED.get(f.get("Feed"))
-        url = f.get("Source link", "")
-        if not feed or not url.startswith(("http://", "https://")):
+        src = f.get("Source link", "").strip()
+        if not feed or not src:
             continue
+        # The source can be a link or just the reporting agency (e.g. "Morganville Fire Department").
+        url = src if src.startswith(("http://", "https://")) else ""
+        outlet = re.sub(r"^https?://(www\.)?([^/]+).*", r"\2", url) if url else src
         date = f.get("Date of incident", "")[:10]
         loc = f.get("Tunnel / road / city")
         rows.append({
@@ -59,7 +62,7 @@ def main():
             "country": f.get("Country"), "tunnel": loc if feed == "tunnel" else None, "location": loc,
             "dead": num(f.get("Deaths reported")), "injured": num(f.get("Injured reported")),
             "types": ["community report"], "issue": i["html_url"],
-            "sources": [{"title": f.get("Headline", ""), "url": url, "outlet": re.sub(r"^https?://(www\.)?([^/]+).*", r"\2", url)}],
+            "sources": [{"title": f.get("Headline", "") if url else "Reported by " + src, "url": url, "outlet": outlet}],
         })
     path = os.path.join(ROOT, "data", "manual.json")
     with open(path, "w", encoding="utf-8") as fh:

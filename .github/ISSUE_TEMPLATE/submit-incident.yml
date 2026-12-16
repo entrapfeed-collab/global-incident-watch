@@ -31,7 +31,7 @@ body:
     attributes: {label: Tunnel / road / city, description: "Optional"}
   - type: input
     id: url
-    attributes: {label: Source link, description: "Fire department release, agency notice or news report"}
+    attributes: {label: Source link, description: "Link to a fire department release, agency notice or news report. If there is no link, name the department or agency that handled it."}
     validations: {required: true}
   - type: input
     id: dead

@@ -345,6 +345,7 @@ def main():
     for m in load_json(MANUAL, []):
         m = dict(m)
         m.setdefault("feed", "tunnel")
+        m["country"] = country(m.get("country"))
         m["source_name"] = "Community submission"
         m["submitted"] = True
         incoming.append(m)
