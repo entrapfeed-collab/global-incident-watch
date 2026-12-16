@@ -10315,6 +10315,36 @@
   "ingested": "2026-12-16T12:14:30Z"
  },
  {
+  "id": "x-0de38e1c79f1f4f2",
+  "title": "Rescuers Extricate Motorist After Highway Crash In Rocky Hill",
+  "summary": "Rescuers Extricate Motorist After Highway Crash In Rocky Hill Patch",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcGkyVlFMX2paOWs3S1JRcmhKWlJ0LW9YZTFiYXB4aWZ3d25lMnpnMzc2Um8xdUVUc19ocjlFTDZpRkZRLVgtRlpHZjNnYVVGcWY5SG53TmJXbm5QX291LW9BOEFqek5JemNhMVhzOWstMDRyRUMzdjhYak1BR1ptX05zM2g3Zm5rLUlBQ2txRjYyRWt2YUxRZ2hSaw?oc=5",
+  "date": "2026-12-09T19:41:29Z",
+  "first_seen": "2026-12-16T14:56:13Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Rescuers Extricate Motorist After Highway Crash In Rocky Hill",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcGkyVlFMX2paOWs3S1JRcmhKWlJ0LW9YZTFiYXB4aWZ3d25lMnpnMzc2Um8xdUVUc19ocjlFTDZpRkZRLVgtRlpHZjNnYVVGcWY5SG53TmJXbm5QX291LW9BOEFqek5JemNhMVhzOWstMDRyRUMzdjhYak1BR1ptX05zM2g3Zm5rLUlBQ2txRjYyRWt2YUxRZ2hSaw?oc=5",
+    "outlet": "Patch",
+    "lang": "en",
+    "published": "2026-12-09T19:41:29Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-16T14:57:15Z"
+ },
+ {
   "id": "x-2c451179dfbb468c",
   "title": "Driver is trapped in wreckage after car overturns on BR-101, in Laranjeiras",
   "summary": "A man was trapped in the wreckage after the car he was in overturned on the BR-101, near the main entrance to Laranjeiras, on Tuesday morning...",
