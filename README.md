@@ -56,9 +56,9 @@ Run it yourself: `python3 aggregator/aggregate.py` (standard library only).
 ### 4. Turn on discussions (the chat areas)
 Discussion threads use **giscus**, which stores comments in GitHub Discussions. Free, no ads, no database to run; readers sign in with GitHub.
 1. Repo → Settings → General → Features → tick **Discussions**.
-2. In the Discussions tab, create two categories (Announcement-type is best so only giscus creates threads): **Incidents** and **General**.
+2. The site uses the default **Announcements** category for incident threads (only giscus and maintainers can start threads there; anyone can comment) and **General** for the community channels.
 3. Install the giscus app: https://github.com/apps/giscus → only this repo.
-4. Go to https://giscus.app, enter `entrapfeed-collab/global-incident-watch`, pick the **Incidents** category, and copy `data-repo-id` and `data-category-id`. Repeat for **General** to get its category id.
+4. Go to https://giscus.app, enter `entrapfeed-collab/global-incident-watch`, pick the **Announcements** category, and copy `data-repo-id` and `data-category-id`. Repeat for **General** to get its category id.
 5. Put those values in `site/assets/js/config.js` (`repoId`, `categoryId`, `communityCategoryId`) and commit. Every incident page and community channel now has a live thread.
 6. Moderation: you can edit, hide or lock any comment from the Discussions tab.
 

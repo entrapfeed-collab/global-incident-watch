@@ -7,11 +7,11 @@ window.GIW_CONFIG = {
   // Discussion threads use giscus (GitHub Discussions). Fill these in from https://giscus.app
   // after enabling Discussions on the repo. Leave repoId empty to show a setup notice instead.
   giscus: {
-    repoId: "",
-    category: "Incidents",
-    categoryId: "",
+    repoId: "R_kgDOWVwmgQ",
+    category: "Announcements",
+    categoryId: "DIC_kwDOWVwmgc4DNoHc",
     communityCategory: "General",
-    communityCategoryId: ""
+    communityCategoryId: "DIC_kwDOWVwmgc4DNoHd"
   },
   // Links shown on the extrication (GVEI) section.
   gvei: {
