@@ -1,0 +1,597 @@
+/* Global Incident Watch — single-page site. Reads the JSON the aggregator writes to /data. */
+(() => {
+  'use strict';
+  const CFG = window.GIW_CONFIG || {};
+  const $ = (s, el = document) => el.querySelector(s);
+  const main = $('#main');
+
+  const FEEDS = {
+    extrication: { key: 'x', label: 'Extrication', long: 'Vehicle extrication', color: '#d99a17', page: '#/extrication' },
+    tunnel: { key: 't', label: 'Tunnel', long: 'Tunnel fires & accidents', color: '#e8731a', page: '#/tunnel' },
+    ev: { key: 'e', label: 'EV / battery', long: 'EV & battery incidents', color: '#1a8fd0', page: '#/ev' },
+  };
+  const FEED_ORDER = ['extrication', 'tunnel', 'ev'];
+  const D = { incidents: [], byId: new Map(), stats: null, meta: null, history: [] };
+
+  // ---------- helpers
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const safeUrl = (u) => (/^https?:\/\//i.test(u || '') ? u : null);
+  const fmtN = d3.format(',');
+  const parse = (s) => (s ? new Date(s) : null);
+  const fmtDay = d3.utcFormat('%b %-d, %Y');
+  const fmtDayTime = d3.utcFormat('%b %-d, %Y %H:%M UTC');
+  function ago(s) {
+    const d = parse(s); if (!d) return '';
+    const m = (Date.now() - d) / 60000;
+    if (m < 1) return 'just now';
+    if (m < 60) return Math.round(m) + ' min ago';
+    if (m < 1440) return Math.round(m / 60) + ' h ago';
+    if (m < 1440 * 14) return Math.round(m / 1440) + ' days ago';
+    return fmtDay(d);
+  }
+  const dateOf = (r) => r.date || r.first_seen;
+  const ageDays = (r) => { const d = parse(dateOf(r)); return d ? (Date.now() - d) / 864e5 : 1e9; };
+  const tagFeed = (f) => `<span class="tag ${FEEDS[f].key}">${esc(FEEDS[f].label)}</span>`;
+  const plural = (n, w) => `${fmtN(n)} ${n === 1 ? w : (w.endsWith('y') ? w.slice(0, -1) + 'ies' : w + 's')}`;
+  function setTitle(t) { document.title = t ? `${t} — Global Incident Watch` : 'Global Incident Watch — tunnel, EV and vehicle extrication incidents worldwide'; }
+  async function getJSON(u) { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); }
+
+  // ---------- tooltip
+  function tipFor(box) {
+    let t = box.querySelector(':scope > .tip');
+    if (!t) { t = document.createElement('div'); t.className = 'tip'; t.hidden = true; box.appendChild(t); }
+    return {
+      show(ev, html) {
+        t.innerHTML = html; t.hidden = false;
+        const r = box.getBoundingClientRect();
+        let x = ev.clientX - r.left + 14; const y = ev.clientY - r.top + 14;
+        if (x + 270 > r.width) x = Math.max(4, ev.clientX - r.left - 270);
+        t.style.left = x + 'px'; t.style.top = y + 'px';
+      },
+      hide() { t.hidden = true; },
+    };
+  }
+
+  // ---------- icons
+  const ICON = {
+    tunnel: `<svg class="icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M6 58V30a26 26 0 0 1 52 0v28" fill="none" stroke="#ffb37a" stroke-width="4"/><path d="M16 58V32a16 16 0 0 1 32 0v26" fill="none" stroke="#ffb37a" stroke-width="2.5" opacity=".6"/><path d="M32 30c5 6 7 9 7 14a7 7 0 0 1-14 0c0-3 1.5-5 3-6.5 0 2.5 1.2 4 2.5 4.5C30 37 30.5 34 32 30z" fill="#e0452f"/><path d="M2 58h60" stroke="#ffb37a" stroke-width="4"/></svg>`,
+    ev: `<svg class="icon" viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="16" width="44" height="32" rx="5" fill="none" stroke="#7fd0f7" stroke-width="4"/><rect x="52" y="26" width="6" height="12" rx="2" fill="#7fd0f7"/><path d="M33 20 21 35h9l-3 10 13-16h-9z" fill="#f2b134"/></svg>`,
+  };
+
+  // ---------- incident list item
+  function itemHTML(r, opts = {}) {
+    const f = FEEDS[r.feed] || FEEDS.tunnel;
+    const types = (r.types || []).filter((t) => t !== 'entrapment').slice(0, 3);
+    const where = [r.tunnel, r.country].filter(Boolean).join(', ');
+    const img = opts.images && safeUrl(r.image) ? `<img class="item-img" src="${esc(r.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : '';
+    return `<a class="item" href="#/incident/${encodeURIComponent(r.id)}">
+      <span class="item-bar" style="background:${f.color}"></span>
+      <span class="item-body">
+        <span class="item-meta">${tagFeed(r.feed)}${r.submitted ? '<span class="tag sub">Community report</span>' : ''}<span>${esc(ago(dateOf(r)))}</span>${where ? `<span>${esc(where)}${r.country_note ? ' (search region)' : ''}</span>` : ''}</span>
+        <span class="item-title" style="display:block">${esc(r.title)}</span>
+        ${r.title_original ? `<span class="item-orig" style="display:block">${esc(r.title_original)}</span>` : ''}
+        <span class="item-meta" style="margin-top:4px">${types.map((t) => `<span class="tag k">${esc(t)}</span>`).join('')}${r.dead ? `<span class="tag dead">${fmtN(r.dead)} dead</span>` : ''}${r.injured ? `<span class="tag k">${fmtN(r.injured)} injured</span>` : ''}${r.vehicle ? `<span class="tag k">${esc(r.vehicle)}</span>` : ''}</span>
+      </span>
+      <span class="item-side">${img}<span>${plural((r.sources || []).length || 1, 'report')}</span></span>
+    </a>`;
+  }
+
+  // ---------- filterable list
+  function mountList(el, rows, opts = {}) {
+    const st = { q: '', feed: opts.feed || '', country: opts.country || '', type: '', days: opts.days ?? 30, n: 25 };
+    const countries = [...new Set(rows.map((r) => r.country).filter(Boolean))].sort();
+    const types = [...new Set(rows.flatMap((r) => r.types || []))].filter((t) => t !== 'entrapment').sort();
+    el.innerHTML = `
+      <div class="toolbar">
+        ${opts.feedChips ? `<div class="chips" role="group" aria-label="Feed">${[['', 'All feeds'], ...FEED_ORDER.map((f) => [f, FEEDS[f].long])].map(([k, l]) => `<button class="chip" data-feed="${k}" aria-pressed="${st.feed === k}">${esc(l)}</button>`).join('')}</div>` : ''}
+        <label>Search<input type="search" data-q placeholder="Place, tunnel, vehicle, keyword"></label>
+        <label>Country<select data-country><option value="">All countries</option>${countries.map((c) => `<option ${c === st.country ? 'selected' : ''}>${esc(c)}</option>`).join('')}</select></label>
+        ${types.length > 1 ? `<label>Type<select data-type><option value="">All types</option>${types.map((t) => `<option>${esc(t)}</option>`).join('')}</select></label>` : ''}
+        <label>Time<select data-days><option value="1">Last 24 hours</option><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="0">All time</option></select></label>
+      </div>
+      <p class="small muted" data-count aria-live="polite"></p>
+      <div class="list" data-list></div>
+      <div class="more"><button class="btn ghost" data-more hidden>Show more</button></div>`;
+    const sel = (s) => el.querySelector(s);
+    if (sel('[data-days]')) sel('[data-days]').value = String(st.days);
+    function draw() {
+      const q = st.q.toLowerCase();
+      const out = rows.filter((r) => (!st.feed || r.feed === st.feed) && (!st.country || r.country === st.country)
+        && (!st.type || (r.types || []).includes(st.type)) && (!st.days || ageDays(r) <= st.days)
+        && (!q || [r.title, r.title_original, r.summary, r.country, r.tunnel, r.vehicle, (r.tags || []).join(' '), (r.sources || []).map((s) => s.outlet).join(' ')].join(' ').toLowerCase().includes(q)));
+      sel('[data-count]').textContent = `${plural(out.length, 'incident')}${out.length > st.n ? `, showing the newest ${st.n}` : ''}`;
+      sel('[data-list]').innerHTML = out.length ? out.slice(0, st.n).map((r) => itemHTML(r, opts)).join('') : `<div class="empty">No incidents match. Try a longer time window or clear the search.</div>`;
+      sel('[data-more]').hidden = out.length <= st.n;
+    }
+    let t;
+    sel('[data-q]').addEventListener('input', (e) => { clearTimeout(t); t = setTimeout(() => { st.q = e.target.value.trim(); st.n = 25; draw(); }, 150); });
+    sel('[data-country]').addEventListener('change', (e) => { st.country = e.target.value; st.n = 25; draw(); });
+    sel('[data-type]')?.addEventListener('change', (e) => { st.type = e.target.value; st.n = 25; draw(); });
+    sel('[data-days]').addEventListener('change', (e) => { st.days = Number(e.target.value); st.n = 25; draw(); });
+    sel('[data-more]').addEventListener('click', () => { st.n += 25; draw(); });
+    el.querySelectorAll('[data-feed]').forEach((b) => b.addEventListener('click', () => {
+      st.feed = b.dataset.feed; st.n = 25;
+      el.querySelectorAll('[data-feed]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      draw();
+    }));
+    draw();
+    return { setCountry(c) { st.country = c; const s = sel('[data-country]'); if (s) s.value = c; st.days = 0; sel('[data-days]').value = '0'; st.n = 25; draw(); } };
+  }
+
+  // ---------- charts
+  function stackedDaily(el, feeds, days = 60) {
+    const box = el; box.innerHTML = '';
+    const end = d3.utcDay.floor(new Date());
+    const first = d3.min(D.incidents.filter((r) => feeds.includes(r.feed)), (r) => parse(dateOf(r)));
+    if (first) days = Math.max(14, Math.min(days, Math.ceil((end - d3.utcDay.floor(first)) / 864e5) + 2));
+    const start = d3.utcDay.offset(end, -(days - 1));
+    const dayKeys = d3.utcDays(start, d3.utcDay.offset(end, 1)).map((d) => d.toISOString().slice(0, 10));
+    const counts = new Map(dayKeys.map((k) => [k, Object.fromEntries(feeds.map((f) => [f, 0]))]));
+    D.incidents.forEach((r) => { if (!feeds.includes(r.feed)) return; const k = (dateOf(r) || '').slice(0, 10); if (counts.has(k)) counts.get(k)[r.feed]++; });
+    const data = dayKeys.map((k) => ({ day: k, ...counts.get(k) }));
+    const series = d3.stack().keys(feeds)(data);
+    const W = box.clientWidth || 600, H = 220, m = { t: 10, r: 6, b: 24, l: 32 };
+    const x = d3.scaleBand().domain(dayKeys).range([m.l, W - m.r]).padding(0.18);
+    const y = d3.scaleLinear().domain([0, d3.max(data, (d) => d3.sum(feeds, (f) => d[f])) || 1]).nice().range([H - m.b, m.t]);
+    const svg = d3.select(box).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', `Incidents per day, last ${days} days`);
+    svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(W - m.l - m.r)).tickFormat(''));
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat(d3.format('d')));
+    const every = Math.ceil(days / Math.max(2, Math.floor((W - 60) / 70)));
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(dayKeys.filter((d, i) => (dayKeys.length - 1 - i) % every === 0)).tickFormat((d) => d3.utcFormat('%b %-d')(new Date(d))));
+    const tip = tipFor(box);
+    svg.append('g').selectAll('g').data(series).join('g').attr('fill', (s) => FEEDS[s.key].color)
+      .selectAll('rect').data((s) => s.map((v) => Object.assign(v, { key: s.key }))).join('rect')
+      .attr('x', (v) => x(v.data.day)).attr('width', x.bandwidth()).attr('y', (v) => y(v[1])).attr('height', (v) => Math.max(0, y(v[0]) - y(v[1])))
+      .on('mousemove', (ev, v) => tip.show(ev, `<b>${esc(fmtDay(new Date(v.data.day)))}</b><br>${feeds.map((f) => `${esc(FEEDS[f].long)}: ${v.data[f]}`).join('<br>')}`))
+      .on('mouseleave', () => tip.hide());
+  }
+
+  function barsHTML(rows, color, label = (r) => r.k) {
+    const max = d3.max(rows, (r) => r.n) || 1;
+    return `<div class="bars">${rows.map((r) => `<div class="bar-row"><span class="lbl" title="${esc(label(r))}">${esc(label(r))}</span><span class="track"><span class="fill" style="display:block;width:${(r.n / max) * 100}%;background:${r.color || color}"></span></span><span class="n">${fmtN(r.n)}</span></div>`).join('')}</div>`;
+  }
+  function countBy(rows, fn, top = 10) {
+    const m = new Map(); rows.forEach((r) => [].concat(fn(r) || []).forEach((k) => k && m.set(k, (m.get(k) || 0) + 1)));
+    return [...m].sort((a, b) => b[1] - a[1]).slice(0, top).map(([k, n]) => ({ k, n }));
+  }
+
+  // ---------- world map
+  const ATLAS_NAMES = { 'United States': 'United States of America', 'Czech Republic': 'Czechia', 'Bosnia and Herzegovina': 'Bosnia and Herz.', 'Dominican Republic': 'Dominican Rep.', 'Democratic Republic of the Congo': 'Dem. Rep. Congo', 'Central African Republic': 'Central African Rep.', 'South Sudan': 'S. Sudan', 'Ivory Coast': "Côte d'Ivoire", 'North Macedonia': 'Macedonia', 'Hong Kong': 'China', 'Macau': 'China', 'Eswatini': 'eSwatini' };
+  const SMALL = { 'Monaco': [7.42, 43.74], 'Singapore': [103.82, 1.35], 'Hong Kong': [114.17, 22.32], 'Macau': [113.55, 22.2], 'Malta': [14.4, 35.9], 'Liechtenstein': [9.55, 47.16], 'Andorra': [1.52, 42.51], 'San Marino': [12.46, 43.94], 'Bahrain': [50.55, 26.07], 'Luxembourg': [6.13, 49.61] };
+  let worldP = null;
+  const getWorld = () => (worldP ||= getJSON('assets/vendor/countries-110m.json').then((w) => topojson.feature(w, w.objects.countries)));
+
+  async function drawMap(box, rows, onPick) {
+    box.innerHTML = '<p class="small" style="color:#a9b6cc">Loading map…</p>';
+    let world;
+    try { world = await getWorld(); } catch (e) { box.innerHTML = '<p class="small" style="color:#a9b6cc">The map could not load. The incident list below still works.</p>'; return; }
+    box.innerHTML = '';
+    const feats = world.features.filter((f) => f.properties.name !== 'Antarctica');
+    const byName = new Map(feats.map((f) => [f.properties.name, f]));
+    const agg = new Map();
+    rows.forEach((r) => {
+      if (!r.country) return;
+      const a = agg.get(r.country) || { country: r.country, extrication: 0, tunnel: 0, ev: 0, n: 0 };
+      a[r.feed]++; a.n++; agg.set(r.country, a);
+    });
+    const W = box.clientWidth || 700, H = Math.round(W * 0.5);
+    const proj = d3.geoEqualEarth().fitSize([W, H], { type: 'FeatureCollection', features: feats });
+    const path = d3.geoPath(proj);
+    const svg = d3.select(box).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', `World map of incidents in ${agg.size} countries`);
+    const maxN = d3.max([...agg.values()], (a) => a.n) || 1;
+    const shade = d3.scaleSqrt().domain([0, maxN]).range(['#1c3560', '#5a7bb0']);
+    const hit = new Map();
+    agg.forEach((a) => { const f = byName.get(ATLAS_NAMES[a.country] || a.country); if (f) hit.set(f.properties.name, a); });
+    const tip = tipFor(box);
+    const tipHTML = (a) => `<b>${esc(a.country)}</b><br>${FEED_ORDER.filter((f) => a[f]).map((f) => `${esc(FEEDS[f].long)}: ${a[f]}`).join('<br>')}<br><span style="opacity:.75">Click to list them</span>`;
+    svg.append('g').selectAll('path').data(feats).join('path').attr('d', path)
+      .attr('fill', (f) => (hit.has(f.properties.name) ? shade(hit.get(f.properties.name).n) : '#142a4d'))
+      .attr('stroke', '#0a1830').attr('stroke-width', 0.5)
+      .style('cursor', (f) => (hit.has(f.properties.name) ? 'pointer' : 'default'))
+      .on('mousemove', (ev, f) => { const a = hit.get(f.properties.name); if (a) tip.show(ev, tipHTML(a)); else tip.hide(); })
+      .on('mouseleave', () => tip.hide())
+      .on('click', (ev, f) => { const a = hit.get(f.properties.name); if (a && onPick) onPick(a.country); });
+    const r = d3.scaleSqrt().domain([0, maxN]).range([0, Math.max(12, W / 32)]);
+    const pins = [];
+    agg.forEach((a) => {
+      const f = byName.get(ATLAS_NAMES[a.country] || a.country);
+      if (!f && !SMALL[a.country]) return;
+      let [cx, cy] = SMALL[a.country] ? proj(SMALL[a.country]) : path.centroid(f);
+      const fix = { 'United States': [-98, 39], 'France': [2.5, 46.5], 'Norway': [9, 61], 'Canada': [-100, 56], 'Chile': [-71, -33], 'Indonesia': [110, -7], 'Japan': [138.5, 36.5], 'United Kingdom': [-1.8, 52.6] };
+      if (fix[a.country]) [cx, cy] = proj(fix[a.country]);
+      const present = FEED_ORDER.filter((k) => a[k]);
+      present.forEach((k, i) => pins.push({ a, k, x: cx + (i - (present.length - 1) / 2) * 7, y: cy, r: Math.max(3, r(a[k])) }));
+    });
+    pins.sort((p, q) => q.r - p.r);
+    svg.append('g').selectAll('circle').data(pins).join('circle').attr('class', 'pin')
+      .attr('cx', (p) => p.x).attr('cy', (p) => p.y).attr('r', (p) => p.r)
+      .attr('fill', (p) => FEEDS[p.k].color).attr('fill-opacity', 0.82).attr('stroke', '#091629').attr('stroke-width', 1)
+      .style('transform-origin', (p) => `${p.x}px ${p.y}px`).style('animation-delay', (p, i) => `${Math.min(i * 12, 600)}ms`).style('cursor', 'pointer')
+      .on('mousemove', (ev, p) => tip.show(ev, tipHTML(p.a))).on('mouseleave', () => tip.hide())
+      .on('click', (ev, p) => onPick && onPick(p.a.country));
+  }
+
+  // ---------- discussion (giscus)
+  function discussion(el, term, title, community) {
+    const g = CFG.giscus || {};
+    const catId = community ? (g.communityCategoryId || g.categoryId) : g.categoryId;
+    if (!g.repoId || !catId || !CFG.repo) {
+      el.innerHTML = `<div class="notice"><p><b>Discussion opens once the site's GitHub Discussions are switched on.</b> Each incident gets its own thread, and readers sign in with a GitHub account to post.</p><p class="small muted">Site admin: see "Turn on discussions" in README.md, then fill in the giscus settings in <code>assets/js/config.js</code>.</p></div>`;
+      return;
+    }
+    el.innerHTML = '';
+    const s = document.createElement('script');
+    s.src = 'https://giscus.app/client.js';
+    Object.entries({ 'data-repo': CFG.repo, 'data-repo-id': g.repoId, 'data-category': community ? (g.communityCategory || g.category) : g.category, 'data-category-id': catId,
+      'data-mapping': 'specific', 'data-term': term, 'data-strict': '1', 'data-reactions-enabled': '1', 'data-emit-metadata': '0',
+      'data-input-position': 'top', 'data-theme': 'light', 'data-lang': 'en', 'data-loading': 'lazy' }).forEach(([k, v]) => s.setAttribute(k, v));
+    s.crossOrigin = 'anonymous'; s.async = true;
+    el.appendChild(s);
+  }
+
+  // ---------- views
+  function viewHome() {
+    setTitle('');
+    const S = D.stats?.feeds || {};
+    const latest = D.incidents.slice(0, 14);
+    main.innerHTML = `
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Tunnel fires, EV battery incidents and vehicle extrications, worldwide</h1>
+          <p class="hero-lede">Gathered every hour from fire service releases and news in <span class="num">${fmtN(S.all?.languages || 0)}</span> languages, grouped into incidents and translated to English.</p>
+          <div class="hero-feeds">
+            ${FEED_ORDER.map((f) => `<a class="hero-feed" href="${FEEDS[f].page}"><span class="bar" style="background:${FEEDS[f].color}"></span>
+              <span><span class="name" style="display:block">${esc(FEEDS[f].long)}</span><span class="sub">${plural(S[f]?.last7d || 0, 'incident')} this week · ${plural(S[f]?.countries || 0, 'country')}</span></span>
+              <span class="count">${fmtN(S[f]?.last24h || 0)}<small>last 24 h</small></span></a>`).join('')}
+          </div>
+        </div>
+        <div>
+          <div class="map-box" id="home-map"></div>
+          <div class="map-legend">${FEED_ORDER.map((f) => `<span><span class="dot" style="background:${FEEDS[f].color}"></span>${esc(FEEDS[f].long)}</span>`).join('')}<span>Circle size = incidents. Last 30 days.</span></div>
+        </div>
+      </div>
+      <div class="ticker" aria-label="Newest incidents"><div class="ticker-in">
+        ${latest.map((r) => `<a class="tick" href="#/incident/${encodeURIComponent(r.id)}" style="box-shadow:inset 0 3px 0 ${FEEDS[r.feed].color}"><span class="when" style="display:block">${esc(FEEDS[r.feed].label)} · ${esc(r.country || 'Unknown location')} · ${esc(ago(dateOf(r)))}</span><span class="what">${esc(r.title)}</span></a>`).join('')}
+      </div></div>
+    </section>
+
+    <section class="section"><div class="wrap">
+      <div class="stats-wrap"><div class="stats">
+        <div class="stat"><div class="v">${fmtN(S.all?.last24h || 0)}</div><div class="l">incidents in the last 24 hours</div></div>
+        <div class="stat"><div class="v">${fmtN(S.all?.last7d || 0)}</div><div class="l">in the last 7 days</div></div>
+        <div class="stat"><div class="v">${fmtN(S.all?.countries || 0)}</div><div class="l">countries</div></div>
+        <div class="stat"><div class="v">${fmtN(S.all?.sources || 0)}</div><div class="l">news and agency reports read</div></div>
+        <div class="stat"><div class="v">${fmtN(S.tunnel?.dead || 0)}</div><div class="l">deaths reported in tunnel incidents</div></div>
+        <div class="stat"><div class="v">${fmtN(S.all?.total || 0)}</div><div class="l">incidents in the archive</div></div>
+      </div></div>
+    </div></section>
+
+    <section class="section"><div class="wrap grid-2">
+      <div class="panel"><h3>Incidents per day</h3><p class="hint">All three feeds. The range grows as the archive builds up, to the last 60 days.</p>
+        <div class="legend">${FEED_ORDER.map((f) => `<span><span class="dot" style="background:${FEEDS[f].color}"></span>${esc(FEEDS[f].long)}</span>`).join('')}</div>
+        <div class="chart" id="home-daily"></div></div>
+      <div class="panel"><h3>Most affected countries</h3><p class="hint">All feeds, last 30 days. The extrication feed records the region it searched, not always the exact country.</p>
+        <div id="home-countries"></div></div>
+    </div></section>
+
+    <section class="section" id="latest"><div class="wrap">
+      <div class="section-head"><div><h2>Latest incidents</h2><p>Every incident links to the original reports. Pick one to see details and discuss it.</p></div></div>
+      <div id="home-list"></div>
+    </div></section>
+
+    <section class="section"><div class="wrap grid-3">
+      ${FEED_ORDER.map((f) => `<a class="panel" href="${FEEDS[f].page}" style="text-decoration:none;color:inherit;border-top:4px solid ${FEEDS[f].color}">
+        <h3>${esc(FEEDS[f].long)}</h3>
+        <p class="muted small" style="margin:6px 0 10px">${{ extrication: 'Crashes where fire and rescue crews had to free trapped occupants, from fire service and news reports in German, Italian, Dutch, Spanish, Portuguese and English. Home of the GVEI community.', tunnel: 'Fires, crashes, hazmat releases and collapses in road and rail tunnels, plus a history of the deadliest tunnel disasters since 1949.', ev: 'Fires and crashes involving electric cars, buses, e-bikes and scooters, including charging fires and post-crash thermal runaway.' }[f]}</p>
+        <span class="small" style="font-weight:600;color:var(--navy)">Open the ${esc(FEEDS[f].label.toLowerCase())} feed</span></a>`).join('')}
+    </div></section>`;
+
+    const recent = D.incidents.filter((r) => ageDays(r) <= 30);
+    const list = mountList($('#home-list'), D.incidents, { feedChips: true, days: 7 });
+    drawMap($('#home-map'), recent, (c) => { list.setCountry(c); $('#latest').scrollIntoView(); });
+    stackedDaily($('#home-daily'), FEED_ORDER);
+    const byC = new Map();
+    recent.forEach((r) => { if (!r.country) return; const a = byC.get(r.country) || { k: r.country, n: 0, extrication: 0, tunnel: 0, ev: 0 }; a.n++; a[r.feed]++; byC.set(r.country, a); });
+    const top = [...byC.values()].sort((a, b) => b.n - a.n).slice(0, 12);
+    const max = d3.max(top, (a) => a.n) || 1;
+    $('#home-countries').innerHTML = `<div class="bars">${top.map((a) => `<div class="bar-row"><span class="lbl">${esc(a.k)}</span><span class="track" style="display:flex">${FEED_ORDER.map((f) => `<span style="display:block;height:100%;width:${(a[f] / max) * 100}%;background:${FEEDS[f].color}" title="${esc(FEEDS[f].long)}: ${a[f]}"></span>`).join('')}</span><span class="n">${a.n}</span></div>`).join('')}</div>`;
+  }
+
+  function feedHero(feed) {
+    const gv = CFG.gvei || {};
+    if (feed === 'extrication') {
+      const links = [['Facebook group', gv.facebookGroup], ['Facebook page', gv.facebookPage], ['Instagram', gv.instagram]].filter(([, u]) => safeUrl(u));
+      return `<section class="feed-hero x"><div class="wrap feed-hero-in">
+        <img class="badge" src="assets/img/gvei_badge.png" alt="GVEI — Global Vehicle Extrication Incidents, est. 2026" width="148" height="148">
+        <div><p class="kicker">GVEI</p><h1>Global Vehicle Extrication Incidents</h1>
+        <p>Motor vehicle collisions with entrapment, as reported by fire and rescue services and news media worldwide. Built for rescue technicians and instructors to study real-world extrications, tool choices and outcomes, and to talk about them.</p>
+        ${links.length ? `<div class="feed-links">${links.map(([l, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a>`).join('')}</div>` : ''}</div>
+      </div></section>`;
+    }
+    if (feed === 'tunnel') return `<section class="feed-hero t"><div class="wrap feed-hero-in">${ICON.tunnel}<div><p class="kicker">Tunnel incident monitor</p><h1>Tunnel fires and accidents</h1>
+      <p>Fires, crashes, hazmat releases, explosions and collapses in road and rail tunnels anywhere in the world. Reports of the same event across outlets and languages are grouped into one incident, with death and injury counts where reported.</p></div></div></section>`;
+    return `<section class="feed-hero e"><div class="wrap feed-hero-in">${ICON.ev}<div><p class="kicker">EV incident monitor</p><h1>EV and lithium-ion battery incidents</h1>
+      <p>Fires and crashes involving electric cars, buses, trucks, e-bikes and scooters: thermal runaway, charging fires, post-crash fires and entrapments, with make, model and suppression method where the report gives them.</p></div></div></section>`;
+  }
+
+  function viewFeed(feed) {
+    setTitle(FEEDS[feed].long);
+    const rows = D.incidents.filter((r) => r.feed === feed);
+    const S = D.stats?.feeds?.[feed] || {};
+    const c = FEEDS[feed].color;
+    const statCells = [
+      [S.last24h, 'in the last 24 hours'], [S.last7d, 'in the last 7 days'], [S.countries, feed === 'extrication' ? 'search regions' : 'countries'],
+      [S.languages, 'languages read'],
+      ...(feed === 'tunnel' ? [[S.dead, 'deaths reported'], [S.injured, 'injuries reported']] : []),
+      ...(feed === 'extrication' ? [[S.with_photos, 'with scene photos']] : []),
+      ...(feed === 'ev' ? [[rows.filter((r) => (r.types || []).some((t) => /charg/i.test(t))).length, 'charging-related']] : []),
+      [S.total, 'incidents in the archive'],
+    ];
+    main.innerHTML = `${feedHero(feed)}
+    <section class="section" style="padding-top:0"><div class="wrap"><div class="stats-wrap" style="margin-top:0"><div class="stats" style="border-top-left-radius:0;border-top-right-radius:0">
+      ${statCells.map(([v, l]) => `<div class="stat"><div class="v">${fmtN(v || 0)}</div><div class="l">${esc(l)}</div></div>`).join('')}
+    </div></div></div></section>
+    <section class="section"><div class="wrap grid-3">
+      <div class="panel"><h3>Incidents per day</h3><p class="hint">Up to the last 30 days</p><div class="chart" id="f-daily"></div></div>
+      <div class="panel"><h3>${feed === 'extrication' ? 'Words responders use' : 'What happened'}</h3><p class="hint">${feed === 'extrication' ? 'Most common terms in the reports, in their own languages' : 'Incident types, all time'}</p><div id="f-types"></div></div>
+      <div class="panel"><h3>Where</h3><p class="hint">${feed === 'extrication' ? 'By search region, all time' : 'By country, all time'}</p><div id="f-countries"></div></div>
+    </div></section>
+    <div id="f-extra"></div>
+    <section class="section"><div class="wrap">
+      <div class="section-head"><div><h2>All ${esc(FEEDS[feed].long.toLowerCase())}</h2><p>Newest first. Pick an incident for its sources and discussion thread.</p></div></div>
+      <div id="f-list"></div>
+    </div></section>`;
+    stackedDaily($('#f-daily'), [feed], 30);
+    $('#f-types').innerHTML = barsHTML(feed === 'extrication' ? countBy(rows, (r) => r.tags, 12) : countBy(rows, (r) => r.types, 10), c);
+    $('#f-countries').innerHTML = barsHTML(countBy(rows, (r) => r.country, 12), c);
+    mountList($('#f-list'), rows, { feed, days: 30, images: feed === 'extrication' });
+    extras[feed]($('#f-extra'), rows);
+  }
+
+  const extras = {
+    extrication(el, rows) {
+      const pics = rows.filter((r) => safeUrl(r.image)).slice(0, 18);
+      el.innerHTML = `
+      ${pics.length ? `<section class="section"><div class="wrap"><div class="section-head"><div><h2>From the scene</h2><p>Photos published with the reports. Pick one for the full incident.</p></div></div>
+        <div class="photos">${pics.map((r) => `<a class="photo" href="#/incident/${encodeURIComponent(r.id)}"><img src="${esc(r.image)}" alt="" loading="lazy" referrerpolicy="no-referrer"><span>${esc(r.title)}</span></a>`).join('')}</div></div></section>` : ''}
+      <section class="section"><div class="wrap grid-2">
+        <div class="panel"><h3>Join the GVEI community</h3><p class="muted">Every incident on this site has its own discussion thread. Post your read of the scene: stabilization, glass management, displacement versus removal, tool sequencing, patient access and what you would do differently. Keep it professional and respectful of the people involved.</p>
+          <p><a class="btn" href="#/community">Go to the community</a> <a class="btn ghost" href="#/report">Report an extrication</a></p></div>
+        <div class="panel"><h3>Reading these reports</h3><ul class="small muted" style="padding-left:18px;margin:0">
+          <li>Reports come from fire service releases and local news in Germany, Italy, the Netherlands, Austria, Spain, Brazil, the US, UK, Australia and elsewhere.</li>
+          <li>The region shown is the region the search ran in, so an occasional report from elsewhere can appear under it.</li>
+          <li>Headlines stay in their original language; the terms panel shows how each language describes entrapment (<i>eingeklemmt</i>, <i>incastrato</i>, <i>bekneld</i>, <i>preso às ferragens</i>).</li>
+          <li>Check the original source before using any detail in training material.</li></ul></div>
+      </div></section>`;
+    },
+    tunnel(el) {
+      const H = D.history || [];
+      if (!H.length) { el.innerHTML = ''; return; }
+      const deaths = d3.sum(H, (r) => r.deaths || 0);
+      const fireDeaths = d3.sum(H.filter((r) => r.fire === 'Yes'), (r) => r.deaths || 0);
+      const top = H.filter((r) => r.deaths).sort((a, b) => b.deaths - a.deaths).slice(0, 10);
+      el.innerHTML = `<section class="section" id="history"><div class="wrap">
+        <div class="section-head"><div><h2>History of major tunnel incidents</h2><p>${H.length} landmark tunnel fires, crashes, collapses and floods since 1949, from investigation reports, PIARC and FHWA studies and news coverage. Fire was involved in incidents that account for ${Math.round((fireDeaths / deaths) * 100)}% of the ${fmtN(deaths)} deaths recorded.</p></div></div>
+        <div class="grid-2">
+          <div class="panel"><h3>Every incident by date and death toll</h3><p class="hint">Bubble size = deaths. Vertical scale compresses large tolls.</p><div class="legend"><span><span class="dot" style="background:var(--fire)"></span>Fire involved</span><span><span class="dot" style="background:#8a97ad"></span>No fire</span></div><div class="chart" id="h-time"></div></div>
+          <div class="panel"><h3>Deadliest on record</h3><p class="hint">Official or investigation counts</p>${barsHTML(top.map((r) => ({ k: `${r.tunnel} (${r.year})`, n: r.deaths, color: r.fire === 'Yes' ? '#e0452f' : '#8a97ad' })), '#e0452f')}</div>
+        </div>
+        <div class="table-wrap" style="margin-top:24px"><table><thead><tr><th>Date</th><th>Tunnel</th><th>Country</th><th>Type</th><th>Cause</th><th class="r">Deaths</th><th class="r">Injured</th><th>What happened</th><th>Source</th></tr></thead><tbody>
+          ${H.map((r) => `<tr><td class="num" style="white-space:nowrap">${esc(r.date)}</td><td>${esc(r.tunnel)}</td><td>${esc(r.country)}</td><td>${esc(r.mode)}</td><td>${esc(r.type)}${r.fire === 'Yes' ? ' <span class="tag dead">fire</span>' : ''}</td><td class="r">${r.deaths == null ? '—' : fmtN(r.deaths)}</td><td class="r">${r.injured == null ? '—' : fmtN(r.injured)}</td><td class="muted" style="min-width:240px">${esc(r.summary)}</td><td>${safeUrl(r.source) ? `<a href="${esc(r.source)}" target="_blank" rel="noopener">Source</a>` : ''}</td></tr>`).join('')}
+        </tbody></table></div>
+        <p class="small muted" style="margin-top:10px">Salang (1982) uses the official Soviet count of 176; Western estimates ran to 2,700 or more. A dash means not reported or unconfirmed.</p>
+      </div></section>`;
+      const box = $('#h-time');
+      const rows = H.map((r) => ({ ...r, dt: new Date(r.date + 'T00:00:00Z'), dv: r.deaths || 0 }));
+      const W = box.clientWidth || 500, Hh = 280, m = { t: 12, r: 14, b: 26, l: 36 };
+      const x = d3.scaleUtc().domain(d3.extent(rows, (r) => r.dt)).nice().range([m.l, W - m.r]);
+      const y = d3.scaleSymlog().constant(1).domain([0, d3.max(rows, (r) => r.dv)]).range([Hh - m.b, m.t]);
+      const rad = d3.scaleSqrt().domain([0, 300]).range([3.5, 22]);
+      const ticks = [0, 1, 3, 10, 30, 100, 300];
+      const svg = d3.select(box).append('svg').attr('width', W).attr('height', Hh).attr('role', 'img').attr('aria-label', 'Major tunnel incidents by date and deaths');
+      svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues(ticks).tickSize(-(W - m.l - m.r)).tickFormat(''));
+      svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues(ticks).tickFormat(d3.format('d')));
+      svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${Hh - m.b})`).call(d3.axisBottom(x).ticks(Math.max(3, Math.floor(W / 90))).tickFormat(d3.utcFormat('%Y')));
+      const tip = tipFor(box);
+      svg.append('g').selectAll('circle').data(rows.sort((a, b) => b.dv - a.dv)).join('circle')
+        .attr('cx', (r) => x(r.dt)).attr('cy', (r) => y(r.dv)).attr('r', (r) => rad(r.dv))
+        .attr('fill', (r) => (r.fire === 'Yes' ? '#e0452f' : '#8a97ad')).attr('fill-opacity', 0.55).attr('stroke', (r) => (r.fire === 'Yes' ? '#b8311f' : '#6b778c'))
+        .on('mousemove', (ev, r) => tip.show(ev, `<b>${esc(r.tunnel)}</b>, ${esc(r.country)}<br>${esc(fmtDay(r.dt))} · ${esc(r.type)}<br>Deaths: ${r.deaths == null ? 'not reported' : r.deaths}`))
+        .on('mouseleave', () => tip.hide());
+    },
+    ev(el, rows) {
+      const cats = countBy(rows, (r) => r.category, 8);
+      const veh = countBy(rows, (r) => r.vehicle, 10);
+      const sup = countBy(rows, (r) => r.suppression, 8);
+      el.innerHTML = `<section class="section"><div class="wrap grid-3">
+        <div class="panel"><h3>Vehicle category</h3><p class="hint">All time</p>${cats.length ? barsHTML(cats, FEEDS.ev.color) : '<p class="muted small">No categories yet.</p>'}</div>
+        <div class="panel"><h3>Makes and models named</h3><p class="hint">Only when the report names them. Counts reflect news coverage, not fire rates.</p>${veh.length ? barsHTML(veh, FEEDS.ev.color) : '<p class="muted small">No makes or models named in current reports.</p>'}</div>
+        <div class="panel"><h3>Suppression methods reported</h3><p class="hint">Immersion containers, fire blankets, piercing nozzles and similar</p>${sup.length ? barsHTML(sup, FEEDS.ev.color) : '<p class="muted small">None reported yet in this window. These show up as reports mention them.</p>'}</div>
+      </div></section>`;
+    },
+  };
+
+  function viewIncident(id) {
+    const r = D.byId.get(id);
+    if (!r) { setTitle('Incident not found'); main.innerHTML = `<div class="wrap"><p class="crumb"><a href="#/">Overview</a></p><div class="empty">That incident is not in the current data. It may have been merged with another report. <a href="#/">Back to the overview</a></div></div>`; return; }
+    setTitle(r.title);
+    const f = FEEDS[r.feed];
+    const facts = [
+      ['Feed', f.long], ['Date', dateOf(r) ? fmtDayTime(parse(dateOf(r))) : '—'], [r.country_note ? 'Search region' : 'Country', r.country || '—'],
+      r.tunnel && ['Tunnel', r.tunnel], r.location && !r.tunnel && ['Location', r.location], r.vehicle && ['Vehicle', r.vehicle], r.category && ['Category', r.category],
+      (r.types || []).length && ['Type', r.types.join(', ')], r.dead != null && ['Deaths reported', fmtN(r.dead)], r.injured != null && ['Injured reported', fmtN(r.injured)],
+      ['Reports', fmtN((r.sources || []).length || 1)], r.last_update && ['Last update', ago(r.last_update)],
+    ].filter(Boolean);
+    const related = D.incidents.filter((o) => o.feed === r.feed && o.id !== r.id && o.country && o.country === r.country).slice(0, 6);
+    main.innerHTML = `<div class="wrap">
+      <p class="crumb"><a href="#/">Overview</a> / <a href="${f.page}">${esc(f.long)}</a></p>
+      <div class="incident-head">${tagFeed(r.feed)}${r.submitted ? ' <span class="tag sub">Community report</span>' : ''}
+        <h1>${esc(r.title)}</h1>${r.title_original ? `<p class="item-orig" style="margin-top:8px">Original: ${esc(r.title_original)}</p>` : ''}</div>
+      <div class="facts">${facts.map(([l, v]) => `<div class="fact"><div class="l">${esc(l)}</div><div class="v">${esc(v)}</div></div>`).join('')}</div>
+      <div class="incident-layout">
+        <div>
+          ${r.summary ? `<h2 style="font-size:var(--step-2);margin-bottom:8px">Summary</h2><p>${esc(r.summary)}</p>` : ''}
+          ${safeUrl(r.image) ? `<p><img src="${esc(r.image)}" alt="Scene photo published with the report" style="border-radius:10px;max-height:420px" referrerpolicy="no-referrer"></p>` : ''}
+          <h2 style="font-size:var(--step-2);margin:18px 0 8px">Discussion</h2>
+          <p class="muted small">Share what responders can learn from this incident. No victim names, graphic images or speculation about blame.</p>
+          <div class="discuss" id="discuss"></div>
+        </div>
+        <aside>
+          <div class="panel"><h3>Original reports</h3><ul class="sources" style="padding-left:18px;margin:8px 0 0">
+            ${(r.sources && r.sources.length ? r.sources : [{ title: r.title, url: r.url }]).map((s) => `<li>${safeUrl(s.url) ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title || s.url)}</a>` : esc(s.title)}<div class="o">${esc([s.outlet, s.lang && s.lang.toUpperCase(), s.published && fmtDay(parse(s.published))].filter(Boolean).join(' · '))}</div></li>`).join('')}
+          </ul>${r.issue && safeUrl(r.issue) ? `<p class="small"><a href="${esc(r.issue)}" target="_blank" rel="noopener">See the community submission</a></p>` : ''}</div>
+          ${related.length ? `<div class="panel" style="margin-top:16px"><h3>More from ${esc(r.country)}</h3><div class="list" style="margin-top:10px">${related.map((o) => itemHTML(o)).join('')}</div></div>` : ''}
+          <p class="small muted" style="margin-top:14px">Gathered automatically by the ${esc(r.source_name || f.long)} scraper. Details can be wrong or change as reporting develops; confirm with the original source.</p>
+        </aside>
+      </div></div>`;
+    discussion($('#discuss'), 'incident-' + r.id, r.title, false);
+  }
+
+  function viewCommunity() {
+    setTitle('Community');
+    const ch = [
+      ['general', 'General', 'Anything about the site, the feeds or incidents worldwide'],
+      ['extrication', 'GVEI: extrication', 'Tools, tactics, new vehicle construction, case reviews'],
+      ['tunnels', 'Tunnel emergencies', 'Ventilation, tunnel operations, response plans, lessons learned'],
+      ['ev', 'EV & lithium-ion', 'Thermal runaway, suppression, HV isolation, stranded energy'],
+      ['training', 'Training & drills', 'Lesson plans, evolutions, props and drill ideas'],
+    ];
+    main.innerHTML = `<div class="wrap">
+      <div class="section"><h1 style="font-size:var(--step-3)">Community</h1>
+      <p class="muted" style="margin-top:10px">Talk through incidents with responders, instructors and tunnel operators from around the world. Each incident also has its own thread on its page. Sign in with a free GitHub account to post.</p></div>
+      <div class="channels" role="group" aria-label="Discussion channels">${ch.map(([k, n, d], i) => `<button class="channel" data-ch="${k}" aria-pressed="${i === 0}" style="border-left-color:${{ extrication: FEEDS.extrication.color, tunnels: FEEDS.tunnel.color, ev: FEEDS.ev.color }[k] || 'var(--line)'}"><b>${esc(n)}</b><span>${esc(d)}</span></button>`).join('')}</div>
+      <div class="grid-2" style="grid-template-columns:minmax(0,2fr) minmax(0,1fr)">
+        <div class="panel"><h3 id="ch-title">${esc(ch[0][1])}</h3><div id="ch-thread" style="margin-top:12px"></div></div>
+        <div class="panel"><h3>Ground rules</h3><ul class="small muted" style="padding-left:18px">
+          <li>Keep it professional. These are real people's worst days.</li>
+          <li>No names of victims, no graphic photos, no speculation about fault.</li>
+          <li>Cite your source when you add facts.</li>
+          <li>Share tactics and lessons, not criticism of individual crews.</li>
+          <li>Moderators remove posts that break these rules.</li></ul>
+          <p class="small"><a href="#/report">Report an incident the feeds missed</a></p></div>
+      </div></div>`;
+    const open = (k) => {
+      document.querySelectorAll('[data-ch]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.ch === k)));
+      $('#ch-title').textContent = ch.find((c) => c[0] === k)[1];
+      discussion($('#ch-thread'), 'community-' + k, '', true);
+    };
+    document.querySelectorAll('[data-ch]').forEach((b) => b.addEventListener('click', () => open(b.dataset.ch)));
+    open('general');
+  }
+
+  function viewResources() {
+    setTitle('Resources');
+    const group = (title, items) => `<div class="panel"><h3>${esc(title)}</h3><ul class="res-list" style="margin-top:10px">${items.map(([n, u, d]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a><span>${esc(d)}</span></li>`).join('')}</ul></div>`;
+    main.innerHTML = `<div class="wrap"><div class="section"><h1 style="font-size:var(--step-3)">Resources</h1>
+      <p class="muted" style="margin-top:10px">Standards bodies, guidance and research behind safe response to tunnel, EV and extrication incidents.</p></div>
+      <div class="grid-3">
+        ${group('Tunnel safety', [
+          ['PIARC Road Tunnels Manual', 'https://tunnelsmanual.piarc.org/', 'World Road Association guidance on tunnel design, operation and lessons from past fires'],
+          ['CTIF — International Association of Fire and Rescue Services', 'https://ctif.org/', 'Includes the Tunnel Fires working group and incident write-ups'],
+          ['FHWA tunnel safety scan', 'https://international.fhwa.dot.gov/uts/uts_eu06_02.cfm', 'US review of European tunnel safety practice'],
+          ['NFPA', 'https://www.nfpa.org/', 'Codes and standards for road tunnels, fixed fire-fighting systems and responder qualifications'],
+        ])}
+        ${group('EV and lithium-ion', [
+          ['SAE International', 'https://www.sae.org/', 'Publisher of J2990, the hybrid and EV first and second responder recommended practice'],
+          ['NFPA', 'https://www.nfpa.org/', 'Alternative fuel vehicle training and emergency field guides'],
+          ['NHTSA', 'https://www.nhtsa.gov/', 'US vehicle safety research, recalls and battery safety work'],
+          ['Euro NCAP', 'https://www.euroncap.com/', 'Rescue sheets and Euro Rescue app for vehicle-specific HV and cut-zone information'],
+        ])}
+        ${group('Vehicle extrication', [
+          ['GVEI on this site', '#/extrication', 'Live feed of extrication incidents worldwide with discussion threads'],
+          ['NFPA', 'https://www.nfpa.org/', 'Technical rescue standards, including vehicle rescue at the technician level'],
+          ['Euro NCAP rescue sheets', 'https://www.euroncap.com/', 'Airbag, reinforcement and battery locations by model'],
+          ['NHTSA', 'https://www.nhtsa.gov/', 'Crash data and vehicle safety research'],
+        ])}
+      </div>
+      <div class="section"><div class="panel"><h3>Where the numbers come from</h3><p class="muted small">Everything on this site comes from published reports. Coverage is strongest where local news and fire services publish online, so counts show where incidents are reported, not exact national rates. See <a href="#/data">Data</a> for how incidents are gathered and grouped.</p></div></div>
+    </div>`;
+    main.querySelectorAll('a[href^="#/"]').forEach((a) => a.removeAttribute('target'));
+  }
+
+  function viewData() {
+    setTitle('Data');
+    const M = D.meta || { sources: [] };
+    main.innerHTML = `<div class="wrap"><div class="section"><h1 style="font-size:var(--step-3)">How the data gets here</h1>
+      <p class="muted" style="margin-top:10px">Three open-source scrapers search news and fire service releases worldwide. Every hour this site pulls what they found, merges it into one archive and rebuilds these pages. Nothing is entered by hand except community reports a moderator has approved.</p></div>
+      <div class="flow">
+        <div class="flow-step"><b>Scrapers search</b><span class="small muted">Bing News, GDELT and agency feeds across dozens of countries and languages, each on its own schedule.</span></div>
+        <div class="flow-step"><b>Filter and group</b><span class="small muted">Keyword rules drop false hits; reports of the same event are grouped into one incident and translated.</span></div>
+        <div class="flow-step"><b>Publish JSON</b><span class="small muted">Each scraper publishes its incidents as a JSON file on GitHub.</span></div>
+        <div class="flow-step"><b>Aggregate hourly</b><span class="small muted">This site's aggregator reads every source in <code>sources.json</code>, adds approved community reports and keeps a permanent archive.</span></div>
+        <div class="flow-step"><b>Rebuild the site</b><span class="small muted">Stats, maps and pages are regenerated and published to ${esc(CFG.domain || 'the site')}.</span></div>
+      </div>
+      <div class="section"><div class="section-head"><div><h2>Source status</h2><p>Last aggregation ${M.generated ? `${esc(ago(M.generated))} (${esc(fmtDayTime(parse(M.generated)))})` : 'not yet run'}: ${fmtN(M.added || 0)} new, ${fmtN(M.updated || 0)} updated, ${fmtN(M.archive_total || 0)} in the archive.</p></div></div>
+        <div class="table-wrap"><table><thead><tr><th>Source</th><th>Feed</th><th>Status</th><th class="r">Records</th><th>Scraper last ran</th><th>Code</th></tr></thead><tbody>
+        ${(M.sources || []).map((s) => `<tr><td>${esc(s.name)}</td><td>${tagFeed(s.feed)}</td><td>${s.ok ? '<span class="ok">Working</span>' : `<span class="bad">Failed</span> <span class="small muted">${esc(s.error || '')}</span>`}</td><td class="r">${fmtN(s.records || 0)}</td><td>${s.scraper_generated ? esc(ago(s.scraper_generated)) : '—'}</td><td>${safeUrl(s.repo) ? `<a href="${esc(s.repo)}" target="_blank" rel="noopener">GitHub</a>` : ''}</td></tr>`).join('')}
+        </tbody></table></div></div>
+      <div class="grid-2">
+        <div class="panel"><h3>Use the data</h3><p class="muted small">Free to use with credit to Global Incident Watch and the original reporters.</p><ul class="res-list">
+          <li><a href="data/incidents.json">data/incidents.json</a><span>Every incident, newest first</span></li>
+          ${FEED_ORDER.map((f) => `<li><a href="data/feeds/${f}.json">data/feeds/${f}.json</a><span>${esc(FEEDS[f].long)} only</span></li>`).join('')}
+          <li><a href="data/stats.json">data/stats.json</a><span>Counts, daily series and breakdowns</span></li>
+          <li><a href="data/reference/tunnel-history.json">data/reference/tunnel-history.json</a><span>Major tunnel incidents since 1949</span></li></ul></div>
+        <div class="panel"><h3>Add a scraper</h3><p class="muted small">Any scraper that publishes JSON can feed this site. Add one entry to <code>aggregator/sources.json</code>; the <code>generic</code> adapter reads any list of objects with a title or headline and a URL, plus optional date, country, types, dead and injured.</p>
+<pre>{"feed": "tunnel",
+ "name": "My tunnel operator feed",
+ "adapter": "generic",
+ "url": "https://example.org/incidents.json",
+ "repo": "https://github.com/me/my-scraper"}</pre></div>
+      </div></div>`;
+  }
+
+  function viewReport() {
+    setTitle('Report an incident');
+    const url = CFG.repo ? `https://github.com/${CFG.repo}/issues/new?template=submit-incident.yml` : null;
+    main.innerHTML = `<div class="wrap"><div class="section" style="max-width:780px">
+      <h1 style="font-size:var(--step-3)">Report an incident</h1>
+      <p class="muted" style="margin-top:10px">Know of a tunnel fire, EV battery incident or extrication the feeds missed? Send it in. A moderator checks the source, and approved reports appear on the site within the hour, marked as community reports.</p>
+      <div class="flow" style="margin:28px 0">
+        <div class="flow-step"><b>Fill in the form</b><span class="small muted">Feed, headline, date, country and a link to an official or news source.</span></div>
+        <div class="flow-step"><b>Moderator review</b><span class="small muted">The report is checked against its source and labeled approved.</span></div>
+        <div class="flow-step"><b>Published</b><span class="small muted">The next hourly update adds it to the feed with its own discussion thread.</span></div>
+      </div>
+      ${url ? `<p><a class="btn gold" href="${esc(url)}" target="_blank" rel="noopener">Open the report form</a></p><p class="small muted">The form opens on GitHub, where you sign in with a free account. That keeps spam out and lets you follow your report.</p>` : '<div class="notice"><p>The report form is not set up yet.</p></div>'}
+      <div class="panel" style="margin-top:24px"><h3>What makes a useful report</h3><ul class="small muted" style="padding-left:18px">
+        <li>A link to a fire department release, agency notice or news story.</li>
+        <li>For tunnels: the tunnel name, road or rail line, and whether fire was involved.</li>
+        <li>For EVs: vehicle type, make and model if known, charging or driving, and how it was extinguished.</li>
+        <li>For extrications: number trapped, vehicles involved and techniques reported.</li>
+        <li>No names of victims and no graphic photos.</li></ul></div>
+    </div></div>`;
+  }
+
+  // ---------- router
+  function route(keepScroll) {
+    const h = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
+    const [page, ...rest] = h.split('/');
+    document.querySelectorAll('#nav a').forEach((a) => { if (a.dataset.route === page) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    $('#nav').classList.remove('open'); $('.nav-toggle').setAttribute('aria-expanded', 'false');
+    if (FEEDS[page]) viewFeed(page);
+    else if (page === 'incident') viewIncident(rest.join('/'));
+    else if (page === 'community') viewCommunity();
+    else if (page === 'resources') viewResources();
+    else if (page === 'data') viewData();
+    else if (page === 'report') viewReport();
+    else viewHome();
+    if (!keepScroll) window.scrollTo(0, 0);
+  }
+  $('.nav-toggle').addEventListener('click', (e) => { const o = $('#nav').classList.toggle('open'); e.currentTarget.setAttribute('aria-expanded', String(o)); });
+  let rz, lastW = window.innerWidth; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (Math.abs(window.innerWidth - lastW) < 40) return; lastW = window.innerWidth; if (!/incident|community|resources|data|report/.test(location.hash)) route(true); }, 300); });
+
+  // hide photos whose source no longer loads
+  document.addEventListener('error', (e) => { const t = e.target; if (t && t.tagName === 'IMG') { const tile = t.closest('.photo'); if (tile) tile.remove(); else t.style.display = 'none'; } }, true);
+
+  // ---------- boot
+  Promise.all([getJSON('data/incidents.json'), getJSON('data/stats.json').catch(() => null), getJSON('data/meta.json').catch(() => null), getJSON('data/reference/tunnel-history.json').catch(() => [])])
+    .then(([inc, stats, meta, hist]) => {
+      D.incidents = (inc.incidents || []).sort((a, b) => (dateOf(b) || '').localeCompare(dateOf(a) || ''));
+      D.incidents.forEach((r) => D.byId.set(r.id, r));
+      D.stats = stats; D.meta = meta; D.history = hist;
+      $('#built').textContent = `Data updated ${ago(inc.generated)} · ${fmtN(D.incidents.length)} incidents · ${CFG.domain || ''}`;
+      window.addEventListener('hashchange', route);
+      route();
+    })
+    .catch((e) => { main.innerHTML = `<div class="wrap"><div class="empty" style="margin:60px 0">The incident data could not load (${esc(e.message)}). Try again in a minute.</div></div>`; });
+})();

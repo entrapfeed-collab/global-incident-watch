@@ -1,0 +1,17 @@
+{
+  "_help": "Every scraper that should feed Global Incident Watch is listed here. Add a new one by giving it a feed key, the URL of its published JSON, and the adapter that reads its format ('jsonfeed', 'gvei_items', 'tunnelmon', 'evmon' or 'generic'). 'local' is an optional path used when building from a checkout of the scraper repo.",
+  "sources": [
+    {"feed": "extrication", "name": "GVEI - Global MVC Entrapment Feed", "adapter": "gvei_items",
+     "url": "https://raw.githubusercontent.com/entrapfeed-collab/entrapment-feed/main/data/items.json",
+     "fallback_url": "https://entrapfeed-collab.github.io/entrapment-feed/feed.json",
+     "repo": "https://github.com/entrapfeed-collab/entrapment-feed"},
+    {"feed": "tunnel", "name": "Tunnel Incident Monitor", "adapter": "tunnelmon",
+     "url": "https://raw.githubusercontent.com/entrapfeed-collab/tunnel-incident-monitor/main/docs/incidents.json",
+     "fallback_url": "https://entrapfeed-collab.github.io/tunnel-incident-monitor/incidents.json",
+     "repo": "https://github.com/entrapfeed-collab/tunnel-incident-monitor"},
+    {"feed": "ev", "name": "EV Incident Monitor", "adapter": "evmon",
+     "url": "https://raw.githubusercontent.com/entrapfeed-collab/ev-incident-monitor/main/docs/incidents.json",
+     "fallback_url": "https://entrapfeed-collab.github.io/ev-incident-monitor/incidents.json",
+     "repo": "https://github.com/entrapfeed-collab/ev-incident-monitor"}
+  ]
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Global Incident Watch">
+  <path d="M6 60V30a26 26 0 0 1 52 0v30z" fill="#0f2240"/>
+  <path d="M6 60V30a26 26 0 0 1 52 0v30" fill="none" stroke="#f2b134" stroke-width="3"/>
+  <g fill="none" stroke="#f2b134" stroke-width="2.2" stroke-linecap="round">
+    <circle cx="32" cy="34" r="15"/>
+    <ellipse cx="32" cy="34" rx="6.5" ry="15"/>
+    <path d="M17.6 29h28.8M17.6 39h28.8"/>
+  </g>
+  <circle cx="44" cy="22" r="4.2" fill="#e0452f"/>
+</svg>

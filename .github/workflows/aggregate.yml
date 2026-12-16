@@ -1,0 +1,57 @@
+name: Aggregate feeds and publish site
+
+on:
+  schedule:
+    - cron: "47 * * * *"          # hourly, after the scrapers' :17 runs
+  workflow_dispatch:               # "Run workflow" button
+  repository_dispatch:
+    types: [scraper-updated]       # a scraper can ping this after it publishes
+  issues:
+    types: [labeled, unlabeled, edited]
+  push:
+    branches: [main]
+    paths: ["site/**", "aggregator/**", "data/manual.json"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: read
+
+concurrency:
+  group: aggregate
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Collect approved community submissions
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 aggregator/issues_to_manual.py
+      - name: Pull every scraper and rebuild site data
+        run: python3 aggregator/aggregate.py
+      - name: Commit the archive and data
+        run: |
+          git config user.name "giw-bot"
+          git config user.email "giw-bot@users.noreply.github.com"
+          git add data site/data
+          git diff --cached --quiet || git commit -m "Data update $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push || (git pull --rebase && git push)
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: site}
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

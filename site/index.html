@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Global Incident Watch — tunnel, EV and vehicle extrication incidents worldwide</title>
+<meta name="description" content="Live worldwide log of tunnel fires and crashes, electric-vehicle and lithium-ion battery incidents, and vehicle extrications, gathered from fire services and news in many languages and updated hourly.">
+<meta property="og:title" content="Global Incident Watch">
+<meta property="og:description" content="Tunnel fires, EV battery incidents and vehicle extrications worldwide, updated hourly.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://globalincidentwatch.com/">
+<link rel="icon" href="assets/img/giw-mark.svg" type="image/svg+xml">
+<link rel="alternate" type="application/json" title="All incidents (JSON)" href="data/incidents.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="brand" href="#/" aria-label="Global Incident Watch home">
+      <img src="assets/img/giw-mark.svg" alt="" width="40" height="40">
+      <span class="brand-name">Global Incident Watch</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="nav" aria-label="Main">
+      <a href="#/" data-route="">Overview</a>
+      <a href="#/extrication" data-route="extrication" class="nav-x">Extrication</a>
+      <a href="#/tunnel" data-route="tunnel" class="nav-t">Tunnels</a>
+      <a href="#/ev" data-route="ev" class="nav-e">EV &amp; batteries</a>
+      <a href="#/community" data-route="community">Community</a>
+      <a href="#/resources" data-route="resources">Resources</a>
+      <a href="#/data" data-route="data">Data</a>
+      <a href="#/report" data-route="report" class="nav-cta">Report an incident</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="loading" id="boot">Loading incidents…</div>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <div>
+      <p class="footer-title">Global Incident Watch</p>
+      <p>A responder-run log of tunnel, EV and vehicle extrication incidents worldwide. Gathered automatically from fire service releases and news in many languages, grouped into incidents and translated to English. Always confirm details with the original source.</p>
+    </div>
+    <div>
+      <p class="footer-title">Feeds</p>
+      <p><a href="#/extrication">Vehicle extrication (GVEI)</a><br><a href="#/tunnel">Tunnel fires and accidents</a><br><a href="#/ev">EV and lithium-ion battery incidents</a></p>
+    </div>
+    <div>
+      <p class="footer-title">Open data</p>
+      <p><a href="data/incidents.json">All incidents (JSON)</a><br><a href="data/stats.json">Statistics (JSON)</a><br><a href="#/data">How the data gets here</a></p>
+    </div>
+  </div>
+  <div class="wrap footer-base"><span id="built">—</span></div>
+</footer>
+
+<script src="assets/vendor/d3.min.js"></script>
+<script src="assets/vendor/topojson-client.min.js"></script>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
