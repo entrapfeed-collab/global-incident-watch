@@ -701,6 +701,32 @@
   "ingested": "2026-12-16T12:14:30Z"
  },
  {
+  "id": "x-sub9",
+  "feed": "extrication",
+  "title": "Box Truck vs Passenger Vehicle",
+  "summary": "Motor vehicle accident with fire, box truck vs passenger vehicle. Subject in passenger vehicle deceased at the scene, vehicle was fully involved.",
+  "date": "2026-12-16T00:00:00Z",
+  "country": "United States",
+  "location": "Route 34 and Reids Hill Road",
+  "dead": 1,
+  "injured": 1,
+  "types": [
+   "community report"
+  ],
+  "issue": "https://github.com/entrapfeed-collab/global-incident-watch/issues/9",
+  "sources": [
+   {
+    "title": "Reported by Morganville Fire Department",
+    "url": "",
+    "outlet": "Morganville Fire Department"
+   }
+  ],
+  "source_name": "Community submission",
+  "submitted": true,
+  "first_seen": "2026-12-16T16:03:08Z",
+  "ingested": "2026-12-16T16:03:08Z"
+ },
+ {
   "id": "x-a6446bd3eca16797",
   "title": "Man Suffers Minor Injuries Being Trapped in in Sun Valley Car Collision",
   "summary": "Man Suffers Minor Injuries Being Trapped in in Sun Valley Car Collision MyNewsLA.com",

@@ -1,1 +1,26 @@
-[]
+[
+ {
+  "id": "x-sub9",
+  "feed": "extrication",
+  "title": "Box Truck vs Passenger Vehicle",
+  "summary": "Motor vehicle accident with fire, box truck vs passenger vehicle. Subject in passenger vehicle deceased at the scene, vehicle was fully involved.",
+  "url": "",
+  "date": "2026-12-16T00:00:00Z",
+  "country": "USA",
+  "tunnel": null,
+  "location": "Route 34 and Reids Hill Road",
+  "dead": 1,
+  "injured": 1,
+  "types": [
+   "community report"
+  ],
+  "issue": "https://github.com/entrapfeed-collab/global-incident-watch/issues/9",
+  "sources": [
+   {
+    "title": "Reported by Morganville Fire Department",
+    "url": "",
+    "outlet": "Morganville Fire Department"
+   }
+  ]
+ }
+]
