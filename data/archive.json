@@ -1,5 +1,37 @@
 [
  {
+  "id": "x-9a32e85465bcfcc4",
+  "title": "Alba, car overturned in industrial area. Driver pulled out by the Fire Brigade",
+  "summary": "The accident occurred around 5.20pm in viale Artigianato, between the Mollo and Gls factories",
+  "url": "https://www.targatocn.it/2026/12/16/leggi-notizia/argomenti/cronaca-1/articolo/alba-auto-cappottata-in-zona-industriale-conducente-estratto-dai-vigili-del-fuoco.html",
+  "date": "2026-12-16T19:18:00Z",
+  "first_seen": "2026-12-16T21:46:22Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "estratt",
+   "vigili del fuoco"
+  ],
+  "image": "https://www.targatocn.it/fileadmin/archivio/targatocn/2026/11/Savigliano_nuovo_mezzo_antincendio_Aps_per_i_vigili_del_fuoco_.jpeg",
+  "lang": "it",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Alba, car overturned in industrial area. Driver pulled out by the Fire Brigade",
+    "url": "https://www.targatocn.it/2026/12/16/leggi-notizia/argomenti/cronaca-1/articolo/alba-auto-cappottata-in-zona-industriale-conducente-estratto-dai-vigili-del-fuoco.html",
+    "outlet": "Targatocn.it",
+    "lang": "it",
+    "published": "2026-12-16T19:18:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-16T22:18:10Z"
+ },
+ {
   "id": "e-87",
   "title": "Tesla admet qu'un enfant a perdu la vie dans un accident survenu sous aide à la conduite autonome",
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNlEwclcwb20yY3lSTG1oXzFoUVJycHZGUGR4c2gtcmJ0cDh6SmplR19LN2ZHOGJPUVEzRjV0Y3g0OUF1RDNuNnY0QVoxMnFYUF9fU1AwRU12WVdkeGphSW1pMW5fYkVpWWl6UE5iRktLYk51TlVUQXM1S0hxUVlxS2dXdnZ3UUMzSHR1X1JZc3JTYlo4WXZfN0IxLW5vTkE5ZjRQdEk3V0o3ZkU1djhz?oc=5",
@@ -260,6 +292,34 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-16T19:24:41Z",
   "ingested": "2026-12-16T19:24:41Z"
+ },
+ {
+  "id": "t-96",
+  "title": "Homero Palomo Jr. was involved in an accident in the Loma Larga Tunnel with his \"Lightning McQueen\" car",
+  "title_original": "Homero Palomo Jr. sufrió accidente en Túnel de la Loma Larga con su auto ‘Rayo McQueen’",
+  "url": "https://cincoradio.com.mx/homero-palomo-jr-sufrio-accidente-en-tunel-de-la-loma-larga-con-su-auto-rayo-mcqueen/",
+  "date": "2026-12-16T13:36:00Z",
+  "last_update": "2026-12-16T13:36:00Z",
+  "country": "Mexico",
+  "tunnel": "Loma Larga Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "es",
+  "sources": [
+   {
+    "title": "Homero Palomo Jr. was involved in an accident in the Loma Larga Tunnel with his \"Lightning McQueen\" car",
+    "title_original": "Homero Palomo Jr. sufrió accidente en Túnel de la Loma Larga con su auto ‘Rayo McQueen’",
+    "url": "https://cincoradio.com.mx/homero-palomo-jr-sufrio-accidente-en-tunel-de-la-loma-larga-con-su-auto-rayo-mcqueen/",
+    "outlet": "Cinco Radio",
+    "lang": "es",
+    "published": "2026-12-16T13:36:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-16T22:18:10Z",
+  "ingested": "2026-12-16T22:18:10Z"
  },
  {
   "id": "e-77",
@@ -3297,6 +3357,38 @@
   "ingested": "2026-12-16T12:14:30Z"
  },
  {
+  "id": "x-3b77baf04066197d",
+  "title": "Firefighters cut the trapped driver out of the wreckage",
+  "summary": "Two cars collide in the Saxon state capital on Monday evening. A man has to be rescued with heavy equipment.",
+  "url": "https://dresden.t-online.de/region/dresden/id_101577248/unfall-in-dresden-feuerwehr-schneidet-eingeklemmten-fahrer-aus-wrack-frei.html",
+  "date": "2026-12-15T00:29:00Z",
+  "first_seen": "2026-12-16T21:46:17Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://images.t-online.de/2026/12/L8NvCJB4DZkp/0x122:2048x1152/fit-in/1200x0/mit-einem-hydraulischen-spreizer-hat-die-feuerwehr-den-im-auto-eingeklemmten-schwerverletzten-befreit-symbolbild.jpg",
+  "lang": "de",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Firefighters cut the trapped driver out of the wreckage",
+    "url": "https://dresden.t-online.de/region/dresden/id_101577248/unfall-in-dresden-feuerwehr-schneidet-eingeklemmten-fahrer-aus-wrack-frei.html",
+    "outlet": "t-online – Dresden",
+    "lang": "de",
+    "published": "2026-12-15T00:29:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-16T22:18:10Z"
+ },
+ {
   "id": "t-56",
   "title": "[Chuo Expressway] Accident involving a trailer and a large truck on the northbound lane at the Kobutsu Tunnel...",
   "title_original": "【中央道】上り線でトレーラーと大型トラックの事故 小仏トンネル ...",
@@ -4869,6 +4961,33 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-16T12:14:30Z"
+ },
+ {
+  "id": "t-97",
+  "title": "A 1 km tunnel will be built in Namwon Bihongjae… 44.6 billion KRW in government funding will be invested",
+  "title_original": "남원 비홍재에 1㎞ 터널 뚫는다… 국비 446억원 투입",
+  "url": "https://www.newscj.com/news/articleView.html?idxno=3457261",
+  "date": "2026-12-14T03:42:00Z",
+  "last_update": "2026-12-14T03:42:00Z",
+  "country": "South Korea",
+  "types": [
+   "crash"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "A 1 km tunnel will be built in Namwon Bihongjae… 44.6 billion KRW in government funding will be invested",
+    "title_original": "남원 비홍재에 1㎞ 터널 뚫는다… 국비 446억원 투입",
+    "url": "https://www.newscj.com/news/articleView.html?idxno=3457261",
+    "outlet": "천지일보",
+    "lang": "ko",
+    "published": "2026-12-14T03:42:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-16T22:18:10Z",
+  "ingested": "2026-12-16T22:18:10Z"
  },
  {
   "id": "t-23",
