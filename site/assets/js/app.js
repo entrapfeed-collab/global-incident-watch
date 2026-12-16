@@ -220,6 +220,7 @@
       return;
     }
     el.innerHTML = '';
+    try { sessionStorage.setItem('giw-return', location.hash); } catch (e) { /* storage blocked */ }
     const s = document.createElement('script');
     s.src = 'https://giscus.app/client.js';
     Object.entries({ 'data-repo': CFG.repo, 'data-repo-id': g.repoId, 'data-category': community ? (g.communityCategory || g.category) : g.category, 'data-category-id': catId,
@@ -590,6 +591,11 @@
       D.incidents.forEach((r) => D.byId.set(r.id, r));
       D.stats = stats; D.meta = meta; D.history = hist;
       $('#built').textContent = `Data updated ${ago(inc.generated)} · ${fmtN(D.incidents.length)} incidents · ${CFG.domain || ''}`;
+      // Coming back from GitHub sign-in: giscus returns to the site root, so reopen the page the reader was on.
+      if (new URLSearchParams(location.search).has('giscus') && !location.hash) {
+        let back = null; try { back = sessionStorage.getItem('giw-return'); } catch (e) { /* storage blocked */ }
+        if (back) history.replaceState(null, '', location.pathname + location.search + back);
+      }
       window.addEventListener('hashchange', route);
       route();
     })
