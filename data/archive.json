@@ -1,5 +1,307 @@
 [
  {
+  "id": "e-74",
+  "title": "Tesla Autopilot active in fatal Florida Model Y crash, report confirms",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTGVCcUhRcncwUkhwTW9KYklJdkU3dThsZ0pKcmFNOC02UkxXOV9qSGxubGRFMzlKd0pkS0RCeHR2YTZrTXE2T21OWldBNHpnanRZRWdjOU5Oa2pweXBCdjU1b3hXXzZ0bWw2c0RZT3R2Z0tlaHVZeklOUllYMUhrbG5ka2hMVERRanRGb3hpVHlGbzc3RjB5eGw2cmJSSXc1RFptZkQ2c1F5QlpSUjZDZnhrNlV0cUVwdm1kNkdn?oc=5",
+  "date": "2026-12-16T13:00:06Z",
+  "last_update": "2026-12-16T13:00:06Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla Model Y",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Tesla Autopilot active in fatal Florida Model Y crash, report confirms",
+    "title_original": "Tesla Autopilot active in fatal Florida Model Y crash, report confirms",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTGVCcUhRcncwUkhwTW9KYklJdkU3dThsZ0pKcmFNOC02UkxXOV9qSGxubGRFMzlKd0pkS0RCeHR2YTZrTXE2T21OWldBNHpnanRZRWdjOU5Oa2pweXBCdjU1b3hXXzZ0bWw2c0RZT3R2Z0tlaHVZeklOUllYMUhrbG5ka2hMVERRanRGb3hpVHlGbzc3RjB5eGw2cmJSSXc1RFptZkQ2c1F5QlpSUjZDZnhrNlV0cUVwdm1kNkdn?oc=5",
+    "outlet": "KarloBag.eu",
+    "lang": "en",
+    "published": "2026-12-16T13:00:06Z"
+   },
+   {
+    "title": "Tesla Autopilot bei tödlichem Model-Y-Unfall in Florida aktiv",
+    "title_original": "Tesla Autopilot bei tödlichem Model-Y-Unfall in Florida aktiv",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTjBXQlFjN2NNbGFzZTNKdEVzV1ZOQjhTZTFvMXhkYmZ4b0VyLW13R3prZ3RYekRVZmJkeDFlN2tmNGdVd0lyVnRJV2k0ZG9iSlEzNi1FLVUyVW03VjBJUG5CYWRQYm9GWk9ERVpNWmRJUE5qYlhnVWVvSW9CRWhyY2RaQVhrSTZJNER0X0xtWDZuN0I4bVB1WmVQT3dXY2FVSUxwdlUya1Y4bW9KN2hxYnlCS1c4MU1MWlE?oc=5",
+    "outlet": "KarloBag.eu",
+    "lang": "de",
+    "published": "2026-12-16T13:00:06Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-16T13:23:36Z",
+  "ingested": "2026-12-16T13:23:36Z"
+ },
+ {
+  "id": "e-77",
+  "title": "Tesla: Autopilot actif avant un accident mortel en Floride, selon un rapport",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMmpLaURsWFhpM1ZNWU01SzgtRjg0NXdib3NhM00ySmZBZXdfeW9aY0NST3VFcXppbDJVUGlzZ1BYM2c0cHY0MFlrTVI5Skx2VFEwamhraVI2QTloTWRXdnVJYndBN3lpRVZRaC1QVVJraldVcWhudXItZE1uODlsbVBhbjdkbWRXVmlHRmZMZzdFNnhrWHBVRW9ZcmhSTXkxUHM3a1hnMHZyZ01XNG1ORm92S1RLTFV4RnVqcTl3?oc=5",
+  "date": "2026-12-16T13:00:06Z",
+  "last_update": "2026-12-16T13:00:06Z",
+  "country": "France",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "fr",
+  "sources": [
+   {
+    "title": "Tesla: Autopilot actif avant un accident mortel en Floride, selon un rapport",
+    "title_original": "Tesla: Autopilot actif avant un accident mortel en Floride, selon un rapport",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMmpLaURsWFhpM1ZNWU01SzgtRjg0NXdib3NhM00ySmZBZXdfeW9aY0NST3VFcXppbDJVUGlzZ1BYM2c0cHY0MFlrTVI5Skx2VFEwamhraVI2QTloTWRXdnVJYndBN3lpRVZRaC1QVVJraldVcWhudXItZE1uODlsbVBhbjdkbWRXVmlHRmZMZzdFNnhrWHBVRW9ZcmhSTXkxUHM3a1hnMHZyZ01XNG1ORm92S1RLTFV4RnVqcTl3?oc=5",
+    "outlet": "KarloBag.eu",
+    "lang": "fr",
+    "published": "2026-12-16T13:00:06Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-16T13:23:36Z",
+  "ingested": "2026-12-16T13:23:36Z"
+ },
+ {
+  "id": "e-81",
+  "title": "Penyebab Utama Mobil Terbakar Saat Parkir, Beda dengan Mobil Listrik",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSE11U2xPcFI2NUZxalg5WnVqb0xGX3lXSjJFWVRFYi0yN3ozSXBqbUFTQmZtSlNQcm5Zcm51SDhfRERpZkxjRlVMLXRWNGNYVlVyZFU5S095X2U1MnF1WDVITUJzTldKTnRvNzRSSFY4ank0bVJFakZ1X0ZLS3UxUGxBaUFINXoxVXFGU0JJX3o2dWJXUE03RzFfcEwzVmJMTVJzajlEckx1bkdzcjZwYzJTYUJ1bllLTUtnLVBB?oc=5",
+  "date": "2026-12-16T12:41:00Z",
+  "last_update": "2026-12-16T12:41:00Z",
+  "country": "Indonesia",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "id",
+  "sources": [
+   {
+    "title": "Penyebab Utama Mobil Terbakar Saat Parkir, Beda dengan Mobil Listrik",
+    "title_original": "Penyebab Utama Mobil Terbakar Saat Parkir, Beda dengan Mobil Listrik",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSE11U2xPcFI2NUZxalg5WnVqb0xGX3lXSjJFWVRFYi0yN3ozSXBqbUFTQmZtSlNQcm5Zcm51SDhfRERpZkxjRlVMLXRWNGNYVlVyZFU5S095X2U1MnF1WDVITUJzTldKTnRvNzRSSFY4ank0bVJFakZ1X0ZLS3UxUGxBaUFINXoxVXFGU0JJX3o2dWJXUE03RzFfcEwzVmJMTVJzajlEckx1bkdzcjZwYzJTYUJ1bllLTUtnLVBB?oc=5",
+    "outlet": "Kompas.com",
+    "lang": "id",
+    "published": "2026-12-16T12:41:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-16T13:23:36Z",
+  "ingested": "2026-12-16T13:23:36Z"
+ },
+ {
+  "id": "e-82",
+  "title": "Giảm gần 55 triệu, VinFast VF 5 \"cháy hàng\" dịp cận Tết",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX0g4RE5EZkczWWpRQ0hyZ19zNEd0NEpjSU9zb0VISWxnVTN4YXl3czhaSlA1MHVFVWVCRkZTSWFhY1JhMkN0b0lXNnlLajkyenVpSlpDVFNhSmM4ZTZ3RzhrNEpNblg0V25FOFBZX29RMFA3VFk1Uy1SbGVVTjdJSldoR01tZTF1aldCUw?oc=5",
+  "date": "2026-12-16T12:40:53Z",
+  "last_update": "2026-12-16T12:40:53Z",
+  "country": "Vietnam",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "VinFast VF 5",
+  "lang": "vi",
+  "sources": [
+   {
+    "title": "Giảm gần 55 triệu, VinFast VF 5 \"cháy hàng\" dịp cận Tết",
+    "title_original": "Giảm gần 55 triệu, VinFast VF 5 \"cháy hàng\" dịp cận Tết",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX0g4RE5EZkczWWpRQ0hyZ19zNEd0NEpjSU9zb0VISWxnVTN4YXl3czhaSlA1MHVFVWVCRkZTSWFhY1JhMkN0b0lXNnlLajkyenVpSlpDVFNhSmM4ZTZ3RzhrNEpNblg0V25FOFBZX29RMFA3VFk1Uy1SbGVVTjdJSldoR01tZTF1aldCUw?oc=5",
+    "outlet": "AutoBikes.vn",
+    "lang": "vi",
+    "published": "2026-12-16T12:40:53Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-16T13:23:36Z",
+  "ingested": "2026-12-16T13:23:36Z"
+ },
+ {
+  "id": "e-83",
+  "title": "BYD marka otomobil 1.500 kW güçle şarj olurken alev aldı: Megawatt şarjda ilk yangın",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbGlMUXlrelp3cDdpMTYzVjVNemdWUWJWQWk5T2NaTGZwRG5ZVGpjU1hQVmZydEVyOTFlWU5wTUFVTFNMSVhnWlA0eEhzNmhQeWR0V09sLVJDUi1xbHBSYkoyM3owTXRjTElwQmZlSlUyLTJ0M1NWMDhwaGhsWW1aT0k3bFV5RGYzV3luNXVVMFVGNkhHVDZ0bw?oc=5",
+  "date": "2026-12-16T12:32:00Z",
+  "last_update": "2026-12-16T12:32:00Z",
+  "country": "Turkey",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "BYD marka otomobil 1.500 kW güçle şarj olurken alev aldı: Megawatt şarjda ilk yangın",
+    "title_original": "BYD marka otomobil 1.500 kW güçle şarj olurken alev aldı: Megawatt şarjda ilk yangın",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbGlMUXlrelp3cDdpMTYzVjVNemdWUWJWQWk5T2NaTGZwRG5ZVGpjU1hQVmZydEVyOTFlWU5wTUFVTFNMSVhnWlA0eEhzNmhQeWR0V09sLVJDUi1xbHBSYkoyM3owTXRjTElwQmZlSlUyLTJ0M1NWMDhwaGhsWW1aT0k3bFV5RGYzV3luNXVVMFVGNkhHVDZ0bw?oc=5",
+    "outlet": "DonanımHaber",
+    "lang": "tr",
+    "published": "2026-12-16T12:32:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-16T13:23:36Z",
+  "ingested": "2026-12-16T13:23:36Z"
+ },
+ {
+  "id": "e-78",
+  "title": "Investigan el primer incendio en una estación de carga ultrarrápida de BYD",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CVlNwZEFxZm5jbmEwQzdYaElhN1hLQWtqZE9UdkZDZHF2RDNTa2c0dGkyZVZYRVA1Q1dVLTNNLTh2TTR4UHpydXU3M213RVphQl9JN2d1M0JHU29UVWl5RHM0bVQzOVBwNjRvTjI3dDlncFJ5dnV1c0lR?oc=5",
+  "date": "2026-12-16T11:26:15Z",
+  "last_update": "2026-12-16T11:26:15Z",
+  "country": "Spain",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "es",
+  "sources": [
+   {
+    "title": "Investigan el primer incendio en una estación de carga ultrarrápida de BYD",
+    "title_original": "Investigan el primer incendio en una estación de carga ultrarrápida de BYD",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CVlNwZEFxZm5jbmEwQzdYaElhN1hLQWtqZE9UdkZDZHF2RDNTa2c0dGkyZVZYRVA1Q1dVLTNNLTh2TTR4UHpydXU3M213RVphQl9JN2d1M0JHU29UVWl5RHM0bVQzOVBwNjRvTjI3dDlncFJ5dnV1c0lR?oc=5",
+    "outlet": "Planeta Red",
+    "lang": "es",
+    "published": "2026-12-16T11:26:15Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-16T13:23:36Z",
+  "ingested": "2026-12-16T13:23:36Z"
+ },
+ {
+  "id": "e-72",
+  "title": "Three killed as EV crashes in Prachuap Khiri Khan",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVnJDTWtxZ3Rid2w3VFE0amc0TEo3T3VrNFhZWGx5Y1o0Q0lWWV9IbUtFQ3Fnb1hNamp5SFQtV2dmZmZsWTludVRHT1hIWFZmTFVVUFFqX1plTzNPUzF3NEtLVmZCa1JsWFVIYk5nWS15Y1VpT0pFVVgxTFhWLUVNT1FMU3hoQmpVeDMwa21XVmlwYS05XzJlWEJoZWtOVkMtLTBXNw?oc=5",
+  "date": "2026-12-16T11:02:00Z",
+  "last_update": "2026-12-16T11:02:00Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Three killed as EV crashes in Prachuap Khiri Khan",
+    "title_original": "Three killed as EV crashes in Prachuap Khiri Khan",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVnJDTWtxZ3Rid2w3VFE0amc0TEo3T3VrNFhZWGx5Y1o0Q0lWWV9IbUtFQ3Fnb1hNamp5SFQtV2dmZmZsWTludVRHT1hIWFZmTFVVUFFqX1plTzNPUzF3NEtLVmZCa1JsWFVIYk5nWS15Y1VpT0pFVVgxTFhWLUVNT1FMU3hoQmpVeDMwa21XVmlwYS05XzJlWEJoZWtOVkMtLTBXNw?oc=5",
+    "outlet": "Bangkok Post",
+    "lang": "en",
+    "published": "2026-12-16T11:02:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-16T13:23:36Z",
+  "ingested": "2026-12-16T13:23:36Z"
+ },
+ {
+  "id": "e-76",
+  "title": "BYD Elektroauto brennt an Megawatt-Ladestation ab",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWWx0ZVRMclJTWFdrNENRM3VSRGZkNVdETnQ0NG14a3NHVENOZzJwNzd1SGVGYnpSUzI3amZCUDFOQld2aHNmajdsSHVUb2FwelNWZm5uVHVqX3lLbDFPZ3FmajlkU2U2WTBneDZoZVk3NFJIWm9MU0tQZnZnWGVxc0FOQ3FodEo5QkF6bWdGRU42YW9QcUVUb3dzeVc1VEkxdHFkbzBIMnhTcjBq0gGyAUFVX3lxTE5KQUpBSU9jc0V0dHg0ZmoxSEZxdWN4VFJQdWtyV2tIWDQxQTN6aGtITTZVWXNGYkdFejFUdDBiREVfOTdFUmFpQVBpeVlPQkxFM0todnF0NmNXRnN4d3pNSWRlZWIwbjZQZzMwWEJ5bmNNYmV5R1V4dF9BWUJBWnNhd1NRNHJhbVNMekV6Szl4TnVQOFdhaVRsSW9KZjAzMzMtcW9MU0Q0NWtxM3p2cC1ZWlE?oc=5",
+  "date": "2026-12-16T10:50:00Z",
+  "last_update": "2026-12-16T10:50:00Z",
+  "country": "Germany",
+  "category": "passenger EV",
+  "types": [
+   "fire while charging"
+  ],
+  "primary_type": "fire while charging",
+  "vehicle": "BYD",
+  "lang": "de",
+  "sources": [
+   {
+    "title": "BYD Elektroauto brennt an Megawatt-Ladestation ab",
+    "title_original": "BYD Elektroauto brennt an Megawatt-Ladestation ab",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWWx0ZVRMclJTWFdrNENRM3VSRGZkNVdETnQ0NG14a3NHVENOZzJwNzd1SGVGYnpSUzI3amZCUDFOQld2aHNmajdsSHVUb2FwelNWZm5uVHVqX3lLbDFPZ3FmajlkU2U2WTBneDZoZVk3NFJIWm9MU0tQZnZnWGVxc0FOQ3FodEo5QkF6bWdGRU42YW9QcUVUb3dzeVc1VEkxdHFkbzBIMnhTcjBq0gGyAUFVX3lxTE5KQUpBSU9jc0V0dHg0ZmoxSEZxdWN4VFJQdWtyV2tIWDQxQTN6aGtITTZVWXNGYkdFejFUdDBiREVfOTdFUmFpQVBpeVlPQkxFM0todnF0NmNXRnN4d3pNSWRlZWIwbjZQZzMwWEJ5bmNNYmV5R1V4dF9BWUJBWnNhd1NRNHJhbVNMekV6Szl4TnVQOFdhaVRsSW9KZjAzMzMtcW9MU0Q0NWtxM3p2cC1ZWlE?oc=5",
+    "outlet": "Futurezone",
+    "lang": "de",
+    "published": "2026-12-16T10:50:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-16T13:23:36Z",
+  "ingested": "2026-12-16T13:23:36Z"
+ },
+ {
+  "id": "e-75",
+  "title": "Two killed as electric bus crashes into pharmacy in Egypt's Alexandria",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORHhQVkpqQ0szNWFaVlJ6VWE5cTZkeEFFNk5obzEyejdzRTZGZjdKbFM5MU1rbFlBQVhoZktoNkxrMTJiYnd6SUs4LThTSmRVWVhDUEJzUXVEZEJ5OVdyMngxZlZ2dy1WRThueER0RDhCZzYxa2tHR1BMVEZ4eVJkTGJ3cG9ZemZVRE1ndU9McTVuREs1U083cDF2OVJaYzY1V1MybA?oc=5",
+  "date": "2026-12-16T08:51:51Z",
+  "last_update": "2026-12-16T10:08:28Z",
+  "country": "United States",
+  "category": "bus",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Two Dead After Electric Bus Crashes into Alexandria Pharmacy",
+    "title_original": "Two Dead After Electric Bus Crashes into Alexandria Pharmacy",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORHhQVkpqQ0szNWFaVlJ6VWE5cTZkeEFFNk5obzEyejdzRTZGZjdKbFM5MU1rbFlBQVhoZktoNkxrMTJiYnd6SUs4LThTSmRVWVhDUEJzUXVEZEJ5OVdyMngxZlZ2dy1WRThueER0RDhCZzYxa2tHR1BMVEZ4eVJkTGJ3cG9ZemZVRE1ndU9McTVuREs1U083cDF2OVJaYzY1V1MybA?oc=5",
+    "outlet": "Daily Beirut",
+    "lang": "en",
+    "published": "2026-12-16T08:51:51Z"
+   },
+   {
+    "title": "Two killed as electric bus crashes into pharmacy in Egypt's Alexandria",
+    "title_original": "Two killed as electric bus crashes into pharmacy in Egypt's Alexandria",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaGdQWUVaMVhWNENwam9YQU1yd1JzVDBpQlgzTEd0MjFXX1JobHlRS1JMWWtKd0NuVWtOT3gwMlQ3OHplMk5EZ2poUkhGbC1LOHoxVzRfM2xzVnM3R1FqRDJnVmJlVjVrLWRwcWhqRDNlWWpUM3ByT3M5ZjAzU0FLTHlFQl96b2lDMkREMF9hcmM3WWE0RWNjZVlrdWZzZGwxN1BmLS04RUlwdE5sT0hZRE5WONIBxgFBVV95cUxQekZSdjR6cHRnT3Z3ZndJNV9TLWw1ZmhLbUM5NHdlUklfUVk1OGVZT2tNZmdGbmFIUmxqUm9ZVXg0ekE4cDRyWWRnMEJ3dmF2bnNpblhkTldqYVhtRm8zMWJINTRCUXZUeVVrUnpfeldac0JXUkc0YmtnZi1GT2pLU1RMeG5weFdBTmZjVHQ4Z05JUmZHeXNoRUFCeExLcTIwM2JmMnZ1UFIxa0NoMWhqY0FOaDE3SjQySGJUNUpPNFBzSFFlbEE?oc=5",
+    "outlet": "Gulf News",
+    "lang": "en",
+    "published": "2026-12-16T10:08:28Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-16T13:23:36Z",
+  "ingested": "2026-12-16T13:23:36Z"
+ },
+ {
+  "id": "e-73",
+  "title": "EV battery catches fire at car workshop in Sin Ming; 2 taken to hospital",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NLTBHWDQ0MWc0UVJPcGpaTkZKdjVSMndXelo0SGFtSTBnQS1nVkRqQTFVdUdIdnZwMDRQZjBrandlclJIbEg5VHBueFgyc0hkZzVLTjhJVzVLeWl5SkE?oc=5",
+  "date": "2026-12-16T08:21:27Z",
+  "last_update": "2026-12-16T08:21:27Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "EV battery catches fire at car workshop in Sin Ming; 2 taken to hospital",
+    "title_original": "EV battery catches fire at car workshop in Sin Ming; 2 taken to hospital",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NLTBHWDQ0MWc0UVJPcGpaTkZKdjVSMndXelo0SGFtSTBnQS1nVkRqQTFVdUdIdnZwMDRQZjBrandlclJIbEg5VHBueFgyc0hkZzVLTjhJVzVLeWl5SkE?oc=5",
+    "outlet": "The Straits Times",
+    "lang": "en",
+    "published": "2026-12-16T08:21:27Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-16T13:23:36Z",
+  "ingested": "2026-12-16T13:23:36Z"
+ },
+ {
   "id": "x-931fd3de172a21b3",
   "title": "Los Angeles, CA – One Person Injured in 2-Vehicle Collision on North Laurel Canyon BoulevardThe incident took place around 2:15 p.m. on December 15,…",
   "summary": "Los Angeles, CA – One Person Injured in 2-Vehicle Collision on North Laurel Canyon BoulevardThe incident took place around 2:15 p.m. on December 15, 2026, in the 7300 block of North Laurel Canyon Boulevard near Valerio Street. Los Angeles, CA – A man was hospitalized after a two-vehicle collision that happened Tuesday afternoon in the Sun Valley neighborhood of Los Angeles, the Los Angeles Fire Department reported. The incident took place around 2:15 p.m. on December 15, 2026, in the 7300 block of North Laurel Canyon Boulevard near Valerio Street. Two vehicles were involved in the accident. A",
@@ -31,6 +333,35 @@
   "ingested": "2026-12-16T12:14:30Z"
  },
  {
+  "id": "e-79",
+  "title": "Funcionários chineses da BYD relatam ameaças e acidentes de trabalho",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX3lrcHZKMG1ISVE4cDF4UjNQdFdTSHFrLXY4eTlPU3BSdDN6NHBlZURMZ19ZQUpVcjFjSnBuTW1LVmhvYjl6Mm9uanlFblJhNUlMcERxbVB5S1R2UTJFamxDSlhmaF8xMkM1ZUVPMnMySjhMTkNyQU90ZGxFVFYzcTBZd1NHN3hwS0pIQ3hOVngxNzNHbW5MWVZSQW5jQUs4WlJKUEozUC0tcFdNY0FrU092bHVMSHAxVEFj0gHKAUFVX3lxTE1UalFGM1B6R01BbS10c2NjV09hOGN6Z3hpX0dLVk41UmZMbkFiSUp1OGdXOGtnZjFSSzB2OGdnUFpZbkxidjVVT1ZCeWR0eXNZbG5tRWRjTFZ6cEJMeGloU0dVWnRoTDVMd0M4d3JVaTBXZzU4T2trZUhKTTBxaXgzcDQxb2FLR3ZLTG1aOFpxSTctd2xRdTh3TWw4cTB5dTFFcEtWUG1iVWZJeDlwbVFOSEJnellaZEhqam1hV3ZLSXk3WC12U2ZNOGc?oc=5",
+  "date": "2026-12-16T07:00:00Z",
+  "last_update": "2026-12-16T07:00:00Z",
+  "country": "Brazil",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "BYD",
+  "lang": "pt",
+  "sources": [
+   {
+    "title": "Funcionários chineses da BYD relatam ameaças e acidentes de trabalho",
+    "title_original": "Funcionários chineses da BYD relatam ameaças e acidentes de trabalho",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX3lrcHZKMG1ISVE4cDF4UjNQdFdTSHFrLXY4eTlPU3BSdDN6NHBlZURMZ19ZQUpVcjFjSnBuTW1LVmhvYjl6Mm9uanlFblJhNUlMcERxbVB5S1R2UTJFamxDSlhmaF8xMkM1ZUVPMnMySjhMTkNyQU90ZGxFVFYzcTBZd1NHN3hwS0pIQ3hOVngxNzNHbW5MWVZSQW5jQUs4WlJKUEozUC0tcFdNY0FrU092bHVMSHAxVEFj0gHKAUFVX3lxTE1UalFGM1B6R01BbS10c2NjV09hOGN6Z3hpX0dLVk41UmZMbkFiSUp1OGdXOGtnZjFSSzB2OGdnUFpZbkxidjVVT1ZCeWR0eXNZbG5tRWRjTFZ6cEJMeGloU0dVWnRoTDVMd0M4d3JVaTBXZzU4T2trZUhKTTBxaXgzcDQxb2FLR3ZLTG1aOFpxSTctd2xRdTh3TWw4cTB5dTFFcEtWUG1iVWZJeDlwbVFOSEJnellaZEhqam1hV3ZLSXk3WC12U2ZNOGc?oc=5",
+    "outlet": "G1",
+    "lang": "pt",
+    "published": "2026-12-16T07:00:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-16T13:23:36Z",
+  "ingested": "2026-12-16T13:23:36Z"
+ },
+ {
   "id": "e-71",
   "title": "Membuka penutup lubang got menyebabkan sebuah bus listrik terbakar; diperlukan peninjauan infrastruktur.",
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN3FTa3VOVUFWOVlFRTNUWXgzSHBqYzdXQ0FwTGlJeEw4M1hhX1Jxb0E4S0V0SU1LZDFaeGdnZHFJQnlKSXIwVzFZLXh3V05WcTNYX2xsVEZjM3ZUSzljd0JqdUs3SkJtb2ZiVVRWZG5CVVp0MGQzR0FWSXc1WllGeXJ3ZWlqY0lla2pHNjlB?oc=5",
@@ -57,6 +388,35 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-16T12:14:30Z",
   "ingested": "2026-12-16T12:14:30Z"
+ },
+ {
+  "id": "e-80",
+  "title": "'작동은 확인, 사고 원인은 미궁' 테슬라 주행보조 안전성 다시 도마 위",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hbVB4elh3Ykl5elVBWm40WEdoNWpqUmRKOFY1S1VUcy0zM29pSWdQQm5VOF8xSTlVdHlBZzdSX3pPTGVza2RIaVN3QXloMzM0eW1fNkdPc3BxMGI4NG1pNlladjZUSm1OTENpRG5n0gFyQVVfeXFMT2pIQnRMMDNDMHRhLWVpRGIzM0wzQjM3enF3Wm9aeER1WVRHbXpkaGZENk5WRFA5dlEwQVpKa1Q2SkxkY2FRS2JHM2laNVM2WHBtTFRZYUMxclhlcndJWFpxeHlGWFBZR3h3Vm5HNzl5WUl3?oc=5",
+  "date": "2026-12-16T05:59:15Z",
+  "last_update": "2026-12-16T05:59:15Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "'작동은 확인, 사고 원인은 미궁' 테슬라 주행보조 안전성 다시 도마 위",
+    "title_original": "'작동은 확인, 사고 원인은 미궁' 테슬라 주행보조 안전성 다시 도마 위",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hbVB4elh3Ykl5elVBWm40WEdoNWpqUmRKOFY1S1VUcy0zM29pSWdQQm5VOF8xSTlVdHlBZzdSX3pPTGVza2RIaVN3QXloMzM0eW1fNkdPc3BxMGI4NG1pNlladjZUSm1OTENpRG5n0gFyQVVfeXFMT2pIQnRMMDNDMHRhLWVpRGIzM0wzQjM3enF3Wm9aeER1WVRHbXpkaGZENk5WRFA5dlEwQVpKa1Q2SkxkY2FRS2JHM2laNVM2WHBtTFRZYUMxclhlcndJWFpxeHlGWFBZR3h3Vm5HNzl5WUl3?oc=5",
+    "outlet": "오토헤럴드",
+    "lang": "ko",
+    "published": "2026-12-16T05:59:15Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-16T13:23:36Z",
+  "ingested": "2026-12-16T13:23:36Z"
  },
  {
   "id": "e-67",
@@ -142,6 +502,34 @@
   "ingested": "2026-12-16T12:14:30Z"
  },
  {
+  "id": "t-85",
+  "title": "Bodycam footage shows rescue of truck driver in U.S. tunnel moments before fire spread",
+  "title_original": "Imagens de 'bodycam' mostram resgate de camionista em túnel nos EUA momentos antes de fogo alastrar-se",
+  "url": "https://www.cmjornal.pt/cmtv/videos/detalhe/imagens-de-bodycam-mostram-resgate-de-camionista-em-tunel-nos-eua-momentos-antes-de-fogo-alastrar-se",
+  "date": "2026-12-16T04:31:00Z",
+  "last_update": "2026-12-16T04:31:00Z",
+  "country": "United States",
+  "types": [
+   "fire",
+   "crash"
+  ],
+  "lang": "pt",
+  "sources": [
+   {
+    "title": "Bodycam footage shows rescue of truck driver in U.S. tunnel moments before fire spread",
+    "title_original": "Imagens de 'bodycam' mostram resgate de camionista em túnel nos EUA momentos antes de fogo alastrar-se",
+    "url": "https://www.cmjornal.pt/cmtv/videos/detalhe/imagens-de-bodycam-mostram-resgate-de-camionista-em-tunel-nos-eua-momentos-antes-de-fogo-alastrar-se",
+    "outlet": "Correio da Manhã",
+    "lang": "pt",
+    "published": "2026-12-16T04:31:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-16T13:23:36Z",
+  "ingested": "2026-12-16T13:23:36Z"
+ },
+ {
   "id": "x-da4388692886a82c",
   "title": "Fire brigade frees trapped driver after accident on the A45 near Dortmund",
   "summary": "Dortmund () – On the morning of December 16th there was a traffic accident on the A45 in the direction of Frankfurt...",
@@ -201,6 +589,33 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-16T12:14:30Z",
   "ingested": "2026-12-16T12:14:30Z"
+ },
+ {
+  "id": "t-82",
+  "title": "A40 southbound vehicle fire in Gibraltar Tunnel - live",
+  "url": "https://www.southwalesargus.co.uk/news/26822449.a40-southbound-vehicle-fire-gibraltar-tunnel---live/",
+  "date": "2026-12-16T02:08:00Z",
+  "last_update": "2026-12-16T02:08:00Z",
+  "country": "United States",
+  "tunnel": "Gibraltar Tunnel",
+  "types": [
+   "fire"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "A40 southbound vehicle fire in Gibraltar Tunnel - live",
+    "title_original": "A40 southbound vehicle fire in Gibraltar Tunnel - live",
+    "url": "https://www.southwalesargus.co.uk/news/26822449.a40-southbound-vehicle-fire-gibraltar-tunnel---live/",
+    "outlet": "South Wales Argus",
+    "lang": "en",
+    "published": "2026-12-16T02:08:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-16T13:23:36Z",
+  "ingested": "2026-12-16T13:23:36Z"
  },
  {
   "id": "t-77",
@@ -287,10 +702,10 @@
  },
  {
   "id": "t-79",
-  "title": "Tragico incidente a Trieste: motociclista di 27 anni muore in galleria",
+  "title": "A 27-year-old man dies after losing control of his motorcycle at the exit of a tunnel",
   "url": "https://www.ilpiccolo.it/cronaca/trieste-incidente-mortale-nella-galleria-di-via-carnaro-motociclista-perde-la-vita-vblgi6lo",
   "date": "2026-12-15T22:59:00Z",
-  "last_update": "2026-12-16T01:46:00Z",
+  "last_update": "2026-12-16T05:00:00Z",
   "country": "Italy",
   "types": [
    "crash"
@@ -314,18 +729,35 @@
     "published": "2026-12-16T00:49:00Z"
    },
    {
+    "title": "A 27-year-old man dies after losing control of his motorcycle at the exit of a tunnel",
+    "title_original": "Perde il controllo della moto all’uscita di una galleria, muore un giovane di 27 anni",
+    "url": "https://www.ilfriuliveneziagiulia.it/perde-il-controllo-della-moto-alluscita-di-una-galleria-muore-un-giovane-di-27-anni/",
+    "outlet": "ilfriuliveneziagiulia",
+    "lang": "it",
+    "published": "2026-12-16T01:45:00Z"
+   },
+   {
     "title": "Trieste, incidente mortale nella galleria di via Carnaro: muore a 27 anni",
     "title_original": "Trieste, incidente mortale nella galleria di via Carnaro: muore a 27 anni",
     "url": "https://www.triestecafe.it/cronaca/trieste-incidente-mortale-nella-galleria-di-via-carnaro-muore-a-27-anni-2026-12-16",
     "outlet": "Trieste Cafe",
     "lang": "it",
     "published": "2026-12-16T01:46:00Z"
+   },
+   {
+    "title": "Motorcycle crash at the tunnel exit: 27-year-old nurse Riccardo Fabricci dies",
+    "title_original": "Schianto in moto all’uscita della galleria: muore a 27 anni l’infermiere Riccardo Fabricci",
+    "url": "https://www.ilgazzettino.it/nordest/trieste/morto_riccardo_fabbricci_infermiere_chi_e_incidente_moto-9955023.html",
+    "outlet": "Il Gazzettino",
+    "lang": "it",
+    "published": "2026-12-16T05:00:00Z"
    }
   ],
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-16T12:14:30Z",
-  "ingested": "2026-12-16T12:14:30Z"
+  "ingested": "2026-12-16T12:14:30Z",
+  "title_original": "Perde il controllo della moto all’uscita di una galleria, muore un giovane di 27 anni"
  },
  {
   "id": "t-76",
@@ -356,11 +788,40 @@
   "ingested": "2026-12-16T12:14:30Z"
  },
  {
+  "id": "t-84",
+  "title": "South Ulju Fire Station Conducts Tunnel Fire Response Drill at Yulri Tunnel",
+  "title_original": "남울주소방서, 율리터널서 터널 화재 대응 훈련 실시",
+  "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2419033",
+  "date": "2026-12-15T22:31:00Z",
+  "last_update": "2026-12-15T22:31:00Z",
+  "country": "South Korea",
+  "tunnel": "Ulju Fire Station Conducts Tunnel",
+  "types": [
+   "fire",
+   "drill"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "South Ulju Fire Station Conducts Tunnel Fire Response Drill at Yulri Tunnel",
+    "title_original": "남울주소방서, 율리터널서 터널 화재 대응 훈련 실시",
+    "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2419033",
+    "outlet": "webeconomy",
+    "lang": "ko",
+    "published": "2026-12-15T22:31:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-16T13:23:36Z",
+  "ingested": "2026-12-16T13:23:36Z"
+ },
+ {
   "id": "e-62",
   "title": "Electric vehicle catches fire at charging station in South Philadelphia",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWkhKVWx0RHRrSHZhVkV1UVhZSHhjdUNlVmllY2V1S2xWSjVaaDBmc3ZRN2lLcEpzN2E4d0IyQmZmX2R5S29wOUtMU09lN1lRbGZ3ckdHeElJMFhLc0taNkdVZGplZFpCOWowaXVvY0gyempaMFFEQW81QjNzdnZPc01QOFdIZkZsUm9jcnFEbVhBbl9aR1FmX1UxdWdLd9IBowFBVV95cUxNRzFGUkpfX21aWWpJVVVMTjRWQ0ZvZk1FSGkyY3c0SHdqLTRHQUQwR1ZBMEZwTXNwemFkWGxONGRBb1BvOUF1VTBvamdOdHdRbG1ZbFFxcEN6VFBjM1JMY1p0X1cxUVFLMXRCTnl0dVo3WEdNZTJ0NUwzV2tUSUhnenBBeHdwUkNIRGRrS1plbWxZZWhMUGNzY1RZVENFQjQ1SDJr?oc=5",
   "date": "2026-12-15T21:32:04Z",
-  "last_update": "2026-12-16T03:22:29Z",
+  "last_update": "2026-12-16T13:09:14Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -400,6 +861,14 @@
     "outlet": "FOX 29 Philadelphia",
     "lang": "en",
     "published": "2026-12-16T03:22:29Z"
+   },
+   {
+    "title": "EV Fire at South Philadelphia Charging Station on Oregon Ave",
+    "title_original": "EV Fire at South Philadelphia Charging Station on Oregon Ave",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSnQ0cEs5QmIwaEtQV0QtbmlGZmt3a3JNOUkzZFl6SDRUSFlMSTVjTWgxY1FxazRIV0hCQm9RMWJURk1udjJkU19EMUxmSVR0d1A4QUFqY01qVi1EZWFwN28wVURSWWR6Z09XRWtxMGZnMFVyZWFGVDNLQXdDam5aVGxhQ1dRSzNVRWpDSElabkROVFFneHFMa3VTSms0Nng2bjNyM280OWY2bHlfN1hFQ1pqZ19PbXBzMEJQejRXMA?oc=5",
+    "outlet": "Hoodline",
+    "lang": "en",
+    "published": "2026-12-16T13:09:14Z"
    }
   ],
   "feed": "ev",
@@ -1259,6 +1728,34 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-16T12:14:30Z"
+ },
+ {
+  "id": "t-83",
+  "title": "Ostholstein District: Denmark allowed to finance Fehmarn Belt Tunnel",
+  "title_original": "Kreis Ostholstein: Dänemark darf Fehmarnbelt-Tunnel finanzieren",
+  "url": "https://www.ndr.de/nachrichten/schleswig-holstein/luebeck_herzogtum-lauenburg_ostholstein/kreis-ostholstein-daenemark-darf-fehmarnbelt-tunnel-finanzieren,regionluebecknews-3552.html",
+  "date": "2026-12-15T08:55:00Z",
+  "last_update": "2026-12-15T08:55:00Z",
+  "country": "Denmark",
+  "tunnel": "Fehmarn Belt Tunnel",
+  "types": [
+   "other"
+  ],
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Ostholstein District: Denmark allowed to finance Fehmarn Belt Tunnel",
+    "title_original": "Kreis Ostholstein: Dänemark darf Fehmarnbelt-Tunnel finanzieren",
+    "url": "https://www.ndr.de/nachrichten/schleswig-holstein/luebeck_herzogtum-lauenburg_ostholstein/kreis-ostholstein-daenemark-darf-fehmarnbelt-tunnel-finanzieren,regionluebecknews-3552.html",
+    "outlet": "NDR",
+    "lang": "de",
+    "published": "2026-12-15T08:55:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-16T13:23:36Z",
+  "ingested": "2026-12-16T13:23:36Z"
  },
  {
   "id": "t-62",
@@ -7366,7 +7863,7 @@
   "title": "Driver avoids eight-car crash in Guangdong tunnel",
   "url": "https://www.msn.com/ja-jp/news/other/26%E4%BA%BA%E6%AD%BB%E4%BA%A1%E3%81%AE%E4%B8%AD%E5%9B%BD%E3%83%88%E3%83%B3%E3%83%8D%E3%83%AB%E7%81%AB%E7%81%BD-%E9%81%8B%E8%BB%A2%E6%89%8B%E3%81%AF%E7%87%83%E3%81%88%E3%82%8B%E8%8D%B7%E5%8F%B0%E3%82%92%E5%88%87%E3%82%8A%E9%9B%A2%E3%81%97%E3%81%A6%E8%84%B1%E5%87%BA%E3%81%97%E9%80%AE%E6%8D%95-%E5%BE%8C%E7%B6%9A%E3%81%AE%E3%83%90%E3%82%B9%E3%81%AB%E8%A2%AB%E5%AE%B3%E3%81%8C%E5%BA%83%E3%81%8C%E3%81%A3%E3%81%9F%E7%B5%8C%E7%B7%AF/ar-AA2joa8z",
   "date": "2026-12-11T21:10:24Z",
-  "last_update": "2026-12-15T10:41:00Z",
+  "last_update": "2026-12-15T21:10:00Z",
   "country": "China",
   "tunnel": "Balijia Tunnel",
   "types": [
@@ -7449,6 +7946,14 @@
     "outlet": "feng.ifeng.com",
     "lang": "zh",
     "published": "2026-12-15T10:41:00Z"
+   },
+   {
+    "title": "Tunnel escape! Emergency evacuation! Please take note of this \"life-saving\" common knowledge!",
+    "title_original": "隧道逃生！应急避险！这些“救命”常识请查收！",
+    "url": "https://news.qq.com/rain/a/20261216A0E4U600",
+    "outlet": "腾讯网",
+    "lang": "zh",
+    "published": "2026-12-15T21:10:00Z"
    }
   ],
   "feed": "tunnel",
