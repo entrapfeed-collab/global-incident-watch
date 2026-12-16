@@ -473,6 +473,36 @@
   "ingested": "2026-12-16T12:14:30Z"
  },
  {
+  "id": "x-9189ff3ab6668254",
+  "title": "Two-car crash with auto extrication on parkway, Queens NY",
+  "summary": "Two-car crash with auto extrication on parkway, Queens NY NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTTFNRDdjOUlCVUFRV01oRzJ2OGU1emlZcjZYNk1UN0JsUHFmTlJ1QVFocmhHQUd5QnMtaENpQ0FUUjF0aDQzWmJfZzJkdWlEaF96UkhYdkxmaVlpOEhzdEJjcnZQZnVLcVJSSUYzYlc5NC1VQXdCRGl3ZGFPYkQxbkgzWXMyWlFfcEtjR1p3YWFqYjA5c0xFdTlqRW4yNlZ1b1lOM3MyVTFHZTVyVUp5cWY2U28?oc=5",
+  "date": "2026-12-16T05:25:57Z",
+  "first_seen": "2026-12-16T14:00:34Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extrication"
+  ],
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Two-car crash with auto extrication on parkway, Queens NY",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTTFNRDdjOUlCVUFRV01oRzJ2OGU1emlZcjZYNk1UN0JsUHFmTlJ1QVFocmhHQUd5QnMtaENpQ0FUUjF0aDQzWmJfZzJkdWlEaF96UkhYdkxmaVlpOEhzdEJjcnZQZnVLcVJSSUYzYlc5NC1VQXdCRGl3ZGFPYkQxbkgzWXMyWlFfcEtjR1p3YWFqYjA5c0xFdTlqRW4yNlZ1b1lOM3MyVTFHZTVyVUp5cWY2U28?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-16T05:25:57Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-16T14:31:58Z"
+ },
+ {
   "id": "e-64",
   "title": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSU8yOTBZTE94enJ4azVJZHZjX0prY0tDRzdWcFEtU0o4V1dSMEdfQldPNkl4VEdqcXB5T0paVzhfT3hqUDBZLU9sZENmaU5DU1UyUTlFeXNuYVJ2bVYwWjZGWUI3czFSTXhMcU1mUERiSU45NFNjTjZKNEhlUHNqUDdlYkhoZTRHLXRCcWMzWkY0WE11TWFTYWJGMmRtTkRYTDloME5xM1o1Zi1UcjlBbkhZOGJjbUVESFR1cUFR?oc=5",
