@@ -304,6 +304,37 @@
   "ingested": "2026-12-16T13:23:36Z"
  },
  {
+  "id": "x-602d5ea788b462ec",
+  "title": "A driver is released after a collision between a car and a truck in Oleiros (A Coruña)",
+  "summary": "The motorist was trapped inside the vehicle after the impact, recorded this Wednesday in the N-VI You may be interested in: A Coruña adds new vaporizing machines to reinforce the service ...",
+  "url": "https://www.elespanol.com/quincemil/a-coruna/20261216/excarcelan-conductor-colision-turismo-camion-oleiros-coruna/1003744497493_0.html",
+  "date": "2026-12-16T08:51:00Z",
+  "first_seen": "2026-12-16T17:43:31Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad",
+   "excarcel"
+  ],
+  "lang": "es",
+  "score": 11,
+  "sources": [
+   {
+    "title": "A driver is released after a collision between a car and a truck in Oleiros (A Coruña)",
+    "url": "https://www.elespanol.com/quincemil/a-coruna/20261216/excarcelan-conductor-colision-turismo-camion-oleiros-coruna/1003744497493_0.html",
+    "outlet": "El Español",
+    "lang": "es",
+    "published": "2026-12-16T08:51:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-16T18:17:00Z"
+ },
+ {
   "id": "e-73",
   "title": "EV battery catches fire at car workshop in Sin Ming; 2 taken to hospital",
   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NLTBHWDQ0MWc0UVJPcGpaTkZKdjVSMndXelo0SGFtSTBnQS1nVkRqQTFVdUdIdnZwMDRQZjBrandlclJIbEg5VHBueFgyc0hkZzVLTjhJVzVLeWl5SkE?oc=5",
@@ -10260,6 +10291,37 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-16T12:14:30Z"
+ },
+ {
+  "id": "x-1123d948775f0857",
+  "title": "Video: Pregnant woman trapped after four-car accident",
+  "summary": "Video: Pregnant woman trapped after four-car accident GelreNieuws",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcHRDSEw4c3J0Qy1aWURlU2tfWVRGVDdocU4ybndFZEU1XzFFcXYwQzlOTndvdll4TEI3NFd3ZHVCeFpHejJWQ0ktbHo1OTZQM0poSVRrSUNmM0VwY0VaaXAwbDRZMVZsZmJPS0lQbWl5Rk5pYktkUjcwUkRLcjlfOEtURGN2RXdW?oc=5",
+  "date": "2026-12-10T09:18:16Z",
+  "first_seen": "2026-12-16T17:43:29Z",
+  "country": "Netherlands",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "lang": "nl",
+  "score": 11,
+  "sources": [
+   {
+    "title": "Video: Pregnant woman trapped after four-car accident",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcHRDSEw4c3J0Qy1aWURlU2tfWVRGVDdocU4ybndFZEU1XzFFcXYwQzlOTndvdll4TEI3NFd3ZHVCeFpHejJWQ0ktbHo1OTZQM0poSVRrSUNmM0VwY0VaaXAwbDRZMVZsZmJPS0lQbWl5Rk5pYktkUjcwUkRLcjlfOEtURGN2RXdW?oc=5",
+    "outlet": "GelreNieuws",
+    "lang": "nl",
+    "published": "2026-12-10T09:18:16Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-16T18:17:00Z"
  },
  {
   "id": "x-6214d4f2593a02f7",
