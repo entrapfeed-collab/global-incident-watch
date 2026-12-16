@@ -77,13 +77,14 @@
     "title": "Woman, 88, Trapped Under Pickup Truck After It Plows Into Contra Costa Business",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMGZjSVBrTGsyTDBPSFU2MjhxR3F5Uk9pczN6R0FEb0hYdjlRMTN5MnpUanJ2amw1cWpicTJKZmZxYWRYXzdhTnNMUTFCWXlVVWpiaTl1MjVLRkVkcFgwbWpkYm1CUVhrLXRiZmoxOVk1MFdWZEpVRU5uQUpoSkRabWFfazlldlBTR3h3SUZmUURtcmVpWGpVaTNWNmlGT09RcjJQT2o4azA2QWdxZjJ0MUxob9IBywFBVV95cUxOZkZIZy11T0Zja0R5MmFpY2pRVFdLbmdGLVBOb0prSUdjMkRxLUh2TS1JcmRFNFJGd1FZbHFna2NzcEJFMzE5WG5HcFVRZGxwaXhlRHhhX2J5dzA1ZzMwbTJnaEhNbm9hemZrMUVqOXVPZXBITnZLT29XNlI0aFJzWEFZMDJNUEdpNmQ5bzZqXzFQd2JqUlF1QVE0N083bTVSci0xcWlSWHNQMDZ1SmxvR3hNTEpSRnhEUE9mb2JTNlh2c1h5cENEc3c1MA?oc=5",
     "outlet": "Patch",
-    "lang": null,
+    "lang": "en",
     "published": "2026-12-16T17:45:33Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-16T19:24:41Z"
+  "ingested": "2026-12-16T19:24:41Z",
+  "lang": "en"
  },
  {
   "id": "e-89",
@@ -171,6 +172,37 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-16T17:18:56Z"
+ },
+ {
+  "id": "x-1a3763596ddbf10f",
+  "title": "They release a driver trapped on the N-6, near O Carballo",
+  "summary": "They release a driver trapped on the N-6, near O Carballo La Voz de Galicia",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaUtaSi0xcEczb0FtamNoYU5mTTFBclpoRXZsQmg5YmFBMXZNVUtmN3M2R3huNE85RDg2OEJoNS1hbHpObEdpa29BNUtxNjBkWWktMzduM1d0WjF5cWY0aUNfRGxBN1BMUmgtZnlZTGdHcVktaG9TZjlwQXRBU2U5SHlEekF6NGU0WFZGT1B4Q2FYMmVMekJQMjdHYThEUEF1Zkk0MFQwU1RtY3BlVnZDN0Q2Tm5fUWhwT2FqcG1zVnlnSVh5X0pWYWRxYm5uZXJWQlh3RFRwbVLSAfQBQVVfeXFMTTdCMUxQZHE5c0g0Qm1PdlVuTEZ2SUJjMzZMdjR2TWt2MnJTZVNENmk2SDM0NS1jUGRsYlZXSkZ2X3k5RW80UzI1VjNpMjRxNGxzY1RaZUtTUzJJZDN3cGJUMXpPYmZwS3hhM3B1aWt0OF9rdElZMlpTZjR5MjlNNlJJOU95NDA1cDYteGc2SDl3bDRLQy1xZm9PcUF6YmJuOXVfTEk1aW5iZmh6b0d3S1V5aWh1UHh2SFRzSENqbnRFRG0xZmFxdkM5Z3BELU93NzdueHdqSjFBOURKclVZX3hlOFNndWV4dnRJY2RKV0tDcGFXUQ?oc=5",
+  "date": "2026-12-16T15:29:55Z",
+  "first_seen": "2026-12-16T19:45:40Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad",
+   "excarcel"
+  ],
+  "lang": "es",
+  "score": 9,
+  "sources": [
+   {
+    "title": "They release a driver trapped on the N-6, near O Carballo",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaUtaSi0xcEczb0FtamNoYU5mTTFBclpoRXZsQmg5YmFBMXZNVUtmN3M2R3huNE85RDg2OEJoNS1hbHpObEdpa29BNUtxNjBkWWktMzduM1d0WjF5cWY0aUNfRGxBN1BMUmgtZnlZTGdHcVktaG9TZjlwQXRBU2U5SHlEekF6NGU0WFZGT1B4Q2FYMmVMekJQMjdHYThEUEF1Zkk0MFQwU1RtY3BlVnZDN0Q2Tm5fUWhwT2FqcG1zVnlnSVh5X0pWYWRxYm5uZXJWQlh3RFRwbVLSAfQBQVVfeXFMTTdCMUxQZHE5c0g0Qm1PdlVuTEZ2SUJjMzZMdjR2TWt2MnJTZVNENmk2SDM0NS1jUGRsYlZXSkZ2X3k5RW80UzI1VjNpMjRxNGxzY1RaZUtTUzJJZDN3cGJUMXpPYmZwS3hhM3B1aWt0OF9rdElZMlpTZjR5MjlNNlJJOU95NDA1cDYteGc2SDl3bDRLQy1xZm9PcUF6YmJuOXVfTEk1aW5iZmh6b0d3S1V5aWh1UHh2SFRzSENqbnRFRG0xZmFxdkM5Z3BELU93NzdueHdqSjFBOURKclVZX3hlOFNndWV4dnRJY2RKV0tDcGFXUQ?oc=5",
+    "outlet": "La Voz de Galicia",
+    "lang": "es",
+    "published": "2026-12-16T15:29:55Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-16T20:16:43Z"
  },
  {
   "id": "e-84",
@@ -1520,8 +1552,8 @@
  },
  {
   "id": "x-202e4dc0de4200e6",
-  "title": "Auto si ribalta sulla Provinciale 5 tra Mondovì e Villanova: conducente estratto dalle lamiere dai vigili del fuoco",
-  "summary": "Incidente autonomo nel pomeriggio di mercoledì 16 dicembre nei pressi della cappella di San Giovanni: l'uomo, rimasto cosciente, è stato affidato alle cure dei sanitari del 118.",
+  "title": "Car overturns on Provincial Road 5 between Mondovì and Villanova: driver pulled from the wreckage by firefighters",
+  "summary": "Independent accident on the afternoon of Wednesday 16 December near the chapel of San Giovanni: the man, who remained conscious, was entrusted to the care of the 118 health workers.",
   "url": "https://www.targatocn.it/2026/12/16/leggi-notizia/argomenti/cronaca-1/articolo/auto-si-ribalta-sulla-provinciale-5-tra-mondovi-e-villanova-conducente-estratto-dalle-lamiere-dai-1.html",
   "date": "2026-12-15T21:04:00Z",
   "first_seen": "2026-12-16T18:51:41Z",
@@ -1538,16 +1570,17 @@
   "score": 9,
   "sources": [
    {
-    "title": "Auto si ribalta sulla Provinciale 5 tra Mondovì e Villanova: conducente estratto dalle lamiere dai vigili del fuoco",
+    "title": "Car overturns on Provincial Road 5 between Mondovì and Villanova: driver pulled from the wreckage by firefighters",
     "url": "https://www.targatocn.it/2026/12/16/leggi-notizia/argomenti/cronaca-1/articolo/auto-si-ribalta-sulla-provinciale-5-tra-mondovi-e-villanova-conducente-estratto-dalle-lamiere-dai-1.html",
     "outlet": "Targatocn.it",
-    "lang": null,
+    "lang": "it",
     "published": "2026-12-15T21:04:00Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-16T19:24:41Z"
+  "ingested": "2026-12-16T19:24:41Z",
+  "lang": "it"
  },
  {
   "id": "t-87",
