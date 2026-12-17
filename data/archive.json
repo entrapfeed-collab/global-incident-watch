@@ -515,6 +515,36 @@
   "ingested": "2026-12-17T19:27:42Z"
  },
  {
+  "id": "x-f2fd6b32efbde4c2",
+  "title": "Driver is trapped in wreckage after car crashes into two buses on RJ-155",
+  "summary": "Driver is trapped in wreckage after car crashes into two buses on RJ-155 G1",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYUNnNFJOUlVPU0hhRjNkSDN6SlMwTzlxRjFlSlhPRll5OU9iUWV4RkV6WFZRY21WQmNlWTRNYjU2RWV4QWwtcm1HVE5CeFZISVlqNnhOYVhsd09KbUhIVUZTU1E4LTNaRUZoeU9YUVZxX1hrU25STEtFaDJnTEJLajhCRlg4TlJKT1daSDdNemlNRGlYb0R3aC1iRi1HR2hGOElGSVgyWkt5bW1fUzhBeU96RjFwNHA0dnF0QV9fS0J3bV9fNElqX1Z3UmlrTEdoVWY1ZnVvOEZDYzFTcHU1ctIB7wFBVV95cUxNOWtSUW1KVVdvVm03eGNfaW4tdGNQMlBYemNlSzJIdm1KSDhOM3BmbW1OVHplOTFldWZCYUJKeDduSnJHemNRNmlyY19KcnlDbmFSZVBiVG1jZV90czJGd0NOX01Sa0twWW1wWDZLQThqVkRhSkQ2Sno5RG55ZGI0OFBfOThncmFfNk9SMUdIMXpFczJDbTlfT3dxUkI0QVR5ajRmT01Ba1NhdDM3clBvSmcxUThoaWlXcGdoRUpjM251dTIxN0dsUk1rNEJ2TS1aMHVUdG9ILV9vNm9zVFdaeHZHVTlkWnVhcVBUNnc4SQ?oc=5",
+  "date": "2026-12-17T10:12:03Z",
+  "first_seen": "2026-12-17T19:45:42Z",
+  "country": "Brazil",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "preso às ferragens"
+  ],
+  "lang": "pt",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Driver is trapped in wreckage after car crashes into two buses on RJ-155",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYUNnNFJOUlVPU0hhRjNkSDN6SlMwTzlxRjFlSlhPRll5OU9iUWV4RkV6WFZRY21WQmNlWTRNYjU2RWV4QWwtcm1HVE5CeFZISVlqNnhOYVhsd09KbUhIVUZTU1E4LTNaRUZoeU9YUVZxX1hrU25STEtFaDJnTEJLajhCRlg4TlJKT1daSDdNemlNRGlYb0R3aC1iRi1HR2hGOElGSVgyWkt5bW1fUzhBeU96RjFwNHA0dnF0QV9fS0J3bV9fNElqX1Z3UmlrTEdoVWY1ZnVvOEZDYzFTcHU1ctIB7wFBVV95cUxNOWtSUW1KVVdvVm03eGNfaW4tdGNQMlBYemNlSzJIdm1KSDhOM3BmbW1OVHplOTFldWZCYUJKeDduSnJHemNRNmlyY19KcnlDbmFSZVBiVG1jZV90czJGd0NOX01Sa0twWW1wWDZLQThqVkRhSkQ2Sno5RG55ZGI0OFBfOThncmFfNk9SMUdIMXpFczJDbTlfT3dxUkI0QVR5ajRmT01Ba1NhdDM3clBvSmcxUThoaWlXcGdoRUpjM251dTIxN0dsUk1rNEJ2TS1aMHVUdG9ILV9vNm9zVFdaeHZHVTlkWnVhcVBUNnc4SQ?oc=5",
+    "outlet": "G1",
+    "lang": "pt",
+    "published": "2026-12-17T10:12:03Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-17T20:16:10Z"
+ },
+ {
   "id": "x-bcb6a96a00f73f6b",
   "title": "Accident in Alincthun: after several rollovers, a woman extricated and a man taken to hospital",
   "summary": "An accident between two cars occurred around 5:15 p.m. this Thursday on the D206 in Alincthun. Traffic was completely blocked in both directions.",
