@@ -459,6 +459,33 @@
   "ingested": "2026-12-17T13:42:01Z"
  },
  {
+  "id": "t-118",
+  "title": "Three Killed As Tomato-Laden Truck Overturns After Collision Inside Samruddhi Expressway Tunnel Near Igatpuri",
+  "url": "https://www.freepressjournal.in/mumbai/three-killed-as-tomato-laden-truck-overturns-after-collision-inside-samruddhi-expressway-tunnel-near-igatpuri",
+  "date": "2026-12-17T07:31:00Z",
+  "last_update": "2026-12-17T07:31:00Z",
+  "country": "United States",
+  "tunnel": "Collision Inside Samruddhi Expressway Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Three Killed As Tomato-Laden Truck Overturns After Collision Inside Samruddhi Expressway Tunnel Near Igatpuri",
+    "title_original": "Three Killed As Tomato-Laden Truck Overturns After Collision Inside Samruddhi Expressway Tunnel Near Igatpuri",
+    "url": "https://www.freepressjournal.in/mumbai/three-killed-as-tomato-laden-truck-overturns-after-collision-inside-samruddhi-expressway-tunnel-near-igatpuri",
+    "outlet": "Free Press Journal",
+    "lang": "en",
+    "published": "2026-12-17T07:31:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T16:22:06Z",
+  "ingested": "2026-12-17T16:22:06Z"
+ },
+ {
   "id": "e-107",
   "title": "Un'auto elettrica prende fuoco durante la ricarica presso una stazione di ricarica rapida.",
   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN0JOeFdlLVRTS2xyLS1XdGI4QnpoeHpDX0VlcFRvQ0dubHJwcWlKODhic3NmTEVVSVFsV1Y1RVdjYk9CNlR5ZFVSQ19Rc2pOOVRad0NnUU5VajloOHNwTGlxTnlHaWwwLXhDdHROZ0h4NzVjblVrOG54M0JVTFMwZ2R3?oc=5",
@@ -485,6 +512,62 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-17T13:42:01Z",
   "ingested": "2026-12-17T13:42:01Z"
+ },
+ {
+  "id": "t-115",
+  "title": "Motorcyclist dies in an accident in the San Diego Tunnel in Quito",
+  "title_original": "Motociclista muere en un accidente en el túnel de San Diego, en Quito",
+  "url": "https://www.primicias.ec/sucesos/muerte-motociclista-quito-accidente-transito-tunel-san-diego-amt-139670/",
+  "date": "2026-12-17T06:38:00Z",
+  "last_update": "2026-12-17T06:38:00Z",
+  "country": "Spain",
+  "tunnel": "San Diego Tunnel",
+  "types": [
+   "crash"
+  ],
+  "dead": 19,
+  "lang": "es",
+  "sources": [
+   {
+    "title": "Motorcyclist dies in an accident in the San Diego Tunnel in Quito",
+    "title_original": "Motociclista muere en un accidente en el túnel de San Diego, en Quito",
+    "url": "https://www.primicias.ec/sucesos/muerte-motociclista-quito-accidente-transito-tunel-san-diego-amt-139670/",
+    "outlet": "Primicias",
+    "lang": "es",
+    "published": "2026-12-17T06:38:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T16:22:06Z",
+  "ingested": "2026-12-17T16:22:06Z"
+ },
+ {
+  "id": "t-125",
+  "title": "Accident in a tunnel near Nuoro: slowdowns as far as Caciara",
+  "title_original": "Incidente in galleria alle porte di Nuoro: rallentamenti fino alla Caciara",
+  "url": "https://www.cronachenuoresi.it/2026/12/17/incidente-in-galleria-alle-porte-di-nuoro-rallentamenti-fino-alla-caciara/",
+  "date": "2026-12-17T06:34:00Z",
+  "last_update": "2026-12-17T06:34:00Z",
+  "country": "Italy",
+  "types": [
+   "crash"
+  ],
+  "lang": "it",
+  "sources": [
+   {
+    "title": "Accident in a tunnel near Nuoro: slowdowns as far as Caciara",
+    "title_original": "Incidente in galleria alle porte di Nuoro: rallentamenti fino alla Caciara",
+    "url": "https://www.cronachenuoresi.it/2026/12/17/incidente-in-galleria-alle-porte-di-nuoro-rallentamenti-fino-alla-caciara/",
+    "outlet": "Cronache Nuoresi",
+    "lang": "it",
+    "published": "2026-12-17T06:34:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T16:22:06Z",
+  "ingested": "2026-12-17T16:22:06Z"
  },
  {
   "id": "x-b086ac1c9d1f427d",
@@ -515,6 +598,33 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-17T07:43:50Z"
+ },
+ {
+  "id": "t-124",
+  "title": "Another blast could be catastrophic: Tunnel expert as Asansol mine op continues",
+  "url": "https://www.indiatoday.in/india/story/asansol-chinakuri-mine-explosion-arnold-dix-second-blast-warning-3063448-2026-12-17",
+  "date": "2026-12-17T05:09:00Z",
+  "last_update": "2026-12-17T05:09:00Z",
+  "country": "India",
+  "types": [
+   "fire",
+   "explosion"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Another blast could be catastrophic: Tunnel expert as Asansol mine op continues",
+    "title_original": "Another blast could be catastrophic: Tunnel expert as Asansol mine op continues",
+    "url": "https://www.indiatoday.in/india/story/asansol-chinakuri-mine-explosion-arnold-dix-second-blast-warning-3063448-2026-12-17",
+    "outlet": "India Today",
+    "lang": "en",
+    "published": "2026-12-17T05:09:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T16:22:06Z",
+  "ingested": "2026-12-17T16:22:06Z"
  },
  {
   "id": "e-99",
@@ -571,6 +681,32 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-17T07:43:50Z",
   "ingested": "2026-12-17T07:43:50Z"
+ },
+ {
+  "id": "t-123",
+  "title": "Don't rush rescue op: Australian tunnel expert assesses challenges at Bengal mine",
+  "url": "https://www.indiatoday.in/india/story/west-bengal-asansol-mine-rescue-arnold-dix-warns-against-rushing-operation-3063380-2026-12-17",
+  "date": "2026-12-17T03:54:00Z",
+  "last_update": "2026-12-17T03:54:00Z",
+  "country": "Australia",
+  "types": [
+   "other"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Don't rush rescue op: Australian tunnel expert assesses challenges at Bengal mine",
+    "title_original": "Don't rush rescue op: Australian tunnel expert assesses challenges at Bengal mine",
+    "url": "https://www.indiatoday.in/india/story/west-bengal-asansol-mine-rescue-arnold-dix-warns-against-rushing-operation-3063380-2026-12-17",
+    "outlet": "India Today",
+    "lang": "en",
+    "published": "2026-12-17T03:54:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T16:22:06Z",
+  "ingested": "2026-12-17T16:22:06Z"
  },
  {
   "id": "t-114",
@@ -908,6 +1044,34 @@
   "ingested": "2026-12-17T07:43:50Z"
  },
  {
+  "id": "t-122",
+  "title": "Breathtaking Accident Drill in a Tunnel in Gümüşhane: Teams Raced Against the Clock",
+  "title_original": "Gümüşhane'de Tünelde Nefes Kesen Kaza Tatbikatı: Ekipler Saniyelerle Yarıştı",
+  "url": "https://www.gumushane.gen.tr/foto-galeri/gumushane/gumushanede-tunelde-nefes-kesen-kaza-tatbikati-ekipler-saniyelerle-yaristi/88571",
+  "date": "2026-12-16T20:26:00Z",
+  "last_update": "2026-12-16T20:26:00Z",
+  "country": "Turkey",
+  "types": [
+   "crash",
+   "drill"
+  ],
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Breathtaking Accident Drill in a Tunnel in Gümüşhane: Teams Raced Against the Clock",
+    "title_original": "Gümüşhane'de Tünelde Nefes Kesen Kaza Tatbikatı: Ekipler Saniyelerle Yarıştı",
+    "url": "https://www.gumushane.gen.tr/foto-galeri/gumushane/gumushanede-tunelde-nefes-kesen-kaza-tatbikati-ekipler-saniyelerle-yaristi/88571",
+    "outlet": "gumushane.gen.tr",
+    "lang": "tr",
+    "published": "2026-12-16T20:26:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T16:22:06Z",
+  "ingested": "2026-12-17T16:22:06Z"
+ },
+ {
   "id": "x-5eb1e94736947bea",
   "title": "Ōtorohanga truck crash: One person trapped after truck comes off bridge",
   "summary": "A truck has crashed off a bridge near Ōtorohanga, leaving one person seriously injured. Emergency services were notified about 2.45pm that the truck had crashed off Toa Bridge, on Otewa Rd. Fire and ...",
@@ -1059,6 +1223,32 @@
   "ingested": "2026-12-16T22:18:10Z"
  },
  {
+  "id": "t-121",
+  "title": "Asansol mine explosion: Aussie tunnel expert joins rescue operation, death toll rises",
+  "url": "https://www.telegraphindia.com/west-bengal/asansol-mine-explosion-aussie-tunnel-expert-joins-rescue-operation-death-toll-rises-prnt/cid/2194762",
+  "date": "2026-12-16T19:12:00Z",
+  "last_update": "2026-12-16T19:12:00Z",
+  "country": "India",
+  "types": [
+   "explosion"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Asansol mine explosion: Aussie tunnel expert joins rescue operation, death toll rises",
+    "title_original": "Asansol mine explosion: Aussie tunnel expert joins rescue operation, death toll rises",
+    "url": "https://www.telegraphindia.com/west-bengal/asansol-mine-explosion-aussie-tunnel-expert-joins-rescue-operation-death-toll-rises-prnt/cid/2194762",
+    "outlet": "Telegraph India",
+    "lang": "en",
+    "published": "2026-12-16T19:12:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T16:22:06Z",
+  "ingested": "2026-12-17T16:22:06Z"
+ },
+ {
   "id": "t-108",
   "title": "In preparation for fires in long, dark tunnels… Anyang Fire Department conducts on-site training at Samseongsan Tunnel",
   "title_original": "어둡고 긴 터널 화재 대비… 안양소방서 삼성산터널 현장훈련 실시",
@@ -1096,6 +1286,34 @@
   "ingested": "2026-12-17T10:26:02Z"
  },
  {
+  "id": "t-120",
+  "title": "Exercise for an Accident in a Tunnel in Gümüşhane Merkez",
+  "title_original": "Gümüşhane Merkez'de Tünel İçerisinde Gerçekleştirilen Kazaya Yönelik Tatbikat",
+  "url": "https://www.mersinhaber.com/haber-gumushane-merkezde-tunel-icerisinde-gerceklestirilen-kazaya-yonelik-tatbikat/877411",
+  "date": "2026-12-16T18:37:00Z",
+  "last_update": "2026-12-16T18:37:00Z",
+  "country": "Turkey",
+  "types": [
+   "crash",
+   "drill"
+  ],
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Exercise for an Accident in a Tunnel in Gümüşhane Merkez",
+    "title_original": "Gümüşhane Merkez'de Tünel İçerisinde Gerçekleştirilen Kazaya Yönelik Tatbikat",
+    "url": "https://www.mersinhaber.com/haber-gumushane-merkezde-tunel-icerisinde-gerceklestirilen-kazaya-yonelik-tatbikat/877411",
+    "outlet": "Mersin Haber",
+    "lang": "tr",
+    "published": "2026-12-16T18:37:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T16:22:06Z",
+  "ingested": "2026-12-17T16:22:06Z"
+ },
+ {
   "id": "t-112",
   "title": "Fuxin City Fire and Rescue Bureau Conducts Tunnel Fire Drill",
   "title_original": "阜新市消防救援局开展隧道火灾实战演练",
@@ -1123,6 +1341,107 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-17T13:42:01Z",
   "ingested": "2026-12-17T13:42:01Z"
+ },
+ {
+  "id": "t-119",
+  "title": "Tunnel accident response drill in Gümüşhane: A team of 40 people was on site",
+  "title_original": "Gümüşhane’de tünel kazasına müdahale tatbikatı: 40 kişilik ekip sahadaydı",
+  "url": "https://www.haber365.com/haber/gumushanede-tunel-kazasina-mudahale-tatbikati-40-kisilik-ekip-sahadaydi-507312",
+  "date": "2026-12-16T18:35:00Z",
+  "last_update": "2026-12-16T18:35:00Z",
+  "country": "Turkey",
+  "types": [
+   "crash",
+   "drill"
+  ],
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Tunnel accident response drill in Gümüşhane: A team of 40 people was on site",
+    "title_original": "Gümüşhane’de tünel kazasına müdahale tatbikatı: 40 kişilik ekip sahadaydı",
+    "url": "https://www.haber365.com/haber/gumushanede-tunel-kazasina-mudahale-tatbikati-40-kisilik-ekip-sahadaydi-507312",
+    "outlet": "haber365.com",
+    "lang": "tr",
+    "published": "2026-12-16T18:35:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T16:22:06Z",
+  "ingested": "2026-12-17T16:22:06Z"
+ },
+ {
+  "id": "t-117",
+  "title": "Accident Drill at Gümüşhane Quarry Tunnel",
+  "title_original": "Gümüşhane Taş Ocağı Tüneli'nde Kaza Tatbikatı",
+  "url": "https://www.karsmanset.com/haber/gumushanede-tunel-icerisinde-kaza-tatbikati-gerceklestirildi-1852050.htm",
+  "date": "2026-12-16T18:33:00Z",
+  "last_update": "2026-12-16T20:37:00Z",
+  "country": "Turkey",
+  "tunnel": "Gümüşhane Quarry Tunnel",
+  "types": [
+   "crash",
+   "drill"
+  ],
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "An accident drill was carried out in a tunnel in Gümüşhane",
+    "title_original": "Gümüşhane’de tünel içerisinde kaza tatbikatı gerçekleştirildi",
+    "url": "https://www.karsmanset.com/haber/gumushanede-tunel-icerisinde-kaza-tatbikati-gerceklestirildi-1852050.htm",
+    "outlet": "Kars Manşet",
+    "lang": "tr",
+    "published": "2026-12-16T18:33:00Z"
+   },
+   {
+    "title": "A three-vehicle tunnel accident drill was held in Gümüşhane",
+    "title_original": "Gümüşhane’de üç araçlı tünel kazası tatbikatı düzenlendi",
+    "url": "https://www.haberkenti.com/gumushanede-uc-aracli-tunel-kazasi-tatbikati-duzenlendi",
+    "outlet": "haberkenti.com",
+    "lang": "tr",
+    "published": "2026-12-16T18:33:00Z"
+   },
+   {
+    "title": "Accident Drill at Gümüşhane Quarry Tunnel",
+    "title_original": "Gümüşhane Taş Ocağı Tüneli'nde Kaza Tatbikatı",
+    "url": "https://kelkitvadisi.com.tr/haber/16854-gumushane-tas-ocagi-tunelinde-kaza-tatbikati",
+    "outlet": "kelkitvadisi",
+    "lang": "tr",
+    "published": "2026-12-16T20:37:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T16:22:06Z",
+  "ingested": "2026-12-17T16:22:06Z"
+ },
+ {
+  "id": "t-116",
+  "title": "Person injured in single-vehicle accident in Hofplein Tunnel",
+  "title_original": "Gewonde bij eenzijdig ongeval Hofpleintunnel",
+  "url": "https://www.telstar-online.nl/nieuws/actueel/173889/gewonde-bij-eenzijdig-ongeval-hofpleintunnel",
+  "date": "2026-12-16T18:29:00Z",
+  "last_update": "2026-12-16T18:29:00Z",
+  "country": "Netherlands",
+  "tunnel": "Hofplein Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "nl",
+  "sources": [
+   {
+    "title": "Person injured in single-vehicle accident in Hofplein Tunnel",
+    "title_original": "Gewonde bij eenzijdig ongeval Hofpleintunnel",
+    "url": "https://www.telstar-online.nl/nieuws/actueel/173889/gewonde-bij-eenzijdig-ongeval-hofpleintunnel",
+    "outlet": "Telstar-Online.nl",
+    "lang": "nl",
+    "published": "2026-12-16T18:29:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T16:22:06Z",
+  "ingested": "2026-12-17T16:22:06Z"
  },
  {
   "id": "e-87",
@@ -4098,6 +4417,37 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-16T12:14:30Z",
   "ingested": "2026-12-16T12:14:30Z"
+ },
+ {
+  "id": "x-13cf8da7e9f27bd1",
+  "title": "Driver seriously injured, trapped - fire brigade uses hydraulic spreader",
+  "summary": "Driver seriously injured, trapped – fire brigade uses hydraulic spreader polizei.news",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2o4X3B5YnRNNUJ2ZFhRRW9ZMUJ1NkpNMG9LeVZyZnlLWlRKX2FQZHNEY05ucEcyMEFaaDJLT0x3MmV5TnhBQ3Jjc3Qya05WMHI2dmVTcm1IOXMtTDk2T05TdzctemNuZXRabEotcW8tSlhoT2N4Mk92Z2Z4cUViR1kxY2FYUjVobWxNSVcxaVhUUWN3b0RjWDB5aEhRNFdacUVqVllLV0dUWDh2M1pURDRyY0M?oc=5",
+  "date": "2026-12-15T10:21:09Z",
+  "first_seen": "2026-12-17T15:47:02Z",
+  "country": "Austria",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Driver seriously injured, trapped - fire brigade uses hydraulic spreader",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2o4X3B5YnRNNUJ2ZFhRRW9ZMUJ1NkpNMG9LeVZyZnlLWlRKX2FQZHNEY05ucEcyMEFaaDJLT0x3MmV5TnhBQ3Jjc3Qya05WMHI2dmVTcm1IOXMtTDk2T05TdzctemNuZXRabEotcW8tSlhoT2N4Mk92Z2Z4cUViR1kxY2FYUjVobWxNSVcxaVhUUWN3b0RjWDB5aEhRNFdacUVqVllLV0dUWDh2M1pURDRyY0M?oc=5",
+    "outlet": "polizei.news",
+    "lang": "de",
+    "published": "2026-12-15T10:21:09Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-17T16:22:06Z"
  },
  {
   "id": "t-71",
