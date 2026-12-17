@@ -272,6 +272,37 @@
   "ingested": "2026-12-17T19:27:42Z"
  },
  {
+  "id": "x-1585cdb1000f6aa1",
+  "title": "Two-Vehicle Crash In Ephrata Traps Driver, Sends Several To Hospital",
+  "summary": "A two-vehicle crash at the intersection of Schoeneck Road and Church Avenue in Ephrata left one driver trapped after their car struck a nearby tree, and sent multiple people to the hospital Wednesday ...",
+  "url": "https://hoodline.com/2026/12/two-vehicle-crash-in-ephrata-traps-driver-sends-several-to-hospital/",
+  "date": "2026-12-17T13:58:00Z",
+  "first_seen": "2026-12-17T22:41:28Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "image": "https://img.hoodline.com/2026/12/two-vehicle-crash-in-ephrata-traps-driver-sends-several-to-hospital.webp",
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Two-Vehicle Crash In Ephrata Traps Driver, Sends Several To Hospital",
+    "url": "https://hoodline.com/2026/12/two-vehicle-crash-in-ephrata-traps-driver-sends-several-to-hospital/",
+    "outlet": "Hoodline",
+    "lang": "en",
+    "published": "2026-12-17T13:58:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-17T23:13:55Z"
+ },
+ {
   "id": "e-105",
   "title": "Leun-Bissenberg: Kinder-Elektrofahrzeug brennt am Sportplatz",
   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNUtQbnFRcHBrWmJwV0JKZ183X3owUGNQWFVVS254dkhYeWE0bGZxZF96dHVUMGZ5QUNfU2ItY2ZpZTJuQm9FVjJXSExxcGI2SXhodm9ZVmlVaHh5X0JfRVNGU2REQTRJNV9nVVpFMGNWc18yMXUzV1Z3QzNLTFZPZHBNLWFpR2tGMWEzLWFITlM?oc=5",
