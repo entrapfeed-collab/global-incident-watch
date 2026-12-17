@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-05292fe2705954ae",
+  "title": "Speedometer of car in fatal Charlottesville crash pinned at 100 mph - Richmond Times-Dispatch",
+  "summary": "Speedometer of car in fatal Charlottesville crash pinned at 100 mph Richmond Times-Dispatch",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPemIyZkFjZWN5cXFLNmxFanltdFdzNHM4SUNsRF9mSmlyZU93MEFMOWh6ZVFnZTlRWnh4SHNIUTdlTkpaT3RJWEpTSnhGSmkzbjJ2MUQwRXJJZzRaQlZIXzMwVWNBM0o1dlVhNHNpUTM5alNjVzNuVVR6M2ZqbVdnQ1BOd2ZjNDRfNEo0akVGWmhsOFRMc3FBT1hR?oc=5",
+  "date": "2026-12-17T19:30:00Z",
+  "first_seen": "2026-12-17T20:46:15Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "pinned"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Speedometer of car in fatal Charlottesville crash pinned at 100 mph - Richmond Times-Dispatch",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPemIyZkFjZWN5cXFLNmxFanltdFdzNHM4SUNsRF9mSmlyZU93MEFMOWh6ZVFnZTlRWnh4SHNIUTdlTkpaT3RJWEpTSnhGSmkzbjJ2MUQwRXJJZzRaQlZIXzMwVWNBM0o1dlVhNHNpUTM5alNjVzNuVVR6M2ZqbVdnQ1BOd2ZjNDRfNEo0akVGWmhsOFRMc3FBT1hR?oc=5",
+    "outlet": "Richmond Times-Dispatch",
+    "lang": "en",
+    "published": "2026-12-17T19:30:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-17T21:19:40Z"
+ },
+ {
   "id": "x-bf0f3c774fd73f66",
   "title": "Motorist trapped after collision in Hurdegaryp",
   "summary": "Motorist trapped after collision in Hurdegaryp RTV NOF",
@@ -268,6 +298,37 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-17T13:42:01Z",
   "ingested": "2026-12-17T13:42:01Z"
+ },
+ {
+  "id": "x-8e220a7f04f5b064",
+  "title": "Red Bank firefighters rescue 2 trapped in Highway 27 crash",
+  "summary": "Red Bank firefighters rescue 2 trapped in Highway 27 crash WTVC",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWFQVTVlMUw5NkdjaTNnbk92aTFlTGVRNDBvVWtPaEdfT3JCbnZJYm9CcVR0UEEwTXk3ekpCX1BJMnQ0cTZrMkUyWUh5aVE5ak5kQ21HZ0s2aU9GRFJrc002dWE0SHpCZWpSYmVuUjBzb0QzcHpvbmVHdTFoTG9DbjlQR3Rpa2ROaTZ3SThWVWx5QlBRemF4OVFBSmxCN2h2T19wekR5Qi1uc0FDMXdv?oc=5",
+  "date": "2026-12-17T12:28:59Z",
+  "first_seen": "2026-12-17T20:46:12Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Red Bank firefighters rescue 2 trapped in Highway 27 crash",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWFQVTVlMUw5NkdjaTNnbk92aTFlTGVRNDBvVWtPaEdfT3JCbnZJYm9CcVR0UEEwTXk3ekpCX1BJMnQ0cTZrMkUyWUh5aVE5ak5kQ21HZ0s2aU9GRFJrc002dWE0SHpCZWpSYmVuUjBzb0QzcHpvbmVHdTFoTG9DbjlQR3Rpa2ROaTZ3SThWVWx5QlBRemF4OVFBSmxCN2h2T19wekR5Qi1uc0FDMXdv?oc=5",
+    "outlet": "WTVC",
+    "lang": "en",
+    "published": "2026-12-17T12:28:59Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-17T21:19:40Z"
  },
  {
   "id": "x-52317d050f88753d",
