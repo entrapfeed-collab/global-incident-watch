@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-174c214f0401cac9",
+  "title": "Man cut from wreckage after horror CQ crash",
+  "summary": "Man cut from wreckage after horror CQ crash The Courier Mail",
+  "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSTJ5VFljYk9VcGR6bnNGV1Q2SWx2cm1TcTFhQW5HQUF1YTV0N2s5aE1MUDE2bUhFRTJJVE5DbUJacjJ1Q1hOVEpmd1ozZlVXYVR6a2ZtRjM5UVFfMHhMX0t2d2FtcTB4S0dyR3VieG5BU3ZNSUkyY0F6Y2pDZDVUOW90RUxwWGgzSmYwalowR21WYjZtWk1qc0tMSkxVenpNZ2hjRzhjc3F6eDlkQm9JSjIxUFJuYTFzck5nVWs1bno2MVIyNUtKNXo2ZVlPU0tXT0Zxajhaajc0ZC1ZdlNmck93SDA2UW5Hek9pQnQwVWpHcmJVYi13RzZ0OE5fMklxWXY5UQ?oc=5",
+  "date": "2026-12-16T22:49:44Z",
+  "first_seen": "2026-12-16T23:40:42Z",
+  "country": "Australia",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "cut from"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Man cut from wreckage after horror CQ crash",
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSTJ5VFljYk9VcGR6bnNGV1Q2SWx2cm1TcTFhQW5HQUF1YTV0N2s5aE1MUDE2bUhFRTJJVE5DbUJacjJ1Q1hOVEpmd1ozZlVXYVR6a2ZtRjM5UVFfMHhMX0t2d2FtcTB4S0dyR3VieG5BU3ZNSUkyY0F6Y2pDZDVUOW90RUxwWGgzSmYwalowR21WYjZtWk1qc0tMSkxVenpNZ2hjRzhjc3F6eDlkQm9JSjIxUFJuYTFzck5nVWs1bno2MVIyNUtKNXo2ZVlPU0tXT0Zxajhaajc0ZC1ZdlNmck93SDA2UW5Hek9pQnQwVWpHcmJVYi13RzZ0OE5fMklxWXY5UQ?oc=5",
+    "outlet": "The Courier Mail",
+    "lang": "en",
+    "published": "2026-12-16T22:49:44Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-17T00:13:48Z"
+ },
+ {
   "id": "x-9a32e85465bcfcc4",
   "title": "Alba, car overturned in industrial area. Driver pulled out by the Fire Brigade",
   "summary": "The accident occurred around 5.20pm in viale Artigianato, between the Mollo and Gls factories",
@@ -4948,7 +4978,7 @@
    "trapped"
   ],
   "lang": "en",
-  "score": 7,
+  "score": 13,
   "sources": [
    {
     "title": "Head-on crash on Highway 135 in Gregg County leaves 1 person trapped in rollover",
