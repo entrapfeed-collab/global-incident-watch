@@ -415,6 +415,38 @@
   "ingested": "2026-12-17T01:39:58Z"
  },
  {
+  "id": "x-1fc228ecd2129ee1",
+  "title": "Five vehicles involved in A2 accident: Fire brigade frees trapped driver",
+  "summary": "(Lamone TI). On Wednesday evening, December 16, 2026, there was an accident involving five vehicles on the A2 motorway shortly before 7:30 p.m. Two people were moderately injured. The fire department rescued...",
+  "url": "https://polizei.news/2026/12/17/fuenf-fahrzeuge-in-a2-unfall-verwickelt-feuerwehr-befreit-eingeklemmte-lenkerin/",
+  "date": "2026-12-16T16:00:00Z",
+  "first_seen": "2026-12-17T05:49:43Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 13,
+  "sources": [
+   {
+    "title": "Five vehicles involved in A2 accident: Fire brigade frees trapped driver",
+    "url": "https://polizei.news/2026/12/17/fuenf-fahrzeuge-in-a2-unfall-verwickelt-feuerwehr-befreit-eingeklemmte-lenkerin/",
+    "outlet": "polizei",
+    "lang": "de",
+    "published": "2026-12-16T16:00:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-17T06:26:04Z"
+ },
+ {
   "id": "x-1a3763596ddbf10f",
   "title": "They release a driver trapped on the N-6, near O Carballo",
   "summary": "They release a driver trapped on the N-6, near O Carballo La Voz de Galicia",
@@ -1057,6 +1089,38 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-16T13:23:36Z",
   "ingested": "2026-12-16T13:23:36Z"
+ },
+ {
+  "id": "x-cee419b6da391841",
+  "title": "Head-on collision on B54: handlebar trapped and seriously injured",
+  "summary": "Three people were injured in a head-on collision between two cars on the B54 near Grafendorf in the Hartberg-Fürstenfeld district on Wednesday. A 34-year-old had to be freed from his vehicle...",
+  "url": "https://www.5min.at/steiermark/5202612170608/frontalkollision-auf-b54-lenker-eingeklemmt-und-schwer-verletzt/",
+  "date": "2026-12-16T08:08:00Z",
+  "first_seen": "2026-12-17T05:49:44Z",
+  "country": "Austria",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt"
+  ],
+  "image": "https://www.5min.at/wp-content/uploads/ogimages/766129.jpg?v=e086140a554a957913947ab7352165a2",
+  "lang": "de",
+  "score": 10,
+  "sources": [
+   {
+    "title": "Head-on collision on B54: handlebar trapped and seriously injured",
+    "url": "https://www.5min.at/steiermark/5202612170608/frontalkollision-auf-b54-lenker-eingeklemmt-und-schwer-verletzt/",
+    "outlet": "5 Minuten",
+    "lang": "de",
+    "published": "2026-12-16T08:08:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-17T06:26:04Z"
  },
  {
   "id": "x-931fd3de172a21b3",
