@@ -30,6 +30,37 @@
   "ingested": "2026-12-17T00:13:48Z"
  },
  {
+  "id": "x-f37fc6e5f8de5cd8",
+  "title": "🚨 The M62 is currently closed eastbound between junction 18, for Simister Island, and junction 19 for Heywood, following a 'serious' crash involving…",
+  "summary": "🚨 The M62 is currently closed eastbound between junction 18, for Simister Island, and junction 19 for Heywood, following a 'serious' crash involving six cars. There is a large emergency service response at the scene involving police, paramedics and firefighters. Two casualties have been cut free and transferred to the care of paramedics, according to the fire service. Police say the nature and seriousness of any injuries is 'yet to be confirmed'. A number of badly damaged vehicles are visible inside the closure. National Highways say the road closure is 'expected to be protracted' Facebook",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVHpIb2VhTHFET1lUVnVLU2ZmVXdOTGREUEtjSnUxdEx2OV9BMEJCV2tjVzNmbFRyR0NqZEFRWDlRbXZ2QVhOcVV2SnZ4XzRZS0o0M0R0RkpUelJ1U1JjUjd1eVp0TmFKalhwOUo0aFpCSmhhbi05VnpJd1liYlpaNmJ6SF9vTWM1YmdpdmVuQjJBTE5IQ0N2VVRGTUJYc3ZOUm5kUUs1SV9naWhqR1cwa1h2aVBRZ05qNTNYOUhPVGYwamFna2dMcmIzYjVCSWpVRXdxODlhb2F4MWNid01DRkJleEVOdw?oc=5",
+  "date": "2026-12-16T21:32:06Z",
+  "first_seen": "2026-12-17T01:03:06Z",
+  "country": "Ireland",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "cut free",
+   "firefighters"
+  ],
+  "lang": "en",
+  "score": 11,
+  "sources": [
+   {
+    "title": "🚨 The M62 is currently closed eastbound between junction 18, for Simister Island, and junction 19 for Heywood, following a 'serious' crash involving…",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVHpIb2VhTHFET1lUVnVLU2ZmVXdOTGREUEtjSnUxdEx2OV9BMEJCV2tjVzNmbFRyR0NqZEFRWDlRbXZ2QVhOcVV2SnZ4XzRZS0o0M0R0RkpUelJ1U1JjUjd1eVp0TmFKalhwOUo0aFpCSmhhbi05VnpJd1liYlpaNmJ6SF9vTWM1YmdpdmVuQjJBTE5IQ0N2VVRGTUJYc3ZOUm5kUUs1SV9naWhqR1cwa1h2aVBRZ05qNTNYOUhPVGYwamFna2dMcmIzYjVCSWpVRXdxODlhb2F4MWNid01DRkJleEVOdw?oc=5",
+    "outlet": "Facebook",
+    "lang": "en",
+    "published": "2026-12-16T21:32:06Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-17T01:39:58Z"
+ },
+ {
   "id": "x-9a32e85465bcfcc4",
   "title": "Alba, car overturned in industrial area. Driver pulled out by the Fire Brigade",
   "summary": "The accident occurred around 5.20pm in viale Artigianato, between the Mollo and Gls factories",
@@ -236,6 +267,34 @@
   "ingested": "2026-12-16T17:18:56Z"
  },
  {
+  "id": "t-99",
+  "title": "Long queues in the early hours on the GC-1 due to an accident in the La Laja tunnel",
+  "title_original": "Largas colas de madrugada en la GC-1 por un accidente en el túnel de La Laja",
+  "url": "https://www.laprovincia.es/sucesos/sucesos-en-canarias/2026/12/17/largas-colas-madrugada-gc-1-137577358.html",
+  "date": "2026-12-16T16:00:00Z",
+  "last_update": "2026-12-16T16:00:00Z",
+  "country": "Spain",
+  "tunnel": "Túnel La Laja",
+  "types": [
+   "crash"
+  ],
+  "lang": "es",
+  "sources": [
+   {
+    "title": "Long queues in the early hours on the GC-1 due to an accident in the La Laja tunnel",
+    "title_original": "Largas colas de madrugada en la GC-1 por un accidente en el túnel de La Laja",
+    "url": "https://www.laprovincia.es/sucesos/sucesos-en-canarias/2026/12/17/largas-colas-madrugada-gc-1-137577358.html",
+    "outlet": "La Provincia - Diario de Las Palmas",
+    "lang": "es",
+    "published": "2026-12-16T16:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T01:39:58Z",
+  "ingested": "2026-12-17T01:39:58Z"
+ },
+ {
   "id": "x-1a3763596ddbf10f",
   "title": "They release a driver trapped on the N-6, near O Carballo",
   "summary": "They release a driver trapped on the N-6, near O Carballo La Voz de Galicia",
@@ -350,6 +409,32 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-16T22:18:10Z",
   "ingested": "2026-12-16T22:18:10Z"
+ },
+ {
+  "id": "t-102",
+  "title": "Watch: Police escort commuters out of tunnel before fire engulfs vehicles",
+  "url": "https://www.fox35orlando.com/news/video-police-escort-commuters-out-of-carlin-tunnel-nevada-before-fire-engulfs-vehicles",
+  "date": "2026-12-16T13:28:00Z",
+  "last_update": "2026-12-16T13:28:00Z",
+  "country": "United States",
+  "types": [
+   "fire"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Watch: Police escort commuters out of tunnel before fire engulfs vehicles",
+    "title_original": "Watch: Police escort commuters out of tunnel before fire engulfs vehicles",
+    "url": "https://www.fox35orlando.com/news/video-police-escort-commuters-out-of-carlin-tunnel-nevada-before-fire-engulfs-vehicles",
+    "outlet": "FOX 35 Orlando",
+    "lang": "en",
+    "published": "2026-12-16T13:28:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T01:39:58Z",
+  "ingested": "2026-12-17T01:39:58Z"
  },
  {
   "id": "e-77",
@@ -637,6 +722,35 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-16T21:22:21Z"
+ },
+ {
+  "id": "t-98",
+  "title": "Tunnel fire leaves 26 dead; bus passengers were trapped",
+  "title_original": "Incendio en túnel deja 26 muertos; pasajeros de autobús quedaron atrapados",
+  "url": "https://www.aztecamichoacan.com/tendencia-y-viral/incendio-en-tunel-deja-26-muertos-pasajeros-de-autobus-quedaron-atrapados/",
+  "date": "2026-12-16T10:12:00Z",
+  "last_update": "2026-12-16T10:12:00Z",
+  "country": "China",
+  "tunnel": "Jikeng Tunnel",
+  "types": [
+   "fire"
+  ],
+  "dead": 26,
+  "lang": "es",
+  "sources": [
+   {
+    "title": "Tunnel fire leaves 26 dead; bus passengers were trapped",
+    "title_original": "Incendio en túnel deja 26 muertos; pasajeros de autobús quedaron atrapados",
+    "url": "https://www.aztecamichoacan.com/tendencia-y-viral/incendio-en-tunel-deja-26-muertos-pasajeros-de-autobus-quedaron-atrapados/",
+    "outlet": "aztecamichoacan",
+    "lang": "es",
+    "published": "2026-12-16T10:12:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T01:39:58Z",
+  "ingested": "2026-12-17T01:39:58Z"
  },
  {
   "id": "t-92",
@@ -957,6 +1071,34 @@
   "ingested": "2026-12-16T12:14:30Z"
  },
  {
+  "id": "t-101",
+  "title": "Police officers rushed into the tunnel just before the flames flared up… Everyone survived the 15-car pileup.",
+  "title_original": "불길 치솟기 직전 터널로 뛰어든 경찰…15중 추돌서 전원 살아나왔다",
+  "url": "https://www.radiokorea.com/news/article.php?uid=512782",
+  "date": "2026-12-16T06:23:00Z",
+  "last_update": "2026-12-16T06:23:00Z",
+  "country": "South Korea",
+  "types": [
+   "fire",
+   "crash"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "Police officers rushed into the tunnel just before the flames flared up… Everyone survived the 15-car pileup.",
+    "title_original": "불길 치솟기 직전 터널로 뛰어든 경찰…15중 추돌서 전원 살아나왔다",
+    "url": "https://www.radiokorea.com/news/article.php?uid=512782",
+    "outlet": "라디오코리아",
+    "lang": "ko",
+    "published": "2026-12-16T06:23:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T01:39:58Z",
+  "ingested": "2026-12-17T01:39:58Z"
+ },
+ {
   "id": "e-80",
   "title": "'작동은 확인, 사고 원인은 미궁' 테슬라 주행보조 안전성 다시 도마 위",
   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hbVB4elh3Ykl5elVBWm40WEdoNWpqUmRKOFY1S1VUcy0zM29pSWdQQm5VOF8xSTlVdHlBZzdSX3pPTGVza2RIaVN3QXloMzM0eW1fNkdPc3BxMGI4NG1pNlladjZUSm1OTENpRG5n0gFyQVVfeXFMT2pIQnRMMDNDMHRhLWVpRGIzM0wzQjM3enF3Wm9aeER1WVRHbXpkaGZENk5WRFA5dlEwQVpKa1Q2SkxkY2FRS2JHM2laNVM2WHBtTFRZYUMxclhlcndJWFpxeHlGWFBZR3h3Vm5HNzl5WUl3?oc=5",
@@ -1226,6 +1368,14 @@
     "published": "2026-12-16T16:58:59Z"
    },
    {
+    "title": "BYD presume de cargar sus coches eléctricos en cinco minutos, pero un incendio en China pone su tecnología bajo sospecha",
+    "title_original": "BYD presume de cargar sus coches eléctricos en cinco minutos, pero un incendio en China pone su tecnología bajo sospecha",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOWJRTGFURVVkMlBVR1h6QTJlWk1hVDd5bVZSQmFTVVk5M0d4YXlXTnZQcHNvS2VPRjdlcWRDV2lEeEJEWGNuYlhxYjhfNTlLTERBYkFuVTdnNjN6aG9ySm85SzA5aGtwNFhwQVBuRGJsT2FPZHJtWHR1RWR1MXdWckNfZ0ZzdDJkVW5SUzVqN1o?oc=5",
+    "outlet": "Motor.es",
+    "lang": "es",
+    "published": "2026-12-16T17:00:00Z"
+   },
+   {
     "title": "Incêndio atinge carro elétrico da BYD durante recarga ultrarrápida na China",
     "title_original": "Incêndio atinge carro elétrico da BYD durante recarga ultrarrápida na China",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIQ2oxLVFRNGxJQ2hRMzdhSDhPU3RrNERhdE9ISXNPamQ4d3JSeUxGUE05ZFlRTnB1N0cxQzZ5M05ObXNrUUlpQzlSbng5Q0hzQ2x6cFp4bk1ES3JPb0FvZktKT182ajdrbHlKVmlwV3NPVnpGaDIza25sOTc?oc=5",
@@ -1365,10 +1515,10 @@
  },
  {
   "id": "t-77",
-  "title": "Marseille : un accident dans le tunnel du Vieux-Port provoque un important bouchon sur l'A55",
+  "title": "An accident in the Vieux-Port tunnel causes a traffic jam in Marseille",
   "url": "https://www.laprovence.com/article/faits-divers-justice/54224923143632/marseille-un-accident-dans-le-tunnel-du-vieux-port-provoque-un-important-bouchon-sur-la55",
   "date": "2026-12-16T01:13:00Z",
-  "last_update": "2026-12-16T01:13:00Z",
+  "last_update": "2026-12-16T16:00:00Z",
   "country": "France",
   "tunnel": "Tunnel Vieux-Port",
   "types": [
@@ -1383,12 +1533,21 @@
     "outlet": "La Provence",
     "lang": "fr",
     "published": "2026-12-16T01:13:00Z"
+   },
+   {
+    "title": "An accident in the Vieux-Port tunnel causes a traffic jam in Marseille",
+    "title_original": "Un accident dans le tunnel du Vieux-Port provoque un bouchon à Marseille",
+    "url": "https://www.mediaterranee.com/1742026-un-accident-dans-le-tunnel-du-vieux-port-provoque-un-bouchon-marseille.html",
+    "outlet": "Mediaterranée",
+    "lang": "fr",
+    "published": "2026-12-16T16:00:00Z"
    }
   ],
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-16T12:14:30Z",
-  "ingested": "2026-12-16T12:14:30Z"
+  "ingested": "2026-12-16T12:14:30Z",
+  "title_original": "Un accident dans le tunnel du Vieux-Port provoque un bouchon à Marseille"
  },
  {
   "id": "t-81",
@@ -2781,6 +2940,34 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-16T13:23:36Z",
   "ingested": "2026-12-16T13:23:36Z"
+ },
+ {
+  "id": "t-100",
+  "title": "Collision between cars in the San'in Expressway tunnel in Takicho, Izumo City. A male high school student from Hamada...",
+  "title_original": "出雲市多伎町の山陰道トンネルで車同士の衝突事故 浜田の男性高校 ...",
+  "url": "https://www.sanin-chuo.co.jp/articles/-/1134894",
+  "date": "2026-12-15T08:45:00Z",
+  "last_update": "2026-12-15T08:45:00Z",
+  "country": "Japan",
+  "types": [
+   "crash",
+   "rail"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "Collision between cars in the San'in Expressway tunnel in Takicho, Izumo City. A male high school student from Hamada...",
+    "title_original": "出雲市多伎町の山陰道トンネルで車同士の衝突事故 浜田の男性高校 ...",
+    "url": "https://www.sanin-chuo.co.jp/articles/-/1134894",
+    "outlet": "山陰中央新報デジタル",
+    "lang": "ja",
+    "published": "2026-12-15T08:45:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T01:39:58Z",
+  "ingested": "2026-12-17T01:39:58Z"
  },
  {
   "id": "t-62",
