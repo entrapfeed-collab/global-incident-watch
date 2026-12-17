@@ -1,5 +1,65 @@
 [
  {
+  "id": "e-105",
+  "title": "Leun-Bissenberg: Kinder-Elektrofahrzeug brennt am Sportplatz",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNUtQbnFRcHBrWmJwV0JKZ183X3owUGNQWFVVS254dkhYeWE0bGZxZF96dHVUMGZ5QUNfU2ItY2ZpZTJuQm9FVjJXSExxcGI2SXhodm9ZVmlVaHh5X0JfRVNGU2REQTRJNV9nVVpFMGNWc18yMXUzV1Z3QzNLTFZPZHBNLWFpR2tGMWEzLWFITlM?oc=5",
+  "date": "2026-12-17T13:03:00Z",
+  "last_update": "2026-12-17T13:03:00Z",
+  "country": "Germany",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Leun-Bissenberg: Kinder-Elektrofahrzeug brennt am Sportplatz",
+    "title_original": "Leun-Bissenberg: Kinder-Elektrofahrzeug brennt am Sportplatz",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNUtQbnFRcHBrWmJwV0JKZ183X3owUGNQWFVVS254dkhYeWE0bGZxZF96dHVUMGZ5QUNfU2ItY2ZpZTJuQm9FVjJXSExxcGI2SXhodm9ZVmlVaHh5X0JfRVNGU2REQTRJNV9nVVpFMGNWc18yMXUzV1Z3QzNLTFZPZHBNLWFpR2tGMWEzLWFITlM?oc=5",
+    "outlet": "Mittelhessen",
+    "lang": "de",
+    "published": "2026-12-17T13:03:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-17T13:42:01Z",
+  "ingested": "2026-12-17T13:42:01Z"
+ },
+ {
+  "id": "x-52317d050f88753d",
+  "title": "Car overturns after collision in Hurdegaryp, woman trapped",
+  "summary": "A motorist was injured in an accident on the Wester-Omwei in Hurdegaryp on Thursday. She probably saw a parked car overhead...",
+  "url": "https://www.waldnet.nl/wn/nieuws/86063/Auto_slaat_om_na_botsing_in_Hurdegaryp_vrouw_bekneld.html",
+  "date": "2026-12-17T12:15:31Z",
+  "first_seen": "2026-12-17T12:58:09Z",
+  "country": "Netherlands",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "image": "https://media.waldnet.nl/nieuws/2026/1797509731.webp",
+  "lang": "nl",
+  "score": 10,
+  "sources": [
+   {
+    "title": "Car overturns after collision in Hurdegaryp, woman trapped",
+    "url": "https://www.waldnet.nl/wn/nieuws/86063/Auto_slaat_om_na_botsing_in_Hurdegaryp_vrouw_bekneld.html",
+    "outlet": "WÃ¢ldNet",
+    "lang": "nl",
+    "published": "2026-12-17T12:15:31Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-17T13:42:01Z"
+ },
+ {
   "id": "x-65757bfc095ba680",
   "title": "Woman trapped between cars in Lieshout, fire brigade frees her",
   "summary": "Woman trapped between cars in Lieshout, fire brigade frees her 112Meldkamer.nl",
@@ -156,6 +216,277 @@
   "ingested": "2026-12-17T11:19:38Z"
  },
  {
+  "id": "e-110",
+  "title": "EU 27개국 문턱 넘은 테슬라 'FSD'...국토부 \"美 사고 자료·국내 도로환경 안전성 검증부터\"",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdXMta3FENG81N1RsVWRvVTBrRmNLcExNWGctbnBSNUk4V1BHQTVOWWZheXVaeGJJM0wydm1lTlpLMXEwQUNEOWYyc1dhb015N1FZMHhNVFd5R1dRTjlsUjJPa1ptckp6V3VZb0hJT01DaUR2LUdjT1ltUUV4d1pGd0JOZV8?oc=5",
+  "date": "2026-12-17T08:57:56Z",
+  "last_update": "2026-12-17T08:57:56Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "EU 27개국 문턱 넘은 테슬라 'FSD'...국토부 \"美 사고 자료·국내 도로환경 안전성 검증부터\"",
+    "title_original": "EU 27개국 문턱 넘은 테슬라 'FSD'...국토부 \"美 사고 자료·국내 도로환경 안전성 검증부터\"",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdXMta3FENG81N1RsVWRvVTBrRmNLcExNWGctbnBSNUk4V1BHQTVOWWZheXVaeGJJM0wydm1lTlpLMXEwQUNEOWYyc1dhb015N1FZMHhNVFd5R1dRTjlsUjJPa1ptckp6V3VZb0hJT01DaUR2LUdjT1ltUUV4d1pGd0JOZV8?oc=5",
+    "outlet": "글로벌이코노믹",
+    "lang": "ko",
+    "published": "2026-12-17T08:57:56Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-17T13:42:01Z",
+  "ingested": "2026-12-17T13:42:01Z"
+ },
+ {
+  "id": "e-108",
+  "title": "터널 속 전기차 화재·고립 가정…거제소방서, 양정터널서 실전 합동훈련",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zZDRiUXBKZW1JUzJVXzZPVGktZ0NUSF8tV0cwdmk3UHZlRnBFQURvUGd1eHNGZ213dXU5enFzZGxLZEZVN1RINy1rMGlsSm5PZFBRNjZ3eFFsR190SFE4V1ZzNUc0ZTJCcHFta0V3?oc=5",
+  "date": "2026-12-17T08:54:17Z",
+  "last_update": "2026-12-17T08:54:17Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "터널 속 전기차 화재·고립 가정…거제소방서, 양정터널서 실전 합동훈련",
+    "title_original": "터널 속 전기차 화재·고립 가정…거제소방서, 양정터널서 실전 합동훈련",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zZDRiUXBKZW1JUzJVXzZPVGktZ0NUSF8tV0cwdmk3UHZlRnBFQURvUGd1eHNGZ213dXU5enFzZGxLZEZVN1RINy1rMGlsSm5PZFBRNjZ3eFFsR190SFE4V1ZzNUc0ZTJCcHFta0V3?oc=5",
+    "outlet": "거제신문",
+    "lang": "ko",
+    "published": "2026-12-17T08:54:17Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-17T13:42:01Z",
+  "ingested": "2026-12-17T13:42:01Z"
+ },
+ {
+  "id": "e-112",
+  "title": "Mobil listrik terbakar saat sedang diisi daya di stasiun pengisian cepat.",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV1VsaUdQTUFweHVWZUZwaWc2T1I0bnBhR3k2YU9QVWZCMG9JOExHV3h5U1JmcUhsSE05NS1Ec2hubHVUZGlmYnYtd3lVMmV3R0s2ZmR2NnRDemtsb2pDNUx2QnQ0OElCRnN2MUlUSk5PaGlXeHRsbEVCY1dHQTFOM0FB?oc=5",
+  "date": "2026-12-17T08:15:01Z",
+  "last_update": "2026-12-17T08:15:01Z",
+  "country": "Indonesia",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "id",
+  "sources": [
+   {
+    "title": "Mobil listrik terbakar saat sedang diisi daya di stasiun pengisian cepat.",
+    "title_original": "Mobil listrik terbakar saat sedang diisi daya di stasiun pengisian cepat.",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV1VsaUdQTUFweHVWZUZwaWc2T1I0bnBhR3k2YU9QVWZCMG9JOExHV3h5U1JmcUhsSE05NS1Ec2hubHVUZGlmYnYtd3lVMmV3R0s2ZmR2NnRDemtsb2pDNUx2QnQ0OElCRnN2MUlUSk5PaGlXeHRsbEVCY1dHQTFOM0FB?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "id",
+    "published": "2026-12-17T08:15:01Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-17T13:42:01Z",
+  "ingested": "2026-12-17T13:42:01Z"
+ },
+ {
+  "id": "e-106",
+  "title": "Une voiture électrique prend feu pendant qu'elle se recharge à une borne de recharge rapide.",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUUJkTURyNFU5NnRiaVg4UEZoa2oyemhybVAxa2hEWTgwQ1gycWUwLXB2NFdELWhHM2VqTGZaaU8yZ2tZZlA2LUMzaGFtQTZtOHVoanlnUjdhaUlzVTFDSHhkNTBId3BsbXNabEV3ajR3RnFFNDk5SGdZN3Utb3hOUi1R?oc=5",
+  "date": "2026-12-17T08:13:11Z",
+  "last_update": "2026-12-17T08:13:11Z",
+  "country": "France",
+  "category": "passenger EV",
+  "types": [
+   "fire while charging"
+  ],
+  "primary_type": "fire while charging",
+  "lang": "fr",
+  "sources": [
+   {
+    "title": "Une voiture électrique prend feu pendant qu'elle se recharge à une borne de recharge rapide.",
+    "title_original": "Une voiture électrique prend feu pendant qu'elle se recharge à une borne de recharge rapide.",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUUJkTURyNFU5NnRiaVg4UEZoa2oyemhybVAxa2hEWTgwQ1gycWUwLXB2NFdELWhHM2VqTGZaaU8yZ2tZZlA2LUMzaGFtQTZtOHVoanlnUjdhaUlzVTFDSHhkNTBId3BsbXNabEV3ajR3RnFFNDk5SGdZN3Utb3hOUi1R?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "fr",
+    "published": "2026-12-17T08:13:11Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-17T13:42:01Z",
+  "ingested": "2026-12-17T13:42:01Z"
+ },
+ {
+  "id": "e-109",
+  "title": "전기차가 급속 충전소에서 충전 중 화재가 발생했습니다.",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOXBpNVUzMTFZVEFsUVhwc08tVEFJWEk0N2g4U2cwd3hVOTBJa2VsMV84bEtxd3JYMTVKSE1QOEFhVk41SE00UEt1dk8wNUR3c2E3UjdhLXkteUM3bmtVNVozTXNId1hLTnVmTUdRamN6VzlUaUNXaU1tVEhuaUQzY0Rn?oc=5",
+  "date": "2026-12-17T08:11:32Z",
+  "last_update": "2026-12-17T08:11:32Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "fire while charging"
+  ],
+  "primary_type": "fire while charging",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "전기차가 급속 충전소에서 충전 중 화재가 발생했습니다.",
+    "title_original": "전기차가 급속 충전소에서 충전 중 화재가 발생했습니다.",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOXBpNVUzMTFZVEFsUVhwc08tVEFJWEk0N2g4U2cwd3hVOTBJa2VsMV84bEtxd3JYMTVKSE1QOEFhVk41SE00UEt1dk8wNUR3c2E3UjdhLXkteUM3bmtVNVozTXNId1hLTnVmTUdRamN6VzlUaUNXaU1tVEhuaUQzY0Rn?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "ko",
+    "published": "2026-12-17T08:11:32Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-17T13:42:01Z",
+  "ingested": "2026-12-17T13:42:01Z"
+ },
+ {
+  "id": "e-111",
+  "title": "테슬라 사이버캡, 가드레일 충돌 뒤 로보택시 운행 중단",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01Q3BmT21Ydm12UDFEY0ZFdm1VNDhIZG9BeXdXNVlNcjItdTN5WjAzTUNWUDVwcnQ4STRGY2RoVXkzdzcwYXpzajZHRFlBSjAzazk1Vg?oc=5",
+  "date": "2026-12-17T07:58:40Z",
+  "last_update": "2026-12-17T10:24:00Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "테슬라 사이버캡 가드레일 충돌…美 오스틴 북부 로보택시 중단",
+    "title_original": "테슬라 사이버캡 가드레일 충돌…美 오스틴 북부 로보택시 중단",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01Q3BmT21Ydm12UDFEY0ZFdm1VNDhIZG9BeXdXNVlNcjItdTN5WjAzTUNWUDVwcnQ4STRGY2RoVXkzdzcwYXpzajZHRFlBSjAzazk1Vg?oc=5",
+    "outlet": "AI 매터스",
+    "lang": "ko",
+    "published": "2026-12-17T07:58:40Z"
+   },
+   {
+    "title": "테슬라 사이버캡, 가드레일 충돌 뒤 로보택시 운행 중단",
+    "title_original": "테슬라 사이버캡, 가드레일 충돌 뒤 로보택시 운행 중단",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3S1dSbFd5WDhtT3RoVWk3NWFwd29qZHFvMHlUWHBOYU9aT2xJaE5OQXd5QzZsY3BzTUJLOHUxcnBTOG5zbzlESkRUZVVscWRjMV85N2VDZUtDRDdvWTY5cUduWmhkdw?oc=5",
+    "outlet": "제민일보",
+    "lang": "ko",
+    "published": "2026-12-17T10:12:01Z"
+   },
+   {
+    "title": "테슬라 사이버캡 가드레일 정면 충돌…인명 피해는 공식 확인 안 돼",
+    "title_original": "테슬라 사이버캡 가드레일 정면 충돌…인명 피해는 공식 확인 안 돼",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoSXNSWWdqNHFiWE0xT0FPdS05cXhhc3ZGM0YxZnZLaUZiRU5rYmFEYWl2SUw2UEZ5ZHA3LTY0QUo2VzRjaTNlRkZ1QQ?oc=5",
+    "outlet": "재경일보",
+    "lang": "ko",
+    "published": "2026-12-17T10:24:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-17T13:42:01Z",
+  "ingested": "2026-12-17T13:42:01Z"
+ },
+ {
+  "id": "e-104",
+  "title": "Electric car catches fire while charging at a fast charging station.",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYkZHZFB6SWV3WFJXNHRMTS1KZ3pKc2MwUmx5ZE5mR0Y3X2JnUDZaQmNUSGp0SDZmcl9HSF9pV0NYZWh2djg4SWFINzdDc25SdUlHbzU0dTVrQ2NvTUx0QzNSb0pxd1U3eG5ENE5sV3BJZDlxajQ5YTNhdDYzTEQ1TEt3?oc=5",
+  "date": "2026-12-17T07:41:08Z",
+  "last_update": "2026-12-17T07:41:08Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire while charging"
+  ],
+  "primary_type": "fire while charging",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Electric car catches fire while charging at a fast charging station.",
+    "title_original": "Electric car catches fire while charging at a fast charging station.",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYkZHZFB6SWV3WFJXNHRMTS1KZ3pKc2MwUmx5ZE5mR0Y3X2JnUDZaQmNUSGp0SDZmcl9HSF9pV0NYZWh2djg4SWFINzdDc25SdUlHbzU0dTVrQ2NvTUx0QzNSb0pxd1U3eG5ENE5sV3BJZDlxajQ5YTNhdDYzTEQ1TEt3?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "en",
+    "published": "2026-12-17T07:41:08Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-17T13:42:01Z",
+  "ingested": "2026-12-17T13:42:01Z"
+ },
+ {
+  "id": "e-114",
+  "title": "Xe điện BYD bất ngờ bốc cháy tại trạm sạc siêu nhanh, hé lộ sự cố đáng chú ý với công nghệ mới",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORk9uZFd6aXNncUc1RjV4LW5TSDQzWFE1WEo1TTFBOFNKNkMwR1daNGNqLXBBSVFJblZuQ1BIUzlrLVM0Zzc3TTRBRU12TzMzVzVLZTlnYTlUQU4zYS1oVWx5cl8xbWZsYmkyWXJ3dWgxTEs3eVJKYW5hS2ZDQzFJczBQSV90dThYbWZYZXhaRUw0ZDN3LUtOakZ3eUhqWVZOZUtpVTZ3V1JOYVJpMTVmYUQ3dHM0dHJfanljQ2VDdy05VVNzV1Z2VFRRZl8wUQ?oc=5",
+  "date": "2026-12-17T07:32:00Z",
+  "last_update": "2026-12-17T07:32:00Z",
+  "country": "Vietnam",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "vi",
+  "sources": [
+   {
+    "title": "Xe điện BYD bất ngờ bốc cháy tại trạm sạc siêu nhanh, hé lộ sự cố đáng chú ý với công nghệ mới",
+    "title_original": "Xe điện BYD bất ngờ bốc cháy tại trạm sạc siêu nhanh, hé lộ sự cố đáng chú ý với công nghệ mới",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORk9uZFd6aXNncUc1RjV4LW5TSDQzWFE1WEo1TTFBOFNKNkMwR1daNGNqLXBBSVFJblZuQ1BIUzlrLVM0Zzc3TTRBRU12TzMzVzVLZTlnYTlUQU4zYS1oVWx5cl8xbWZsYmkyWXJ3dWgxTEs3eVJKYW5hS2ZDQzFJczBQSV90dThYbWZYZXhaRUw0ZDN3LUtOakZ3eUhqWVZOZUtpVTZ3V1JOYVJpMTVmYUQ3dHM0dHJfanljQ2VDdy05VVNzV1Z2VFRRZl8wUQ?oc=5",
+    "outlet": "Docnhanh.vn",
+    "lang": "vi",
+    "published": "2026-12-17T07:32:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-17T13:42:01Z",
+  "ingested": "2026-12-17T13:42:01Z"
+ },
+ {
+  "id": "e-107",
+  "title": "Un'auto elettrica prende fuoco durante la ricarica presso una stazione di ricarica rapida.",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN0JOeFdlLVRTS2xyLS1XdGI4QnpoeHpDX0VlcFRvQ0dubHJwcWlKODhic3NmTEVVSVFsV1Y1RVdjYk9CNlR5ZFVSQ19Rc2pOOVRad0NnUU5VajloOHNwTGlxTnlHaWwwLXhDdHROZ0h4NzVjblVrOG54M0JVTFMwZ2R3?oc=5",
+  "date": "2026-12-17T07:20:47Z",
+  "last_update": "2026-12-17T07:20:47Z",
+  "country": "Italy",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "it",
+  "sources": [
+   {
+    "title": "Un'auto elettrica prende fuoco durante la ricarica presso una stazione di ricarica rapida.",
+    "title_original": "Un'auto elettrica prende fuoco durante la ricarica presso una stazione di ricarica rapida.",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN0JOeFdlLVRTS2xyLS1XdGI4QnpoeHpDX0VlcFRvQ0dubHJwcWlKODhic3NmTEVVSVFsV1Y1RVdjYk9CNlR5ZFVSQ19Rc2pOOVRad0NnUU5VajloOHNwTGlxTnlHaWwwLXhDdHROZ0h4NzVjblVrOG54M0JVTFMwZ2R3?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "it",
+    "published": "2026-12-17T07:20:47Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-17T13:42:01Z",
+  "ingested": "2026-12-17T13:42:01Z"
+ },
+ {
   "id": "x-b086ac1c9d1f427d",
   "title": "Authorities rescued over 30 passengers who were trapped after an accident on the Bac Giang - Lang Son highway.",
   "summary": "Authorities rescued over 30 passengers who were trapped after an accident on the Bac Giang - Lang Son highway. Vietnam.vn",
@@ -242,6 +573,32 @@
   "ingested": "2026-12-17T07:43:50Z"
  },
  {
+  "id": "t-114",
+  "title": "'Didn’t know what I would find': Australian tunnel expert recounts first night at Bengal coal mine rescue site",
+  "url": "https://timesofindia.indiatimes.com/india/didnt-know-what-i-would-find-australian-tunnel-expert-recounts-first-night-at-bengal-coal-mine-rescue-site/articleshow/136816412.cms",
+  "date": "2026-12-17T02:41:00Z",
+  "last_update": "2026-12-17T02:41:00Z",
+  "country": "Australia",
+  "types": [
+   "crash"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "'Didn’t know what I would find': Australian tunnel expert recounts first night at Bengal coal mine rescue site",
+    "title_original": "'Didn’t know what I would find': Australian tunnel expert recounts first night at Bengal coal mine rescue site",
+    "url": "https://timesofindia.indiatimes.com/india/didnt-know-what-i-would-find-australian-tunnel-expert-recounts-first-night-at-bengal-coal-mine-rescue-site/articleshow/136816412.cms",
+    "outlet": "The Times of India",
+    "lang": "en",
+    "published": "2026-12-17T02:41:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T13:42:01Z",
+  "ingested": "2026-12-17T13:42:01Z"
+ },
+ {
   "id": "x-1c3ea314c5884d1e",
   "title": "Frontal crash massively jams the handlebars",
   "summary": "(Seibersdorf, municipality of Grafendorf near Hartberg, Styria). On Wednesday, December 16, 2026, the Grafendorf and Penzendorf volunteer fire departments were involved in a serious traffic accident at 2:27 p.m.",
@@ -308,6 +665,34 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-17T07:43:50Z",
   "ingested": "2026-12-17T07:43:50Z"
+ },
+ {
+  "id": "t-113",
+  "title": "Nam-ulju Fire Station Conducts Training to Strengthen On-Site Response Capabilities for Tunnel Fires",
+  "title_original": "남울주소방서, 터널 화재 대비 현장대응 역량 강화훈련 실시",
+  "url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=511795",
+  "date": "2026-12-16T23:06:00Z",
+  "last_update": "2026-12-16T23:06:00Z",
+  "country": "South Korea",
+  "types": [
+   "fire",
+   "drill"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "Nam-ulju Fire Station Conducts Training to Strengthen On-Site Response Capabilities for Tunnel Fires",
+    "title_original": "남울주소방서, 터널 화재 대비 현장대응 역량 강화훈련 실시",
+    "url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=511795",
+    "outlet": "글로벌뉴스통신GNA",
+    "lang": "ko",
+    "published": "2026-12-16T23:06:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T13:42:01Z",
+  "ingested": "2026-12-17T13:42:01Z"
  },
  {
   "id": "t-110",
@@ -643,11 +1028,11 @@
  },
  {
   "id": "t-108",
-  "title": "Anyang Fire Department Conducts Local Adaptation and Joint Public-Private Training in Preparation for a Fire in the Samseongsan Tunnel",
-  "title_original": "안양소방서, 삼성산터널 화재 대비 현지적응 및 민·관 합동훈련 실시",
+  "title": "In preparation for fires in long, dark tunnels… Anyang Fire Department conducts on-site training at Samseongsan Tunnel",
+  "title_original": "어둡고 긴 터널 화재 대비… 안양소방서 삼성산터널 현장훈련 실시",
   "url": "https://www.kyeonggi.com/article/20261217580416",
   "date": "2026-12-16T18:59:00Z",
-  "last_update": "2026-12-16T18:59:00Z",
+  "last_update": "2026-12-16T21:40:00Z",
   "country": "South Korea",
   "tunnel": "Samseongsan Tunnel",
   "types": [
@@ -663,12 +1048,49 @@
     "outlet": "경기일보",
     "lang": "ko",
     "published": "2026-12-16T18:59:00Z"
+   },
+   {
+    "title": "In preparation for fires in long, dark tunnels… Anyang Fire Department conducts on-site training at Samseongsan Tunnel",
+    "title_original": "어둡고 긴 터널 화재 대비… 안양소방서 삼성산터널 현장훈련 실시",
+    "url": "https://www.sobangnews.kr/news/articleView.html?idxno=46232",
+    "outlet": "sobangnews",
+    "lang": "ko",
+    "published": "2026-12-16T21:40:00Z"
    }
   ],
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-17T10:26:02Z",
   "ingested": "2026-12-17T10:26:02Z"
+ },
+ {
+  "id": "t-112",
+  "title": "Fuxin City Fire and Rescue Bureau Conducts Tunnel Fire Drill",
+  "title_original": "阜新市消防救援局开展隧道火灾实战演练",
+  "url": "https://www.sohu.com/a/1116248547_121106822",
+  "date": "2026-12-16T18:35:00Z",
+  "last_update": "2026-12-16T18:35:00Z",
+  "country": "Taiwan",
+  "tunnel": "Rescue Bureau Conducts Tunnel",
+  "types": [
+   "fire",
+   "drill"
+  ],
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "Fuxin City Fire and Rescue Bureau Conducts Tunnel Fire Drill",
+    "title_original": "阜新市消防救援局开展隧道火灾实战演练",
+    "url": "https://www.sohu.com/a/1116248547_121106822",
+    "outlet": "搜狐",
+    "lang": "zh",
+    "published": "2026-12-16T18:35:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T13:42:01Z",
+  "ingested": "2026-12-17T13:42:01Z"
  },
  {
   "id": "e-87",
@@ -841,6 +1263,14 @@
    {
     "title": "Ô tô điện bốc cháy khi đang sạc tại trạm sạc nhanh",
     "title_original": "Ô tô điện bốc cháy khi đang sạc tại trạm sạc nhanh",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWlc2TUNlZ21leGNKbVl6ZWVTcmpRY0pFMkxVbVdPWk1PallpN0J1Q1lRLXdBejhYQzJiMnp1WE1SQ2VzSzlFLUlNYV80dTNVQ0QzN0RHeTlpU2szejhaVzkyM0RWNFdWdUU1ZnFmendLd1BwUnBQX3pHNzc3d29aSHZGWFZMdWVjV0JXc1JCQndnejIzUFQzYVNB?oc=5",
+    "outlet": "Báo Thanh Niên",
+    "lang": "vi",
+    "published": "2026-12-17T06:19:00Z"
+   },
+   {
+    "title": "Ô tô điện bốc cháy khi đang sạc tại trạm sạc nhanh ở Trung Quốc",
+    "title_original": "Ô tô điện bốc cháy khi đang sạc tại trạm sạc nhanh ở Trung Quốc",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWlc2TUNlZ21leGNKbVl6ZWVTcmpRY0pFMkxVbVdPWk1PallpN0J1Q1lRLXdBejhYQzJiMnp1WE1SQ2VzSzlFLUlNYV80dTNVQ0QzN0RHeTlpU2szejhaVzkyM0RWNFdWdUU1ZnFmendLd1BwUnBQX3pHNzc3d29aSHZGWFZMdWVjV0JXc1JCQndnejIzUFQzYVNB?oc=5",
     "outlet": "Báo Thanh Niên",
     "lang": "vi",
@@ -2679,17 +3109,17 @@
  },
  {
   "id": "t-87",
-  "title": "Three vehicles collide in a tunnel in Hwasun: three people hospitalized",
+  "title": "Three injured, hospitalized after three-vehicle collision in Hwasun tunnel",
   "title_original": "Trois véhicules entrent en collision dans un tunnel à Hwasun : trois personnes hospitalisées",
   "url": "https://news.jkn.co.kr/editions/french/post/1170765",
   "date": "2026-12-15T19:15:00Z",
-  "last_update": "2026-12-15T19:15:00Z",
+  "last_update": "2026-12-16T09:15:00Z",
   "country": "France",
   "tunnel": "Tunnel Gyori",
   "types": [
    "crash"
   ],
-  "lang": "fr",
+  "lang": "en",
   "sources": [
    {
     "title": "Three vehicles collide in a tunnel in Hwasun: three people hospitalized",
@@ -2698,6 +3128,14 @@
     "outlet": "JKN News",
     "lang": "fr",
     "published": "2026-12-15T19:15:00Z"
+   },
+   {
+    "title": "Three injured, hospitalized after three-vehicle collision in Hwasun tunnel",
+    "title_original": "Three injured, hospitalized after three-vehicle collision in Hwasun tunnel",
+    "url": "https://news.jkn.co.kr/editions/english/post/1170755",
+    "outlet": "JKN News",
+    "lang": "en",
+    "published": "2026-12-16T09:15:00Z"
    }
   ],
   "feed": "tunnel",
@@ -4278,7 +4716,7 @@
   "title": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xclZIa21kR3Fhd0laWHFsWVlITUdwa3pjM0d4cjNwSVVhYXAtNFgzM1BjRWdvNWRUYWN1dENMNUc1aVdYQl9MalYycHloYVp0aHgzenc3QVpoMTZ6a0d1SA?oc=5",
   "date": "2026-12-15T04:00:00Z",
-  "last_update": "2026-12-17T06:42:29Z",
+  "last_update": "2026-12-17T12:01:00Z",
   "country": "China",
   "category": "passenger EV",
   "types": [
@@ -4546,6 +4984,14 @@
     "published": "2026-12-17T05:22:00Z"
    },
    {
+    "title": "BYD Seal 06 Terbakar Saat Ngecas, Blade Battery Disorot",
+    "title_original": "BYD Seal 06 Terbakar Saat Ngecas, Blade Battery Disorot",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa0RRZzJFck45aUxTZGxqRXVwTVVEZkltaHJkeDRkUjR4UHF0Ukh1TWJRbnU1bTBtR2VDVG5CTEJweGFjOC1Ddmd4aWlFelp1WnNteXJGdHBvcDV3NHIwS2lTRnJLcmtZYW9fUm14WTdiSXF1UkxzWUFKT2xLc1MwMg?oc=5",
+    "outlet": "JournalArta",
+    "lang": "id",
+    "published": "2026-12-17T05:22:00Z"
+   },
+   {
     "title": "Mobil Listrik BYD Diduga Terbakar Saat Isi Daya Flash Charging di China",
     "title_original": "Mobil Listrik BYD Diduga Terbakar Saat Isi Daya Flash Charging di China",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZTBZSEdzXzVfckxpLWpUVlNTaUxNMy15QzZoRmFBazk3X1haMjdOQ3hSVVJGRzF2ekdqX3UtbFAxRUtIS2lmaEJaeVV4T0EtdmVkNTNfdXVlSjh2Z3MweVZyd3pQNE9vTWJjaFF5bEszdEF1dlZxdnNlcjhITGljUGlTSmIzXzJqWkVwLUt3X2pvUlVlbHdEUjhSUURFMzV6OF81dExFaGhDNGZlbWVIT0VyaEE0RHJNRHB4djNLLW03UQ?oc=5",
@@ -4568,6 +5014,22 @@
     "outlet": "detikOto",
     "lang": "id",
     "published": "2026-12-17T06:42:29Z"
+   },
+   {
+    "title": "Vídeo mostra sedã da BYD em chamas durante recarga ultrarrápida na China",
+    "title_original": "Vídeo mostra sedã da BYD em chamas durante recarga ultrarrápida na China",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NRVl3VVI0WTQ2cTVqS184Z3pITExsa2hYSVVYTGZaNVd2NkNLcmM2bkV5Um5ZRnh3RGtvQ2psMTctMlk1c2x3RUF6cDN0TGNKUFcyVE4zeDkxcS0tQ2I1bzloOXdmZjlnTXZoOGh1NzhRaHhJU3c?oc=5",
+    "outlet": "Motor1.com Brasil",
+    "lang": "pt",
+    "published": "2026-12-17T10:00:00Z"
+   },
+   {
+    "title": "BYD Seal 06 pega fogo em recarga ultrarrápida na China",
+    "title_original": "BYD Seal 06 pega fogo em recarga ultrarrápida na China",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSENrUlJvcGR2b0JaWUJOWGpQSWp6bTIzUm05VkYtMUVyMGxuMlcyVEZ2c3U3endZSTJQUGY2cU9mSGhTYlJvcGNqMkpacnIzZ2xSR1hfdnp6bEl2cXdkTjN2aVpMUUE0cUoxZW5OSkVnS1ZKUVpDZ2Q1SmRoc0c5T2pDSVppTlJ2WU9kaGRyQmZCZ1dXSWlRVmtKOA?oc=5",
+    "outlet": "Auto+ TV",
+    "lang": "pt",
+    "published": "2026-12-17T12:01:00Z"
    }
   ],
   "feed": "ev",
@@ -5406,7 +5868,7 @@
   "title_original": "隧道“起火”实战练兵，连州筑牢高速通行安全防线",
   "url": "https://www.sohu.com/a/1114989283_122475294",
   "date": "2026-12-14T13:15:00Z",
-  "last_update": "2026-12-16T16:32:00Z",
+  "last_update": "2026-12-17T01:50:35Z",
   "country": "Taiwan",
   "tunnel": "Fenghuangling Tunnel",
   "types": [
@@ -5464,6 +5926,14 @@
     "outlet": "搜狐",
     "lang": "zh",
     "published": "2026-12-16T16:32:00Z"
+   },
+   {
+    "title": "Taiyuan Public Transport Xiayuan Depot Conducts Special Live-Action Drill for Tunnel Escape and Self-Rescue",
+    "title_original": "太原公交下元停保场开展隧道逃生自救专项实战演练",
+    "url": "https://www.msn.cn/zh-cn/news/other/%E5%A4%AA%E5%8E%9F%E5%85%AC%E4%BA%A4%E4%B8%8B%E5%85%83%E5%81%9C%E4%BF%9D%E5%9C%BA%E5%BC%80%E5%B1%95%E9%9A%A7%E9%81%93%E9%80%83%E7%94%9F%E8%87%AA%E6%95%91%E4%B8%93%E9%A1%B9%E5%AE%9E%E6%88%98%E6%BC%94%E7%BB%83/ar-AA2jLROX",
+    "outlet": "潇湘晨报 on MSN",
+    "lang": "zh",
+    "published": "2026-12-17T01:50:35Z"
    }
   ],
   "feed": "tunnel",
