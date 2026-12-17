@@ -672,6 +672,38 @@
   "ingested": "2026-12-17T07:43:50Z"
  },
  {
+  "id": "x-93ca4492952f090b",
+  "title": "Two people cut free after four-vehicle M62 crash",
+  "summary": "Two people have been cut free by firefighters following a four-vehicle crash on the M62 in Greater Manchester. National Highways said the eastbound carriageway between junctions 18 for Simister Island ...",
+  "url": "https://au.news.yahoo.com/multi-vehicle-crash-closes-part-220711907.html",
+  "date": "2026-12-16T16:00:00Z",
+  "first_seen": "2026-12-17T08:04:25Z",
+  "country": "United Kingdom",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "cut free",
+   "firefighters"
+  ],
+  "image": "https://s.yimg.com/lo/mysterio/api/454bf5456b5b856cbbaafdc0472a0268afe7056459e4545389ed722716521dbe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fec051c6671955c82f71b8deafdf02b60.jpg_up.jpg",
+  "lang": "en",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Two people cut free after four-vehicle M62 crash",
+    "url": "https://au.news.yahoo.com/multi-vehicle-crash-closes-part-220711907.html",
+    "outlet": "Yahoo News Australia",
+    "lang": "en",
+    "published": "2026-12-16T16:00:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-17T08:33:11Z"
+ },
+ {
   "id": "x-1a3763596ddbf10f",
   "title": "They release a driver trapped on the N-6, near O Carballo",
   "summary": "They release a driver trapped on the N-6, near O Carballo La Voz de Galicia",
@@ -2385,6 +2417,36 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-16T12:14:30Z",
   "ingested": "2026-12-16T12:14:30Z"
+ },
+ {
+  "id": "x-4ef9f6656e5cc2e0",
+  "title": "Authorities immediately rescued scores of people who were involved in an accident on a passenger bus on the Bac Giang - Lang Son highway…",
+  "summary": "Authorities immediately rescued scores of people trapped in a passenger bus that was involved in an accident on the Bac Giang-Lang Son highway. Vietnam.vn",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTUh5RFpBSkJCeGR1c3o5VlNvMzFOd09LalFUSUxNN1NDZUM4M05oZ2E3R1Z0bDJ6cUtrRFhPUHRMZTc5RHFKcW12SlA3Rkh4ZWNXbHpoLXdIZFF1U2NVT3pPc0tsMExqeWJROG1zX1NfSkFXdnNwM2pTNDVqbDNnRTlJbGhHVjhtZEhYUHBxendqNFFaaVBXTjYyZ1VEZXJCOGpQS2stbHpOQ1RZZUt5akY3UFhWQ00wOHhIRk5Cb2RfU3M?oc=5",
+  "date": "2026-12-15T17:10:00Z",
+  "first_seen": "2026-12-17T08:04:33Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Authorities immediately rescued scores of people who were involved in an accident on a passenger bus on the Bac Giang - Lang Son highway…",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTUh5RFpBSkJCeGR1c3o5VlNvMzFOd09LalFUSUxNN1NDZUM4M05oZ2E3R1Z0bDJ6cUtrRFhPUHRMZTc5RHFKcW12SlA3Rkh4ZWNXbHpoLXdIZFF1U2NVT3pPc0tsMExqeWJROG1zX1NfSkFXdnNwM2pTNDVqbDNnRTlJbGhHVjhtZEhYUHBxendqNFFaaVBXTjYyZ1VEZXJCOGpQS2stbHpOQ1RZZUt5akY3UFhWQ00wOHhIRk5Cb2RfU3M?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "de",
+    "published": "2026-12-15T17:10:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-17T08:33:11Z"
  },
  {
   "id": "x-c530abdee6676fa4",
