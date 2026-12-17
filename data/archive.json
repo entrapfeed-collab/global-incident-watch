@@ -86,6 +86,37 @@
   "ingested": "2026-12-17T07:43:50Z"
  },
  {
+  "id": "x-1c3ea314c5884d1e",
+  "title": "Frontal crash massively jams the handlebars",
+  "summary": "(Seibersdorf, municipality of Grafendorf near Hartberg, Styria). On Wednesday, December 16, 2026, the Grafendorf and Penzendorf volunteer fire departments were involved in a serious traffic accident at 2:27 p.m.",
+  "url": "https://polizei.news/2026/12/17/frontalcrash-klemmt-lenker-massiv-ein-feuerwehr-befreit-ihn-mit-hydraulischem-geraet/",
+  "date": "2026-12-17T00:10:00Z",
+  "first_seen": "2026-12-17T08:57:24Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Frontal crash massively jams the handlebars",
+    "url": "https://polizei.news/2026/12/17/frontalcrash-klemmt-lenker-massiv-ein-feuerwehr-befreit-ihn-mit-hydraulischem-geraet/",
+    "outlet": "polizei",
+    "lang": "de",
+    "published": "2026-12-17T00:10:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-17T09:29:20Z"
+ },
+ {
   "id": "e-96",
   "title": "Tesla stoppt Robotaxi in Texas nach Cybercab-Unfall und schränkt autonome Fahrten im Großraum Austin weiter ein",
   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbExaUVNucnVnRF8tQ0tFU2FjN2RhQnVWN0ZPcmdBWUpPOEZIUUNKbkhkUWNsRFItZGNIM1NLNzJUbTloRzZ5UTZFZjY5ZDVvT21oU28wbGJ3ZW5SR0NPZUFWY0szRnFjeVk3YXZ1VmZDUFJEVWxlMHNnbVE5WjZpSThnNG1pODlwTy01Nzk4dHI4dWVIUUNNVXV0T2IxS1RIWlVSbF9aR0Q3WVhOb3JoUGZBR0xCQlVVdVE?oc=5",
