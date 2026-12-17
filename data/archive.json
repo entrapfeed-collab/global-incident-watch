@@ -751,6 +751,34 @@
   "ingested": "2026-12-17T19:27:42Z"
  },
  {
+  "id": "t-134",
+  "title": "Watch out if you're coming from the east! The Túnel de Oriente is closed in the direction of Medellín due to an accident",
+  "title_original": "¡Pilas si viene del Oriente! El Túnel de Oriente está cerrado hacia Medellín por un accidente",
+  "url": "https://www.minuto30.com/tunel-de-oriente-cerrado-accidente-rionegro-medellin/2464917/",
+  "date": "2026-12-17T08:25:00Z",
+  "last_update": "2026-12-17T08:25:00Z",
+  "country": "Colombia",
+  "tunnel": "Túnel de Oriente",
+  "types": [
+   "crash"
+  ],
+  "lang": "es",
+  "sources": [
+   {
+    "title": "Watch out if you're coming from the east! The Túnel de Oriente is closed in the direction of Medellín due to an accident",
+    "title_original": "¡Pilas si viene del Oriente! El Túnel de Oriente está cerrado hacia Medellín por un accidente",
+    "url": "https://www.minuto30.com/tunel-de-oriente-cerrado-accidente-rionegro-medellin/2464917/",
+    "outlet": "Minuto30",
+    "lang": "es",
+    "published": "2026-12-17T08:25:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T22:14:51Z",
+  "ingested": "2026-12-17T22:14:51Z"
+ },
+ {
   "id": "e-112",
   "title": "Mobil listrik terbakar saat sedang diisi daya di stasiun pengisian cepat.",
   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV1VsaUdQTUFweHVWZUZwaWc2T1I0bnBhR3k2YU9QVWZCMG9JOExHV3h5U1JmcUhsSE05NS1Ec2hubHVUZGlmYnYtd3lVMmV3R0s2ZmR2NnRDemtsb2pDNUx2QnQ0OElCRnN2MUlUSk5PaGlXeHRsbEVCY1dHQTFOM0FB?oc=5",
@@ -13401,6 +13429,38 @@
   "ingested": "2026-12-16T12:14:30Z"
  },
  {
+  "id": "x-c909636df78cd840",
+  "title": "Accident in Petrignano, the car 'hits' a votive shrine and gets stuck",
+  "summary": "Intervention of the Fire Brigade of the Assisi detachment around 4 am for a road accident which occurred in Petrignano, at the crossroads for ...",
+  "url": "https://www.assisinews.it/cronaca/incidente-a-petrignano-con-lauto-centra-una-edicola-votiva-e-rimane-incastrato/",
+  "date": "2026-12-10T23:56:00Z",
+  "first_seen": "2026-12-11T07:56:11Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "image": "https://assisinews.fra1.digitaloceanspaces.com/wp-content/uploads/2026/12/11075324/whatsapp-image-2026-12-11-at-07-42-30-1.png",
+  "lang": "it",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Accident in Petrignano, the car 'hits' a votive shrine and gets stuck",
+    "url": "https://www.assisinews.it/cronaca/incidente-a-petrignano-con-lauto-centra-una-edicola-votiva-e-rimane-incastrato/",
+    "outlet": "Assisi News",
+    "lang": "it",
+    "published": "2026-12-10T23:56:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-16T12:14:30Z"
+ },
+ {
   "id": "x-4ef0b878c9e96091",
   "title": "A traffic accident leaves three injured, including one seriously, last night near Draguignan",
   "summary": "The editorial team Created on December 11, 2026 • 07:45 Updated on December 11, 2026 • 07:45 Emergency services had deployed three ambulances, an extrication machine as well as 14 firefighters on site. Photo S...",
@@ -14048,38 +14108,6 @@
     "outlet": "Quotidiano Dell'Umbria",
     "lang": "it",
     "published": "2026-12-10T12:00:00Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-16T12:14:30Z"
- },
- {
-  "id": "x-c909636df78cd840",
-  "title": "Accident in Petrignano, the car 'hits' a votive shrine and gets stuck",
-  "summary": "Intervention of the Fire Brigade of the Assisi detachment around 4 am for a road accident that occurred in Petrignano, at the crossroads for ...",
-  "url": "https://www.assisinews.it/cronaca/incidente-a-petrignano-con-lauto-centra-una-edicola-votiva-e-rimane-incastrato/",
-  "date": "2026-12-10T09:56:00Z",
-  "first_seen": "2026-12-11T07:56:11Z",
-  "country": "Italy",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "incastrat",
-   "vigili del fuoco"
-  ],
-  "image": "https://assisinews.fra1.digitaloceanspaces.com/wp-content/uploads/2026/12/11075324/whatsapp-image-2026-12-11-at-07-42-30-1.png",
-  "lang": "it",
-  "score": 9,
-  "sources": [
-   {
-    "title": "Accident in Petrignano, the car 'hits' a votive shrine and gets stuck",
-    "url": "https://www.assisinews.it/cronaca/incidente-a-petrignano-con-lauto-centra-una-edicola-votiva-e-rimane-incastrato/",
-    "outlet": "Assisi News",
-    "lang": "it",
-    "published": "2026-12-10T09:56:00Z"
    }
   ],
   "feed": "extrication",
