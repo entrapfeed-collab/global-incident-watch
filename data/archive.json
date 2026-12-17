@@ -627,6 +627,37 @@
   "ingested": "2026-12-17T16:22:06Z"
  },
  {
+  "id": "x-690bc19b8f9c1d2f",
+  "title": "Accident in Sögel: Five people injured, woman in danger of death",
+  "summary": "Five people were injured in a head-on crash on the L54 in Sögel. Two occupants had to be freed from their Opel.",
+  "url": "https://www.noz.de/lokales/polizeimeldungen-emsland/artikel/unfall-auf-l54-in-soegel-fuenf-menschen-verletzt-51912900",
+  "date": "2026-12-17T04:27:00Z",
+  "first_seen": "2026-12-17T16:49:53Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit"
+  ],
+  "image": "https://images.noz-mhn.de/img/51913537/crop/cbase_16_9-w1200/678891651/797459246/2026-12-17-13-03-anonymisieren.jpg",
+  "lang": "de",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Accident in Sögel: Five people injured, woman in danger of death",
+    "url": "https://www.noz.de/lokales/polizeimeldungen-emsland/artikel/unfall-auf-l54-in-soegel-fuenf-menschen-verletzt-51912900",
+    "outlet": "noz",
+    "lang": "de",
+    "published": "2026-12-17T04:27:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-17T17:19:03Z"
+ },
+ {
   "id": "e-99",
   "title": "タイ南部でEV衝突炎上、子ども含む3人死亡・7人負傷 電流流れ救助難航",
   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52eWlGMHN2a2ZuT0lnMEpUX1NPdXZOZDhCcGFlZnZUMGIyNXcxNUJScGVqSXMzdTcxY0JNdFZPWU11MkczVVNWdlhISUU0ZWxGaWdtNXU4aXEwZw?oc=5",
