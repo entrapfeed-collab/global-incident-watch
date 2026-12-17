@@ -61,6 +61,34 @@
   "ingested": "2026-12-17T01:39:58Z"
  },
  {
+  "id": "t-103",
+  "title": "[Chuo Expressway] Approximately 9 km of traffic congestion on the inbound line from the Kobutoke Tunnel to the Uenohara IC...",
+  "title_original": "【中央道】上り線 小仏トンネル-上野原ICまで約9㎞の渋滞 小仏 ...",
+  "url": "https://news.yahoo.co.jp/articles/6217055270aeaa31f8a262b26967982abf580f46",
+  "date": "2026-12-16T19:58:00Z",
+  "last_update": "2026-12-16T19:58:00Z",
+  "country": "Japan",
+  "tunnel": "Kobutoke Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "[Chuo Expressway] Approximately 9 km of traffic congestion on the inbound line from the Kobutoke Tunnel to the Uenohara IC...",
+    "title_original": "【中央道】上り線 小仏トンネル-上野原ICまで約9㎞の渋滞 小仏 ...",
+    "url": "https://news.yahoo.co.jp/articles/6217055270aeaa31f8a262b26967982abf580f46",
+    "outlet": "Yahoo!ニュース",
+    "lang": "ja",
+    "published": "2026-12-16T19:58:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T04:26:20Z",
+  "ingested": "2026-12-17T04:26:20Z"
+ },
+ {
   "id": "x-9a32e85465bcfcc4",
   "title": "Alba, car overturned in industrial area. Driver pulled out by the Fire Brigade",
   "summary": "The accident occurred around 5.20pm in viale Artigianato, between the Mollo and Gls factories",
@@ -754,35 +782,6 @@
   "ingested": "2026-12-16T21:22:21Z"
  },
  {
-  "id": "t-98",
-  "title": "Tunnel fire leaves 26 dead; bus passengers were trapped",
-  "title_original": "Incendio en túnel deja 26 muertos; pasajeros de autobús quedaron atrapados",
-  "url": "https://www.aztecamichoacan.com/tendencia-y-viral/incendio-en-tunel-deja-26-muertos-pasajeros-de-autobus-quedaron-atrapados/",
-  "date": "2026-12-16T10:12:00Z",
-  "last_update": "2026-12-16T10:12:00Z",
-  "country": "China",
-  "tunnel": "Jikeng Tunnel",
-  "types": [
-   "fire"
-  ],
-  "dead": 26,
-  "lang": "es",
-  "sources": [
-   {
-    "title": "Tunnel fire leaves 26 dead; bus passengers were trapped",
-    "title_original": "Incendio en túnel deja 26 muertos; pasajeros de autobús quedaron atrapados",
-    "url": "https://www.aztecamichoacan.com/tendencia-y-viral/incendio-en-tunel-deja-26-muertos-pasajeros-de-autobus-quedaron-atrapados/",
-    "outlet": "aztecamichoacan",
-    "lang": "es",
-    "published": "2026-12-16T10:12:00Z"
-   }
-  ],
-  "feed": "tunnel",
-  "source_name": "Tunnel Incident Monitor",
-  "first_seen": "2026-12-17T01:39:58Z",
-  "ingested": "2026-12-17T01:39:58Z"
- },
- {
   "id": "t-92",
   "title": "50-minute traffic jam on the Antwerp ring road toward the Netherlands due to an accident near the Liefkenshoek Tunnel",
   "title_original": "50 minuten file op Antwerpse ring richting Nederland door ongeval ter hoogte van Liefkenshoektunnel",
@@ -809,6 +808,44 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-16T19:24:41Z",
   "ingested": "2026-12-16T19:24:41Z"
+ },
+ {
+  "id": "t-98",
+  "title": "Tunnel fire leaves 26 dead; bus passengers were trapped",
+  "title_original": "Incendio en túnel deja 26 muertos; pasajeros de autobús quedaron atrapados",
+  "url": "https://www.sohu.com/a/1115971983_121106902",
+  "date": "2026-12-16T09:20:00Z",
+  "last_update": "2026-12-16T10:12:00Z",
+  "country": "China",
+  "tunnel": "Jikeng Tunnel",
+  "types": [
+   "fire",
+   "crash"
+  ],
+  "dead": 26,
+  "lang": "es",
+  "sources": [
+   {
+    "title": "Learning from the fire accident in the Jikeng Tunnel on the Shenhai Expressway, the Xifeng County Fire and Rescue Bureau, in collaboration with various parties...",
+    "title_original": "汲取沈海高速吉坑隧道火灾事故教训，息烽县消防救援局联合各方 ...",
+    "url": "https://www.sohu.com/a/1115971983_121106902",
+    "outlet": "搜狐",
+    "lang": "zh",
+    "published": "2026-12-16T09:20:00Z"
+   },
+   {
+    "title": "Tunnel fire leaves 26 dead; bus passengers were trapped",
+    "title_original": "Incendio en túnel deja 26 muertos; pasajeros de autobús quedaron atrapados",
+    "url": "https://www.aztecamichoacan.com/tendencia-y-viral/incendio-en-tunel-deja-26-muertos-pasajeros-de-autobus-quedaron-atrapados/",
+    "outlet": "aztecamichoacan",
+    "lang": "es",
+    "published": "2026-12-16T10:12:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T01:39:58Z",
+  "ingested": "2026-12-17T01:39:58Z"
  },
  {
   "id": "t-95",
@@ -8007,11 +8044,12 @@
   "title": "Major fire hits Nevada tunnel on I-80",
   "url": "https://www.8newsnow.com/news/local-news/14-car-crash-causes-massive-fire-in-carlin-tunnel-near-reno-9-patients-transported/",
   "date": "2026-12-12T09:13:00Z",
-  "last_update": "2026-12-15T16:00:00Z",
+  "last_update": "2026-12-16T18:45:00Z",
   "country": "United States",
   "tunnel": "Carlin Tunnel",
   "types": [
    "fire",
+   "explosion",
    "hazmat",
    "crash",
    "collapse"
@@ -8225,6 +8263,38 @@
     "outlet": "FOX5 Vegas",
     "lang": "en",
     "published": "2026-12-15T16:00:00Z"
+   },
+   {
+    "title": "New details released about fiery crash on I-80 in Carlin Tunnel",
+    "title_original": "New details released about fiery crash on I-80 in Carlin Tunnel",
+    "url": "https://www.2news.com/news/local/new-details-released-about-fiery-crash-on-i-80-in-carlin-tunnel/article_1699c5fa-df15-427d-ac59-b6c267f8473b.html",
+    "outlet": "2 News KTVN",
+    "lang": "en",
+    "published": "2026-12-16T09:44:00Z"
+   },
+   {
+    "title": "Police confirm Carlin Tunnel crash involved 16-vehicles, sparking multiple explosions",
+    "title_original": "Police confirm Carlin Tunnel crash involved 16-vehicles, sparking multiple explosions",
+    "url": "https://mynews4.com/news/local/police-confirm-carlin-tunnel-crash-involved-16-vehicles-sparking-multiple-explosions-i80-interstate-80-elko-county-eureka-county-nevada-state-police-highway-patrol-troopers-carlin-police-department-nevada-department-of-transportation-state-of-emergency",
+    "outlet": "KRNV",
+    "lang": "en",
+    "published": "2026-12-16T09:52:00Z"
+   },
+   {
+    "title": "Police: Minor injuries, no deaths in fiery 16-vehicle Carlin tunnel crash",
+    "title_original": "Police: Minor injuries, no deaths in fiery 16-vehicle Carlin tunnel crash",
+    "url": "https://www.msn.com/en-us/news/other/police-minor-injuries-no-deaths-in-fiery-16-vehicle-carlin-tunnel-crash/ar-AA2jJ1w3",
+    "outlet": "FOX5 Vegas on MSN",
+    "lang": "en",
+    "published": "2026-12-16T18:07:04Z"
+   },
+   {
+    "title": "NHP says there were no fatalities in Carlin Tunnel crash due to rapid actions of first responders",
+    "title_original": "NHP says there were no fatalities in Carlin Tunnel crash due to rapid actions of first responders",
+    "url": "https://elkodaily.com/news/local/article_d8fdda6d-8461-4c03-bc7d-e1cd0daf23f8.html",
+    "outlet": "Elko Daily Free Press",
+    "lang": "en",
+    "published": "2026-12-16T18:45:00Z"
    }
   ],
   "feed": "tunnel",
