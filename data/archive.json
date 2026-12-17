@@ -1,5 +1,36 @@
 [
  {
+  "id": "x-83c16811cf681816",
+  "title": "Woman becomes trapped in car due to collision with tractor in Velddriel, had to brake for crossing dog",
+  "summary": "Woman becomes trapped in car due to collision with tractor in Velddriel, had to brake for crossing dog Brabants Dagblad",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRjRfWVpkRE5iSl9HQzQ4ZnpqY0dMZFF5WXRjYy1nRV9LbUVrUm1nd0duZkx6WDU2UXZrNjVYWmI4X2NQVGdwbENDNDRMQlItS2dZam9HOWtadGNuR3RZSUZ0enQ5NVR5Z3JocVZ3OVpRelNmZXNkTkcxQnpGcTVqcWxqUUgwNkZBZ1VqVXJuQlBINkVhSTI3S3RTOFZIRUYxSjhFeXFTdUp0UGlLWEJBM1FCZUVmM0E2WEwxOW56bWNrZUxTazJxbDF6elZNNXk2c2c0QWVuVl81VUNFUTJpRGFJS1M?oc=5",
+  "date": "2026-12-17T10:40:00Z",
+  "first_seen": "2026-12-17T10:50:11Z",
+  "country": "Netherlands",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "lang": "nl",
+  "score": 10,
+  "sources": [
+   {
+    "title": "Woman becomes trapped in car due to collision with tractor in Velddriel, had to brake for crossing dog",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRjRfWVpkRE5iSl9HQzQ4ZnpqY0dMZFF5WXRjYy1nRV9LbUVrUm1nd0duZkx6WDU2UXZrNjVYWmI4X2NQVGdwbENDNDRMQlItS2dZam9HOWtadGNuR3RZSUZ0enQ5NVR5Z3JocVZ3OVpRelNmZXNkTkcxQnpGcTVqcWxqUUgwNkZBZ1VqVXJuQlBINkVhSTI3S3RTOFZIRUYxSjhFeXFTdUp0UGlLWEJBM1FCZUVmM0E2WEwxOW56bWNrZUxTazJxbDF6elZNNXk2c2c0QWVuVl81VUNFUTJpRGFJS1M?oc=5",
+    "outlet": "Brabants Dagblad",
+    "lang": "nl",
+    "published": "2026-12-17T10:40:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-17T11:19:38Z"
+ },
+ {
   "id": "x-b086ac1c9d1f427d",
   "title": "Authorities rescued over 30 passengers who were trapped after an accident on the Bac Giang - Lang Son highway.",
   "summary": "Authorities rescued over 30 passengers who were trapped after an accident on the Bac Giang - Lang Son highway. Vietnam.vn",
