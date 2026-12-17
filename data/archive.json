@@ -154,6 +154,33 @@
   "ingested": "2026-12-17T07:43:50Z"
  },
  {
+  "id": "t-110",
+  "title": "Nashik Tragedy: Tomato-Laden Truck Overturns Inside Samruddhi Tunnel; Three Killed On The Spot |WATCH VIDEO",
+  "url": "https://www.freepressjournal.in/pune/nashik-tragedy-tomato-laden-truck-overturns-inside-samruddhi-tunnel-three-killed-on-the-spot-watch-video",
+  "date": "2026-12-16T23:04:00Z",
+  "last_update": "2026-12-16T23:04:00Z",
+  "country": "United States",
+  "tunnel": "Overturns Inside Samruddhi Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Nashik Tragedy: Tomato-Laden Truck Overturns Inside Samruddhi Tunnel; Three Killed On The Spot |WATCH VIDEO",
+    "title_original": "Nashik Tragedy: Tomato-Laden Truck Overturns Inside Samruddhi Tunnel; Three Killed On The Spot |WATCH VIDEO",
+    "url": "https://www.freepressjournal.in/pune/nashik-tragedy-tomato-laden-truck-overturns-inside-samruddhi-tunnel-three-killed-on-the-spot-watch-video",
+    "outlet": "Free Press Journal",
+    "lang": "en",
+    "published": "2026-12-16T23:04:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T10:26:02Z",
+  "ingested": "2026-12-17T10:26:02Z"
+ },
+ {
   "id": "x-174c214f0401cac9",
   "title": "Man cut from wreckage after horror CQ crash",
   "summary": "Man cut from wreckage after horror CQ crash The Courier Mail",
@@ -213,6 +240,34 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-17T01:39:58Z"
+ },
+ {
+  "id": "t-111",
+  "title": "Robot dog deployed for underwater tunnel accident… Korea Hydro & Nuclear Power conducts training for Shinhanul Units 3 and 4",
+  "title_original": "해저 터널 사고에 로봇개 투입⋯한수원, 신한울 3·4호기 훈련 실시",
+  "url": "https://www.inews24.com/view/2038733",
+  "date": "2026-12-16T21:32:00Z",
+  "last_update": "2026-12-16T21:32:00Z",
+  "country": "South Korea",
+  "types": [
+   "crash",
+   "drill"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "Robot dog deployed for underwater tunnel accident… Korea Hydro & Nuclear Power conducts training for Shinhanul Units 3 and 4",
+    "title_original": "해저 터널 사고에 로봇개 투입⋯한수원, 신한울 3·4호기 훈련 실시",
+    "url": "https://www.inews24.com/view/2038733",
+    "outlet": "아이뉴스24",
+    "lang": "ko",
+    "published": "2026-12-16T21:32:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T10:26:02Z",
+  "ingested": "2026-12-17T10:26:02Z"
  },
  {
   "id": "e-94",
@@ -339,6 +394,35 @@
   "ingested": "2026-12-17T04:26:20Z"
  },
  {
+  "id": "t-109",
+  "title": "Electric vehicle fire and trapped occupants in a tunnel… Geoje Fire Station conducts a joint field exercise in the Yangjeong Tunnel",
+  "title_original": "터널 속 전기차 화재·고립 가정…거제소방서, 양정터널서 실전 합동훈련",
+  "url": "https://www.geojenews.co.kr/news/articleView.html?idxno=98374",
+  "date": "2026-12-16T19:54:00Z",
+  "last_update": "2026-12-16T19:54:00Z",
+  "country": "South Korea",
+  "tunnel": "Yangjeong Tunnel",
+  "types": [
+   "fire",
+   "drill"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "Electric vehicle fire and trapped occupants in a tunnel… Geoje Fire Station conducts a joint field exercise in the Yangjeong Tunnel",
+    "title_original": "터널 속 전기차 화재·고립 가정…거제소방서, 양정터널서 실전 합동훈련",
+    "url": "https://www.geojenews.co.kr/news/articleView.html?idxno=98374",
+    "outlet": "거제신문",
+    "lang": "ko",
+    "published": "2026-12-16T19:54:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T10:26:02Z",
+  "ingested": "2026-12-17T10:26:02Z"
+ },
+ {
   "id": "x-f38775c1757ef574",
   "title": "Officer and good Samaritan honored for Glenville car fire rescue",
   "summary": "On November 20, a crash in Glenville that resulted in a car fire narrowly missed becoming deadly. The Glenville police officer and the good Samaritan who helped rescue the trapped driver were honored ...",
@@ -400,6 +484,35 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-16T22:18:10Z"
+ },
+ {
+  "id": "t-108",
+  "title": "Anyang Fire Department Conducts Local Adaptation and Joint Public-Private Training in Preparation for a Fire in the Samseongsan Tunnel",
+  "title_original": "안양소방서, 삼성산터널 화재 대비 현지적응 및 민·관 합동훈련 실시",
+  "url": "https://www.kyeonggi.com/article/20261217580416",
+  "date": "2026-12-16T18:59:00Z",
+  "last_update": "2026-12-16T18:59:00Z",
+  "country": "South Korea",
+  "tunnel": "Samseongsan Tunnel",
+  "types": [
+   "fire",
+   "drill"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "Anyang Fire Department Conducts Local Adaptation and Joint Public-Private Training in Preparation for a Fire in the Samseongsan Tunnel",
+    "title_original": "안양소방서, 삼성산터널 화재 대비 현지적응 및 민·관 합동훈련 실시",
+    "url": "https://www.kyeonggi.com/article/20261217580416",
+    "outlet": "경기일보",
+    "lang": "ko",
+    "published": "2026-12-16T18:59:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T10:26:02Z",
+  "ingested": "2026-12-17T10:26:02Z"
  },
  {
   "id": "e-87",
@@ -794,6 +907,34 @@
   "ingested": "2026-12-16T19:24:41Z"
  },
  {
+  "id": "t-107",
+  "title": "Preparations for the opening of the Geminbeli Tunnel are underway",
+  "title_original": "Geminbeli Tüneli’nde açılış hazırlıkları sürüyor",
+  "url": "https://www.aydinlik.com.tr/haber/geminbeli-tuneli-ne-zaman-acilacak-603997",
+  "date": "2026-12-16T14:15:00Z",
+  "last_update": "2026-12-16T14:15:00Z",
+  "country": "Turkey",
+  "tunnel": "Geminbeli Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Preparations for the opening of the Geminbeli Tunnel are underway",
+    "title_original": "Geminbeli Tüneli’nde açılış hazırlıkları sürüyor",
+    "url": "https://www.aydinlik.com.tr/haber/geminbeli-tuneli-ne-zaman-acilacak-603997",
+    "outlet": "Aydınlık",
+    "lang": "tr",
+    "published": "2026-12-16T14:15:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T10:26:02Z",
+  "ingested": "2026-12-17T10:26:02Z"
+ },
+ {
   "id": "e-88",
   "title": "Paura alla colonnina Flash Charging: BYD prende fuoco durante la ricarica [VIDEO]",
   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV0F5OFQ3VlpJOXNZeEN5TnpWZjZpTFJDdjVUOGU3UzFIR2V5cmNRS1RBYjQwUTl3c0ctb3Y1bTllQmEwR0JLZzl1djVBVEIyT0s1T3AyYTN6STFzVGF2SkxVMENpYlBnV05yai1kUGFXRmlRR3RCMWFULWRYQmdnbFU2cVRZWDhPTzBLNER0N19IMnZVTlVNV2RlTnlNbG9rWkR1cXdHaklEOEk?oc=5",
@@ -1063,6 +1204,34 @@
   "ingested": "2026-12-16T13:23:36Z"
  },
  {
+  "id": "t-106",
+  "title": "Trenitalia and Virgin will compete with Eurostar in the Channel Tunnel",
+  "title_original": "Trenitalia e Virgin faranno concorrenza a Eurostar nel Tunnel della Manica",
+  "url": "https://www.startmag.it/smartcity/eurostar-fine-monopolio-tunnel-manica/",
+  "date": "2026-12-16T12:16:00Z",
+  "last_update": "2026-12-16T12:16:00Z",
+  "country": "United Kingdom / France",
+  "tunnel": "Channel Tunnel",
+  "types": [
+   "other"
+  ],
+  "lang": "it",
+  "sources": [
+   {
+    "title": "Trenitalia and Virgin will compete with Eurostar in the Channel Tunnel",
+    "title_original": "Trenitalia e Virgin faranno concorrenza a Eurostar nel Tunnel della Manica",
+    "url": "https://www.startmag.it/smartcity/eurostar-fine-monopolio-tunnel-manica/",
+    "outlet": "Startmag",
+    "lang": "it",
+    "published": "2026-12-16T12:16:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-17T10:26:02Z",
+  "ingested": "2026-12-17T10:26:02Z"
+ },
+ {
   "id": "e-78",
   "title": "Investigan el primer incendio en una estación de carga ultrarrápida de BYD",
   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CVlNwZEFxZm5jbmEwQzdYaElhN1hLQWtqZE9UdkZDZHF2RDNTa2c0dGkyZVZYRVA1Q1dVLTNNLTh2TTR4UHpydXU3M213RVphQl9JN2d1M0JHU29UVWl5RHM0bVQzOVBwNjRvTjI3dDlncFJ5dnV1c0lR?oc=5",
@@ -1213,7 +1382,7 @@
   "title_original": "Incendio en túnel deja 26 muertos; pasajeros de autobús quedaron atrapados",
   "url": "https://www.sohu.com/a/1115971983_121106902",
   "date": "2026-12-16T09:20:00Z",
-  "last_update": "2026-12-16T10:12:00Z",
+  "last_update": "2026-12-17T00:50:00Z",
   "country": "China",
   "tunnel": "Jikeng Tunnel",
   "types": [
@@ -1238,6 +1407,14 @@
     "outlet": "aztecamichoacan",
     "lang": "es",
     "published": "2026-12-16T10:12:00Z"
+   },
+   {
+    "title": "Safeguarding the \"Devil's Highway\" with its long downhill stretch and connecting tunnels, they have gradually reduced the number of accidents 丨 ...",
+    "title_original": "守护长下坡连着长隧道的“魔鬼高速”，他们把事故一点点降下来丨 ...",
+    "url": "https://www.ctdsb.net/c1734_202612/2934157.html",
+    "outlet": "极目新闻",
+    "lang": "zh",
+    "published": "2026-12-17T00:50:00Z"
    }
   ],
   "feed": "tunnel",
@@ -2031,7 +2208,7 @@
   "title": "Australian tunnel rescue expert Arnold Dix to join operations at blast-hit Chinakuri mine in Bengal",
   "url": "https://theprint.in/india/australian-tunnel-rescue-expert-arnold-dix-to-join-operations-at-blast-hit-chinakuri-mine-in-bengal/3128003/",
   "date": "2026-12-15T23:15:00Z",
-  "last_update": "2026-12-16T14:36:00Z",
+  "last_update": "2026-12-16T23:06:33Z",
   "country": "Australia",
   "types": [
    "explosion",
@@ -2054,6 +2231,14 @@
     "outlet": "CNN-News18",
     "lang": "en",
     "published": "2026-12-16T14:36:00Z"
+   },
+   {
+    "title": "Who is Arnold Dix? Australian tunnel expert roped in for Asansol mine rescue in West Bengal",
+    "title_original": "Who is Arnold Dix? Australian tunnel expert roped in for Asansol mine rescue in West Bengal",
+    "url": "https://www.msn.com/en-in/news/other/who-is-arnold-dix-australian-tunnel-expert-roped-in-for-asansol-mine-rescue-in-west-bengal/ar-AA2jK49y",
+    "outlet": "News18 on MSN",
+    "lang": "en",
+    "published": "2026-12-16T23:06:33Z"
    }
   ],
   "feed": "tunnel",
@@ -5034,7 +5219,7 @@
   "title_original": "隧道“起火”实战练兵，连州筑牢高速通行安全防线",
   "url": "https://www.sohu.com/a/1114989283_122475294",
   "date": "2026-12-14T13:15:00Z",
-  "last_update": "2026-12-15T12:36:00Z",
+  "last_update": "2026-12-16T16:32:00Z",
   "country": "Taiwan",
   "tunnel": "Fenghuangling Tunnel",
   "types": [
@@ -5084,6 +5269,14 @@
     "outlet": "feng.ifeng.com",
     "lang": "zh",
     "published": "2026-12-15T12:36:00Z"
+   },
+   {
+    "title": "The Provincial Highway Administration Law Enforcement Brigade Conducts a Special Inspection of Expressway Tunnel Safety Throughout the Province",
+    "title_original": "省路政执法总队开展全省高速公路隧道安全专项排查",
+    "url": "https://www.sohu.com/a/1116133838_121106869",
+    "outlet": "搜狐",
+    "lang": "zh",
+    "published": "2026-12-16T16:32:00Z"
    }
   ],
   "feed": "tunnel",
