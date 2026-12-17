@@ -61,6 +61,37 @@
   "ingested": "2026-12-17T01:39:58Z"
  },
  {
+  "id": "x-5eb1e94736947bea",
+  "title": "Ōtorohanga truck crash: One person trapped after truck comes off bridge",
+  "summary": "A truck has crashed off a bridge near Ōtorohanga, leaving one person seriously injured. Emergency services were notified about 2.45pm that the truck had crashed off Toa Bridge, on Otewa Rd. Fire and ...",
+  "url": "https://www.nzherald.co.nz/waikato-news/news/otorohanga-truck-crash-one-person-trapped-after-truck-comes-off-bridge/SK3RAWSFFBAWPENIURECIUDQHE/",
+  "date": "2026-12-16T20:06:00Z",
+  "first_seen": "2026-12-17T04:53:28Z",
+  "country": "New Zealand",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "image": "https://www.nzherald.co.nz/resizer/v2/NTC5RA5CWBBHRHE32EDM4BB3NY.jpg?auth=7be407e76cbaeec420c4dad92c3660ed30f2668cb7dffdf18fb82ed4c96210c5&width=1200&height=675&quality=70&focal=1159%2C998&smart=false",
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Ōtorohanga truck crash: One person trapped after truck comes off bridge",
+    "url": "https://www.nzherald.co.nz/waikato-news/news/otorohanga-truck-crash-one-person-trapped-after-truck-comes-off-bridge/SK3RAWSFFBAWPENIURECIUDQHE/",
+    "outlet": "NZ Herald",
+    "lang": "en",
+    "published": "2026-12-16T20:06:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-17T05:26:41Z"
+ },
+ {
   "id": "t-103",
   "title": "[Chuo Expressway] Approximately 9 km of traffic congestion on the inbound line from the Kobutoke Tunnel to the Uenohara IC...",
   "title_original": "【中央道】上り線 小仏トンネル-上野原ICまで約9㎞の渋滞 小仏 ...",
@@ -87,6 +118,37 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-17T04:26:20Z",
   "ingested": "2026-12-17T04:26:20Z"
+ },
+ {
+  "id": "x-f38775c1757ef574",
+  "title": "Officer and good Samaritan honored for Glenville car fire rescue",
+  "summary": "On November 20, a crash in Glenville that resulted in a car fire narrowly missed becoming deadly. The Glenville police officer and the good Samaritan who helped rescue the trapped driver were honored ...",
+  "url": "https://www.msn.com/en-us/news/other/officer-and-good-samaritan-honored-for-glenville-car-fire-rescue/ar-AA2jJXKp",
+  "date": "2026-12-16T19:49:46Z",
+  "first_seen": "2026-12-17T04:53:18Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "fire rescue",
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Officer and good Samaritan honored for Glenville car fire rescue",
+    "url": "https://www.msn.com/en-us/news/other/officer-and-good-samaritan-honored-for-glenville-car-fire-rescue/ar-AA2jJXKp",
+    "outlet": "NEWS10 ABC on MSN",
+    "lang": "en",
+    "published": "2026-12-16T19:49:46Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-17T05:26:41Z"
  },
  {
   "id": "x-9a32e85465bcfcc4",
@@ -4875,6 +4937,37 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-16T12:14:30Z"
+ },
+ {
+  "id": "x-292d8130b5db8c00",
+  "title": "Man in Papendrecht trapped under company bus while changing wheels",
+  "summary": "Man in Papendrecht trapped under company bus during wheel change DrechtstedenVandaag",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmxrZUNGZWVYUnFWR3dEeVd0bGNrckp0LVJGLWYzY0ZHQjRnWWxOZ1h1VjZxVGtnckQ2SEhCbGNMUnJvVkdLcDZSYnhhVzNiZUV3bWNqc3FHOGZhUF91VU81WHdFUWM2cTFzRmF2czAtS1pMSHVOeTRxZTVTdFViVVp3Z3BPTU5LRHpEWWtJa3VwR3U5SXNzcTlSeDNneGxVOUNYUA?oc=5",
+  "date": "2026-12-14T08:00:00Z",
+  "first_seen": "2026-12-17T04:53:36Z",
+  "country": "Netherlands",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "lang": "nl",
+  "score": 10,
+  "sources": [
+   {
+    "title": "Man in Papendrecht trapped under company bus while changing wheels",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmxrZUNGZWVYUnFWR3dEeVd0bGNrckp0LVJGLWYzY0ZHQjRnWWxOZ1h1VjZxVGtnckQ2SEhCbGNMUnJvVkdLcDZSYnhhVzNiZUV3bWNqc3FHOGZhUF91VU81WHdFUWM2cTFzRmF2czAtS1pMSHVOeTRxZTVTdFViVVp3Z3BPTU5LRHpEWWtJa3VwR3U5SXNzcTlSeDNneGxVOUNYUA?oc=5",
+    "outlet": "DrechtstedenVandaag",
+    "lang": "nl",
+    "published": "2026-12-14T08:00:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-17T05:26:41Z"
  },
  {
   "id": "t-24",
