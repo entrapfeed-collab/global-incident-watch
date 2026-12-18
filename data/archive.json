@@ -542,6 +542,35 @@
   "ingested": "2026-12-17T13:42:01Z"
  },
  {
+  "id": "t-135",
+  "title": "Cheongyang Fire Station Conducts Winter Long Tunnel Fire Response Drill",
+  "title_original": "청양소방서, 겨울철 장대터널 화재 대응훈련 실시",
+  "url": "https://www.mobickeconomy.com/news/articleView.html?idxno=41510",
+  "date": "2026-12-17T11:43:00Z",
+  "last_update": "2026-12-17T11:43:00Z",
+  "country": "South Korea",
+  "tunnel": "Station Conducts Winter Long Tunnel",
+  "types": [
+   "fire",
+   "drill"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "Cheongyang Fire Station Conducts Winter Long Tunnel Fire Response Drill",
+    "title_original": "청양소방서, 겨울철 장대터널 화재 대응훈련 실시",
+    "url": "https://www.mobickeconomy.com/news/articleView.html?idxno=41510",
+    "outlet": "mobickeconomy",
+    "lang": "ko",
+    "published": "2026-12-17T11:43:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-18T04:28:50Z",
+  "ingested": "2026-12-18T04:28:50Z"
+ },
+ {
   "id": "x-7a4bbafb86dc4d5c",
   "title": "Man dies after being trapped in car accident in Mossoró",
   "summary": "Man dies after being stuck to hardware in car accident in Mossoró G1",
@@ -1198,14 +1227,15 @@
  },
  {
   "id": "t-118",
-  "title": "Three Killed As Tomato-Laden Truck Overturns After Collision Inside Samruddhi Expressway Tunnel Near Igatpuri",
+  "title": "3 killed as truck rams tomato-laden carrier inside Samruddhi Mahamarg tunnel",
   "url": "https://www.freepressjournal.in/mumbai/three-killed-as-tomato-laden-truck-overturns-after-collision-inside-samruddhi-expressway-tunnel-near-igatpuri",
   "date": "2026-12-17T07:31:00Z",
-  "last_update": "2026-12-17T07:31:00Z",
+  "last_update": "2026-12-17T18:22:00Z",
   "country": "United States",
   "tunnel": "Collision Inside Samruddhi Expressway Tunnel",
   "types": [
-   "crash"
+   "crash",
+   "other"
   ],
   "lang": "en",
   "sources": [
@@ -1216,12 +1246,21 @@
     "outlet": "Free Press Journal",
     "lang": "en",
     "published": "2026-12-17T07:31:00Z"
+   },
+   {
+    "title": "3 killed as truck rams tomato-laden carrier inside Samruddhi Mahamarg tunnel",
+    "title_original": "3 killed as truck rams tomato-laden carrier inside Samruddhi Mahamarg tunnel",
+    "url": "https://www.hindustantimes.com/cities/pune-news/3-killed-as-truck-rams-tomato-laden-carrier-inside-samruddhi-mahamarg-tunnel-101797535385784.html",
+    "outlet": "Hindustan Times",
+    "lang": "en",
+    "published": "2026-12-17T18:22:00Z"
    }
   ],
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-17T16:22:06Z",
-  "ingested": "2026-12-17T16:22:06Z"
+  "ingested": "2026-12-17T16:22:06Z",
+  "dead": 3
  },
  {
   "id": "e-107",
