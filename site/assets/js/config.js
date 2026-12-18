@@ -25,7 +25,7 @@ window.GIW_CONFIG = {
   // e.g. "https://globalincidentwatch.discourse.group" or "https://forum.globalincidentwatch.com".
   // Leave empty to hide the forum buttons.
   forum: {
-    url: ""
+    url: "https://globalincidentwatch.discourse.group"
   },
   // Google Analytics 4 measurement ID (starts with G-). Leave empty to turn analytics off.
   ga4Id: "",
