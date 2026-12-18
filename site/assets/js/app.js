@@ -36,6 +36,30 @@
   function setTitle(t) { document.title = t ? `${t} — Global Incident Watch` : 'Global Incident Watch — tunnel, EV and vehicle extrication incidents worldwide'; }
   async function getJSON(u) { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); }
 
+  // ---------- analytics (GA4 with consent banner)
+  const GA = (() => {
+    const id = (CFG.ga4Id || '').trim();
+    if (!/^G-[A-Z0-9]+$/i.test(id)) return { page() {} };
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    let choice = null; try { choice = localStorage.getItem('giw-consent'); } catch (e) { /* storage blocked */ }
+    // Default: measure, except where the law expects opt-in (EEA, UK, Switzerland) until the visitor accepts.
+    gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+    gtag('consent', 'default', { analytics_storage: 'denied', region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH'] });
+    if (choice) gtag('consent', 'update', { analytics_storage: choice === 'yes' ? 'granted' : 'denied' });
+    const sc = document.createElement('script'); sc.async = true; sc.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id); document.head.appendChild(sc);
+    gtag('js', new Date()); gtag('config', id, { send_page_view: false, anonymize_ip: true });
+    if (!choice) {
+      const b = document.createElement('div'); b.className = 'consent'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', 'Cookie notice');
+      b.innerHTML = '<p>We use Google Analytics cookies to count visits and see which regions use the site. No ads, no selling data.</p><div><button class="btn gold" data-c="yes">Accept</button> <button class="btn ghost" data-c="no">Decline</button></div>';
+      b.addEventListener('click', (e) => { const c = e.target.dataset && e.target.dataset.c; if (!c) return; try { localStorage.setItem('giw-consent', c); } catch (er) { /* ignore */ } gtag('consent', 'update', { analytics_storage: c === 'yes' ? 'granted' : 'denied' }); b.remove(); });
+      document.body.appendChild(b);
+    }
+    let last = '';
+    return { page() { const path = location.pathname + location.hash; if (path === last) return; last = path; gtag('event', 'page_view', { page_location: location.href, page_path: path, page_title: document.title }); } };
+  })();
+  const forumUrl = (CFG.forum && /^https:\/\//.test(CFG.forum.url || '')) ? CFG.forum.url.replace(/\/+$/, '') : null;
+
   // ---------- tooltip
   function tipFor(box) {
     let t = box.querySelector(':scope > .tip');
@@ -460,7 +484,14 @@
     ];
     main.innerHTML = `<div class="wrap">
       <div class="section"><h1 style="font-size:var(--step-3)">Community</h1>
-      <p class="muted" style="margin-top:10px">Talk through incidents with responders, instructors and tunnel operators from around the world. Each incident also has its own thread on its page. Sign in with a free GitHub account to post.</p></div>
+      <p class="muted" style="margin-top:10px">Talk through incidents with responders, instructors and tunnel operators from around the world. Each incident also has its own thread on its page. ${forumUrl ? 'Join the forum for full discussions and Q&amp;A; the quick threads below use a free GitHub account.' : 'Sign in with a free GitHub account to post.'}</p></div>
+      ${forumUrl ? `<div class="panel forum-cta"><div><h2 style="font-size:var(--step-2)">GIW Responder Forum</h2>
+        <p class="muted" style="margin:8px 0 0">Create a free account with your email, Google or Facebook, add your department and location, then start a discussion, ask a question or open a case review. Forums for extrication, tunnels, EV and lithium-ion, training and more.</p></div>
+        <div class="forum-btns"><a class="btn gold" href="${esc(forumUrl)}/signup" target="_blank" rel="noopener">Join the forum</a>
+        <a class="btn" href="${esc(forumUrl)}/new-topic" target="_blank" rel="noopener">Ask a question</a>
+        <a class="btn ghost" href="${esc(forumUrl)}/latest" target="_blank" rel="noopener">Browse discussions</a>
+        <a class="btn ghost" href="${esc(forumUrl)}/login" target="_blank" rel="noopener">Log in</a></div></div>
+        <h2 style="font-size:var(--step-1);margin:28px 0 10px">Quick comment threads</h2>` : ''}
       <div class="channels" role="group" aria-label="Discussion channels">${ch.map(([k, n, d], i) => `<button class="channel" data-ch="${k}" aria-pressed="${i === 0}" style="border-left-color:${{ extrication: FEEDS.extrication.color, tunnels: FEEDS.tunnel.color, ev: FEEDS.ev.color }[k] || 'var(--line)'}"><b>${esc(n)}</b><span>${esc(d)}</span></button>`).join('')}</div>
       <div class="grid-2" style="grid-template-columns:minmax(0,2fr) minmax(0,1fr)">
         <div class="panel"><h3 id="ch-title">${esc(ch[0][1])}</h3><div id="ch-thread" style="margin-top:12px"></div></div>
@@ -683,6 +714,7 @@
     else if (page === 'report') viewReport();
     else if (page === 'about') viewAbout(rest[0]);
     else viewHome();
+    setTimeout(() => GA.page(), 0);
     if (!keepScroll && !(page === 'about' && rest[0] === 'contact')) window.scrollTo(0, 0);
   }
   $('.nav-toggle').addEventListener('click', (e) => { const o = $('#nav').classList.toggle('open'); e.currentTarget.setAttribute('aria-expanded', String(o)); });
@@ -692,6 +724,7 @@
   document.addEventListener('error', (e) => { const t = e.target; if (t && t.tagName === 'IMG') { const tile = t.closest('.photo'); if (tile) tile.remove(); else t.style.display = 'none'; } }, true);
 
   // ---------- boot
+  if (forumUrl) { const f = $('#nav-forum'); if (f) { f.href = forumUrl; f.hidden = false; } }
   { const y = new Date().getFullYear(), el = $('#copy-year'); if (el && y > 2026) el.textContent = '2026–' + y; }
   Promise.all([getJSON('data/incidents.json'), getJSON('data/stats.json').catch(() => null), getJSON('data/meta.json').catch(() => null), getJSON('data/reference/tunnel-history.json').catch(() => [])])
     .then(([inc, stats, meta, hist]) => {

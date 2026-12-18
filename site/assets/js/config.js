@@ -21,6 +21,14 @@ window.GIW_CONFIG = {
     email: "",   // shown as a fallback in error messages; left blank to keep the address private
     endpoint: "https://formsubmit.co/ajax/bfdd3e7a9654502406f6929187aaa1e8"
   },
+  // Discourse forum (member sign-up, profiles, forums, Q&A). Paste the forum's address once it exists,
+  // e.g. "https://globalincidentwatch.discourse.group" or "https://forum.globalincidentwatch.com".
+  // Leave empty to hide the forum buttons.
+  forum: {
+    url: ""
+  },
+  // Google Analytics 4 measurement ID (starts with G-). Leave empty to turn analytics off.
+  ga4Id: "",
   // Links shown on the extrication (GVEI) section.
   gvei: {
     facebookGroup: "",   // e.g. https://www.facebook.com/groups/...
