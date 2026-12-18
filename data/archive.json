@@ -514,6 +514,34 @@
   "ingested": "2026-12-18T13:37:56Z"
  },
  {
+  "id": "t-151",
+  "title": "Famalicão: Motorcyclist injured in a crash followed by a collision in the tunnel on Av. Carlos Bacelar",
+  "title_original": "Famalicão: Motociclista ferido em despiste seguido de colisão no túnel da Av. Carlos Bacelar",
+  "url": "https://cidadehoje.sapo.pt/famalicao-motociclista-ferido-em-despiste-seguido-de-colisao-no-tunel-da-av-carlos-bacelar/",
+  "date": "2026-12-18T05:19:00Z",
+  "last_update": "2026-12-18T05:19:00Z",
+  "country": "Brazil",
+  "tunnel": "Túnel Av",
+  "types": [
+   "crash"
+  ],
+  "lang": "pt",
+  "sources": [
+   {
+    "title": "Famalicão: Motorcyclist injured in a crash followed by a collision in the tunnel on Av. Carlos Bacelar",
+    "title_original": "Famalicão: Motociclista ferido em despiste seguido de colisão no túnel da Av. Carlos Bacelar",
+    "url": "https://cidadehoje.sapo.pt/famalicao-motociclista-ferido-em-despiste-seguido-de-colisao-no-tunel-da-av-carlos-bacelar/",
+    "outlet": "cidadehoje.sapo",
+    "lang": "pt",
+    "published": "2026-12-18T05:19:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-18T16:20:02Z",
+  "ingested": "2026-12-18T16:20:02Z"
+ },
+ {
   "id": "t-144",
   "title": "FEDERATION OF VOLUNTEER FIREFIGHTERS – TRENTINO: \"HEAVY VEHICLE COLLIDES WITH THE WALL OF THE TUNNEL ON THE SS 47 OF VALSUGANA\"",
   "title_original": "FEDERAZIONE VVF VOLONTARI – TRENTINO: «MEZZO PESANTE IMPATTA CONTRO LA PARETE DELLA GALLERIA SULLA SS 47 DELLA VALSUGANA»",
@@ -619,66 +647,6 @@
     "outlet": "La Provincia di Biella",
     "lang": "it",
     "published": "2026-12-18T04:32:00Z"
-   }
-  ],
-  "feed": "tunnel",
-  "source_name": "Tunnel Incident Monitor",
-  "first_seen": "2026-12-18T13:37:56Z",
-  "ingested": "2026-12-18T13:37:56Z"
- },
- {
-  "id": "t-142",
-  "title": "The Louise Tunnel closed after an accident",
-  "title_original": "Le tunnel Louise fermé après un accident",
-  "url": "https://www.dhnet.be/regions/bruxelles/bruxelles-mobilite/2026/12/18/le-tunnel-louise-ferme-apres-un-accident-JKU6IY5ALBAZTFLKQG5UZPSX4U/",
-  "date": "2026-12-18T03:37:00Z",
-  "last_update": "2026-12-18T04:49:00Z",
-  "country": "Belgium",
-  "tunnel": "Louise Tunnel",
-  "types": [
-   "crash"
-  ],
-  "lang": "fr",
-  "sources": [
-   {
-    "title": "The Louise Tunnel closed after an accident",
-    "title_original": "Le tunnel Louise fermé après un accident",
-    "url": "https://www.dhnet.be/regions/bruxelles/bruxelles-mobilite/2026/12/18/le-tunnel-louise-ferme-apres-un-accident-JKU6IY5ALBAZTFLKQG5UZPSX4U/",
-    "outlet": "DH Les Sports+",
-    "lang": "fr",
-    "published": "2026-12-18T03:37:00Z"
-   },
-   {
-    "title": "Brussels: The Louise Tunnel closed to traffic following an accident",
-    "title_original": "Bruxelles : le tunnel Louise fermé à la circulation après un accident",
-    "url": "https://www.lavenir.net/regions/bruxelles/bruxelles/2026/12/18/bruxelles-le-tunnel-louise-ferme-a-la-circulation-apres-un-accident-S2GQH22H4NB4HLB6M7ZYWLLRAM/",
-    "outlet": "L'Avenir",
-    "lang": "fr",
-    "published": "2026-12-18T03:44:00Z"
-   },
-   {
-    "title": "The Louise Tunnel closed to traffic in the direction of Midi after an accident",
-    "title_original": "Le tunnel Louise fermé à la circulation en direction de Midi après un accident",
-    "url": "https://bx1.be/categories/mobilite/le-tunnel-louise-ferme-a-la-circulation-en-direction-de-midi-apres-un-accident/",
-    "outlet": "BX1",
-    "lang": "fr",
-    "published": "2026-12-18T03:52:00Z"
-   },
-   {
-    "title": "Brussels: The Louise Tunnel closed to traffic in the direction of Midi following an accident",
-    "title_original": "Bruxelles : le tunnel Louise fermé à la circulation en direction de Midi après un accident",
-    "url": "https://www.dhnet.be/dernieres-depeches/2026/12/18/bruxelles-le-tunnel-louise-ferme-a-la-circulation-en-direction-de-midi-apres-un-accident-7S76ZNQZEJFT7J6VZGWYKK5C3Q/",
-    "outlet": "DH Les Sports+",
-    "lang": "fr",
-    "published": "2026-12-18T04:16:00Z"
-   },
-   {
-    "title": "Louise Tunnel closed to traffic in the direction of Midi following an accident",
-    "title_original": "Tunnel Louise fermé à la circulation en direction de Midi suite à un accident",
-    "url": "https://www.sudinfo.be/id1242509/article/2026-12-18/tunnel-louise-ferme-la-circulation-en-direction-de-midi-suite-un-accident",
-    "outlet": "Sudinfo.be",
-    "lang": "fr",
-    "published": "2026-12-18T04:49:00Z"
    }
   ],
   "feed": "tunnel",
@@ -829,6 +797,33 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-18T13:37:56Z",
   "ingested": "2026-12-18T13:37:56Z"
+ },
+ {
+  "id": "t-152",
+  "title": "The tunnel between Denmark and Sweden was assembled from 20 blocks weighing 55,000 tons each and features a fifth gallery exclusively for services and evacuation.",
+  "title_original": "O túnel entre Dinamarca e Suécia foi montado com 20 blocos de 55 mil toneladas e tem uma quinta galeria exclusiva para serviços e evacuação",
+  "url": "https://www.uai.com.br/curiosidades/2026/12/18/o-tunel-entre-dinamarca-e-suecia-foi-montado-com-20-blocos-de-55-mil-toneladas-e-tem-uma-quinta-galeria-exclusiva-para-servicos-e-evacuacao/",
+  "date": "2026-12-18T01:42:00Z",
+  "last_update": "2026-12-18T01:42:00Z",
+  "country": "Sweden",
+  "types": [
+   "other"
+  ],
+  "lang": "pt",
+  "sources": [
+   {
+    "title": "The tunnel between Denmark and Sweden was assembled from 20 blocks weighing 55,000 tons each and features a fifth gallery exclusively for services and evacuation.",
+    "title_original": "O túnel entre Dinamarca e Suécia foi montado com 20 blocos de 55 mil toneladas e tem uma quinta galeria exclusiva para serviços e evacuação",
+    "url": "https://www.uai.com.br/curiosidades/2026/12/18/o-tunel-entre-dinamarca-e-suecia-foi-montado-com-20-blocos-de-55-mil-toneladas-e-tem-uma-quinta-galeria-exclusiva-para-servicos-e-evacuacao/",
+    "outlet": "Portal Uai",
+    "lang": "pt",
+    "published": "2026-12-18T01:42:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-18T16:20:02Z",
+  "ingested": "2026-12-18T16:20:02Z"
  },
  {
   "id": "e-135",
@@ -1038,6 +1033,106 @@
   "ingested": "2026-12-18T01:40:17Z"
  },
  {
+  "id": "t-142",
+  "title": "The Louise Tunnel closed after an accident",
+  "title_original": "Le tunnel Louise fermé après un accident",
+  "url": "https://www.7sur7.be/belgique/le-tunnel-louise-ferme-plusieurs-heures-apres-un-accident-avec-delit-de-fuite~a47757fc/",
+  "date": "2026-12-17T17:59:00Z",
+  "last_update": "2026-12-18T07:46:00Z",
+  "country": "Belgium",
+  "tunnel": "Louise Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "fr",
+  "sources": [
+   {
+    "title": "The Louise Tunnel closed for several hours after a hit-and-run accident",
+    "title_original": "Le tunnel Louise fermé plusieurs heures après un accident avec délit de fuite",
+    "url": "https://www.7sur7.be/belgique/le-tunnel-louise-ferme-plusieurs-heures-apres-un-accident-avec-delit-de-fuite~a47757fc/",
+    "outlet": "7sur7.be",
+    "lang": "fr",
+    "published": "2026-12-17T17:59:00Z"
+   },
+   {
+    "title": "The Louise Tunnel closed after an accident",
+    "title_original": "Le tunnel Louise fermé après un accident",
+    "url": "https://www.dhnet.be/regions/bruxelles/bruxelles-mobilite/2026/12/18/le-tunnel-louise-ferme-apres-un-accident-JKU6IY5ALBAZTFLKQG5UZPSX4U/",
+    "outlet": "DH Les Sports+",
+    "lang": "fr",
+    "published": "2026-12-18T03:37:00Z"
+   },
+   {
+    "title": "Brussels: The Louise Tunnel closed to traffic following an accident",
+    "title_original": "Bruxelles : le tunnel Louise fermé à la circulation après un accident",
+    "url": "https://www.lavenir.net/regions/bruxelles/bruxelles/2026/12/18/bruxelles-le-tunnel-louise-ferme-a-la-circulation-apres-un-accident-S2GQH22H4NB4HLB6M7ZYWLLRAM/",
+    "outlet": "L'Avenir",
+    "lang": "fr",
+    "published": "2026-12-18T03:44:00Z"
+   },
+   {
+    "title": "The Louise Tunnel closed to traffic in the direction of Midi after an accident",
+    "title_original": "Le tunnel Louise fermé à la circulation en direction de Midi après un accident",
+    "url": "https://bx1.be/categories/mobilite/le-tunnel-louise-ferme-a-la-circulation-en-direction-de-midi-apres-un-accident/",
+    "outlet": "BX1",
+    "lang": "fr",
+    "published": "2026-12-18T03:52:00Z"
+   },
+   {
+    "title": "Brussels: The Louise Tunnel closed to traffic in the direction of Midi following an accident",
+    "title_original": "Bruxelles : le tunnel Louise fermé à la circulation en direction de Midi après un accident",
+    "url": "https://www.dhnet.be/dernieres-depeches/2026/12/18/bruxelles-le-tunnel-louise-ferme-a-la-circulation-en-direction-de-midi-apres-un-accident-7S76ZNQZEJFT7J6VZGWYKK5C3Q/",
+    "outlet": "DH Les Sports+",
+    "lang": "fr",
+    "published": "2026-12-18T04:16:00Z"
+   },
+   {
+    "title": "Brussels: The Louise Tunnel, which was closed to traffic following an accident, is now open",
+    "title_original": "Bruxelles : le tunnel Louise, fermé à la circulation après un accident, est désormais ouvert",
+    "url": "https://www.lesoir.be/789212/article/2026-12-18/bruxelles-le-tunnel-louise-ferme-la-circulation-apres-un-accident-est-desormais",
+    "outlet": "Le Soir",
+    "lang": "fr",
+    "published": "2026-12-18T04:43:00Z"
+   },
+   {
+    "title": "Louise Tunnel closed to traffic in the direction of Midi following an accident",
+    "title_original": "Tunnel Louise fermé à la circulation en direction de Midi suite à un accident",
+    "url": "https://www.sudinfo.be/id1242509/article/2026-12-18/tunnel-louise-ferme-la-circulation-en-direction-de-midi-suite-un-accident",
+    "outlet": "Sudinfo.be",
+    "lang": "fr",
+    "published": "2026-12-18T04:49:00Z"
+   },
+   {
+    "title": "The Louise Tunnel closed to traffic after an accident",
+    "title_original": "Le tunnel Louise fermé à la circulation après un accident",
+    "url": "https://www.bruxellestoday.be/actualite/tunnel-louise-accident-pompiers-ferme-circulation.html",
+    "outlet": "bruxellestoday",
+    "lang": "fr",
+    "published": "2026-12-18T05:34:00Z"
+   },
+   {
+    "title": "Brussels: The Louise Tunnel closed for several hours following a hit-and-run accident",
+    "title_original": "Bruxelles : le tunnel Louise fermé plusieurs heures après un accident avec délit de fuite",
+    "url": "https://www.msn.com/fr-be/actualite/other/bruxelles-le-tunnel-louise-ferm%C3%A9-plusieurs-heures-apr%C3%A8s-un-accident-avec-d%C3%A9lit-de-fuite/ar-AA2jRFIQ",
+    "outlet": "Belga via MSN",
+    "lang": "fr",
+    "published": "2026-12-18T07:02:09Z"
+   },
+   {
+    "title": "A hit-and-run accident causes the Louise Tunnel to be closed for a significant part of Friday",
+    "title_original": "Un accident avec délit de fuite provoque la fermeture du tunnel Louise pendant une bonne partie de la journée de vendredi",
+    "url": "https://www.sudinfo.be/id1242509/article/2026-12-18/un-accident-avec-delit-de-fuite-provoque-la-fermeture-du-tunnel-louise-pendant",
+    "outlet": "Sudinfo.be",
+    "lang": "fr",
+    "published": "2026-12-18T07:46:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-18T13:37:56Z",
+  "ingested": "2026-12-18T13:37:56Z"
+ },
+ {
   "id": "x-bf0f3c774fd73f66",
   "title": "Motorist trapped after collision in Hurdegaryp",
   "summary": "Motorist trapped after collision in Hurdegaryp RTV NOF",
@@ -1241,6 +1336,58 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-18T07:46:05Z",
   "ingested": "2026-12-18T07:46:05Z"
+ },
+ {
+  "id": "t-150",
+  "title": "Louiza Tunnel closed all morning due to hit-and-run accident",
+  "title_original": "Louizatunnel hele ochtend gesloten door ongeval met vluchtmisdrijf",
+  "url": "https://www.bruzz.be/actua/mobiliteit/louizatunnel-hele-ochtend-gesloten-door-ongeval-met-vluchtmisdrijf-2026-12-18",
+  "date": "2026-12-17T16:00:00Z",
+  "last_update": "2026-12-18T07:25:00Z",
+  "country": "Belgium",
+  "tunnel": "Louiza Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "nl",
+  "sources": [
+   {
+    "title": "Louiza Tunnel closed all morning due to hit-and-run accident",
+    "title_original": "Louizatunnel hele ochtend gesloten door ongeval met vluchtmisdrijf",
+    "url": "https://www.bruzz.be/actua/mobiliteit/louizatunnel-hele-ochtend-gesloten-door-ongeval-met-vluchtmisdrijf-2026-12-18",
+    "outlet": "BRUZZ",
+    "lang": "nl",
+    "published": "2026-12-17T16:00:00Z"
+   },
+   {
+    "title": "Louiza Tunnel in Brussels closed for hours after hit-and-run accident",
+    "title_original": "Louizatunnel in Brussel urenlang afgesloten na ongeval met vluchtmisdrijf",
+    "url": "https://www.hln.be/brussel/louizatunnel-in-brussel-urenlang-afgesloten-na-ongeval-met-vluchtmisdrijf~a3e1ee15/",
+    "outlet": "Het Laatste Nieuws",
+    "lang": "nl",
+    "published": "2026-12-17T18:24:00Z"
+   },
+   {
+    "title": "Louiza Tunnel in Brussels blocked for some time due to hit-and-run accident",
+    "title_original": "Louizatunnel in Brussel tijdlang versperd door ongeval met vluchtmisdrijf",
+    "url": "https://www.msn.com/nl-be/nieuws/other/louizatunnel-in-brussel-tijdlang-versperd-door-ongeval-met-vluchtmisdrijf/ar-AA2jRWVT",
+    "outlet": "Belga News Agency on MSN",
+    "lang": "nl",
+    "published": "2026-12-18T06:28:01Z"
+   },
+   {
+    "title": "Louiza Tunnel in Brussels blocked for hours after hit-and-run accident",
+    "title_original": "Louizatunnel in Brussel urenlang versperd na ongeval met vluchtmisdrijf",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/louizatunnel-in-brussel-tijdlang-versperd-door-ongeval-met-vluch/",
+    "outlet": "VRT",
+    "lang": "nl",
+    "published": "2026-12-18T07:25:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-18T16:20:02Z",
+  "ingested": "2026-12-18T16:20:02Z"
  },
  {
   "id": "x-4e08e1f6bd450aa7",
@@ -3026,6 +3173,34 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-17T19:27:42Z",
   "ingested": "2026-12-17T19:27:42Z"
+ },
+ {
+  "id": "t-149",
+  "title": "The right-hand lane is closed on the R3, in the Couillet/Hublinbu tunnel",
+  "title_original": "La bande de droite fermée sur le R3, dans le tunnel de Couillet/Hublinbu",
+  "url": "https://www.lavenir.net/regions/charleroi/charleroi/2026/12/17/la-bande-de-droite-fermee-sur-le-r3-dans-le-tunnel-de-couillethublinbu-YUOSSTFUVVDNXC6YLCJHM7ZWFA/",
+  "date": "2026-12-17T00:34:00Z",
+  "last_update": "2026-12-17T00:34:00Z",
+  "country": "Belgium",
+  "tunnel": "Tunnel Couillet",
+  "types": [
+   "crash"
+  ],
+  "lang": "fr",
+  "sources": [
+   {
+    "title": "The right-hand lane is closed on the R3, in the Couillet/Hublinbu tunnel",
+    "title_original": "La bande de droite fermée sur le R3, dans le tunnel de Couillet/Hublinbu",
+    "url": "https://www.lavenir.net/regions/charleroi/charleroi/2026/12/17/la-bande-de-droite-fermee-sur-le-r3-dans-le-tunnel-de-couillethublinbu-YUOSSTFUVVDNXC6YLCJHM7ZWFA/",
+    "outlet": "L'Avenir",
+    "lang": "fr",
+    "published": "2026-12-17T00:34:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-18T16:20:02Z",
+  "ingested": "2026-12-18T16:20:02Z"
  },
  {
   "id": "x-1c3ea314c5884d1e",
