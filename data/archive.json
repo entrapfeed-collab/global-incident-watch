@@ -1,5 +1,87 @@
 [
  {
+  "id": "e-124",
+  "title": "Mobil Listrik BYD Terbakar Saat Isi Daya Flash Charging di China",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWnlFM29Zd0tQNms0SHNVb3RrN3BXdmdxS3hOU3dyQmwxdjh0SFZqRUhCM1lrSTJtMVNCclRYemUyQ001X1ltUFNtOTVxeFJBSlUwNldHRkhTQ1d5RjN1dmVZR0FMU0ZjUy1ITHNhUVlEXzNQZVZKZHI5Y3BkQUZhY1ZJeG9sV0hRc0FtazhQMHllMTBVeXkwbC1sV1BDVExWQ2NBckxWbXpYaDBWdlppeFJ6TmMtYUsybzNqZTUwQVRpZ2R0U3c?oc=5",
+  "date": "2026-12-18T00:02:00Z",
+  "last_update": "2026-12-18T00:29:52Z",
+  "country": "China",
+  "category": "passenger EV",
+  "types": [
+   "fire while charging"
+  ],
+  "primary_type": "fire while charging",
+  "vehicle": "BYD",
+  "lang": "id",
+  "sources": [
+   {
+    "title": "Mobil Listrik BYD Terbakar Saat Isi Daya Flash Charging di China",
+    "title_original": "Mobil Listrik BYD Terbakar Saat Isi Daya Flash Charging di China",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWnlFM29Zd0tQNms0SHNVb3RrN3BXdmdxS3hOU3dyQmwxdjh0SFZqRUhCM1lrSTJtMVNCclRYemUyQ001X1ltUFNtOTVxeFJBSlUwNldHRkhTQ1d5RjN1dmVZR0FMU0ZjUy1ITHNhUVlEXzNQZVZKZHI5Y3BkQUZhY1ZJeG9sV0hRc0FtazhQMHllMTBVeXkwbC1sV1BDVExWQ2NBckxWbXpYaDBWdlppeFJ6TmMtYUsybzNqZTUwQVRpZ2R0U3c?oc=5",
+    "outlet": "Kompas.com",
+    "lang": "id",
+    "published": "2026-12-18T00:02:00Z"
+   },
+   {
+    "title": "BYD Selidiki Dugaan Kebakaran Mobil Saat Flash Charging",
+    "title_original": "BYD Selidiki Dugaan Kebakaran Mobil Saat Flash Charging",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4S2FTZnJnbXJ6VVByNUJiVGJJMXh6V3FxenNzNXRab1pVZTdzOGgxaUVQZFdKYVl1WE9DdnZxQkY4ZW9qaEE0Q0stcXVqSWRyZWJCSXpKamRRb2sw?oc=5",
+    "outlet": "cwibc.co.id",
+    "lang": "id",
+    "published": "2026-12-18T00:05:55Z"
+   },
+   {
+    "title": "Mobil Listrik BYD Terbakar Saat Isi Daya Flash Charging di China Halaman 2",
+    "title_original": "Mobil Listrik BYD Terbakar Saat Isi Daya Flash Charging di China Halaman 2",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbDdWYjNYYnVTdGZ1bzdmTndJT0k4LTFDbzVGSUVSQnNPTmdFTU41b0Q2ZUctdXZOSEU1WFN4TkRnVzJNMFI0bmlCZmlxRGtSRk96REFHQTJkQ1JzcFNVck1vcm1TR0gyeXJxVWdnWWVyS1BDUUtPQlNFM195aFV2S3ZUR2FPV0tKUDNwaWJtcE5iR1gtNE15dzBka2JEV2RqaDh4Z0cxQVVCTmZNVjI2V2hhVVJfanZhREtOZjE0UUN4TGxm?oc=5",
+    "outlet": "Kompas.com",
+    "lang": "id",
+    "published": "2026-12-18T00:14:45Z"
+   },
+   {
+    "title": "Mobil BYD Diduga Terbakar Saat Mengisi Daya Flash Charging",
+    "title_original": "Mobil BYD Diduga Terbakar Saat Mengisi Daya Flash Charging",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11bTZwb18xdk1HYUFCRTRXWVJMaVMxUng1QV9KT1VGSE1pb2pPbkRvbm5nTkYyaUdWRm9ILUIyUTI0LWRoNzhyX0pEcE1iNDI2WXRNRDRxVFp3MkVjWUQ3QWRWWkVndFR0?oc=5",
+    "outlet": "Limapagi",
+    "lang": "id",
+    "published": "2026-12-18T00:29:52Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-18T01:40:17Z",
+  "ingested": "2026-12-18T01:40:17Z"
+ },
+ {
+  "id": "e-121",
+  "title": "Tesla Employee Killed In PA Paraglider Crash, Brother In ICU As Family Mourns",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLWphZlpuc0FXWFJtaWFtUnJwVVdZSnUxQmU3NUZGcTlldU95ZlQ1YWI3UzdtN09qZFJsTUFsMDBvZnFNQTdmdU8xZW5hWTdkYndIcE5lVmhBYmFVdkNpQnlBS0gxY3hLcmtnNy11LXRoVXk4ckNJWHJuTml2YU1KMlVEOW50RXFVemdPY3lENnR1Sjh5WE1BdkozN2NsSnFvVTRXdS1TYXV2UDNfcVVsWjBDbnRHb3RJaTBsbl9oQ0YzVWJhVjIzanJiY3dsSWxU?oc=5",
+  "date": "2026-12-17T21:50:07Z",
+  "last_update": "2026-12-17T21:50:07Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Tesla Employee Killed In PA Paraglider Crash, Brother In ICU As Family Mourns",
+    "title_original": "Tesla Employee Killed In PA Paraglider Crash, Brother In ICU As Family Mourns",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLWphZlpuc0FXWFJtaWFtUnJwVVdZSnUxQmU3NUZGcTlldU95ZlQ1YWI3UzdtN09qZFJsTUFsMDBvZnFNQTdmdU8xZW5hWTdkYndIcE5lVmhBYmFVdkNpQnlBS0gxY3hLcmtnNy11LXRoVXk4ckNJWHJuTml2YU1KMlVEOW50RXFVemdPY3lENnR1Sjh5WE1BdkozN2NsSnFvVTRXdS1TYXV2UDNfcVVsWjBDbnRHb3RJaTBsbl9oQ0YzVWJhVjIzanJiY3dsSWxU?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-17T21:50:07Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-18T01:40:17Z",
+  "ingested": "2026-12-18T01:40:17Z"
+ },
+ {
   "id": "x-05292fe2705954ae",
   "title": "Speedometer of car in fatal Charlottesville crash pinned at 100 mph - Richmond Times-Dispatch",
   "summary": "Speedometer of car in fatal Charlottesville crash pinned at 100 mph Richmond Times-Dispatch",
@@ -28,6 +110,35 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-17T21:19:40Z"
+ },
+ {
+  "id": "e-122",
+  "title": "BYD Seal 06 i flammer under lynlading: Kan være første brann på det nye megawatt-nettet",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVTUwSlZobWhERWhSRVppMTBsaV94Y2tPaFFrQmRraGdhc0FZdWx5ZmxYbFVMVkowUENfeU1OZkRVVmpEYXBlX1JkXzhIVFBpTDgxSlNLcUVaR1lUX21NU3FfMnQ0bVdMdjdzTGstODdxVzU3LV9WdWZmMlRPZXlwVFl1dHlqZXk0YlhHaHhxUXQ1bGI0cE94RXh2bDZteXNka3c5M3NQRVN6OEktMm1rcTBEb0xSVGs?oc=5",
+  "date": "2026-12-17T19:26:55Z",
+  "last_update": "2026-12-17T19:26:55Z",
+  "country": "Norway",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD SEAL",
+  "lang": "no",
+  "sources": [
+   {
+    "title": "BYD Seal 06 i flammer under lynlading: Kan være første brann på det nye megawatt-nettet",
+    "title_original": "BYD Seal 06 i flammer under lynlading: Kan være første brann på det nye megawatt-nettet",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVTUwSlZobWhERWhSRVppMTBsaV94Y2tPaFFrQmRraGdhc0FZdWx5ZmxYbFVMVkowUENfeU1OZkRVVmpEYXBlX1JkXzhIVFBpTDgxSlNLcUVaR1lUX21NU3FfMnQ0bVdMdjdzTGstODdxVzU3LV9WdWZmMlRPZXlwVFl1dHlqZXk0YlhHaHhxUXQ1bGI0cE94RXh2bDZteXNka3c5M3NQRVN6OEktMm1rcTBEb0xSVGs?oc=5",
+    "outlet": "Teksiden",
+    "lang": "no",
+    "published": "2026-12-17T19:26:55Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-18T01:40:17Z",
+  "ingested": "2026-12-18T01:40:17Z"
  },
  {
   "id": "x-bf0f3c774fd73f66",
@@ -148,6 +259,35 @@
   "ingested": "2026-12-17T18:16:34Z"
  },
  {
+  "id": "e-123",
+  "title": "Um carro elétrico da BYD pegou fogo enquanto estava sendo carregado rapidamente na China.",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX25IeUZsaXVSYVdTa3QxWnEtb2g1WUtzaEJPVlNPWVF1TVVueWhfWGI0RGg2SlN2RFIzOVprbW9nZWdINkxQaG4wV3B0UEdoWUY2dW5fRm1sMzBlVE4wS3BhN2ljZUZ4UmVKN0dhUDd2b2Y3UUxaSXNOTzVIVHZ4WHBYeU1jbmFoMjhHR003dDA?oc=5",
+  "date": "2026-12-17T15:48:36Z",
+  "last_update": "2026-12-17T15:48:36Z",
+  "country": "China",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "pt",
+  "sources": [
+   {
+    "title": "Um carro elétrico da BYD pegou fogo enquanto estava sendo carregado rapidamente na China.",
+    "title_original": "Um carro elétrico da BYD pegou fogo enquanto estava sendo carregado rapidamente na China.",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX25IeUZsaXVSYVdTa3QxWnEtb2g1WUtzaEJPVlNPWVF1TVVueWhfWGI0RGg2SlN2RFIzOVprbW9nZWdINkxQaG4wV3B0UEdoWUY2dW5fRm1sMzBlVE4wS3BhN2ljZUZ4UmVKN0dhUDd2b2Y3UUxaSXNOTzVIVHZ4WHBYeU1jbmFoMjhHR003dDA?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "pt",
+    "published": "2026-12-17T15:48:36Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-18T01:40:17Z",
+  "ingested": "2026-12-18T01:40:17Z"
+ },
+ {
   "id": "e-118",
   "title": "BYD registra incêndio durante recarga ultrarrápida na China",
   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOenAxSjhWZmRoRF9qcFBOSU1UTzJ2R0lWZmtSSTZMNlhDeW9EeVNmRXQyWjVxbW92cUxMaEp0TG5VMk95eVZWbl80LVVOUDhVMU85OUNOdnNGbTJZSlRMaURkdmg4ZEFyS2dnQmFMR1ZkM3ZhcEkzU1VSTWxxUi05QV9uUTJIYVE?oc=5",
@@ -247,7 +387,7 @@
   "title": "รถยนต์ไฟฟ้า BYD เกิดไฟไหม้ขณะกำลังชาร์จไฟแบบเร็ว",
   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kQXNkNV95aHNKYkphUUtlZnpheGhyQXNjUkxJdzFNc0FjTTdZTTU0WVNoX1hsNlhseXBuVnY1T0xPOXhQTUppYWxfTDdaLWdCb1R5cDlBNGxQdGRUMjRGN0VxdWNEVUhNOFpFMjloMHZnVUhSX2FFUw?oc=5",
   "date": "2026-12-17T14:21:06Z",
-  "last_update": "2026-12-17T14:21:06Z",
+  "last_update": "2026-12-17T15:51:52Z",
   "country": "Thailand",
   "category": "passenger EV",
   "types": [
@@ -264,6 +404,14 @@
     "outlet": "Vietnam.vn",
     "lang": "th",
     "published": "2026-12-17T14:21:06Z"
+   },
+   {
+    "title": "รถยนต์ไฟฟ้า BYD เกิดไฟไหม้ขณะกำลังชาร์จเร็วในประเทศจีน",
+    "title_original": "รถยนต์ไฟฟ้า BYD เกิดไฟไหม้ขณะกำลังชาร์จเร็วในประเทศจีน",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWkxyLWxHbFNDRVdqY1pVNXZkN1RYbUtuenJMZEQwR2QwRWlkaUFqNm5GZ05aR1Z3LW9tQTVkVGVxNFJ0eHR3SzRhSk1iTVo2WGVRdWNhWm1rRXFFRGhuSEtGMTVJNF85UzZtVU94ZnJ3blR1c0RLeHZ0VW9EdktOTzN3bFRrQXFZNEhvTVNfRjU?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "th",
+    "published": "2026-12-17T15:51:52Z"
    }
   ],
   "feed": "ev",
@@ -2362,6 +2510,14 @@
     "published": "2026-12-16T17:00:00Z"
    },
    {
+    "title": "Xe điện bốc cháy ở trạm sạc siêu nhanh ở Trung Quốc",
+    "title_original": "Xe điện bốc cháy ở trạm sạc siêu nhanh ở Trung Quốc",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMy1hNTdObFRQaHNka1h5ZUIyMU5lcWxqc29KeGFtNjJTdnR1MDJTZXk3Y0dBeExkSlNqR2ZySF9ScHNkdmhxRm1GVG9ZUXZBZlNFV1Zlb2Q1N3ZOVDFvMURod3kwNllKeDhYT3ZjZFI2MzNDM0J0MFJBdHBKRHd6cFg3SnBkd2dxWGtJaWw0VQ?oc=5",
+    "outlet": "VnExpress",
+    "lang": "vi",
+    "published": "2026-12-16T17:00:00Z"
+   },
+   {
     "title": "Ô tô điện bốc cháy khi đang sạc tại trạm sạc nhanh",
     "title_original": "Ô tô điện bốc cháy khi đang sạc tại trạm sạc nhanh",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWlc2TUNlZ21leGNKbVl6ZWVTcmpRY0pFMkxVbVdPWk1PallpN0J1Q1lRLXdBejhYQzJiMnp1WE1SQ2VzSzlFLUlNYV80dTNVQ0QzN0RHeTlpU2szejhaVzkyM0RWNFdWdUU1ZnFmendLd1BwUnBQX3pHNzc3d29aSHZGWFZMdWVjV0JXc1JCQndnejIzUFQzYVNB?oc=5",
@@ -3133,7 +3289,7 @@
   "title_original": "Incendio en túnel deja 26 muertos; pasajeros de autobús quedaron atrapados",
   "url": "https://www.sohu.com/a/1115971983_121106902",
   "date": "2026-12-16T09:20:00Z",
-  "last_update": "2026-12-17T00:50:00Z",
+  "last_update": "2026-12-17T15:12:00Z",
   "country": "China",
   "tunnel": "Jikeng Tunnel",
   "types": [
@@ -3166,12 +3322,21 @@
     "outlet": "极目新闻",
     "lang": "zh",
     "published": "2026-12-17T00:50:00Z"
+   },
+   {
+    "title": "Incendio en un túnel de China deja 26 muertos y 10 heridos; hay 5 detenidos",
+    "title_original": "Incendio en un túnel de China deja 26 muertos y 10 heridos; hay 5 detenidos",
+    "url": "https://xeva.com.mx/internacional/300415/incendio-en-un-tunel-de-china-deja-26-muertos-y-10-heridos-hay-5-detenidos",
+    "outlet": "xeva Noticias",
+    "lang": "es",
+    "published": "2026-12-17T15:12:00Z"
    }
   ],
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-17T01:39:58Z",
-  "ingested": "2026-12-17T01:39:58Z"
+  "ingested": "2026-12-17T01:39:58Z",
+  "injured": 10
  },
  {
   "id": "t-95",
@@ -5934,7 +6099,7 @@
   "title": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xclZIa21kR3Fhd0laWHFsWVlITUdwa3pjM0d4cjNwSVVhYXAtNFgzM1BjRWdvNWRUYWN1dENMNUc1aVdYQl9MalYycHloYVp0aHgzenc3QVpoMTZ6a0d1SA?oc=5",
   "date": "2026-12-15T04:00:00Z",
-  "last_update": "2026-12-17T16:42:53Z",
+  "last_update": "2026-12-17T21:48:00Z",
   "country": "China",
   "category": "passenger EV",
   "types": [
@@ -6266,6 +6431,14 @@
     "published": "2026-12-17T12:01:00Z"
    },
    {
+    "title": "BYD registra incêndio durante recarga ultrarrápida na China",
+    "title_original": "BYD registra incêndio durante recarga ultrarrápida na China",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOenAxSjhWZmRoRF9qcFBOSU1UTzJ2R0lWZmtSSTZMNlhDeW9EeVNmRXQyWjVxbW92cUxMaEp0TG5VMk95eVZWbl80LVVOUDhVMU85OUNOdnNGbTJZSlRMaURkdmg4ZEFyS2dnQmFMR1ZkM3ZhcEkzU1VSTWxxUi05QV9uUTJIYVE?oc=5",
+    "outlet": "Canal VE",
+    "lang": "pt",
+    "published": "2026-12-17T14:55:31Z"
+   },
+   {
     "title": "Mobil listrik BYD terbakar saat sedang diisi daya cepat di China.",
     "title_original": "Mobil listrik BYD terbakar saat sedang diisi daya cepat di China.",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMTg3NmJ5TDZuUmRXLUdSU01telJUUk5HdmhNRnJfaElhcUx5RHVmc3hhNk1RQVFwd2EwNG93QTlPVzlxeGx3cVFqa0lHQkN4R0R1U0s5QUVpRHRzS2YwQURqVEN1NmY0bzZYLWNrTTZ5T3RtU2FvektiVnBnaWVaMGVONDYweHp0QzNCRWtWVHU?oc=5",
@@ -6280,6 +6453,30 @@
     "outlet": "carros com camanzi",
     "lang": "pt",
     "published": "2026-12-17T16:42:53Z"
+   },
+   {
+    "title": "Carro da BYD pega fogo enquanto carregava em estação de recarga ultrarrápida Flash Charging",
+    "title_original": "Carro da BYD pega fogo enquanto carregava em estação de recarga ultrarrápida Flash Charging",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT1lCdmtDMFJnanJXSUdtYnM3U24wMXZmMDNXc291SVROeFFjSTM1ZGJWTmRvVVBGSWVXZlpteUtEN0lxdERaVmd2MkNWdmpxaE1EdWFkUzhxczhsbkppd29PYTJQdi1sbFRCd1VQbjJzdElsaGQybDdyZEQyZjF0eDVxQVdrTDFBTl8xaUw3TllLRkdwWVk2c2IzNTcxanhNZk9JRGRLNERSUm5vZ1lKY3lWM1hSNVBGR0FWbVNjNmVGb2pxNUQyZzNIQQ?oc=5",
+    "outlet": "Notícias Automotivas",
+    "lang": "pt",
+    "published": "2026-12-17T17:00:14Z"
+   },
+   {
+    "title": "BYD pega fogo durante recarga ultrarrápida e levanta dúvidas sobre segurança de carros elétricos",
+    "title_original": "BYD pega fogo durante recarga ultrarrápida e levanta dúvidas sobre segurança de carros elétricos",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdVZKZzF5ODZEZFRsYkxHRmlWQV9QbjNPZVNHTXZPajVHU040a0lxZTRaeE11ZWdlR1ByLWVSNnh1MHpKeFhkRzhZTXRhQW14VDFhUS1uWW1jLTlkTUd2Ri0xbElfQzFZU0dQdXZ2WkNwYm5UU2JHZGZ5dF9TT3BBcmlYbFdZb0JlVXh3ZG1vVmNIUHVzbmNGdVJ5UklCZ0VvdkNiSW5lb0l2VThTbzd4WmJXbVZnMkVBZElwa2pHT01HZ1A0NFo2dFJRdTdmcmJ5ZVFlaw?oc=5",
+    "outlet": "Guia do Investidor",
+    "lang": "pt",
+    "published": "2026-12-17T19:50:18Z"
+   },
+   {
+    "title": "Carro da BYD pega fogo durante recarga ultrarrápida na China",
+    "title_original": "Carro da BYD pega fogo durante recarga ultrarrápida na China",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWWJ2eG04alZTcjFkb2pzVTAwbFI4ZHRycnlOaWhRNGtYTWlQNEdEa05Xc3ZSY0VZenJwSjQ4RzVrclZuemRXTVJLSjdWWDJJSDd4S280Rkg5dWtxZFNaandacGw4UHJuaVNnaFlMcEJDYnFzUmZoQUNNQ2xENGU0VnZkRDVSaFRxdWRuMG53Njd2amdla1d0R0NzR1pFTndqZXZz0gGoAUFVX3lxTE1IQl9sbFgwQVdWS0Z6Yno0WHh6NGp1eW03V2FTNnlsTFVNLS16Y3lKazRNYUlXbkNRcGFCbGRVYWdaMUdOUVoyY283Q0F4TGFsdENZeVhRSW9KOXlEQmI1SzR2NXJONW52Sm1VWk9jTmdYZURuRV9BQTMxNXJucjVwQmVUMGo1RkxjZWF4WWJPaV9lVFVXSG5sZ2s5dThPTXNKdjlldzZhMQ?oc=5",
+    "outlet": "iG Carros",
+    "lang": "pt",
+    "published": "2026-12-17T21:48:00Z"
    }
   ],
   "feed": "ev",
@@ -10876,7 +11073,7 @@
   "title": "Major fire hits Nevada tunnel on I-80",
   "url": "https://www.8newsnow.com/news/local-news/14-car-crash-causes-massive-fire-in-carlin-tunnel-near-reno-9-patients-transported/",
   "date": "2026-12-12T09:13:00Z",
-  "last_update": "2026-12-16T18:45:00Z",
+  "last_update": "2026-12-17T16:51:00Z",
   "country": "United States",
   "tunnel": "Carlin Tunnel",
   "types": [
@@ -11127,6 +11324,14 @@
     "outlet": "Elko Daily Free Press",
     "lang": "en",
     "published": "2026-12-16T18:45:00Z"
+   },
+   {
+    "title": "I-80 westbound remains detoured after Carlin Tunnel 16-vehicle crash",
+    "title_original": "I-80 westbound remains detoured after Carlin Tunnel 16-vehicle crash",
+    "url": "https://www.rgj.com/story/news/2026/12/17/i80-west-nevada-detour-16-vehicle-tunnel-crash/93286716007/",
+    "outlet": "Reno Gazette-Journal",
+    "lang": "en",
+    "published": "2026-12-17T16:51:00Z"
    }
   ],
   "feed": "tunnel",
