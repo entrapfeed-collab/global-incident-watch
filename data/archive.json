@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-043e3524b66e533d",
+  "title": "Man Trapped And Seriously Injured In Indian Head Highway Crash, Two Hospitalized",
+  "summary": "Man Trapped And Seriously Injured In Indian Head Highway Crash, Two Hospitalized The BayNet",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU1M2cUJfdmVjbFQwNnl5endwblpPVzZuUlRRNkowdVExZmU2bm54aHpUZkFuZ0xua0U5SXFpbzgzaUlleDRfRUI1MVY5N3VFd0ZWbFBCNFM1dzRpdDJzYVF4QWhLcWFjUWFzVGoySjRSdDFqcENhakNqVmU2Rm9SLU9ieDhTZG5RMXE3MEZybm01UQ?oc=5",
+  "date": "2026-12-18T13:06:29Z",
+  "first_seen": "2026-12-18T13:57:48Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Man Trapped And Seriously Injured In Indian Head Highway Crash, Two Hospitalized",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU1M2cUJfdmVjbFQwNnl5endwblpPVzZuUlRRNkowdVExZmU2bm54aHpUZkFuZ0xua0U5SXFpbzgzaUlleDRfRUI1MVY5N3VFd0ZWbFBCNFM1dzRpdDJzYVF4QWhLcWFjUWFzVGoySjRSdDFqcENhakNqVmU2Rm9SLU9ieDhTZG5RMXE3MEZybm01UQ?oc=5",
+    "outlet": "The BayNet",
+    "lang": "en",
+    "published": "2026-12-18T13:06:29Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-18T14:29:04Z"
+ },
+ {
   "id": "e-139",
   "title": "Tesla retire les robotaxis des routes rapides après un accident de Cybercab près d'Austin.",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EU0J5a21tNVM2UFY5UnhSUnVLY0cweXVBdzd6X3BURDV5c254VUtfUzgwejRmVTBSbjFTakhaNVdYRk9zU1NEUkk3YS1vVWh5U1RkTHpnQnlaSjNqeHdOMVFPbzYwckd3N0ZLNU1CcFFQa2dmclE?oc=5",
@@ -4171,6 +4201,37 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-16T19:24:41Z",
   "ingested": "2026-12-16T19:24:41Z"
+ },
+ {
+  "id": "x-653cbea7c80c5d56",
+  "title": "Truck slams into Ross home after hitting car; driver trapped for 35 minutes",
+  "summary": "First responders cut off part of a truck’s roof Wednesday to free a trapped motorist after the driver appeared to lose control of the vehicle, strike an oncoming SUV and roll into the corner of a Ross house. Police said the truck driver was hospitalized with non-life-threatening injuries. The resident",
+  "url": "https://triblive.com/local/driver-hospitalized-after-crashing-into-ross-home/",
+  "date": "2026-12-16T14:48:00Z",
+  "first_seen": "2026-12-18T13:57:49Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "image": "https://assets-varnish.triblive.com/2026/12/10225680_web1_PTR-Ross-Crash-121826-001.jpeg",
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Truck slams into Ross home after hitting car; driver trapped for 35 minutes",
+    "url": "https://triblive.com/local/driver-hospitalized-after-crashing-into-ross-home/",
+    "outlet": "TribLIVE.com",
+    "lang": "en",
+    "published": "2026-12-16T14:48:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-18T14:29:04Z"
  },
  {
   "id": "x-8925be0ebfffe8e6",
