@@ -725,6 +725,33 @@
   "ingested": "2026-12-18T19:28:06Z"
  },
  {
+  "id": "t-155",
+  "title": "M25 Dartford Tunnel as vehicle fire causes long delays- recap",
+  "url": "https://www.newsshopper.co.uk/news/26831439.m25-dartford-tunnel-vehicle-fire-causes-long-delays--recap/",
+  "date": "2026-12-18T08:23:00Z",
+  "last_update": "2026-12-18T08:23:00Z",
+  "country": "United Kingdom",
+  "tunnel": "Dartford Crossing Tunnels",
+  "types": [
+   "fire"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "M25 Dartford Tunnel as vehicle fire causes long delays- recap",
+    "title_original": "M25 Dartford Tunnel as vehicle fire causes long delays- recap",
+    "url": "https://www.newsshopper.co.uk/news/26831439.m25-dartford-tunnel-vehicle-fire-causes-long-delays--recap/",
+    "outlet": "News Shopper",
+    "lang": "en",
+    "published": "2026-12-18T08:23:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-18T22:13:26Z",
+  "ingested": "2026-12-18T22:13:26Z"
+ },
+ {
   "id": "x-8c4c963eee0e9f09",
   "title": "Fatal accident on the A7 near Uttrichshausen: three people trapped in a car",
   "summary": "One person dies, four others are seriously injured - 120 emergency services on site - Bundeswehr soldiers provide first aid...",
