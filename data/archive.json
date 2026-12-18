@@ -1817,6 +1817,36 @@
   "ingested": "2026-12-17T15:24:48Z"
  },
  {
+  "id": "x-f1e8cfde05172168",
+  "title": "Driver trapped in rollover crash at Kelowna intersection",
+  "summary": "Driver trapped in rollover crash at Kelowna intersection Kelowna Capital News",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcFZHS0hKZTctVnUxRHBYMWk4ZF9sZTUyX0V1V1R1M0dBcHAyOGJNVV9saDdtNUM4MDM1a21jbnZJWFlha1VPcFRpWEVzMWQ5UlVSeTI0WjVTZFVQT05xQnoyTmx4WVU5QW1MdWtXdW1kY09Pd2ExWjV0cmctN21kblJHVUhmT1JORDJjVXMwckMyOEdRMXItczVJSQ?oc=5",
+  "date": "2026-12-16T21:33:37Z",
+  "first_seen": "2026-12-18T04:53:42Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Driver trapped in rollover crash at Kelowna intersection",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcFZHS0hKZTctVnUxRHBYMWk4ZF9sZTUyX0V1V1R1M0dBcHAyOGJNVV9saDdtNUM4MDM1a21jbnZJWFlha1VPcFRpWEVzMWQ5UlVSeTI0WjVTZFVQT05xQnoyTmx4WVU5QW1MdWtXdW1kY09Pd2ExWjV0cmctN21kblJHVUhmT1JORDJjVXMwckMyOEdRMXItczVJSQ?oc=5",
+    "outlet": "Kelowna Capital News",
+    "lang": "en",
+    "published": "2026-12-16T21:33:37Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-18T05:24:56Z"
+ },
+ {
   "id": "x-f37fc6e5f8de5cd8",
   "title": "🚨 The M62 is currently closed eastbound between junction 18, for Simister Island, and junction 19 for Heywood, following a 'serious' crash involving…",
   "summary": "🚨 The M62 is currently closed eastbound between junction 18, for Simister Island, and junction 19 for Heywood, following a 'serious' crash involving six cars. There is a large emergency service response at the scene involving police, paramedics and firefighters. Two casualties have been cut free and transferred to the care of paramedics, according to the fire service. Police say the nature and seriousness of any injuries is 'yet to be confirmed'. A number of badly damaged vehicles are visible inside the closure. National Highways say the road closure is 'expected to be protracted' Facebook",
@@ -9272,6 +9302,36 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-16T12:14:30Z"
+ },
+ {
+  "id": "x-751a118f397922b5",
+  "title": "Driver Trapped For Over 90 Minutes After Log Truck's Cargo Crushes Golf R",
+  "summary": "Driver Trapped For Over 90 Minutes After Log Truck's Cargo Crushes Golf R Jalopnik",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DVFJzeTdpaEN1TUZyc0hRYmVfdXBpckFabWhxRUJxaUxGYUlVS0RON3NiSlQxUTFpTk90SXhwY1VXSTJ3S2ZmWFRHeG16c3ZFUE5HWWVHWi1CZ2s4SVViU2pVcDhLaG96cjdOVjRYSnZ3QQ?oc=5",
+  "date": "2026-12-13T14:05:00Z",
+  "first_seen": "2026-12-18T04:53:42Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Driver Trapped For Over 90 Minutes After Log Truck's Cargo Crushes Golf R",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DVFJzeTdpaEN1TUZyc0hRYmVfdXBpckFabWhxRUJxaUxGYUlVS0RON3NiSlQxUTFpTk90SXhwY1VXSTJ3S2ZmWFRHeG16c3ZFUE5HWWVHWi1CZ2s4SVViU2pVcDhLaG96cjdOVjRYSnZ3QQ?oc=5",
+    "outlet": "Jalopnik",
+    "lang": "en",
+    "published": "2026-12-13T14:05:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-18T05:24:56Z"
  },
  {
   "id": "x-73e54d251fb8ce58",
