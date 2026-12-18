@@ -686,6 +686,38 @@
   "ingested": "2026-12-18T13:37:56Z"
  },
  {
+  "id": "x-16a0b2663598780e",
+  "title": "Accident during beet harvest in the Helmstedt district: arm caught in the conveyor belt",
+  "summary": "The fire department responds to a beet harvesting accident. The emergency services have to use a saw.",
+  "url": "https://regionalheute.de/helmstedt/unfall-bei-der-ruebenernte-person-mit-dem-arm-im-foerderband-eingeklemmt-helmstedt-1797589520/",
+  "date": "2026-12-18T03:24:00Z",
+  "first_seen": "2026-12-18T17:42:20Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://cdn.regionalheute.de/img/1200x675/2026/12/f3e0926431bb4001beefe26efc88c57a.jpg",
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Accident during beet harvest in the Helmstedt district: arm caught in the conveyor belt",
+    "url": "https://regionalheute.de/helmstedt/unfall-bei-der-ruebenernte-person-mit-dem-arm-im-foerderband-eingeklemmt-helmstedt-1797589520/",
+    "outlet": "regionalHeute.de",
+    "lang": "de",
+    "published": "2026-12-18T03:24:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-18T18:13:51Z"
+ },
+ {
   "id": "x-04f1f820b3c5f193",
   "title": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer",
   "summary": "There was a serious accident on the A7 near Kalbach-Uttrichshausen on Friday around 11:15 a.m. with several people trapped. The motorway is completely closed in both directions and a large number of emergency services are deployed...",
@@ -715,6 +747,37 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-18T12:19:34Z"
+ },
+ {
+  "id": "x-89c0337f9831da6f",
+  "title": "There was a serious accident on the A7 near Kalbach-Uttrichshausen on Friday around 11:15 a.m. with several people trapped.",
+  "summary": "There was a serious accident with several people trapped on the A7 near Kalbach-Uttrichshausen (Fulda district) on Friday around 11:15 a.m. in the southbound direction. The highway is fully loaded in both directions...",
+  "url": "https://osthessen-news.de/n11805226/toedlicher-frontalzusammenstoss-auf-der-a7-vier-menschen-schwer-verletzt.html",
+  "date": "2026-12-18T03:15:00Z",
+  "first_seen": "2026-12-18T17:42:17Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "image": "https://oshessen-news.b-cdn.net/images/26/12/xl/11805226-261218-kalbach-uttrichshausen-a7-unfall-t1-33.jpg?crop=1280,721,0,133&width=1080",
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "There was a serious accident on the A7 near Kalbach-Uttrichshausen on Friday around 11:15 a.m. with several people trapped.",
+    "url": "https://osthessen-news.de/n11805226/toedlicher-frontalzusammenstoss-auf-der-a7-vier-menschen-schwer-verletzt.html",
+    "outlet": "Osthessen|News",
+    "lang": "de",
+    "published": "2026-12-18T03:15:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-18T18:13:51Z"
  },
  {
   "id": "t-147",
@@ -1419,6 +1482,38 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-18T16:20:02Z",
   "ingested": "2026-12-18T16:20:02Z"
+ },
+ {
+  "id": "x-eb76bf64d15ce58a",
+  "title": "Driver freed after car ends up in Limassol ditch",
+  "summary": "Firefighters freed a woman who was trapped in her car after it ended up in a ditch in Kato Polemidia in the Limassol district, on Thursday afternoon. She was freed using rescue equipment and handed ...",
+  "url": "https://en.philenews.com/local/kato-polemidia-limassol-driver-freed-car-ditch-fire-service-live/",
+  "date": "2026-12-17T16:00:00Z",
+  "first_seen": "2026-12-18T17:42:12Z",
+  "country": "Australia",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "image": "https://en.philenews.com/wp-content/uploads/2026/12/Driver-freed-after-car-ends-up-in-Limassol-ditch.jpg",
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Driver freed after car ends up in Limassol ditch",
+    "url": "https://en.philenews.com/local/kato-polemidia-limassol-driver-freed-car-ditch-fire-service-live/",
+    "outlet": "en.philenews",
+    "lang": "en",
+    "published": "2026-12-17T16:00:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-18T18:13:51Z"
  },
  {
   "id": "x-4e08e1f6bd450aa7",
