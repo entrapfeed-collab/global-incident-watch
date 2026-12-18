@@ -428,6 +428,37 @@
   "ingested": "2026-12-18T13:37:56Z"
  },
  {
+  "id": "x-8c4c963eee0e9f09",
+  "title": "Fatal accident on the A7 near Uttrichshausen: three people trapped in a car",
+  "summary": "One person dies, four others are seriously injured - 120 emergency services on site - Bundeswehr soldiers provide first aid...",
+  "url": "https://www.vogelsberger-zeitung.de/2026/12/18/toedlicher-unfall-auf-a-7-bei-uttrichshausen-drei-personen-in-pkw-eingeklemmt/",
+  "date": "2026-12-18T08:12:00Z",
+  "first_seen": "2026-12-18T16:44:15Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "image": "https://www.vogelsberger-zeitung.de/wp-content/uploads/2026/12/2026-12-18-A7-Unfall-Uttrichshausen_FDM_001.jpg",
+  "lang": "de",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Fatal accident on the A7 near Uttrichshausen: three people trapped in a car",
+    "url": "https://www.vogelsberger-zeitung.de/2026/12/18/toedlicher-unfall-auf-a-7-bei-uttrichshausen-drei-personen-in-pkw-eingeklemmt/",
+    "outlet": "Vogelsberger Zeitung",
+    "lang": "de",
+    "published": "2026-12-18T08:12:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-18T17:18:26Z"
+ },
+ {
   "id": "e-142",
   "title": "이마트 포항점 비상구부터 전기차 충전시설까지…포항남부소방서 화재안전 점검",
   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZOXJhN0NJSEtHaXo0OGM3cm11MVB6dU54aGJEeEJ4cXU1dXpQdnRxMUxrcFVEQk90RmZQdFU2R0JZZy1wR1B1LUdvTU5HRENJMzVlOVpTeG9CQQ?oc=5",
