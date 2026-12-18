@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-c01963547cda2826",
+  "title": "Rescue a person trapped after an accident on the A-7 between Torrent and Picassent",
+  "summary": "Rescue a person trapped after an accident on the A-7 between Torrent and Picassent elperiodic.com",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUGZlQU9lN1YzOEd1LUFQZ0l0OUl0bE5aZ1QxNXkwTVEyYVFCaW5JbF90SVF0SjhUU1pKcHNiOU9zYXBGNTRQSU5NbFJaXzBRV1RWeUNmS3RPY2RoLWdzZHZOcU5QZ2RKUTZfNDI2dThwY1Z4RVJQV2FBSDVnUGJkZnl0SGtXUElyUlN2aHZJaW0tWXpvYWJvRlRmZHRoNlhTZjliZ2Z6c005VDQ?oc=5",
+  "date": "2026-12-18T09:42:21Z",
+  "first_seen": "2026-12-18T09:53:10Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad"
+  ],
+  "lang": "oc",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Rescue a person trapped after an accident on the A-7 between Torrent and Picassent",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUGZlQU9lN1YzOEd1LUFQZ0l0OUl0bE5aZ1QxNXkwTVEyYVFCaW5JbF90SVF0SjhUU1pKcHNiOU9zYXBGNTRQSU5NbFJaXzBRV1RWeUNmS3RPY2RoLWdzZHZOcU5QZ2RKUTZfNDI2dThwY1Z4RVJQV2FBSDVnUGJkZnl0SGtXUElyUlN2aHZJaW0tWXpvYWJvRlRmZHRoNlhTZjliZ2Z6c005VDQ?oc=5",
+    "outlet": "elperiodic.com",
+    "lang": "oc",
+    "published": "2026-12-18T09:42:21Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-18T10:25:30Z"
+ },
+ {
   "id": "e-125",
   "title": "BYD-Elektroauto brennt an Flash-Charging-Station",
   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMy0xTEFHZXhQQk9aZ2ZsRUVWb3BQRlBLbm5aQ0hGeHkxN1VVdDN4eEE0aVBRUWZQcmoybXZJclVsLXlKSXdERHFMUUZ1aEFjM21GYzJtSW5scUdGZ3NhNEFDenlfN0NjU2l4VE11UVRDaGxuOHJwSkNCSDhsSjBSSDRkQXBMRVlTcnVoeUYyYUlQT1lyR1lhQjhn?oc=5",
