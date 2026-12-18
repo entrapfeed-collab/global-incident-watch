@@ -13,6 +13,14 @@ window.GIW_CONFIG = {
     communityCategory: "General",
     communityCategoryId: "DIC_kwDOWVwmgc4DNoHd"
   },
+  // Contact / feedback form on the About page. Submissions go through FormSubmit (formsubmit.co)
+  // and are emailed to this address. After the first submission, FormSubmit sends a one-time
+  // activation email to this inbox; click it. FormSubmit then offers a random alias you can paste
+  // here instead, so the address is not shown in the page source.
+  contact: {
+    email: "entrapfeed@gmail.com",
+    endpoint: "https://formsubmit.co/ajax/entrapfeed@gmail.com"
+  },
   // Links shown on the extrication (GVEI) section.
   gvei: {
     facebookGroup: "",   // e.g. https://www.facebook.com/groups/...

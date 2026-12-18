@@ -66,7 +66,7 @@ p { margin: 0 0 0.9em; max-width: 72ch; }
 .nav a.nav-cta { background: var(--gold); color: var(--deep); font-weight: 600; margin-left: 6px; }
 .nav a.nav-cta:hover { background: #ffc552; color: var(--deep); }
 .nav-toggle { display: none; margin-left: auto; background: none; color: #fff; border: 1px solid #44567a; border-radius: var(--r-s); padding: 6px 12px; font: inherit; }
-@media (max-width: 1060px) {
+@media (max-width: 1140px) {
   .nav-toggle { display: block; }
   .nav { display: none; position: absolute; left: 0; right: 0; top: 67px; background: var(--deep); flex-direction: column; padding: 8px 16px 16px; }
   .nav.open { display: flex; }
@@ -241,13 +241,42 @@ pre { background: var(--deep); color: #dfe7f4; padding: 16px; border-radius: var
 /* footer */
 .footer { background: var(--deep); color: #b6c2d6; margin-top: 56px; padding: 40px 0 0; font-size: 0.95rem; }
 .footer a { color: #e6ecf5; }
-.footer-in { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 32px; }
+.footer-in { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 32px; }
 .footer-title { font-family: var(--display); font-size: 1.2rem; color: #fff; font-weight: 600; margin-bottom: 6px; }
 .footer-base { border-top: 1px solid #1d2d4a; margin-top: 24px; padding: 14px clamp(16px,3vw,32px); font-size: 0.82rem; }
-@media (max-width: 760px) { .footer-in { grid-template-columns: 1fr; } }
+@media (max-width: 960px) { .footer-in { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .footer-in { grid-template-columns: 1fr; } }
+.footer-base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; }
+
+/* about + contact */
+.about-grid { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 36px; align-items: start; }
+.about-photo { width: 100%; height: auto; aspect-ratio: 600 / 706; object-fit: cover; border-radius: var(--r-m); border-bottom: 5px solid var(--gold); box-shadow: 0 10px 30px rgba(9,22,41,.18); display: block; }
+.about-cap { margin-top: 12px; }
+.about-cap b { display: block; font-family: var(--display); font-size: 1.5rem; font-weight: 700; line-height: 1.1; }
+.about-role { color: var(--x); font-family: var(--display); font-weight: 600; font-size: 1.15rem; letter-spacing: .02em; text-transform: uppercase; margin: 4px 0 18px; }
+.cred-list { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 8px; }
+.cred-list li { padding-left: 16px; position: relative; font-size: 0.97rem; }
+.cred-list li::before { content: ""; position: absolute; left: 0; top: .62em; width: 7px; height: 7px; background: var(--gold); border-radius: 1px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.chip { background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 3px 11px; font-size: 0.85rem; }
+@media (max-width: 760px) { .about-grid { grid-template-columns: 1fr; } .about-photo { max-width: 300px; } }
+.form { display: grid; gap: 14px; }
+.form-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 14px; }
+.form label { display: grid; gap: 5px; font-weight: 600; font-size: 0.95rem; }
+.form label span.opt { font-weight: 400; color: var(--muted); }
+.form input, .form select, .form textarea { font: inherit; font-size: 1rem; padding: 10px 12px; border: 1px solid #b9c3d3; border-radius: var(--r-s); background: var(--paper); color: var(--ink); width: 100%; }
+.form textarea { min-height: 150px; resize: vertical; }
+.form input:focus, .form select:focus, .form textarea:focus { outline: 3px solid var(--gold); outline-offset: 0; border-color: var(--navy); }
+.form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.form-status { border-radius: var(--r-s); padding: 12px 14px; font-size: 0.95rem; }
+.form-status.ok { background: #e4f5ea; border: 1px solid #9fd5b2; color: #145c32; }
+.form-status.err { background: #fdeceA; border: 1px solid #f0b0a5; color: #8a2414; }
+.btn[disabled] { opacity: .6; cursor: wait; }
 
 /* first-load reveal on the home map only */
 @media (prefers-reduced-motion: no-preference) {
   .map-box .pin { animation: pin-in .6s ease-out both; }
   @keyframes pin-in { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
 }
+.contact-grid { grid-template-columns: minmax(0,3fr) minmax(0,2fr); }
+@media (max-width: 860px) { .contact-grid { grid-template-columns: 1fr; } }

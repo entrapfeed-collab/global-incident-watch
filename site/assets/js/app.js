@@ -563,6 +563,90 @@
     </div></div>`;
   }
 
+  function viewAbout(sub) {
+    setTitle(sub === 'contact' ? 'Contact & feedback' : 'About');
+    const C = CFG.contact || {};
+    main.innerHTML = `<div class="wrap">
+      <div class="section"><h1 style="font-size:var(--step-3)">About Global Incident Watch</h1>
+      <p class="muted" style="margin-top:10px">A responder-built, responder-run log of the incidents that shape how we train and operate: vehicle extrications, tunnel fires and crashes, and EV and lithium-ion battery events worldwide.</p></div>
+
+      <div class="panel" style="padding:clamp(20px,3vw,34px)"><div class="about-grid">
+        <div>
+          <img class="about-photo" src="assets/img/keith-badler.jpg" alt="Keith Badler in turnout gear and a white chief's helmet" width="600" height="706" loading="lazy">
+          <div class="about-cap"><b>Keith Badler</b><span class="small muted">Creator &amp; editor</span></div>
+        </div>
+        <div>
+          <h2 style="font-size:var(--step-2)">Meet the creator</h2>
+          <p class="about-role">Fire officer &middot; Tunnel operations &middot; Rescue instructor</p>
+          <p>Keith Badler has served in the fire service for more than 32 years. He joined the Robertsville Volunteer Fire Company #1 (Marlboro Township, New Jersey) in 1993, served as its Fire Chief for 14 years, and is currently Assistant Chief.</p>
+          <p>Professionally, Keith is a Tour Manager and Tunnel Operations Supervisor at the Lincoln Tunnel. Before that he spent eight years as a Senior Technical Trainer, teaching firefighting, vehicle rescue, and towing and recovery for tunnel and roadway emergencies, after starting his career as a Tunnel and Bridge Agent.</p>
+          <p>He works on the standards side as well. He sits on the NFPA 1701 committee drafting the <i>Guide for Firefighting Operations at Electric Vehicle Incidents</i>, the NFPA Technical Committee on Fundamentals of Fire Control Within a Structure Utilizing Fire Dynamics, and the SAE J2990 First and Second Responders Task Force on Electric and Hybrid Vehicles. He is also a member of the CTIF Tunnel Fires Working Group and the Delaware Valley Electric Vehicle Task Force.</p>
+          <p>Global Incident Watch grew out of that work. The best training material is often what another department handled last week, but most of those lessons never travel past a local news story. This site gathers them in one place so crews everywhere can learn from them.</p>
+          <div class="grid-2" style="gap:20px;margin-top:18px">
+            <div><h3>Committees &amp; working groups</h3><ul class="cred-list">
+              <li>NFPA 1701: EV firefighting operations guide</li>
+              <li>NFPA TC: Fire Control Utilizing Fire Dynamics</li>
+              <li>SAE J2990 First &amp; Second Responders Task Force</li>
+              <li>CTIF Tunnel Fires Working Group (U.S. road tunnels)</li>
+              <li>Delaware Valley EV Task Force</li></ul></div>
+            <div><h3>Certifications</h3><div class="chips">
+              ${['Fire Instructor II (Pro Board)', 'Fire Officer I', 'NJ Firefighter II', 'Fire Inspector', 'EMT', 'NJ Level 3 Incident Manager', 'TIMS Instructor', 'WreckMaster 7/8', 'FAA Part 107 Drone Pilot'].map((c) => `<span class="chip">${esc(c)}</span>`).join('')}</div></div>
+          </div>
+          <p class="small muted" style="margin-top:22px">Global Incident Watch is an independent personal project. Views expressed here are Keith's own and do not represent any employer, agency or committee.</p>
+        </div>
+      </div></div>
+
+      <div class="section" id="contact"><div class="grid-2 contact-grid">
+        <div class="panel">
+          <h2 style="font-size:var(--step-2)">Contact &amp; feedback</h2>
+          <p class="muted" style="margin-top:8px">Questions, corrections, ideas for the site or a feed? Send a note. To submit a specific incident for the feeds, use <a href="#/report">Report an incident</a> instead.</p>
+          ${C.endpoint ? `<form class="form" id="contact-form" novalidate>
+            <div class="form-row">
+              <label>Name <input name="name" autocomplete="name" required maxlength="120"></label>
+              <label>Email <input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+            </div>
+            <div class="form-row">
+              <label>Topic <select name="topic">
+                <option>General feedback</option><option>Correction to an incident</option><option>Site problem or bug</option>
+                <option>Suggest a source or feed</option><option>Training or partnership</option><option>Media inquiry</option><option>Other</option></select></label>
+              <label><span>Department or organization <span class="opt">(optional)</span></span><input name="organization" autocomplete="organization" maxlength="160"></label>
+            </div>
+            <label>Message <textarea name="message" required maxlength="5000"></textarea></label>
+            <div class="hp" aria-hidden="true"><label>Leave this empty <input name="_honey" tabindex="-1" autocomplete="off"></label></div>
+            <div><button class="btn gold" type="submit">Send message</button></div>
+            <div class="form-status" id="contact-status" role="status" aria-live="polite" hidden></div>
+          </form>` : '<div class="notice"><p>The contact form is not set up yet.</p></div>'}
+        </div>
+        <div class="panel"><h3>Other ways to connect</h3><ul class="res-list" style="margin-top:10px">
+          <li><a href="#/community">Community discussions</a><span>Talk through incidents with responders worldwide</span></li>
+          <li><a href="#/report">Report an incident</a><span>Send in a tunnel, EV or extrication incident the feeds missed</span></li>
+          ${CFG.repo ? `<li><a href="https://github.com/${esc(CFG.repo)}" target="_blank" rel="noopener">Project on GitHub</a><span>Source code, data and issue tracker</span></li>` : ''}
+        </ul><p class="small muted" style="margin-top:14px">Your name and email are used only to reply to you. They are not published or shared.</p></div>
+      </div></div>
+    </div>`;
+    const f = $('#contact-form');
+    if (f) f.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const st = $('#contact-status'), btn = f.querySelector('button[type=submit]');
+      const show = (cls, msg) => { st.className = 'form-status ' + cls; st.textContent = msg; st.hidden = false; };
+      if (!f.checkValidity()) { show('err', 'Please fill in your name, a valid email address and a message.'); f.reportValidity(); return; }
+      const fd = Object.fromEntries(new FormData(f).entries());
+      if (fd._honey) return; // bot
+      btn.disabled = true; btn.textContent = 'Sending…';
+      try {
+        const r = await fetch(C.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({ name: fd.name, email: fd.email, topic: fd.topic, organization: fd.organization || '', message: fd.message,
+            _replyto: fd.email, _subject: `GIW contact: ${fd.topic} — ${fd.name}`, _template: 'table', _honey: '', page: location.href }) });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok || j.success === 'false' || j.success === false) throw new Error(j.message || ('HTTP ' + r.status));
+        f.reset(); show('ok', 'Thanks, your message was sent. You will hear back by email if a reply is needed.');
+      } catch (err) {
+        show('err', `The message could not be sent (${err.message}). Please try again in a few minutes${C.email ? `, or email ${C.email}` : ''}.`);
+      } finally { btn.disabled = false; btn.textContent = 'Send message'; }
+    });
+    if (sub === 'contact') requestAnimationFrame(() => { const c = $('#contact'); if (c) c.scrollIntoView(); });
+  }
+
   // ---------- router
   function route(keepScroll) {
     const h = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
@@ -575,16 +659,18 @@
     else if (page === 'resources') viewResources();
     else if (page === 'data') viewData();
     else if (page === 'report') viewReport();
+    else if (page === 'about') viewAbout(rest[0]);
     else viewHome();
-    if (!keepScroll) window.scrollTo(0, 0);
+    if (!keepScroll && !(page === 'about' && rest[0] === 'contact')) window.scrollTo(0, 0);
   }
   $('.nav-toggle').addEventListener('click', (e) => { const o = $('#nav').classList.toggle('open'); e.currentTarget.setAttribute('aria-expanded', String(o)); });
-  let rz, lastW = window.innerWidth; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (Math.abs(window.innerWidth - lastW) < 40) return; lastW = window.innerWidth; if (!/incident|community|resources|data|report/.test(location.hash)) route(true); }, 300); });
+  let rz, lastW = window.innerWidth; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (Math.abs(window.innerWidth - lastW) < 40) return; lastW = window.innerWidth; if (!/incident|community|resources|data|report|about/.test(location.hash)) route(true); }, 300); });
 
   // hide photos whose source no longer loads
   document.addEventListener('error', (e) => { const t = e.target; if (t && t.tagName === 'IMG') { const tile = t.closest('.photo'); if (tile) tile.remove(); else t.style.display = 'none'; } }, true);
 
   // ---------- boot
+  { const y = new Date().getFullYear(), el = $('#copy-year'); if (el && y > 2026) el.textContent = '2026–' + y; }
   Promise.all([getJSON('data/incidents.json'), getJSON('data/stats.json').catch(() => null), getJSON('data/meta.json').catch(() => null), getJSON('data/reference/tunnel-history.json').catch(() => [])])
     .then(([inc, stats, meta, hist]) => {
       D.incidents = (inc.incidents || []).sort((a, b) => (dateOf(b) || '').localeCompare(dateOf(a) || ''));
