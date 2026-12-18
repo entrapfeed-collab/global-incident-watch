@@ -1,5 +1,41 @@
 [
  {
+  "id": "e-151",
+  "title": "Otoparkta elektrikli araç patladı: 7 araç tamamen yandı",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM2VXVmM3QXROeERGNWpWQzNzOEROQnJnUVNkTkhNRmVUQjU0SXFPVXFza2p4TEQ1SC1TM2FqOUZUVmVOOWdScjJXRkZQME96bEZOLUExdFJscVI4WEpVRG5JWmQyMTBGb3NvUTN5YlotZVhJcXFDMEFxa3NsaDFPM0lWbkFaQmQzbjZ5akZ1NVl4WWc1clFiTV9TaEk?oc=5",
+  "date": "2026-12-18T14:37:20Z",
+  "last_update": "2026-12-18T15:14:00Z",
+  "country": "Turkey",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Otoparkta elektrikli araç patladı: 7 araç tamamen yandı",
+    "title_original": "Otoparkta elektrikli araç patladı: 7 araç tamamen yandı",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM2VXVmM3QXROeERGNWpWQzNzOEROQnJnUVNkTkhNRmVUQjU0SXFPVXFza2p4TEQ1SC1TM2FqOUZUVmVOOWdScjJXRkZQME96bEZOLUExdFJscVI4WEpVRG5JWmQyMTBGb3NvUTN5YlotZVhJcXFDMEFxa3NsaDFPM0lWbkFaQmQzbjZ5akZ1NVl4WWc1clFiTV9TaEk?oc=5",
+    "outlet": "gdh dijital",
+    "lang": "tr",
+    "published": "2026-12-18T14:37:20Z"
+   },
+   {
+    "title": "Aksaray Merkez'de Elektrikli Araç Patladı, 7 Araç Yandı",
+    "title_original": "Aksaray Merkez'de Elektrikli Araç Patladı, 7 Araç Yandı",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZWJlR1NyQVJGaTRTbXFyZlF4OWtGYldoY1A5aWJGVlZ2cUNHdWtPbGtLN2RnUkU2R0NrTmdWQWdtaVhWekhaQzN0T2xKX0FGcVJRR2N5d0FMUUU0d3VnbUFlXzE1cDNaNzd2Tnl1NWVnckp6aWhEMW9OZ0hFTld0M2drZ0UyZTRCeFVqUFpSMWZ3Um5NWE1NdnRn0gFXQVVfeXFMUHJHOEZEaWJ6OXpxblBFMkk4U195cWpZUnotYVlxa3JIU1d2ckE0a0JCeVVYR0lQMU9vbzR0dm9FVEQ3Q0pTMFE3cThpUDhiUXVxdU83Tmtn?oc=5",
+    "outlet": "Mersin Haber",
+    "lang": "tr",
+    "published": "2026-12-18T15:14:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-18T19:28:06Z",
+  "ingested": "2026-12-18T19:28:06Z"
+ },
+ {
   "id": "x-043e3524b66e533d",
   "title": "Man Trapped And Seriously Injured In Indian Head Highway Crash, Two Hospitalized",
   "summary": "Man Trapped And Seriously Injured In Indian Head Highway Crash, Two Hospitalized The BayNet",
@@ -31,9 +67,9 @@
  },
  {
   "id": "e-139",
-  "title": "Tesla retire les robotaxis des routes rapides après un accident de Cybercab près d'Austin.",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EU0J5a21tNVM2UFY5UnhSUnVLY0cweXVBdzd6X3BURDV5c254VUtfUzgwejRmVTBSbjFTakhaNVdYRk9zU1NEUkk3YS1vVWh5U1RkTHpnQnlaSjNqeHdOMVFPbzYwckd3N0ZLNU1CcFFQa2dmclE?oc=5",
-  "date": "2026-12-18T12:31:37Z",
+  "title": "Tesla pulls robotaxis off faster roads after Cybercab crash near Austin",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40cWZYQjA4VVdlb1ltcDFaZEl4TWFyMDRWT2hYd3dQTFNNd3QzQXItdlZNSzVQQ2t2N3lqaGZGT1lqTHlNemhWWUdzWmtob3ZsVWhLOTYwZU5ROUpWcnc0QlZyeHB1N1RtZzVRNWN1OE1GQQ?oc=5",
+  "date": "2026-12-18T12:29:04Z",
   "last_update": "2026-12-18T12:31:37Z",
   "country": "France",
   "category": "passenger EV",
@@ -44,6 +80,14 @@
   "vehicle": "Tesla",
   "lang": "fr",
   "sources": [
+   {
+    "title": "Tesla pulls robotaxis off faster roads after Cybercab crash near Austin",
+    "title_original": "Tesla pulls robotaxis off faster roads after Cybercab crash near Austin",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40cWZYQjA4VVdlb1ltcDFaZEl4TWFyMDRWT2hYd3dQTFNNd3QzQXItdlZNSzVQQ2t2N3lqaGZGT1lqTHlNemhWWUdzWmtob3ZsVWhLOTYwZU5ROUpWcnc0QlZyeHB1N1RtZzVRNWN1OE1GQQ?oc=5",
+    "outlet": "Quartz",
+    "lang": "en",
+    "published": "2026-12-18T12:29:04Z"
+   },
    {
     "title": "Tesla retire les robotaxis des routes rapides après un accident de Cybercab près d'Austin.",
     "title_original": "Tesla retire les robotaxis des routes rapides après un accident de Cybercab près d'Austin.",
@@ -56,14 +100,15 @@
   "feed": "ev",
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-18T13:37:56Z",
-  "ingested": "2026-12-18T13:37:56Z"
+  "ingested": "2026-12-18T13:37:56Z",
+  "title_original": "Tesla retire les robotaxis des routes rapides après un accident de Cybercab près d'Austin."
  },
  {
   "id": "e-132",
   "title": "Electric vehicle nightmare in indoor parking lot! It exploded like a bomb, 20 vehicles were damaged.",
   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU3hRYzV4QWFSREFzUDJGY3phX1p3MWlHbURoYUF0UmI5U1h5eWo4c1hfVkU2UFkwMEh2WDZLUDlUVTM5ZGJaenhJRFFXeDFLRDFMeV8yckZxd2U0dEpMXzEzWmwteU10OU1yV1puQmZuckhXMVBFUTVreHJVc0p2U3VaWGtCQVA1?oc=5",
   "date": "2026-12-18T12:20:34Z",
-  "last_update": "2026-12-18T12:20:34Z",
+  "last_update": "2026-12-18T18:11:15Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -79,12 +124,48 @@
     "outlet": "Haberler.com",
     "lang": "en",
     "published": "2026-12-18T12:20:34Z"
+   },
+   {
+    "title": "The electric vehicle exploded like a bomb, 20 vehicles were damaged.",
+    "title_original": "The electric vehicle exploded like a bomb, 20 vehicles were damaged.",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU3hRYzV4QWFSREFzUDJGY3phX1p3MWlHbURoYUF0UmI5U1h5eWo4c1hfVkU2UFkwMEh2WDZLUDlUVTM5ZGJaenhJRFFXeDFLRDFMeV8yckZxd2U0dEpMXzEzWmwteU10OU1yV1puQmZuckhXMVBFUTVreHJVc0p2U3VaWGtCQVA1?oc=5",
+    "outlet": "Haberler.com",
+    "lang": "en",
+    "published": "2026-12-18T18:11:15Z"
    }
   ],
   "feed": "ev",
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-18T13:37:56Z",
   "ingested": "2026-12-18T13:37:56Z"
+ },
+ {
+  "id": "e-148",
+  "title": "Scontro tra un furgone e un'auto elettrica sulla 233 a Induno: due feriti. I vigili del fuoco evitano l'incendio",
+  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNaUtrd3pPWHNKaXVvUmxkaG56R09xY2tzS3hCSVlzZU5vdU1ON2N2T3JBbkw2S05nbHppRzYxRGJFOTJtdTJJcHpRTF96ckxHYnFkY3k5MnBxa1p5Z2RXX0tjdEo1SUJtUVJpSVUxT3BXNVNvdlJaUE5MSElheGpTaDVTSlV5VXBCRHlYSXhiMXJhekc2VWxBOWtfbWVLeDdYZGV4RXE2TzFSOGZfdnVkRWIzc1ZDWnFwalRIbmdod05lcDlPYlhRc09tM2VZWDhmUVJWbWZZa0pqXzhNdUF6aXYtZlV4SnVybHJPOWtCNHhXcXljRC1UUjVVcTFhdk1EaGfSAYICQVVfeXFMTWlLa3d6T1hzSml1b1JsZGhuekdPcWNrc0t4QklZc2VOb3VNTjdjdk9yQW5MNktOZ2x6aUc2MURiRTkybXUySXB6UUxfenJMR2JxZGN5OTJwcWtaeWdkV19LY3RKNUlCbVFSaUlVMU9wVzVTb3ZSWlBOTEhJYXhqU2g1U0pVeVVwQkR5WEl4YjFyYXpHNlVsQTlrX21lS3g3WGRleEVxNk8xUjhmX3Z1ZEViM3NWQ1pxcGpUSG5naHdOZXA5T2JYUXNPbTNlWVg4ZlFSVm1mWWtKal84TXVBeml2LWZVeEp1cmxyTzlrQjR4V3F5Y0QtVFI1VXExYXZNRGhn?oc=5",
+  "date": "2026-12-18T12:03:48Z",
+  "last_update": "2026-12-18T12:03:48Z",
+  "country": "Italy",
+  "category": "passenger EV",
+  "types": [
+   "post-crash fire"
+  ],
+  "primary_type": "post-crash fire",
+  "lang": "it",
+  "sources": [
+   {
+    "title": "Scontro tra un furgone e un'auto elettrica sulla 233 a Induno: due feriti. I vigili del fuoco evitano l'incendio",
+    "title_original": "Scontro tra un furgone e un'auto elettrica sulla 233 a Induno: due feriti. I vigili del fuoco evitano l'incendio",
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNaUtrd3pPWHNKaXVvUmxkaG56R09xY2tzS3hCSVlzZU5vdU1ON2N2T3JBbkw2S05nbHppRzYxRGJFOTJtdTJJcHpRTF96ckxHYnFkY3k5MnBxa1p5Z2RXX0tjdEo1SUJtUVJpSVUxT3BXNVNvdlJaUE5MSElheGpTaDVTSlV5VXBCRHlYSXhiMXJhekc2VWxBOWtfbWVLeDdYZGV4RXE2TzFSOGZfdnVkRWIzc1ZDWnFwalRIbmdod05lcDlPYlhRc09tM2VZWDhmUVJWbWZZa0pqXzhNdUF6aXYtZlV4SnVybHJPOWtCNHhXcXljRC1UUjVVcTFhdk1EaGfSAYICQVVfeXFMTWlLa3d6T1hzSml1b1JsZGhuekdPcWNrc0t4QklZc2VOb3VNTjdjdk9yQW5MNktOZ2x6aUc2MURiRTkybXUySXB6UUxfenJMR2JxZGN5OTJwcWtaeWdkV19LY3RKNUlCbVFSaUlVMU9wVzVTb3ZSWlBOTEhJYXhqU2g1U0pVeVVwQkR5WEl4YjFyYXpHNlVsQTlrX21lS3g3WGRleEVxNk8xUjhmX3Z1ZEViM3NWQ1pxcGpUSG5naHdOZXA5T2JYUXNPbTNlWVg4ZlFSVm1mWWtKal84TXVBeml2LWZVeEp1cmxyTzlrQjR4V3F5Y0QtVFI1VXExYXZNRGhn?oc=5",
+    "outlet": "VareseNoi",
+    "lang": "it",
+    "published": "2026-12-18T12:03:48Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-18T19:28:06Z",
+  "ingested": "2026-12-18T19:28:06Z"
  },
  {
   "id": "x-cba3de1e4e9b9cae",
@@ -356,7 +437,7 @@
   "title": "Aksaray'da şarjdaki elektrikli araç patladı; 7 araç yandı",
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR3MzdlFoc3N3cVA2cU1hNmRaZTZDT1M0bVh1YTEwRHh4VUlIQ2dLbFA5cjVBbzdwb3o4RW9ObjlyWEZQcWxndzFZS3otaG1RSG9UQTJ0Q2g5OFhKZ1JWOGdqLUJ5LTIyWUctSEZ2Mkt6NGtEM1R4aExnbTAyWVI1OVhzVDhlVUdaMUxOVzVHakE2OTdRT2MtemdtVVp4VDllVTBQSFM2MNIBV0FVX3lxTE1uSjFCRUZXcGg2c1B4NS13Q2EwSFp0cGVYMkUyQ05mQUUxaUxjbUVOYjRITkNqdU5pUGhodExWc2t2Mk5QT3pKaTVsM2V1RkFsZWwwSnhXOA?oc=5",
   "date": "2026-12-18T09:05:00Z",
-  "last_update": "2026-12-18T12:23:00Z",
+  "last_update": "2026-12-18T18:18:56Z",
   "country": "Turkey",
   "category": "passenger EV",
   "types": [
@@ -414,18 +495,81 @@
     "published": "2026-12-18T11:20:16Z"
    },
    {
+    "title": "» Çin malı elektrikli otomobil şarj edilirken patladı, 20 araç yandı",
+    "title_original": "» Çin malı elektrikli otomobil şarj edilirken patladı, 20 araç yandı",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLVE3VWY0dVptUWFxYWc3dHN2SElYY1M0Y2xJcVRPTnJNUzRMQV8xS1RtMjNhNHphTTE1ZWF1cGIyZkhEZnZGc2FYTDNFNTVBTExTcUtyVmhtdlJ6UUpXaXVVQkxVSFZKcWd4MU9SazYtZ1gxeFA3dHdMWjBEZktVcG1fT3JNVjZsYU9NeVJvZEN0TXJNcGc?oc=5",
+    "outlet": "10Haber.net",
+    "lang": "tr",
+    "published": "2026-12-18T11:30:13Z"
+   },
+   {
     "title": "Sarj edilen elektrikli araç patladı: 7 araç tamamen yandı",
     "title_original": "Sarj edilen elektrikli araç patladı: 7 araç tamamen yandı",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWmRDNGRLSUdSR1ZfWXl0M3RhSjlBUnVUNDFuOFpjYkFHWk5GSUpOcFRLS3pMNzJWUGNhVUhCUVJtUEdQTW5Eek1sQ3BiYnRtdUNQc0xieEVvQjJJQ2RCSUhCZDRFQmV4SnBabFhaQUVQaHRNODZ4X1NncVRCZDVXOXFmY1lhUjF2cG14aFdCMFA3UTdmM0tLYno0Yk5xQWdPWFRHNFd3a9IBqgFBVV95cUxOb2k3VS1odzRNRmVsMFI2NU9CMTdlR3YyQnVCVnkxdEY5eS1RUHRWWDE5WVlwNXY1QjYtRndKb21Dd3h1S3dwb0FZWjBMcklhZHFrMl9DNU11OWNKdVpzLVgwcjAzclphbThGNzVqY3ZVdVBaaGx4X3llZ29pSTF5QkFGcUNCSm5oNkQ0QnMwRXFVYlNuY1U2NWk4WHdUd3RpODJWd3VkcTdsZw?oc=5",
     "outlet": "Bursada Bugün",
     "lang": "tr",
     "published": "2026-12-18T12:23:00Z"
+   },
+   {
+    "title": "Aksaray’da elektrikli otomobil şarj sırasında yandı: 13 araç hasar gördü",
+    "title_original": "Aksaray’da elektrikli otomobil şarj sırasında yandı: 13 araç hasar gördü",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNklyMHJNQ1QwNDk2d2EyWVh4OF9PU29FQ3hDekpBRS1NZ3VISUZseFdUb0hlNlFiQXo2cmtZMzJwZHpHVC1ZT1Z3UjlMWlhpeHlUTmhKamVDT20yZU1RejlMZkVmN0VJN1NOSVl4dVptZmwxMlByOWpXbkFVR1ZlZnZDMkpZMW9idFZEZXBvbG9OWGhNZl93WUQ5ZUIzLUVqTnRRajNrdERPRVZrVkR2M3dqZw?oc=5",
+    "outlet": "İnternet Haber",
+    "lang": "tr",
+    "published": "2026-12-18T17:55:00Z"
+   },
+   {
+    "title": "Aksaray'da elektrikli otomobil şarj sırasında yandı: 13 araç hasar gördü",
+    "title_original": "Aksaray'da elektrikli otomobil şarj sırasında yandı: 13 araç hasar gördü",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR3JZeE9KMkRidXg1eDdPUXIzTmNQV0hlaXVTdTBCcnhTZUxzNHNlckhPN01Rd3ZYd1J5NlV1TVBtbGtGTHdiTk9GRVdTeElRWkdjUTRqU0o1ZnBjMDhIMjY5UWgxZXlvOVRrNkh2d0ZiRldRM1dvaTgzVWpsdHN2UVR2VW1GaEpVNGlWZXp3QmM1RTN0bDV2VDB0ck1HWlFiNkYzYUZMVXV5aC1mSjAw?oc=5",
+    "outlet": "İşçi Haber",
+    "lang": "tr",
+    "published": "2026-12-18T17:57:54Z"
+   },
+   {
+    "title": "Aksaray'da şarjdaki Çin menşeli elektrikli araç patladı: 7 otomobil yandı, 20 araç hasar gördü",
+    "title_original": "Aksaray'da şarjdaki Çin menşeli elektrikli araç patladı: 7 otomobil yandı, 20 araç hasar gördü",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaUtURnFaZ1R5Rms5eVBkaXNrdmVGSVdQUjBYeUNxVTFBVTZPREJjMjhodU5peTFrSXNjZDY5TU4xNUMybHpOSTFyZVFKR0RibGNRUFdTZTBDdkFaaGxVMGsyclVvOHdvb0o5RUI0a0V3Zk9wQi1PR3l3dlpGZmRiRFlNS3N6b2JPOGRINk5SNFhNSHprSnU5Z3J4emhMUi1XWlJEOUtPb1JYcHR2T2pseHBxN0xNQk1qMHN3OTZ3?oc=5",
+    "outlet": "EHA Medya",
+    "lang": "tr",
+    "published": "2026-12-18T18:18:56Z"
    }
   ],
   "feed": "ev",
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-18T13:37:56Z",
   "ingested": "2026-12-18T13:37:56Z"
+ },
+ {
+  "id": "x-2ba54383403e7999",
+  "title": "Accident in Charente-Maritime: two dead after a head-on collision between two vehicles in Boutenac-Touvent",
+  "summary": "A terrible accident took place this Friday, December 18, 2026 on departmental road 730 involving two vehicles. The toll is heavy with two victims and a third in the process of being extricated...",
+  "url": "https://www.sudouest.fr/charente-maritime/boutenac-touvent/charente-maritime-deux-personnes-decedees-dans-un-accident-de-la-route-a-boutenac-touvent-31969196.php",
+  "date": "2026-12-18T08:23:00Z",
+  "first_seen": "2026-12-18T18:54:02Z",
+  "country": "France",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "désincarcér"
+  ],
+  "image": "https://media.sudouest.fr/31969196/1200x600/sudouest-photo-1-35500904.jpg",
+  "lang": "fr",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Accident in Charente-Maritime: two dead after a head-on collision between two vehicles in Boutenac-Touvent",
+    "url": "https://www.sudouest.fr/charente-maritime/boutenac-touvent/charente-maritime-deux-personnes-decedees-dans-un-accident-de-la-route-a-boutenac-touvent-31969196.php",
+    "outlet": "SudOuest.fr",
+    "lang": "fr",
+    "published": "2026-12-18T08:23:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-18T19:28:06Z"
  },
  {
   "id": "x-8c4c963eee0e9f09",
@@ -514,6 +658,35 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-18T13:37:56Z",
   "ingested": "2026-12-18T13:37:56Z"
+ },
+ {
+  "id": "e-149",
+  "title": "Pożar BYD podczas ultraszybkiego ładowania w Chinach",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOE9XTUVhLUpkMnViZ0dqY2VhV29ONFkxZHdnSzdGMFJRMGd4NGVySTlXZ3o3RHVRT0RaSklzYW5XVjI0ZFdFbzVlSi1PMFI4MjBXNnFRaXBKZWlHTmRadHpuNFU3ZDNUY243dWIwUmozZm4ydHcyN2ZYY294WkVXclg2QUxiVmdndEdfWVNDNTJMVEhPVFFTZlVxWHprTEE0Q2QzMjh2QS16ZW1VeHVaMDlXU2VKc3h6b05sa3RR?oc=5",
+  "date": "2026-12-18T07:16:58Z",
+  "last_update": "2026-12-18T07:16:58Z",
+  "country": "Poland",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "pl",
+  "sources": [
+   {
+    "title": "Pożar BYD podczas ultraszybkiego ładowania w Chinach",
+    "title_original": "Pożar BYD podczas ultraszybkiego ładowania w Chinach",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOE9XTUVhLUpkMnViZ0dqY2VhV29ONFkxZHdnSzdGMFJRMGd4NGVySTlXZ3o3RHVRT0RaSklzYW5XVjI0ZFdFbzVlSi1PMFI4MjBXNnFRaXBKZWlHTmRadHpuNFU3ZDNUY243dWIwUmozZm4ydHcyN2ZYY294WkVXclg2QUxiVmdndEdfWVNDNTJMVEhPVFFTZlVxWHprTEE0Q2QzMjh2QS16ZW1VeHVaMDlXU2VKc3h6b05sa3RR?oc=5",
+    "outlet": "KarloBag.eu",
+    "lang": "pl",
+    "published": "2026-12-18T07:16:58Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-18T19:28:06Z",
+  "ingested": "2026-12-18T19:28:06Z"
  },
  {
   "id": "e-137",
@@ -780,6 +953,37 @@
   "ingested": "2026-12-18T18:13:51Z"
  },
  {
+  "id": "x-adb7fc96437b9525",
+  "title": "Accident on the L3069",
+  "summary": "There was a serious accident with several people trapped on the A7 near Kalbach-Uttrichshausen (Fulda district) on Friday around 11:15 a.m. in the southbound direction. The highway is fully loaded in both directions...",
+  "url": "https://osthessen-news.de/n11805226/toedlicher-frontalzusammenstoss-auf-der-a7-vier-menschen-schwer-verletzt.html",
+  "date": "2026-12-18T03:15:00Z",
+  "first_seen": "2026-12-18T18:53:58Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "image": "https://oshessen-news.b-cdn.net/images/26/12/xl/11805226-261218-kalbach-uttrichshausen-a7-unfall-t1-33.jpg?crop=1280,721,0,133&width=1080",
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Accident on the L3069",
+    "url": "https://osthessen-news.de/n11805226/toedlicher-frontalzusammenstoss-auf-der-a7-vier-menschen-schwer-verletzt.html",
+    "outlet": "Osthessen|News",
+    "lang": "de",
+    "published": "2026-12-18T03:15:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-18T19:28:06Z"
+ },
+ {
   "id": "t-147",
   "title": "Watch Video: ‘Ask Maa Kali, We Need a Miracle’, Australian tunnel expert Arnold Dix on Trapped Workers’ Survival Chances in Asansol Mine; What’s the Status?",
   "url": "https://www.newsx.com/regionals/watch-video-ask-maa-kali-we-need-a-miracle-australian-tunnel-expert-arnold-dix-on-trapped-workers-survival-chances-in-asansol-mine-whats-the-status-299859/",
@@ -949,6 +1153,79 @@
   "ingested": "2026-12-18T13:37:56Z"
  },
  {
+  "id": "t-154",
+  "title": "Tunnel accident in Bogliasco, one person injured",
+  "title_original": "Incidente in galleria a Bogliasco, un ferito",
+  "url": "https://www.primocanale.it/cronaca/74911-incidente-stradale-galleria-bogliasco-feriti.html",
+  "date": "2026-12-18T00:58:00Z",
+  "last_update": "2026-12-18T00:58:00Z",
+  "country": "Italy",
+  "types": [
+   "crash"
+  ],
+  "injured": 1,
+  "lang": "it",
+  "sources": [
+   {
+    "title": "Tunnel accident in Bogliasco, one person injured",
+    "title_original": "Incidente in galleria a Bogliasco, un ferito",
+    "url": "https://www.primocanale.it/cronaca/74911-incidente-stradale-galleria-bogliasco-feriti.html",
+    "outlet": "Primocanale",
+    "lang": "it",
+    "published": "2026-12-18T00:58:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-18T19:28:06Z",
+  "ingested": "2026-12-18T19:28:06Z"
+ },
+ {
+  "id": "t-153",
+  "title": "Head-on collision between two cars in the Bogliasco tunnel; one person injured and taken to San Martino hospital",
+  "title_original": "Frontale tra due auto nella galleria di Bogliasco, un ferito al San Martino",
+  "url": "https://genovaquotidiana.com/2026/12/18/scontro-frontale-nella-galleria-dellaurelia-a-bogliasco-un-ferito-al-san-martino/",
+  "date": "2026-12-18T00:35:00Z",
+  "last_update": "2026-12-18T09:11:00Z",
+  "country": "Italy",
+  "tunnel": "Galleria Bogliasco",
+  "types": [
+   "crash"
+  ],
+  "injured": 1,
+  "lang": "it",
+  "sources": [
+   {
+    "title": "Head-on collision in the Aurelia tunnel in Bogliasco; one person injured and taken to San Martino hospital",
+    "title_original": "Scontro frontale nella galleria dell’Aurelia a Bogliasco, un ferito al San Martino",
+    "url": "https://genovaquotidiana.com/2026/12/18/scontro-frontale-nella-galleria-dellaurelia-a-bogliasco-un-ferito-al-san-martino/",
+    "outlet": "GenovaQuotidiana",
+    "lang": "it",
+    "published": "2026-12-18T00:35:00Z"
+   },
+   {
+    "title": "Head-on collision between cars in the Bogliasco tunnel, one person injured and traffic problems",
+    "title_original": "Frontale tra auto nella galleria di Bogliasco, un ferito e problemi per la viabilità",
+    "url": "https://www.msn.com/it-it/notizie/other/frontale-tra-auto-nella-galleria-di-bogliasco-un-ferito-e-problemi-per-la-viabilit%C3%A0/ar-AA2jS5XU",
+    "outlet": "Genova24 on MSN",
+    "lang": "it",
+    "published": "2026-12-18T08:18:43Z"
+   },
+   {
+    "title": "Head-on collision between two cars in the Bogliasco tunnel; one person injured and taken to San Martino hospital",
+    "title_original": "Frontale tra due auto nella galleria di Bogliasco, un ferito al San Martino",
+    "url": "https://www.genovatoday.it/cronaca/incidente-stradale/incidente-galleria-bogliasco-scontro-frontale-aurelia-ferito.html",
+    "outlet": "GenovaToday",
+    "lang": "it",
+    "published": "2026-12-18T09:11:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-18T19:28:06Z",
+  "ingested": "2026-12-18T19:28:06Z"
+ },
+ {
   "id": "x-bcb78cff3fdd5a22",
   "title": "Weilmünster: Fire brigade frees trapped person after accident on L3025",
   "summary": "After an accident in Weilmünster, the fire department frees a person trapped in the car. A rescue helicopter is also in use. The person involved was slightly injured.",
@@ -979,6 +1256,37 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-18T08:32:20Z"
+ },
+ {
+  "id": "x-d56fd58e4ef49305",
+  "title": "Clash with four trucks leaves driver trapped in wreckage on BR-116, in Monte Castelo",
+  "summary": "The driver, around 35 years old, was trapped in the cabin and taken to the hospital; accident was on Thursday night...",
+  "url": "https://www.topelegance.com.br/transito/engavetamento-com-quatro-caminhoes-deixa-motorista-preso-as-ferragens-na-br-116-em-monte-castelo",
+  "date": "2026-12-17T23:19:00Z",
+  "first_seen": "2026-12-18T18:54:08Z",
+  "country": "Brazil",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "encarcerad",
+   "preso às ferragens"
+  ],
+  "lang": "pt",
+  "score": 10,
+  "sources": [
+   {
+    "title": "Clash with four trucks leaves driver trapped in wreckage on BR-116, in Monte Castelo",
+    "url": "https://www.topelegance.com.br/transito/engavetamento-com-quatro-caminhoes-deixa-motorista-preso-as-ferragens-na-br-116-em-monte-castelo",
+    "outlet": "TopElegance",
+    "lang": "pt",
+    "published": "2026-12-17T23:19:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-18T19:28:06Z"
  },
  {
   "id": "x-a368c7d3ad972ab4",
@@ -1068,6 +1376,35 @@
   "ingested": "2026-12-18T07:46:05Z"
  },
  {
+  "id": "e-145",
+  "title": "Fremont, CA – Minor Injuries Suffered in Car Collision on I-680 near Auto Mall Pkwy On-RampThe pileup took place around 2:29 p.m. on northbound I-680 just north of the Auto Mall Parkway on-ramp. Fremont, CA – Minor injuries were reported…",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQejh1eGtfZm4yMElISGNvbEtmM0U1S1VCQlNUWlNidklHR2Y4ZVFGM1hpZFB6VUpTVHo5aXF1ZW9Ud1NFTUFrNXRZanp5UWZvMmhsSU1Ic3A4bC1YV1M1SldVMW5oUzJfeGZ1WXZ5bmtBbDJsUHVfUlNCTzZuYWNCd3pUd3RGNGVNSmtubFpVMDVZVGdhaG9FX2xpbHItMk9hWUpXTjRTcXBpckpKSjUxV3hjcDBNSFFrYlR0Z0kxbTZoUGEtZWNPMHZQNFZ0UnFYMHoyVjV3OVBMS1JnNU9n?oc=5",
+  "date": "2026-12-17T19:40:59Z",
+  "last_update": "2026-12-17T19:40:59Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Fremont, CA – Minor Injuries Suffered in Car Collision on I-680 near Auto Mall Pkwy On-RampThe pileup took place around 2:29 p.m. on northbound I-680 just north of the Auto Mall Parkway on-ramp. Fremont, CA – Minor injuries were reported…",
+    "title_original": "Fremont, CA – Minor Injuries Suffered in Car Collision on I-680 near Auto Mall Pkwy On-RampThe pileup took place around 2:29 p.m. on northbound I-680 just north of the Auto Mall Parkway on-ramp. Fremont, CA – Minor injuries were reported…",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQejh1eGtfZm4yMElISGNvbEtmM0U1S1VCQlNUWlNidklHR2Y4ZVFGM1hpZFB6VUpTVHo5aXF1ZW9Ud1NFTUFrNXRZanp5UWZvMmhsSU1Ic3A4bC1YV1M1SldVMW5oUzJfeGZ1WXZ5bmtBbDJsUHVfUlNCTzZuYWNCd3pUd3RGNGVNSmtubFpVMDVZVGdhaG9FX2xpbHItMk9hWUpXTjRTcXBpckpKSjUxV3hjcDBNSFFrYlR0Z0kxbTZoUGEtZWNPMHZQNFZ0UnFYMHoyVjV3OVBMS1JnNU9n?oc=5",
+    "outlet": "Facebook",
+    "lang": "en",
+    "published": "2026-12-17T19:40:59Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-18T19:28:06Z",
+  "ingested": "2026-12-18T19:28:06Z"
+ },
+ {
   "id": "x-05292fe2705954ae",
   "title": "Speedometer of car in fatal Charlottesville crash pinned at 100 mph - Richmond Times-Dispatch",
   "summary": "Speedometer of car in fatal Charlottesville crash pinned at 100 mph Richmond Times-Dispatch",
@@ -1125,106 +1462,6 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-18T01:40:17Z",
   "ingested": "2026-12-18T01:40:17Z"
- },
- {
-  "id": "t-142",
-  "title": "The Louise Tunnel closed after an accident",
-  "title_original": "Le tunnel Louise fermé après un accident",
-  "url": "https://www.7sur7.be/belgique/le-tunnel-louise-ferme-plusieurs-heures-apres-un-accident-avec-delit-de-fuite~a47757fc/",
-  "date": "2026-12-17T17:59:00Z",
-  "last_update": "2026-12-18T07:46:00Z",
-  "country": "Belgium",
-  "tunnel": "Louise Tunnel",
-  "types": [
-   "crash"
-  ],
-  "lang": "fr",
-  "sources": [
-   {
-    "title": "The Louise Tunnel closed for several hours after a hit-and-run accident",
-    "title_original": "Le tunnel Louise fermé plusieurs heures après un accident avec délit de fuite",
-    "url": "https://www.7sur7.be/belgique/le-tunnel-louise-ferme-plusieurs-heures-apres-un-accident-avec-delit-de-fuite~a47757fc/",
-    "outlet": "7sur7.be",
-    "lang": "fr",
-    "published": "2026-12-17T17:59:00Z"
-   },
-   {
-    "title": "The Louise Tunnel closed after an accident",
-    "title_original": "Le tunnel Louise fermé après un accident",
-    "url": "https://www.dhnet.be/regions/bruxelles/bruxelles-mobilite/2026/12/18/le-tunnel-louise-ferme-apres-un-accident-JKU6IY5ALBAZTFLKQG5UZPSX4U/",
-    "outlet": "DH Les Sports+",
-    "lang": "fr",
-    "published": "2026-12-18T03:37:00Z"
-   },
-   {
-    "title": "Brussels: The Louise Tunnel closed to traffic following an accident",
-    "title_original": "Bruxelles : le tunnel Louise fermé à la circulation après un accident",
-    "url": "https://www.lavenir.net/regions/bruxelles/bruxelles/2026/12/18/bruxelles-le-tunnel-louise-ferme-a-la-circulation-apres-un-accident-S2GQH22H4NB4HLB6M7ZYWLLRAM/",
-    "outlet": "L'Avenir",
-    "lang": "fr",
-    "published": "2026-12-18T03:44:00Z"
-   },
-   {
-    "title": "The Louise Tunnel closed to traffic in the direction of Midi after an accident",
-    "title_original": "Le tunnel Louise fermé à la circulation en direction de Midi après un accident",
-    "url": "https://bx1.be/categories/mobilite/le-tunnel-louise-ferme-a-la-circulation-en-direction-de-midi-apres-un-accident/",
-    "outlet": "BX1",
-    "lang": "fr",
-    "published": "2026-12-18T03:52:00Z"
-   },
-   {
-    "title": "Brussels: The Louise Tunnel closed to traffic in the direction of Midi following an accident",
-    "title_original": "Bruxelles : le tunnel Louise fermé à la circulation en direction de Midi après un accident",
-    "url": "https://www.dhnet.be/dernieres-depeches/2026/12/18/bruxelles-le-tunnel-louise-ferme-a-la-circulation-en-direction-de-midi-apres-un-accident-7S76ZNQZEJFT7J6VZGWYKK5C3Q/",
-    "outlet": "DH Les Sports+",
-    "lang": "fr",
-    "published": "2026-12-18T04:16:00Z"
-   },
-   {
-    "title": "Brussels: The Louise Tunnel, which was closed to traffic following an accident, is now open",
-    "title_original": "Bruxelles : le tunnel Louise, fermé à la circulation après un accident, est désormais ouvert",
-    "url": "https://www.lesoir.be/789212/article/2026-12-18/bruxelles-le-tunnel-louise-ferme-la-circulation-apres-un-accident-est-desormais",
-    "outlet": "Le Soir",
-    "lang": "fr",
-    "published": "2026-12-18T04:43:00Z"
-   },
-   {
-    "title": "Louise Tunnel closed to traffic in the direction of Midi following an accident",
-    "title_original": "Tunnel Louise fermé à la circulation en direction de Midi suite à un accident",
-    "url": "https://www.sudinfo.be/id1242509/article/2026-12-18/tunnel-louise-ferme-la-circulation-en-direction-de-midi-suite-un-accident",
-    "outlet": "Sudinfo.be",
-    "lang": "fr",
-    "published": "2026-12-18T04:49:00Z"
-   },
-   {
-    "title": "The Louise Tunnel closed to traffic after an accident",
-    "title_original": "Le tunnel Louise fermé à la circulation après un accident",
-    "url": "https://www.bruxellestoday.be/actualite/tunnel-louise-accident-pompiers-ferme-circulation.html",
-    "outlet": "bruxellestoday",
-    "lang": "fr",
-    "published": "2026-12-18T05:34:00Z"
-   },
-   {
-    "title": "Brussels: The Louise Tunnel closed for several hours following a hit-and-run accident",
-    "title_original": "Bruxelles : le tunnel Louise fermé plusieurs heures après un accident avec délit de fuite",
-    "url": "https://www.msn.com/fr-be/actualite/other/bruxelles-le-tunnel-louise-ferm%C3%A9-plusieurs-heures-apr%C3%A8s-un-accident-avec-d%C3%A9lit-de-fuite/ar-AA2jRFIQ",
-    "outlet": "Belga via MSN",
-    "lang": "fr",
-    "published": "2026-12-18T07:02:09Z"
-   },
-   {
-    "title": "A hit-and-run accident causes the Louise Tunnel to be closed for a significant part of Friday",
-    "title_original": "Un accident avec délit de fuite provoque la fermeture du tunnel Louise pendant une bonne partie de la journée de vendredi",
-    "url": "https://www.sudinfo.be/id1242509/article/2026-12-18/un-accident-avec-delit-de-fuite-provoque-la-fermeture-du-tunnel-louise-pendant",
-    "outlet": "Sudinfo.be",
-    "lang": "fr",
-    "published": "2026-12-18T07:46:00Z"
-   }
-  ],
-  "feed": "tunnel",
-  "source_name": "Tunnel Incident Monitor",
-  "first_seen": "2026-12-18T13:37:56Z",
-  "ingested": "2026-12-18T13:37:56Z"
  },
  {
   "id": "x-bf0f3c774fd73f66",
@@ -1366,6 +1603,114 @@
     "outlet": "Nice-Matin",
     "lang": "fr",
     "published": "2026-12-17T16:06:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-18T13:37:56Z",
+  "ingested": "2026-12-18T13:37:56Z"
+ },
+ {
+  "id": "t-142",
+  "title": "Louise Tunnel closed for hours after hit-and-run accident",
+  "title_original": "Le tunnel Louise fermé après un accident",
+  "url": "https://www.brusselstimes.com/belgium/2456958/louise-tunnel-closed-for-hours-after-hit-and-run-accident/",
+  "date": "2026-12-17T16:00:00Z",
+  "last_update": "2026-12-18T07:46:00Z",
+  "country": "Belgium",
+  "tunnel": "Louise Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Louise Tunnel closed for hours after hit-and-run accident",
+    "title_original": "Louise Tunnel closed for hours after hit-and-run accident",
+    "url": "https://www.brusselstimes.com/belgium/2456958/louise-tunnel-closed-for-hours-after-hit-and-run-accident/",
+    "outlet": "The Brussels Times",
+    "lang": "en",
+    "published": "2026-12-17T16:00:00Z"
+   },
+   {
+    "title": "The Louise Tunnel closed for several hours after a hit-and-run accident",
+    "title_original": "Le tunnel Louise fermé plusieurs heures après un accident avec délit de fuite",
+    "url": "https://www.7sur7.be/belgique/le-tunnel-louise-ferme-plusieurs-heures-apres-un-accident-avec-delit-de-fuite~a47757fc/",
+    "outlet": "7sur7.be",
+    "lang": "fr",
+    "published": "2026-12-17T17:59:00Z"
+   },
+   {
+    "title": "The Louise Tunnel closed after an accident",
+    "title_original": "Le tunnel Louise fermé après un accident",
+    "url": "https://www.dhnet.be/regions/bruxelles/bruxelles-mobilite/2026/12/18/le-tunnel-louise-ferme-apres-un-accident-JKU6IY5ALBAZTFLKQG5UZPSX4U/",
+    "outlet": "DH Les Sports+",
+    "lang": "fr",
+    "published": "2026-12-18T03:37:00Z"
+   },
+   {
+    "title": "Brussels: The Louise Tunnel closed to traffic following an accident",
+    "title_original": "Bruxelles : le tunnel Louise fermé à la circulation après un accident",
+    "url": "https://www.lavenir.net/regions/bruxelles/bruxelles/2026/12/18/bruxelles-le-tunnel-louise-ferme-a-la-circulation-apres-un-accident-S2GQH22H4NB4HLB6M7ZYWLLRAM/",
+    "outlet": "L'Avenir",
+    "lang": "fr",
+    "published": "2026-12-18T03:44:00Z"
+   },
+   {
+    "title": "The Louise Tunnel closed to traffic in the direction of Midi after an accident",
+    "title_original": "Le tunnel Louise fermé à la circulation en direction de Midi après un accident",
+    "url": "https://bx1.be/categories/mobilite/le-tunnel-louise-ferme-a-la-circulation-en-direction-de-midi-apres-un-accident/",
+    "outlet": "BX1",
+    "lang": "fr",
+    "published": "2026-12-18T03:52:00Z"
+   },
+   {
+    "title": "Brussels: The Louise Tunnel closed to traffic in the direction of Midi following an accident",
+    "title_original": "Bruxelles : le tunnel Louise fermé à la circulation en direction de Midi après un accident",
+    "url": "https://www.dhnet.be/dernieres-depeches/2026/12/18/bruxelles-le-tunnel-louise-ferme-a-la-circulation-en-direction-de-midi-apres-un-accident-7S76ZNQZEJFT7J6VZGWYKK5C3Q/",
+    "outlet": "DH Les Sports+",
+    "lang": "fr",
+    "published": "2026-12-18T04:16:00Z"
+   },
+   {
+    "title": "Brussels: The Louise Tunnel, which was closed to traffic following an accident, is now open",
+    "title_original": "Bruxelles : le tunnel Louise, fermé à la circulation après un accident, est désormais ouvert",
+    "url": "https://www.lesoir.be/789212/article/2026-12-18/bruxelles-le-tunnel-louise-ferme-la-circulation-apres-un-accident-est-desormais",
+    "outlet": "Le Soir",
+    "lang": "fr",
+    "published": "2026-12-18T04:43:00Z"
+   },
+   {
+    "title": "Louise Tunnel closed to traffic in the direction of Midi following an accident",
+    "title_original": "Tunnel Louise fermé à la circulation en direction de Midi suite à un accident",
+    "url": "https://www.sudinfo.be/id1242509/article/2026-12-18/tunnel-louise-ferme-la-circulation-en-direction-de-midi-suite-un-accident",
+    "outlet": "Sudinfo.be",
+    "lang": "fr",
+    "published": "2026-12-18T04:49:00Z"
+   },
+   {
+    "title": "The Louise Tunnel closed to traffic after an accident",
+    "title_original": "Le tunnel Louise fermé à la circulation après un accident",
+    "url": "https://www.bruxellestoday.be/actualite/tunnel-louise-accident-pompiers-ferme-circulation.html",
+    "outlet": "bruxellestoday",
+    "lang": "fr",
+    "published": "2026-12-18T05:34:00Z"
+   },
+   {
+    "title": "Brussels: The Louise Tunnel closed for several hours following a hit-and-run accident",
+    "title_original": "Bruxelles : le tunnel Louise fermé plusieurs heures après un accident avec délit de fuite",
+    "url": "https://www.msn.com/fr-be/actualite/other/bruxelles-le-tunnel-louise-ferm%C3%A9-plusieurs-heures-apr%C3%A8s-un-accident-avec-d%C3%A9lit-de-fuite/ar-AA2jRFIQ",
+    "outlet": "Belga via MSN",
+    "lang": "fr",
+    "published": "2026-12-18T07:02:09Z"
+   },
+   {
+    "title": "A hit-and-run accident causes the Louise Tunnel to be closed for a significant part of Friday",
+    "title_original": "Un accident avec délit de fuite provoque la fermeture du tunnel Louise pendant une bonne partie de la journée de vendredi",
+    "url": "https://www.sudinfo.be/id1242509/article/2026-12-18/un-accident-avec-delit-de-fuite-provoque-la-fermeture-du-tunnel-louise-pendant",
+    "outlet": "Sudinfo.be",
+    "lang": "fr",
+    "published": "2026-12-18T07:46:00Z"
    }
   ],
   "feed": "tunnel",
@@ -2626,7 +2971,7 @@
   "title": "Une voiture électrique prend feu pendant qu'elle se recharge à une borne de recharge rapide.",
   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUUJkTURyNFU5NnRiaVg4UEZoa2oyemhybVAxa2hEWTgwQ1gycWUwLXB2NFdELWhHM2VqTGZaaU8yZ2tZZlA2LUMzaGFtQTZtOHVoanlnUjdhaUlzVTFDSHhkNTBId3BsbXNabEV3ajR3RnFFNDk5SGdZN3Utb3hOUi1R?oc=5",
   "date": "2026-12-17T08:13:11Z",
-  "last_update": "2026-12-18T07:16:58Z",
+  "last_update": "2026-12-18T08:51:15Z",
   "country": "France",
   "category": "passenger EV",
   "types": [
@@ -2653,19 +2998,35 @@
     "published": "2026-12-17T15:02:12Z"
    },
    {
+    "title": "Un véhicule électrique prend feu lors d'une recharge rapide en Chine.",
+    "title_original": "Un véhicule électrique prend feu lors d'une recharge rapide en Chine.",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYmhEVGRMdjBnOWFzdktyei02UFVMN3J4V2ZERE05eWttNzFQX3F6cVROV0ZFeHg1NUtYc3o2Mng2Y1NWQXFtRlllVlQ1aWNQdjJpOHBMLVZJdDVIbFZvQ1ZqcVM1QmM5TnRjT2MwQ2RDTlk2U21VNlFaZGRFbkF0dnNwWVU5enE1Qjdz?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "fr",
+    "published": "2026-12-18T06:50:31Z"
+   },
+   {
     "title": "Incendie d'une BYD pendant une recharge rapide en Chine",
     "title_original": "Incendie d'une BYD pendant une recharge rapide en Chine",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVDJRT2w3a2Z1VUtJMnBqamE0SjhVM3NnanhtaXIwcU9mZ2didHlBRHZmVjJIMi02MXFnZE83cEpwdko3bHhBTDNTcjl1MldFQ04zeEVLdFVBWkU2cVdJcS1zSHVlVUNmUmpYQU4zVGJZTWRXVUgtXzlyRHJkLUNYSUhyWUlabHlMZldfOUNxNDNocDFvQlVtemdIVWtHcExsYVlaV0cwWU1maHZPU2Y3RUdybzk3LVBYbC1iaUs5bw?oc=5",
     "outlet": "KarloBag.eu",
     "lang": "fr",
     "published": "2026-12-18T07:16:58Z"
+   },
+   {
+    "title": "La voiture électrique BYD Seal 06 a commencé à fumer puis a pris feu pendant sa recharge rapide.",
+    "title_original": "La voiture électrique BYD Seal 06 a commencé à fumer puis a pris feu pendant sa recharge rapide.",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVlh1SmxFck14QkhoOHYxNTFsdFd2Z01uYVhMdTEydkxZVWotUi1ZYnlSNS1qQUZMZGY1TGZpSWd1UkJ5Sl9kZzExUmFLRDdGNGMyOUZvWGJmWm9kUjVNamVHbFNPck5DWnJOdUZzdWdWT1R0UGVVMjBxbUw4SkIzVEJEeFliWmtDZmRFVFktanNVTkE?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "fr",
+    "published": "2026-12-18T08:51:15Z"
    }
   ],
   "feed": "ev",
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-17T13:42:01Z",
   "ingested": "2026-12-17T13:42:01Z",
-  "vehicle": "BYD"
+  "vehicle": "BYD SEAL"
  },
  {
   "id": "e-109",
@@ -3273,6 +3634,35 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-17T13:42:01Z",
   "ingested": "2026-12-17T13:42:01Z"
+ },
+ {
+  "id": "e-146",
+  "title": "Police: CT man found disoriented in Tesla, charged with OUI following crash on I-91",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWFlfb2U4TVdrZWlyLUVVN0JiY00xb0prUW16WmVHU1VoS2R3WVc5bW1VTUZhdXZEbUxWc2VIZlFfd1JkUjV1UUUyRkZnUTM5aHZ2aE5IUkZ2dDl4dUhIV2RpR1lScnBMNFZoaDZiOVpOcWFKVm5xbzZ3UURVRTdyQ3otb0lQeV9FNXRwdjh0TS1RdWlZWF9DMjNOYThDTjMzN3pGOG12U2dYUXFhekhOeDlGQnpxb1BLRzR0STJZY2prZw?oc=5",
+  "date": "2026-12-17T02:31:58Z",
+  "last_update": "2026-12-17T02:31:58Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Police: CT man found disoriented in Tesla, charged with OUI following crash on I-91",
+    "title_original": "Police: CT man found disoriented in Tesla, charged with OUI following crash on I-91",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWFlfb2U4TVdrZWlyLUVVN0JiY00xb0prUW16WmVHU1VoS2R3WVc5bW1VTUZhdXZEbUxWc2VIZlFfd1JkUjV1UUUyRkZnUTM5aHZ2aE5IUkZ2dDl4dUhIV2RpR1lScnBMNFZoaDZiOVpOcWFKVm5xbzZ3UURVRTdyQ3otb0lQeV9FNXRwdjh0TS1RdWlZWF9DMjNOYThDTjMzN3pGOG12U2dYUXFhekhOeDlGQnpxb1BLRzR0STJZY2prZw?oc=5",
+    "outlet": "Hartford Courant",
+    "lang": "en",
+    "published": "2026-12-17T02:31:58Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-18T19:28:06Z",
+  "ingested": "2026-12-18T19:28:06Z"
  },
  {
   "id": "t-132",
@@ -5469,6 +5859,38 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-16T16:17:30Z",
   "ingested": "2026-12-16T16:17:30Z"
+ },
+ {
+  "id": "x-e3a39c227cf810db",
+  "title": "A car falls down a slope of about 20 meters in Cártama: firefighters free the driver",
+  "summary": "The traffic accident took place in the El Lagar area, next to the Virgen de los Remedios hermitage in the town...",
+  "url": "https://www.malagahoy.es/malaga/coche-precipita-desnivel-20-metros_0_2008755092.html",
+  "date": "2026-12-16T06:49:00Z",
+  "first_seen": "2026-12-18T18:54:05Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "bomberos",
+   "excarcel"
+  ],
+  "image": "https://static.grupojoly.com/clip/1298694f-5619-482a-bfa2-f9bd0145b52c_facebook-aspect-ratio_default_0.jpg",
+  "lang": "es",
+  "score": 9,
+  "sources": [
+   {
+    "title": "A car falls down a slope of about 20 meters in Cártama: firefighters free the driver",
+    "url": "https://www.malagahoy.es/malaga/coche-precipita-desnivel-20-metros_0_2008755092.html",
+    "outlet": "Málaga Hoy",
+    "lang": "es",
+    "published": "2026-12-16T06:49:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-18T19:28:06Z"
  },
  {
   "id": "t-90",
@@ -7972,7 +8394,7 @@
   "title": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xclZIa21kR3Fhd0laWHFsWVlITUdwa3pjM0d4cjNwSVVhYXAtNFgzM1BjRWdvNWRUYWN1dENMNUc1aVdYQl9MalYycHloYVp0aHgzenc3QVpoMTZ6a0d1SA?oc=5",
   "date": "2026-12-15T04:00:00Z",
-  "last_update": "2026-12-18T08:36:59Z",
+  "last_update": "2026-12-18T15:00:22Z",
   "country": "China",
   "category": "passenger EV",
   "types": [
@@ -8414,6 +8836,22 @@
     "outlet": "Vietnam.vn",
     "lang": "ko",
     "published": "2026-12-18T08:36:59Z"
+   },
+   {
+    "title": "Vídeo mostra sedan da BYD pegando fogo em carregador ultrarrápido; veja o que se sabe",
+    "title_original": "Vídeo mostra sedan da BYD pegando fogo em carregador ultrarrápido; veja o que se sabe",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV1ZIX0t4N1FheTBYOXExZUFhX3hOSnN6TmhhNUNzb1hrYldOTWh5UEoxZGxPNnNwLWdienpfeDBzc0gxWmsya0NyRjBjSVIxa0lrZk4tS2MwWjNXaXlJeEpkX2pjUnpqbE9UeHc0NnVJRVBIek4yRGdNclZhNlpQOFNmT0ROTlZPZ0tKMDd2SEI4NHdCNXdfNXJHYnl3R2lHTlBNeFB3SHB5V0d5RGQxRVpIc0RuMmlr?oc=5",
+    "outlet": "Canaltech",
+    "lang": "pt",
+    "published": "2026-12-18T14:30:13Z"
+   },
+   {
+    "title": "Sedan da BYD pega fogo em carregador ultrarrápido na China",
+    "title_original": "Sedan da BYD pega fogo em carregador ultrarrápido na China",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSk9NbEFDYkw5ZVo1M2VpWnJzM2drZFphZzZaQ0NrejdnQ2VkSVlBczZpeFpfZUVYc2d5WGI2bE5Ed0F0MTZibXkxUjFvZVp6aE5nQS00anJIcmlrUlFPY01abXF3MEYtcHQ1b2VmMWhHWXlvNFhXd09KNVY2TkV4QzR2R01CZmhCMFBDYmZGR3lBMVBXelE?oc=5",
+    "outlet": "Diário do Estado",
+    "lang": "pt",
+    "published": "2026-12-18T15:00:22Z"
    }
   ],
   "feed": "ev",
@@ -8625,6 +9063,39 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-16T12:14:30Z"
+ },
+ {
+  "id": "x-f814489cb048447c",
+  "title": "Saxony fire brigade frees trapped driver",
+  "summary": "Two cars collide and a man is seriously injured. What special equipment the fire department could use to help the man.",
+  "url": "https://www.n-tv.de/regionales/sachsen/Feuerwehr-befreit-eingeklemmten-Autofahrer-id31646268.html",
+  "date": "2026-12-14T23:20:00Z",
+  "first_seen": "2026-12-18T18:53:58Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://www.n-tv.de/img/31646267/1797319230/Img_16_9/1200/image.jpg",
+  "lang": "de",
+  "score": 12,
+  "sources": [
+   {
+    "title": "Saxony fire brigade frees trapped driver",
+    "url": "https://www.n-tv.de/regionales/sachsen/Feuerwehr-befreit-eingeklemmten-Autofahrer-id31646268.html",
+    "outlet": "n-tv.de",
+    "lang": "de",
+    "published": "2026-12-14T23:20:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-18T19:28:06Z"
  },
  {
   "id": "x-feed8b335f708116",
@@ -8912,7 +9383,7 @@
   "title": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPUlM1NlhtSFB2VHhudjhESDZlMVVabkRpZ0lwbWFfc0RxRXZ6V1ZlRHZSTXM2d3ZsSzBUN0pGVWFKYzJBX3E5ZWJscWRoMHl5RnAwRkUwMlpMWklWR1pVSGJnTWFyXy02ejJ4dUotY0F5ZHBqeFBNYmZzRmoyWGxZWjdFbGtMMG1ic2FHOW1yY3lLUHk3cjdVYjR2Y0JjbDVfWGNVd1JDbEsxYzZwd0RzMnpxODhuSHV5bzNobDM5MWJ6QllOb0NxaGN3RHk1TGNyOEU1NTljUUdWRDJhRktnT2NJWHpwYTN2TmRJZnFhNTVWcEFCU0l4enFfcDV2UVRYcDhNZGtabWRHNEdNWnpiUGp6QQ?oc=5",
   "date": "2026-12-14T17:05:00Z",
-  "last_update": "2026-12-15T21:41:55Z",
+  "last_update": "2026-12-18T18:00:00Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -8922,7 +9393,7 @@
    "fire (unspecified)"
   ],
   "primary_type": "entrapment/extrication",
-  "vehicle": "Tesla",
+  "vehicle": "Tesla Model 3",
   "lang": "en",
   "sources": [
    {
@@ -8972,6 +9443,14 @@
     "outlet": "Howl.Link",
     "lang": "en",
     "published": "2026-12-15T21:41:55Z"
+   },
+   {
+    "title": "Tesla Model 3 Doors Trapped Father and Son in Fire, Lawsuit Claims",
+    "title_original": "Tesla Model 3 Doors Trapped Father and Son in Fire, Lawsuit Claims",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcTlyR1E0ODhqUS1oTDd0OFZYdUJybzd2dTB1NWt1Z1Q3NHhBQ0ZjOWRxN1lrd3RPS3pna3EwT3Vvd0tIT3MzWTZfNFVKMExpQVM1UDBGbGNYeWdNcXZDdXFXOHJYNjRGaVk1SFBxZ0R2OE5KbTM3dDJiX2xpNVF1QnhWMk5KZDBCdzROM0RMWmJablhLYUFDdTI3QQ?oc=5",
+    "outlet": "Autoblog",
+    "lang": "en",
+    "published": "2026-12-18T18:00:00Z"
    }
   ],
   "feed": "ev",
@@ -9248,11 +9727,11 @@
  },
  {
   "id": "t-52",
-  "title": "Live-action tunnel \"fire\" drill strengthens Lianzhou's highway safety defenses",
-  "title_original": "隧道“起火”实战练兵，连州筑牢高速通行安全防线",
+  "title": "[Safe Qianxinan] Wangmo County Conducts Emergency Drill for Tunnel Accidents",
+  "title_original": "【平安黔西南】望谟县开展隧道突发事故应急演练",
   "url": "https://www.sohu.com/a/1114989283_122475294",
   "date": "2026-12-14T13:15:00Z",
-  "last_update": "2026-12-17T01:50:35Z",
+  "last_update": "2026-12-17T21:56:00Z",
   "country": "Taiwan",
   "tunnel": "Fenghuangling Tunnel",
   "types": [
@@ -9318,6 +9797,22 @@
     "outlet": "潇湘晨报 on MSN",
     "lang": "zh",
     "published": "2026-12-17T01:50:35Z"
+   },
+   {
+    "title": "[Emergency Drill] Changba Expressway Conducts Joint Emergency Rescue Drill for Tunnel Fire Accident",
+    "title_original": "【应急演练】昌保高速开展隧道火灾事故应急救援联合演练",
+    "url": "https://www.sohu.com/a/1116806134_121106902",
+    "outlet": "搜狐",
+    "lang": "zh",
+    "published": "2026-12-17T21:39:00Z"
+   },
+   {
+    "title": "[Safe Qianxinan] Wangmo County Conducts Emergency Drill for Tunnel Accidents",
+    "title_original": "【平安黔西南】望谟县开展隧道突发事故应急演练",
+    "url": "https://www.sohu.com/a/1116806613_121123828",
+    "outlet": "搜狐",
+    "lang": "zh",
+    "published": "2026-12-17T21:56:00Z"
    }
   ],
   "feed": "tunnel",
@@ -11002,6 +11497,22 @@
     "published": "2026-12-16T23:26:45Z"
    },
    {
+    "title": "Tesla Blocks Robotaxi Service After Texas Cybercab Crash",
+    "title_original": "Tesla Blocks Robotaxi Service After Texas Cybercab Crash",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tNlRSSmoyOGxpd1RlUm40U0JXZGhndklCWU5DSGFYWVJlTnRXMXROcUNfVUMtTkZFWEZBRTQ2S1hVbEhGdUNaYXVFQzE2T3VIeHlrZjV0S1lkaE8tU1RJWU1pdDljUQ?oc=5",
+    "outlet": "Peradaban.id",
+    "lang": "en",
+    "published": "2026-12-17T22:08:00Z"
+   },
+   {
+    "title": "Tesla Blocks Texas Robotaxi Service After Cybercab Crash",
+    "title_original": "Tesla Blocks Texas Robotaxi Service After Cybercab Crash",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRQ2xQSEgzaFhOSmRUNk56TzViQ2JKYjV0VmctaGMyck5aOExuOFJKTFFVcXl6VU1nZ01BeEtOeU12bG9LRUp5UXVTeUdnSEVCM2dEa2kyMVFkQTA3eTRyai1tZkY?oc=5",
+    "outlet": "cwibc.co.id",
+    "lang": "en",
+    "published": "2026-12-17T22:09:00Z"
+   },
+   {
     "title": "Tesla Cybercab: Unfall in Texas und App-Sperren",
     "title_original": "Tesla Cybercab: Unfall in Texas und App-Sperren",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTUxiZzdjZkxvV0xMbDdfakt4c3FZTVhpdnAyd2NQc2FKRG1BM1QwYWU3WWVROWhxUnROLWVobWxzcnVvSTJEbG5Xd3BmOERrRkJGNEJVWVRRZnVBS1RiellESWlzU0pMOHJNR2J6Y29vaUVGRFdZOWZBS2J5R2M4ZXFJVDhzcGEtMlVRcjJSQXo3REhIV2p0N0xHVQ?oc=5",
@@ -11018,12 +11529,28 @@
     "published": "2026-12-18T03:18:35Z"
    },
    {
+    "title": "Round Rock police investigating crash involving Tesla Cybercab",
+    "title_original": "Round Rock police investigating crash involving Tesla Cybercab",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVXQ2endJR0hVaUx3Q2Y2OHNHNVhTTTg1U3lQUjBsalVYakZXVld4Uy11cEVlcjhxX1ZMMW1OZVZ1MlRyaGhON3hkTW1XSDYxMzJkanNYVDlkQ3d3T3BEYU9ENGRTZHd6b3JOTkVxWFZuN1R4dFM1NzU1NEVfZndmMDhlV0E4RzBTbnZyQm5FbU55ZEZDYlVSek9nU2xsWlJkZkFCZm1aeFlDR1lBSWJ1ZDFjVUE?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-18T04:06:10Z"
+   },
+   {
     "title": "테슬라 사이버캡 텍사스서 방호벽 충돌 : 자율주행 기술 안전성 시험대 올라",
     "title_original": "테슬라 사이버캡 텍사스서 방호벽 충돌 : 자율주행 기술 안전성 시험대 올라",
     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5RSnFOWC1tNU9DbVg5czZ6akY3eHlQdmZudjh6bndUUXNGaHo0YVlYWXJIZ0Z5b3hrRTgw?oc=5",
     "outlet": "Howl.Link",
     "lang": "ko",
     "published": "2026-12-18T04:42:44Z"
+   },
+   {
+    "title": "Video shows aftermath of collision involving Tesla Cybercab in Round Rock",
+    "title_original": "Video shows aftermath of collision involving Tesla Cybercab in Round Rock",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN3JJdzIwRmtZZURFZlNDSWlrWFc4bFk0NmRYRldJV0hFMldTdzMtenJtc2JOU2NDeTY3dHhvN2RScm1HVV9JbVFKYTU0Z241QnJLODVQNXktRDFqdkdIYnQ0dmJhaWM5c0tXcU5ZczB4UTdCYTJPdTRXUld1NVRMdUtjeHh5RGFpdDVkT1JvMzE0Y2dCNUxWc1ZXSTFZT2lpcVRyWkpZblZLSlh5TlBKcUxmUTM3bl9VLXhoMFNKRXZHWXM?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-18T11:26:03Z"
    },
    {
     "title": "Tesla nimmt Robotaxis nach Cybercab-Unfall in Texas von schnellen Straßen zurück.",
