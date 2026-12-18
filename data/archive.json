@@ -892,6 +892,37 @@
   "ingested": "2026-12-18T08:32:20Z"
  },
  {
+  "id": "x-a368c7d3ad972ab4",
+  "title": "Serious accident on L3025 near Weilmünster: Fire brigade frees drivers from Audi",
+  "summary": "Serious accident on L3025 near Weilmünster: Fire brigade frees drivers from Audi Central Hesse",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZnNTZ2xmX3FBQmpRdVJXZjlERUJ5V3NSQmhQVjJaMjNhWTFQNGMzamJWVHN6RGJ5SHR3NWc2TXBWOVpZalhSaG1kZ3dBX3ZQNF9sS0wzLWFCdXk1RXpmRkh1bVJ5YWRRMVhDRnNNd1FFVXhvV3lrTjFCNVdiSExvZ1NlU0VoRi0yMjRkRnZzalNrLXp4TzdlcWRJMFZaS1ZoTldmR1BBT1hFdnR3cjV5d241TXhwYk92clN4Uk11NnV0MkpRdGhFQUhKRUlUR25BSEc5Z2ZnQQ?oc=5",
+  "date": "2026-12-17T22:00:00Z",
+  "first_seen": "2026-12-18T15:44:17Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Serious accident on L3025 near Weilmünster: Fire brigade frees drivers from Audi",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZnNTZ2xmX3FBQmpRdVJXZjlERUJ5V3NSQmhQVjJaMjNhWTFQNGMzamJWVHN6RGJ5SHR3NWc2TXBWOVpZalhSaG1kZ3dBX3ZQNF9sS0wzLWFCdXk1RXpmRkh1bVJ5YWRRMVhDRnNNd1FFVXhvV3lrTjFCNVdiSExvZ1NlU0VoRi0yMjRkRnZzalNrLXp4TzdlcWRJMFZaS1ZoTldmR1BBT1hFdnR3cjV5d241TXhwYk92clN4Uk11NnV0MkpRdGhFQUhKRUlUR25BSEc5Z2ZnQQ?oc=5",
+    "outlet": "Mittelhessen",
+    "lang": "de",
+    "published": "2026-12-17T22:00:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-18T15:55:25Z"
+ },
+ {
   "id": "e-121",
   "title": "Tesla Employee Killed In PA Paraglider Crash, Brother In ICU As Family Mourns",
   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLWphZlpuc0FXWFJtaWFtUnJwVVdZSnUxQmU3NUZGcTlldU95ZlQ1YWI3UzdtN09qZFJsTUFsMDBvZnFNQTdmdU8xZW5hWTdkYndIcE5lVmhBYmFVdkNpQnlBS0gxY3hLcmtnNy11LXRoVXk4ckNJWHJuTml2YU1KMlVEOW50RXFVemdPY3lENnR1Sjh5WE1BdkozN2NsSnFvVTRXdS1TYXV2UDNfcVVsWjBDbnRHb3RJaTBsbl9oQ0YzVWJhVjIzanJiY3dsSWxU?oc=5",
@@ -1606,6 +1637,36 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-17T23:13:55Z"
+ },
+ {
+  "id": "x-b9eaa5c79e63a122",
+  "title": "Truck and car catch fire after collision and driver dies trapped in the wreckage in MT",
+  "summary": "Truck and car catch fire after collision and driver dies trapped in the wreckage in MT Terra MT Digital",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPazlraERvamhMRW9CTHpwTk02bUJZMGdIZmYyWERPZk1wdmV3UVRxeDN5RjhNbkQ4YlBIdU1wODY4Q0FMMXNyZk8tdFdRTWZjSXlwajdlNEZGdFlfTkFIVHZKSHlfYUVUNkVLblMwcGl3WDZXNk9tRENXX1NYNlRlUnlZQ2RLZHFRLU96c0VPWDkwUmNDWW1pODMydC1BdWZTbTdwMXNZbkxqYmlKd2ktejlYOUhLWDFHemhmNnhFZw?oc=5",
+  "date": "2026-12-17T13:47:00Z",
+  "first_seen": "2026-12-18T15:44:27Z",
+  "country": "Brazil",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "preso às ferragens"
+  ],
+  "lang": "pt",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Truck and car catch fire after collision and driver dies trapped in the wreckage in MT",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPazlraERvamhMRW9CTHpwTk02bUJZMGdIZmYyWERPZk1wdmV3UVRxeDN5RjhNbkQ4YlBIdU1wODY4Q0FMMXNyZk8tdFdRTWZjSXlwajdlNEZGdFlfTkFIVHZKSHlfYUVUNkVLblMwcGl3WDZXNk9tRENXX1NYNlRlUnlZQ2RLZHFRLU96c0VPWDkwUmNDWW1pODMydC1BdWZTbTdwMXNZbkxqYmlKd2ktejlYOUhLWDFHemhmNnhFZw?oc=5",
+    "outlet": "Terra MT Digital",
+    "lang": "pt",
+    "published": "2026-12-17T13:47:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-18T15:55:25Z"
  },
  {
   "id": "t-136",
