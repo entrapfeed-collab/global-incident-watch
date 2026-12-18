@@ -485,25 +485,47 @@
     setTitle('Resources');
     const group = (title, items) => `<div class="panel"><h3>${esc(title)}</h3><ul class="res-list" style="margin-top:10px">${items.map(([n, u, d]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a><span>${esc(d)}</span></li>`).join('')}</ul></div>`;
     main.innerHTML = `<div class="wrap"><div class="section"><h1 style="font-size:var(--step-3)">Resources</h1>
-      <p class="muted" style="margin-top:10px">Standards bodies, guidance and research behind safe response to tunnel, EV and extrication incidents.</p></div>
+      <p class="muted" style="margin-top:10px">Standards bodies, research, training and response guides for tunnel, EV and lithium-ion, and vehicle extrication incidents. Know a resource that belongs here? <a href="#/about/contact">Let us know</a>.</p></div>
       <div class="grid-3">
-        ${group('Tunnel safety', [
-          ['PIARC Road Tunnels Manual', 'https://tunnelsmanual.piarc.org/', 'World Road Association guidance on tunnel design, operation and lessons from past fires'],
-          ['CTIF — International Association of Fire and Rescue Services', 'https://ctif.org/', 'Includes the Tunnel Fires working group and incident write-ups'],
-          ['FHWA tunnel safety scan', 'https://international.fhwa.dot.gov/uts/uts_eu06_02.cfm', 'US review of European tunnel safety practice'],
-          ['NFPA', 'https://www.nfpa.org/', 'Codes and standards for road tunnels, fixed fire-fighting systems and responder qualifications'],
+        ${group('Standards & codes', [
+          ['NFPA', 'https://www.nfpa.org/', 'Codes and standards including NFPA 1006, 1670, 502 (road tunnels), 855 (ESS) and the upcoming 1701 EV firefighting guide'],
+          ['SAE International', 'https://www.sae.org/', 'Publisher of J2990, the recommended practice for hybrid and EV first and second responders'],
+          ['The Pro Board', 'https://theproboard.org/', 'Accreditation for fire service professional qualifications certification'],
+          ['IFSTA', 'https://www.ifsta.org/', 'Fire service training manuals and curriculum aligned to NFPA professional qualifications'],
         ])}
-        ${group('EV and lithium-ion', [
-          ['SAE International', 'https://www.sae.org/', 'Publisher of J2990, the hybrid and EV first and second responder recommended practice'],
-          ['NFPA', 'https://www.nfpa.org/', 'Alternative fuel vehicle training and emergency field guides'],
-          ['NHTSA', 'https://www.nhtsa.gov/', 'US vehicle safety research, recalls and battery safety work'],
-          ['Euro NCAP', 'https://www.euroncap.com/', 'Rescue sheets and Euro Rescue app for vehicle-specific HV and cut-zone information'],
+        ${group('Research', [
+          ['UL FSRI (Fire Safety Research Institute)', 'https://fsri.org/', 'Fire dynamics, tactics and lithium-ion battery research with the fire service'],
+          ['FSRI Fire Safety Academy', 'https://training.fsri.org/', 'Free, research-based online courses on fire dynamics, tactics and live-fire training'],
+          ['U.S. Fire Administration', 'https://www.usfa.fema.gov/', 'National fire data, research reports and the USFA EV fire/rescue operations guide'],
+          ['TEEX EV/ESS current practices', 'https://teex.org/ev-ess-current-practices/', 'Texas A&M summit findings and no-cost EV/ESS first responder training'],
         ])}
-        ${group('Vehicle extrication', [
+        ${group('EV & lithium-ion', [
+          ['Energy Security Agency (ESA)', 'https://www.energysecurityagency.com/', 'EV and alt-fuel response training, risk guidance for responders and towing, plus a large library of manufacturer ERGs'],
+          ['NHTSA Emergency Response Guides', 'https://www.nhtsa.gov/emergency-response-guides', 'Official home of manufacturer ERGs and rescue sheets for BEV, HEV, PHEV and FCEV, by make and model'],
+          ['NFPA alternative fuel vehicle training', 'https://www.nfpa.org/for-professionals/training-for-me/alternative-fuel-vehicles-training', 'Online EV and alternative fuel vehicle courses for emergency responders'],
+          ['DOE AFDC: EV training for responders', 'https://afdc.energy.gov/vehicles/electric_responders.html', 'U.S. DOE index of EV safety training and guides for first and second responders'],
+          ['NVFC Virtual Classroom', 'https://virtualclassroom.nvfc.org/', 'Free courses including Electric Vehicle Safety: An Awareness Level Training'],
+          ['EV FireSafe', 'https://www.evfiresafe.com/', 'EV battery fire incident data and responder guidance'],
+        ])}
+        ${group('Vehicle extrication & roadway', [
+          ['Responder Safety Learning Network', 'https://learning.respondersafety.com/', 'Free roadway safety modules and the National TIM Training Certificate'],
+          ['FHWA Traffic Incident Management training', 'https://ops.fhwa.dot.gov/tim/training/', 'National TIM Responder Training program and instructor resources'],
+          ['Euro NCAP', 'https://www.euroncap.com/', 'Rescue sheets and the Euro Rescue app for airbag, reinforcement and HV component locations'],
+          ['Moditech Crash Recovery System', 'https://www.moditech.com/', 'Vehicle-specific extrication and HV disconnect data used by rescue teams'],
+          ['WreckMaster', 'https://www.wreckmaster.com/', 'Towing and recovery training and certification'],
           ['GVEI on this site', '#/extrication', 'Live feed of extrication incidents worldwide with discussion threads'],
-          ['NFPA', 'https://www.nfpa.org/', 'Technical rescue standards, including vehicle rescue at the technician level'],
-          ['Euro NCAP rescue sheets', 'https://www.euroncap.com/', 'Airbag, reinforcement and battery locations by model'],
-          ['NHTSA', 'https://www.nhtsa.gov/', 'Crash data and vehicle safety research'],
+        ])}
+        ${group('Tunnel safety', [
+          ['CTIF', 'https://ctif.org/', 'International Association of Fire and Rescue Services, home of the Tunnel Fires working group'],
+          ['PIARC Road Tunnels Manual', 'https://tunnelsmanual.piarc.org/', 'World Road Association guidance on tunnel design, operation and lessons from past fires'],
+          ['FHWA tunnel safety scan', 'https://international.fhwa.dot.gov/uts/uts_eu06_02.cfm', 'US review of European tunnel safety practice'],
+          ['Tunnel incidents on this site', '#/tunnel', 'Live worldwide log of tunnel fires and crashes, plus major incidents since 1949'],
+        ])}
+        ${group('Training & incident management', [
+          ['National Fire Academy', 'https://www.usfa.fema.gov/nfa/', 'Free FEMA/USFA courses for fire officers, on campus in Emmitsburg, off campus and online'],
+          ['FEMA EMI independent study', 'https://training.fema.gov/is/', 'Free ICS and NIMS courses (IS-100, 200, 700, 800 and more)'],
+          ['IAFC', 'https://www.iafc.org/', 'International Association of Fire Chiefs: leadership, hazmat and lithium-ion resources'],
+          ['NVFC', 'https://www.nvfc.org/', 'National Volunteer Fire Council: training, safety and resources for volunteer departments'],
         ])}
       </div>
       <div class="section"><div class="panel"><h3>Where the numbers come from</h3><p class="muted small">Everything on this site comes from published reports. Coverage is strongest where local news and fire services publish online, so counts show where incidents are reported, not exact national rates. See <a href="#/data">Data</a> for how incidents are gathered and grouped.</p></div></div>
