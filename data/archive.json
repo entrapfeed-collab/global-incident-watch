@@ -106,6 +106,38 @@
   "ingested": "2026-12-18T01:40:17Z"
  },
  {
+  "id": "x-bcb78cff3fdd5a22",
+  "title": "Weilmünster: Fire brigade frees trapped person after accident on L3025",
+  "summary": "After an accident in Weilmünster, the fire department frees a person trapped in the car. A rescue helicopter is also in use. The person involved was slightly injured.",
+  "url": "https://www.mittelhessen.de/lokales/kreis-limburg-weilburg/weilmuenster/unfall-in-weilmuenster-feuerwehr-befreit-eingeklemmte-person-7475732",
+  "date": "2026-12-18T00:01:00Z",
+  "first_seen": "2026-12-18T08:11:03Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 13,
+  "sources": [
+   {
+    "title": "Weilmünster: Fire brigade frees trapped person after accident on L3025",
+    "url": "https://www.mittelhessen.de/lokales/kreis-limburg-weilburg/weilmuenster/unfall-in-weilmuenster-feuerwehr-befreit-eingeklemmte-person-7475732",
+    "outlet": "Mittelhessen",
+    "lang": "de",
+    "published": "2026-12-18T00:01:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-18T08:32:20Z"
+ },
+ {
   "id": "e-121",
   "title": "Tesla Employee Killed In PA Paraglider Crash, Brother In ICU As Family Mourns",
   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLWphZlpuc0FXWFJtaWFtUnJwVVdZSnUxQmU3NUZGcTlldU95ZlQ1YWI3UzdtN09qZFJsTUFsMDBvZnFNQTdmdU8xZW5hWTdkYndIcE5lVmhBYmFVdkNpQnlBS0gxY3hLcmtnNy11LXRoVXk4ckNJWHJuTml2YU1KMlVEOW50RXFVemdPY3lENnR1Sjh5WE1BdkozN2NsSnFvVTRXdS1TYXV2UDNfcVVsWjBDbnRHb3RJaTBsbl9oQ0YzVWJhVjIzanJiY3dsSWxU?oc=5",
