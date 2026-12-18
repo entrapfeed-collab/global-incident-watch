@@ -18,8 +18,8 @@ window.GIW_CONFIG = {
   // activation email to this inbox; click it. FormSubmit then offers a random alias you can paste
   // here instead, so the address is not shown in the page source.
   contact: {
-    email: "entrapfeed@gmail.com",
-    endpoint: "https://formsubmit.co/ajax/entrapfeed@gmail.com"
+    email: "",   // shown as a fallback in error messages; left blank to keep the address private
+    endpoint: "https://formsubmit.co/ajax/bfdd3e7a9654502406f6929187aaa1e8"
   },
   // Links shown on the extrication (GVEI) section.
   gvei: {
