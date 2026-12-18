@@ -1,5 +1,97 @@
 [
  {
+  "id": "x-65483c754f6210ee",
+  "title": "Person cut free from vehicle in Lyme Regis crash",
+  "summary": "Person cut free from vehicle in Lyme Regis crash Howl.link",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBYeUVJYi05SkNxdEd5T1dKUkJaRkJmOFI0bUpSSTRwRm0wU3FMM0tTVi1yYklYanRENUNN?oc=5",
+  "date": "2026-12-18T11:28:16Z",
+  "first_seen": "2026-12-18T11:47:02Z",
+  "country": "Colombia",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "cut free"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Person cut free from vehicle in Lyme Regis crash",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBYeUVJYi05SkNxdEd5T1dKUkJaRkJmOFI0bUpSSTRwRm0wU3FMM0tTVi1yYklYanRENUNN?oc=5",
+    "outlet": "Howl.link",
+    "lang": "en",
+    "published": "2026-12-18T11:28:16Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-18T12:19:34Z"
+ },
+ {
+  "id": "x-1b473fc858881109",
+  "title": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer - Oshessen|News",
+  "summary": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer East Hesse|News",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTjJjUEM3NWRBQ3R5aTBRckVCX2laT2xsSzF5R2pJam9DdTJOUkVoa2pJcEt6Vm9SSWpUVUxZa0FTX2FuUVVSdmFndXhUM240TzJ2SmdVSnBvYWZsZVhzeHhGUTVtaWpoaUUtTDlpeE43SmJHNWFab01IZmRlS3A2bVFXNXU5NFQ0YVE4bnNSYi1pZlh1SFViY1lPOHlFeF90eFRZM0FTbmJKQ3dFZ1RTd3kwSGdhdw?oc=5",
+  "date": "2026-12-18T11:14:17Z",
+  "first_seen": "2026-12-18T11:47:13Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer - Oshessen|News",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTjJjUEM3NWRBQ3R5aTBRckVCX2laT2xsSzF5R2pJam9DdTJOUkVoa2pJcEt6Vm9SSWpUVUxZa0FTX2FuUVVSdmFndXhUM240TzJ2SmdVSnBvYWZsZVhzeHhGUTVtaWpoaUUtTDlpeE43SmJHNWFab01IZmRlS3A2bVFXNXU5NFQ0YVE4bnNSYi1pZlh1SFViY1lPOHlFeF90eFRZM0FTbmJKQ3dFZ1RTd3kwSGdhdw?oc=5",
+    "outlet": "Osthessen|News",
+    "lang": "de",
+    "published": "2026-12-18T11:14:17Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-18T12:19:34Z"
+ },
+ {
+  "id": "x-e50af31913ff7891",
+  "title": "Firefighters free a person trapped after an accident with two vehicles on the A-7",
+  "summary": "Firefighters free a person trapped after an accident with two vehicles on the A-7 Citizen News",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aNWxacUFLcTctSWFhMkMzdWhza2pvMGFvLWtlNVAyZVpvTkpwS204X2RPcTliRVczRnhVRGkxNWhKcHFBVDFCdkFJRDdvZUh0OTE1RjRDWnNPRkNfblZEelZIX2ZMQzdZc2pmRDdMUQ?oc=5",
+  "date": "2026-12-18T10:56:45Z",
+  "first_seen": "2026-12-18T11:47:17Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad",
+   "bomberos",
+   "excarcel"
+  ],
+  "lang": "es",
+  "score": 13,
+  "sources": [
+   {
+    "title": "Firefighters free a person trapped after an accident with two vehicles on the A-7",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aNWxacUFLcTctSWFhMkMzdWhza2pvMGFvLWtlNVAyZVpvTkpwS204X2RPcTliRVczRnhVRGkxNWhKcHFBVDFCdkFJRDdvZUh0OTE1RjRDWnNPRkNfblZEelZIX2ZMQzdZc2pmRDdMUQ?oc=5",
+    "outlet": "Noticias Ciudadanas",
+    "lang": "es",
+    "published": "2026-12-18T10:56:45Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-18T12:19:34Z"
+ },
+ {
   "id": "x-c01963547cda2826",
   "title": "Rescue a person trapped after an accident on the A-7 between Torrent and Picassent",
   "summary": "Rescue a person trapped after an accident on the A-7 between Torrent and Picassent elperiodic.com",
@@ -57,6 +149,69 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-18T07:46:05Z",
   "ingested": "2026-12-18T07:46:05Z"
+ },
+ {
+  "id": "x-04f1f820b3c5f193",
+  "title": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer",
+  "summary": "There was a serious accident on the A7 near Kalbach-Uttrichshausen on Friday around 11:15 a.m. with several people trapped. The motorway is completely closed in both directions and a large number of emergency services are deployed...",
+  "url": "https://osthessen-news.de/n11805226/schwerer-unfall-auf-a7-bei-uttrichshausen-auto-unter-sattelzug-eingeklemmt.html",
+  "date": "2026-12-18T03:15:00Z",
+  "first_seen": "2026-12-18T11:47:11Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "image": "https://oshessen-news.b-cdn.net/images/26/12/xl/11805226-whatsapp-image-2026-12-18-at-12.39.00.jpeg?crop=1280,721,0,124&width=1080",
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer",
+    "url": "https://osthessen-news.de/n11805226/schwerer-unfall-auf-a7-bei-uttrichshausen-auto-unter-sattelzug-eingeklemmt.html",
+    "outlet": "Osthessen|News",
+    "lang": "de",
+    "published": "2026-12-18T03:15:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-18T12:19:34Z"
+ },
+ {
+  "id": "x-48226b3856fb8b31",
+  "title": "Diez: The passenger has to be freed from the car",
+  "summary": "Diez | December 18, 2026 | (www). Yesterday around 5:50 p.m. the Diez-Freiendiez fire department was called to an accident with a person trapped on...",
+  "url": "https://56aktuell.de/diez-beifahrerin-muss-aus-auto-befreit-werden/",
+  "date": "2026-12-18T02:54:00Z",
+  "first_seen": "2026-12-18T11:47:12Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 13,
+  "sources": [
+   {
+    "title": "Diez: The passenger has to be freed from the car",
+    "url": "https://56aktuell.de/diez-beifahrerin-muss-aus-auto-befreit-werden/",
+    "outlet": "56aktuell",
+    "lang": "de",
+    "published": "2026-12-18T02:54:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-18T12:19:34Z"
  },
  {
   "id": "e-124",
