@@ -28,7 +28,7 @@ window.GIW_CONFIG = {
     url: "https://globalincidentwatch.discourse.group"
   },
   // Google Analytics 4 measurement ID (starts with G-). Leave empty to turn analytics off.
-  ga4Id: "",
+  ga4Id: "G-DD75BETSP5",
   // Links shown on the extrication (GVEI) section.
   gvei: {
     facebookGroup: "",   // e.g. https://www.facebook.com/groups/...
