@@ -258,6 +258,37 @@
   "ingested": "2026-12-18T13:37:56Z"
  },
  {
+  "id": "x-bea560922bd1d113",
+  "title": "Serious accident on the A661 near Offenbach: three cars collided",
+  "summary": "Three cars collided on the A661 near Offenbach on Friday evening. One person was trapped and the motorway had to be completely closed in the direction of Egelsbach. Offenbach – Am Freita...",
+  "url": "https://lomazoma.com/schwerer-unfall-auf-der-a661-bei-offenbach-drei-autos-kollidierten/",
+  "date": "2026-12-18T11:39:00Z",
+  "first_seen": "2026-12-18T20:44:02Z",
+  "country": "Switzerland",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "image": "https://lomazoma.com/wp-content/uploads/2026/12/auf-der-a661-ereignete-sich-ein-schwerer-unfall-h2jkuyx0r82pa3qv8wf9r1t.webp",
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Serious accident on the A661 near Offenbach: three cars collided",
+    "url": "https://lomazoma.com/schwerer-unfall-auf-der-a661-bei-offenbach-drei-autos-kollidierten/",
+    "outlet": "Die heutigen Nachrichten",
+    "lang": "de",
+    "published": "2026-12-18T11:39:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-18T21:16:51Z"
+ },
+ {
   "id": "x-65483c754f6210ee",
   "title": "Person cut free from vehicle in Lyme Regis crash",
   "summary": "Person cut free from vehicle in Lyme Regis crash Howl.link",
@@ -3609,6 +3640,37 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-17T16:22:06Z",
   "ingested": "2026-12-17T16:22:06Z"
+ },
+ {
+  "id": "x-1c81c5f143a6ae1b",
+  "title": "Trapped under truck tires: 22-year-old woman has to be freed with special tools",
+  "summary": "Trapped under truck tires: 22-year-old woman has to be freed with special tools SWR",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
+  "date": "2026-12-17T05:00:00Z",
+  "first_seen": "2026-12-13T00:12:46Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Trapped under truck tires: 22-year-old woman has to be freed with special tools",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
+    "outlet": "SWR",
+    "lang": "de",
+    "published": "2026-12-17T05:00:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-16T12:14:30Z"
  },
  {
   "id": "x-690bc19b8f9c1d2f",
@@ -16136,37 +16198,6 @@
     "outlet": "polizei",
     "lang": "de",
     "published": "2026-12-11T05:15:00Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-16T12:14:30Z"
- },
- {
-  "id": "x-1c81c5f143a6ae1b",
-  "title": "Trapped under truck tires: 22-year-old woman has to be freed with special tools",
-  "summary": "Trapped under truck tires: 22-year-old woman has to be freed with special tools SWR",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
-  "date": "2026-12-11T05:00:00Z",
-  "first_seen": "2026-12-13T00:12:46Z",
-  "country": "Germany",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "befreit",
-   "eingeklemmt"
-  ],
-  "lang": "de",
-  "score": 9,
-  "sources": [
-   {
-    "title": "Trapped under truck tires: 22-year-old woman has to be freed with special tools",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
-    "outlet": "SWR",
-    "lang": "de",
-    "published": "2026-12-11T05:00:00Z"
    }
   ],
   "feed": "extrication",
