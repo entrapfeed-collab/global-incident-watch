@@ -54,14 +54,11 @@ Run it yourself: `python3 aggregator/aggregate.py` (standard library only).
 3. Repo → Settings → Pages → Custom domain: `globalincidentwatch.com` → Save. (The `site/CNAME` file already contains it.)
 4. Once the DNS check passes (minutes to a few hours), tick **Enforce HTTPS**.
 
-### 4. Turn on discussions (the chat areas)
-Discussion threads use **giscus**, which stores comments in GitHub Discussions. Free, no ads, no database to run; readers sign in with GitHub.
-1. Repo → Settings → General → Features → tick **Discussions**.
-2. The site uses the default **Announcements** category for incident threads (only giscus and maintainers can start threads there; anyone can comment) and **General** for the community channels.
-3. Install the giscus app: https://github.com/apps/giscus → only this repo.
-4. Go to https://giscus.app, enter `entrapfeed-collab/global-incident-watch`, pick the **Announcements** category, and copy `data-repo-id` and `data-category-id`. Repeat for **General** to get its category id.
-5. Put those values in `site/assets/js/config.js` (`repoId`, `categoryId`, `communityCategoryId`) and commit. Every incident page and community channel now has a live thread.
-6. Moderation: you can edit, hide or lock any comment from the Discussions tab.
+### 4. Discussions (forum)
+Discussions run on the GIW Responder Forum (Discourse, hosted by Communiteq) at https://forum.globalincidentwatch.com.
+- Every incident page embeds its own forum topic. Discourse creates the topic the first time the page is viewed, by reading the incident's plain page at `/i/<id>` (`functions/i/[id].js`), and files it in **Incident Discussions**.
+- Forum admin → Embedding: hosts `globalincidentwatch.com` and `www.globalincidentwatch.com`, post to category *Incident Discussions*, topic creation user `Extrik8t`.
+- The Forum page, category tabs and topic pages on the site read the forum through `functions/api/forum` (read-only).
 
 ### 5. Community report form
 1. Create a label named **approved** (Issues → Labels).
@@ -106,7 +103,7 @@ site/                     the website (what GitHub Pages serves)
   index.html              page shell
   assets/css/site.css     styles
   assets/js/app.js        pages, charts, map, discussion embeds
-  assets/js/config.js     settings: repo, giscus ids, GVEI links
+  assets/js/config.js     settings: repo, forum, newsletter, GVEI links
   assets/img/             GVEI badge, site mark
   assets/vendor/          d3, topojson, world map (no third-party CDN needed)
   data/                   generated JSON (incidents, per-feed, stats, meta) + reference/tunnel-history.json

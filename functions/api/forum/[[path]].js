@@ -1,6 +1,6 @@
 // Cloudflare Pages Function: read-only proxy to the public Discourse forum JSON,
 // so the site can show forum topics and posts inside its own pages.
-const FORUM = 'https://globalincidentwatch.discourse.group';
+const FORUM = 'https://forum.globalincidentwatch.com';
 const ALLOWED = [
   /^latest\.json$/,
   /^categories\.json$/,

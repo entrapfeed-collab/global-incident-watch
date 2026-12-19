@@ -1,39 +1,83 @@
 {
- "url": "https://globalincidentwatch.discourse.group",
+ "url": "https://forum.globalincidentwatch.com",
  "categories": {
   "extrication": {
-   "id": 4,
+   "id": 5,
    "name": "Vehicle Extrication",
    "slug": "vehicle-extrication",
-   "topics": []
+   "topics": [
+    {
+     "title": "About the Vehicle Extrication category",
+     "url": "https://forum.globalincidentwatch.com/t/about-the-vehicle-extrication-category/7",
+     "replies": 0,
+     "views": 0,
+     "last": null,
+     "category": "Vehicle Extrication",
+     "excerpt": "",
+     "pinned": true
+    }
+   ]
   },
   "tunnel": {
-   "id": 5,
+   "id": 6,
    "name": "Tunnel Emergencies",
-   "slug": "tunnel-emergencie",
-   "topics": []
+   "slug": "tunnel-emergencies",
+   "topics": [
+    {
+     "title": "About the Tunnel Emergencies category",
+     "url": "https://forum.globalincidentwatch.com/t/about-the-tunnel-emergencies-category/8",
+     "replies": 0,
+     "views": 0,
+     "last": null,
+     "category": "Tunnel Emergencies",
+     "excerpt": "",
+     "pinned": true
+    }
+   ]
   },
   "ev": {
-   "id": 6,
+   "id": 7,
    "name": "EV & Lithium Ion",
    "slug": "ev-lithium-ion",
-   "topics": []
+   "topics": [
+    {
+     "title": "About the EV & Lithium Ion category",
+     "url": "https://forum.globalincidentwatch.com/t/about-the-ev-lithium-ion-category/9",
+     "replies": 0,
+     "views": 0,
+     "last": null,
+     "category": "EV & Lithium Ion",
+     "excerpt": "",
+     "pinned": true
+    }
+   ]
   },
   "training": {
-   "id": 7,
+   "id": 8,
    "name": "Training and Drills",
    "slug": "training-and-drills",
-   "topics": []
+   "topics": [
+    {
+     "title": "About the Training and Drills category",
+     "url": "https://forum.globalincidentwatch.com/t/about-the-training-and-drills-category/10",
+     "replies": 0,
+     "views": 0,
+     "last": null,
+     "category": "Training and Drills",
+     "excerpt": "",
+     "pinned": true
+    }
+   ]
   }
  },
  "embed_ok": false,
  "latest": [
   {
    "title": "Welcome to Global Incident Watch!",
-   "url": "https://globalincidentwatch.discourse.group/t/welcome-to-global-incident-watch/5",
+   "url": "https://forum.globalincidentwatch.com/t/welcome-to-global-incident-watch/5",
    "replies": 0,
    "views": 0,
-   "last": "2026-12-18T13:40:51.613Z",
+   "last": "2026-11-29T08:32:15.955Z",
    "category": "General",
    "excerpt": "We are so glad you joined us. Here are some things you can do to get started:  Introduce yourself by adding your picture and information about yourself and your interests to your p",
    "pinned": true

@@ -4,15 +4,6 @@ window.GIW_CONFIG = {
   domain: "globalincidentwatch.com",
   // GitHub repo that hosts this site; used for "Report an incident" and Discussions.
   repo: "entrapfeed-collab/global-incident-watch",
-  // Discussion threads use giscus (GitHub Discussions). Fill these in from https://giscus.app
-  // after enabling Discussions on the repo. Leave repoId empty to show a setup notice instead.
-  giscus: {
-    repoId: "R_kgDOWVwmgQ",
-    category: "Announcements",
-    categoryId: "DIC_kwDOWVwmgc4DNoHc",
-    communityCategory: "General",
-    communityCategoryId: "DIC_kwDOWVwmgc4DNoHd"
-  },
   // Contact / feedback form on the About page. Submissions go through FormSubmit (formsubmit.co)
   // and are emailed to this address. After the first submission, FormSubmit sends a one-time
   // activation email to this inbox; click it. FormSubmit then offers a random alias you can paste
@@ -25,7 +16,7 @@ window.GIW_CONFIG = {
   // e.g. "https://globalincidentwatch.discourse.group" or "https://forum.globalincidentwatch.com".
   // Leave empty to hide the forum buttons.
   forum: {
-    url: "https://globalincidentwatch.discourse.group"
+    url: "https://forum.globalincidentwatch.com"
   },
   // Daily email digest (Buttondown, https://buttondown.com). Create a free account, then put your
   // Buttondown username here. The sign-up forms on the site post straight to Buttondown, which sends a

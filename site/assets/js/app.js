@@ -235,23 +235,16 @@
       .on('click', (ev, p) => onPick && onPick(p.a.country));
   }
 
-  // ---------- discussion (giscus)
-  function discussion(el, term, title, community) {
-    const g = CFG.giscus || {};
-    const catId = community ? (g.communityCategoryId || g.categoryId) : g.categoryId;
-    if (!g.repoId || !catId || !CFG.repo) {
-      el.innerHTML = `<div class="notice"><p><b>Discussion opens once the site's GitHub Discussions are switched on.</b> Each incident gets its own thread, and readers sign in with a GitHub account to post.</p><p class="small muted">Site admin: see "Turn on discussions" in README.md, then fill in the giscus settings in <code>assets/js/config.js</code>.</p></div>`;
-      return;
-    }
-    el.innerHTML = '';
-    try { sessionStorage.setItem('giw-return', location.hash); } catch (e) { /* storage blocked */ }
-    const s = document.createElement('script');
-    s.src = 'https://giscus.app/client.js';
-    Object.entries({ 'data-repo': CFG.repo, 'data-repo-id': g.repoId, 'data-category': community ? (g.communityCategory || g.category) : g.category, 'data-category-id': catId,
-      'data-mapping': 'specific', 'data-term': term, 'data-strict': '1', 'data-reactions-enabled': '1', 'data-emit-metadata': '0',
-      'data-input-position': 'top', 'data-theme': 'light', 'data-lang': 'en', 'data-loading': 'lazy' }).forEach(([k, v]) => s.setAttribute(k, v));
-    s.crossOrigin = 'anonymous'; s.async = true;
-    el.appendChild(s);
+  // ---------- discussion (forum)
+  // Incident discussion = a forum topic, embedded with Discourse's comment embed.
+  // Each incident has a crawlable page at /i/<id> (functions/i/[id].js) that Discourse reads to create the topic.
+  function discussion(el, id) {
+    if (!el) return;
+    if (!forumUrl) { el.innerHTML = '<p class="muted small">Discussion is not set up yet.</p>'; return; }
+    const embedUrl = `https://${CFG.domain || location.host}/i/${encodeURIComponent(id)}`;
+    el.innerHTML = `<iframe class="forum-frame discourse-comments-frame" title="Forum discussion of this incident" loading="lazy" scrolling="no" referrerpolicy="no-referrer-when-downgrade"
+        src="${esc(forumUrl)}/embed/comments?embed_url=${encodeURIComponent(embedUrl)}"></iframe>
+      <p class="small muted" style="margin-top:8px">Posting uses your free forum account (email, Google or Facebook). The reply box opens on the forum in a new tab.</p>`;
   }
 
   // ---------- views
@@ -476,32 +469,22 @@
           <p class="small muted" style="margin-top:14px">Gathered automatically by the ${esc(r.source_name || f.long)} scraper. Details can be wrong or change as reporting develops; confirm with the original source.</p>
         </aside>
       </div></div>`;
-    discussion($('#discuss'), 'incident-' + r.id, r.title, false);
+    discussion($('#discuss'), r.id);
   }
 
   function viewCommunity() {
     setTitle('Community');
-    const ch = [
-      ['general', 'General', 'Anything about the site, the feeds or incidents worldwide'],
-      ['extrication', 'GVEI: extrication', 'Tools, tactics, new vehicle construction, case reviews'],
-      ['tunnels', 'Tunnel emergencies', 'Ventilation, tunnel operations, response plans, lessons learned'],
-      ['ev', 'EV & lithium-ion', 'Thermal runaway, suppression, HV isolation, stranded energy'],
-      ['training', 'Training & drills', 'Lesson plans, evolutions, props and drill ideas'],
-    ];
     main.innerHTML = `<div class="wrap">
       <div class="section"><h1 style="font-size:var(--step-3)">Community</h1>
-      <p class="muted" style="margin-top:10px">Talk through incidents with responders, instructors and tunnel operators from around the world. Each incident also has its own thread on its page. ${forumUrl ? 'Join the forum for full discussions and Q&amp;A; the quick threads below use a free GitHub account.' : 'Sign in with a free GitHub account to post.'}</p></div>
-      ${forumUrl ? `<div class="panel forum-cta"><div><h2 style="font-size:var(--step-2)">GIW Responder Forum</h2>
-        <p class="muted" style="margin:8px 0 0">Create a free account with your email, Google or Facebook, add your department and location, then start a discussion, ask a question or open a case review. Forums for extrication, tunnels, EV and lithium-ion, training and more.</p></div>
+      <p class="muted" style="margin-top:10px">Talk through incidents with responders, instructors and tunnel operators from around the world. One free account covers the forum and the discussion on every incident page.</p></div>
+      <div class="panel forum-cta"><div><h2 style="font-size:var(--step-2)">GIW Responder Forum</h2>
+        <p class="muted" style="margin:8px 0 0">Create a free account with your email, Google or Facebook, add your department and location, then start a discussion, ask a question or open a case review.</p></div>
         <div class="forum-btns"><a class="btn gold" href="${esc(forumUrl)}/signup" target="_blank" rel="noopener">Join the forum</a>
         <a class="btn" href="${esc(forumUrl)}/new-topic" target="_blank" rel="noopener">Ask a question</a>
         <a class="btn ghost" href="#/forum">Browse discussions</a>
         <a class="btn ghost" href="${esc(forumUrl)}/login" target="_blank" rel="noopener">Log in</a></div></div>
-        <div id="comm-forum" style="margin-top:24px"></div>
-        <h2 style="font-size:var(--step-1);margin:28px 0 10px">Quick comment threads</h2>` : ''}
-      <div class="channels" role="group" aria-label="Discussion channels">${ch.map(([k, n, d], i) => `<button class="channel" data-ch="${k}" aria-pressed="${i === 0}" style="border-left-color:${{ extrication: FEEDS.extrication.color, tunnels: FEEDS.tunnel.color, ev: FEEDS.ev.color }[k] || 'var(--line)'}"><b>${esc(n)}</b><span>${esc(d)}</span></button>`).join('')}</div>
-      <div class="grid-2" style="grid-template-columns:minmax(0,2fr) minmax(0,1fr)">
-        <div class="panel"><h3 id="ch-title">${esc(ch[0][1])}</h3><div id="ch-thread" style="margin-top:12px"></div></div>
+      <div class="grid-2" style="grid-template-columns:minmax(0,2fr) minmax(0,1fr);margin-top:24px">
+        <div id="comm-forum"></div>
         <div class="panel"><h3>Ground rules</h3><ul class="small muted" style="padding-left:18px">
           <li>Keep it professional. These are real people's worst days.</li>
           <li>No names of victims, no graphic photos, no speculation about fault.</li>
@@ -509,23 +492,19 @@
           <li>Share tactics and lessons, not criticism of individual crews.</li>
           <li>Moderators remove posts that break these rules.</li></ul>
           <p class="small"><a href="#/report">Report an incident the feeds missed</a></p></div>
-      </div></div>`;
-    const open = (k) => {
-      document.querySelectorAll('[data-ch]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.ch === k)));
-      $('#ch-title').textContent = ch.find((c) => c[0] === k)[1];
-      discussion($('#ch-thread'), 'community-' + k, '', true);
-    };
+      </div>
+      <div class="grid-2" style="margin-top:24px">${Object.keys(FTOPICS).map((k) => `<div id="comm-${k}"></div>`).join('')}</div></div>`;
     forumPanel($('#comm-forum'), { per: 12, title: 'Latest forum discussions', hint: 'Latest threads from the GIW Responder Forum' });
-    document.querySelectorAll('[data-ch]').forEach((b) => b.addEventListener('click', () => open(b.dataset.ch)));
-    open('general');
+    Object.entries(FTOPICS).forEach(([k, l]) => forumPanel($(`#comm-${k}`), { topic: k, per: 4, title: l }));
   }
+
 
   // ---------- forum embeds (Discourse topic lists shown inside the site)
   let FORUM = null;
   const loadForum = () => (FORUM ||= getJSON('data/forum.json').catch(() => ({ categories: {} })));
   window.addEventListener('message', (e) => {
     if (!forumUrl || !e.origin || forumUrl.indexOf(e.origin) !== 0) return;
-    const d = e.data; if (d && d.type === 'discourse-resize' && d.embedId) { const f = document.getElementById(d.embedId); if (f) f.style.height = d.height + 'px'; }
+    const d = e.data; if (!d || d.type !== 'discourse-resize' || !d.height) return; const f = d.embedId ? document.getElementById(d.embedId) : [...document.querySelectorAll('.discourse-comments-frame')].find((x) => x.contentWindow === e.source); if (f) f.style.height = d.height + 'px';
   });
   function forumPanel(el, { topic = '', per = 6, title = 'From the forum', hint = '', create = true } = {}) {
     if (!el || !forumUrl) { if (el) el.remove(); return; }
@@ -984,11 +963,6 @@
       D.incidents.forEach((r) => D.byId.set(r.id, r));
       D.stats = stats; D.meta = meta; D.history = hist;
       $('#built').textContent = `Data updated ${ago(inc.generated)} · ${fmtN(D.incidents.length)} incidents · ${CFG.domain || ''}`;
-      // Coming back from GitHub sign-in: giscus returns to the site root, so reopen the page the reader was on.
-      if (new URLSearchParams(location.search).has('giscus') && !location.hash) {
-        let back = null; try { back = sessionStorage.getItem('giw-return'); } catch (e) { /* storage blocked */ }
-        if (back) history.replaceState(null, '', location.pathname + location.search + back);
-      }
       window.addEventListener('hashchange', route);
       route();
     })
