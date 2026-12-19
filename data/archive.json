@@ -365,6 +365,37 @@
   "ingested": "2026-12-19T06:15:52Z"
  },
  {
+  "id": "x-4e0b8dfd98acec88",
+  "title": "Serious traffic accident as a practice scenario",
+  "summary": "Fortunately, what initially looked like a serious traffic accident was just a realistic practice scenario. During the exercise we were confronted with a demanding operational situation...",
+  "url": "https://www.kfv-ab.de/index.php/news/nachrichten/nachrichten/schwerer-verkehrsunfall-als-uebungsszenario-mehrere-personen-eingeklemmt",
+  "date": "2026-12-19T04:49:00Z",
+  "first_seen": "2026-12-19T13:45:00Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "image": "https://www.kfv-ab.de/images/image9.jpeg",
+  "lang": "de",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Serious traffic accident as a practice scenario",
+    "url": "https://www.kfv-ab.de/index.php/news/nachrichten/nachrichten/schwerer-verkehrsunfall-als-uebungsszenario-mehrere-personen-eingeklemmt",
+    "outlet": "kfv-ab",
+    "lang": "de",
+    "published": "2026-12-19T04:49:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T14:12:48Z"
+ },
+ {
   "id": "e-160",
   "title": "Tesla filing reveals driver-assist link local reports missed in crash that killed 12-year-old",
   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcUpFeWxUVVZybnIzYm5razkzcVpOa0VTMGVJYXdtNkt5eGR4Zk1mcnl2MmxzZzJTRG50UmpfMDlvd3NLT1QwZFZsSWY4VTBIZ29DSlFXMW5PYzRIUmxMdThlTkhhbmlSVXVYcTdTNFBydGt5bEZEMzVNMjdvSTl1YUlqRQ?oc=5",
