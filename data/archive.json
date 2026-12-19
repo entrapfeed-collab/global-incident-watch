@@ -1,5 +1,94 @@
 [
  {
+  "id": "x-c29d46b798236ef9",
+  "title": "Maury County Crash: 2 Drivers Extricated on Hampshire Pike",
+  "summary": "Maury County Crash: 2 Drivers Extricated on Hampshire Pike Hoodline",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON3c1cGlpNEFJUjhSUGNGdllMSHExWEJNSGsxTmZtV3NjdDJBWS1XLXlZSm53SkR6RnlXdmhaVG5yQXU1WjRqVnZIQ0FURzFxT01wbXFXcVZqcGVLd015eXBpYTFUSEVHNWRwSThyWGhyYkxoWXVwNXhVZDV0blFGeUtCZ3BYQVBpXzFxS0hSSlkyUnRkU2NFWlQxOVJMaVMzaWxB?oc=5",
+  "date": "2026-12-19T17:43:01Z",
+  "first_seen": "2026-12-19T18:46:17Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "lang": "en",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Maury County Crash: 2 Drivers Extricated on Hampshire Pike",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON3c1cGlpNEFJUjhSUGNGdllMSHExWEJNSGsxTmZtV3NjdDJBWS1XLXlZSm53SkR6RnlXdmhaVG5yQXU1WjRqVnZIQ0FURzFxT01wbXFXcVZqcGVLd015eXBpYTFUSEVHNWRwSThyWGhyYkxoWXVwNXhVZDV0blFGeUtCZ3BYQVBpXzFxS0hSSlkyUnRkU2NFWlQxOVJMaVMzaWxB?oc=5",
+    "outlet": "Hoodline",
+    "lang": "en",
+    "published": "2026-12-19T17:43:01Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T19:20:43Z"
+ },
+ {
+  "id": "e-169",
+  "title": "Yorkshire home's porch destroyed after charging electric vehicle bursts into flames",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0ZCX0o5c2kzSzVGclJWSFI4WFU3WXNSSk5rZHBHeG5Ya3Z0U1AxRndSMGhTckdpejZWbnFfQXNfTGVZS040Q3JqY1BaUDdCbkNaOTRJRDBXbmNIMFh4NWpDZmctcmVnaDdNTjBSbGdWRWhxTTZrbk1GSmxYdDFWV1BNb2ZhT2Y4dzN2TFRTakZldFBTYW9ERU1IZU4?oc=5",
+  "date": "2026-12-19T17:28:50Z",
+  "last_update": "2026-12-19T17:28:50Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire while charging",
+   "fire in structure/garage"
+  ],
+  "primary_type": "fire while charging",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Yorkshire home's porch destroyed after charging electric vehicle bursts into flames",
+    "title_original": "Yorkshire home's porch destroyed after charging electric vehicle bursts into flames",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0ZCX0o5c2kzSzVGclJWSFI4WFU3WXNSSk5rZHBHeG5Ya3Z0U1AxRndSMGhTckdpejZWbnFfQXNfTGVZS040Q3JqY1BaUDdCbkNaOTRJRDBXbmNIMFh4NWpDZmctcmVnaDdNTjBSbGdWRWhxTTZrbk1GSmxYdDFWV1BNb2ZhT2Y4dzN2TFRTakZldFBTYW9ERU1IZU4?oc=5",
+    "outlet": "The York Press",
+    "lang": "en",
+    "published": "2026-12-19T17:28:50Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-19T19:20:43Z",
+  "ingested": "2026-12-19T19:20:43Z"
+ },
+ {
+  "id": "e-170",
+  "title": "Gunmen In Black Tesla Open Fire On Couple Outside Georgia Motel, Police Say",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMnRFbjZHVm03bVpUTUZKTGJjdFFLLU5iMEJVZ3RfUmhrWTczV2x0aDdxOE5zOXJCaERHSHNkOFVIZnBmZXRwOXpwcmo5MFBxOHNvdnhST0FUMm9TWE8wYk50ejM0SkR3OFRDbVZsYVVDQjdlZ2lCY01sYWNPR0tDaU1CQ19yY1hrdHFTcDBNd2ZzVjVoQmhlZ0syTVJjNE9W?oc=5",
+  "date": "2026-12-19T14:45:52Z",
+  "last_update": "2026-12-19T14:45:52Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Gunmen In Black Tesla Open Fire On Couple Outside Georgia Motel, Police Say",
+    "title_original": "Gunmen In Black Tesla Open Fire On Couple Outside Georgia Motel, Police Say",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMnRFbjZHVm03bVpUTUZKTGJjdFFLLU5iMEJVZ3RfUmhrWTczV2x0aDdxOE5zOXJCaERHSHNkOFVIZnBmZXRwOXpwcmo5MFBxOHNvdnhST0FUMm9TWE8wYk50ejM0SkR3OFRDbVZsYVVDQjdlZ2lCY01sYWNPR0tDaU1CQ19yY1hrdHFTcDBNd2ZzVjVoQmhlZ0syTVJjNE9W?oc=5",
+    "outlet": "Tampa Free Press",
+    "lang": "en",
+    "published": "2026-12-19T14:45:52Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-19T19:20:43Z",
+  "ingested": "2026-12-19T19:20:43Z"
+ },
+ {
   "id": "x-7fb9ac7fa5163392",
   "title": "Car crashes into a pole in Paluzza: driver pulled from the wreckage",
   "summary": "Car crashes into a pole in Paluzza: driver pulled from the wreckage UdineToday",
@@ -28,6 +117,36 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-19T16:14:22Z"
+ },
+ {
+  "id": "x-ca48f64f2c7c2bb7",
+  "title": "Accident near Schlepzig: Car falls down the embankment and overturns, driver trapped",
+  "summary": "Accident near Schlepzig: Car falls down the embankment and overturns, driver trapped Lausitzer Rundschau",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSk1TaGxqZS1ESWtrYTNDYUtSSWpIR3dSbDJtcUpoVWM0Mk0wNVA0cXcyZEhCbHhwV3owaXcwbWdfOXRiaHRYMVdmUFdKOGZLSnZFSnJaODR6UVdrbXF2S3RNQ0xWZTB5NFA3eXJYdl8xMGRlNF9DS1VDSWlZeXBleUVkdmdzMzh3cEo0SGtCTll3TS1HWDZXaGNMWXZUMTFYZXVtcmVFR1BIM0FqNi1NUWRsUzhoeHlRenhXTjNIM3JUN0h0UkE?oc=5",
+  "date": "2026-12-19T14:22:49Z",
+  "first_seen": "2026-12-19T18:46:21Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Accident near Schlepzig: Car falls down the embankment and overturns, driver trapped",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSk1TaGxqZS1ESWtrYTNDYUtSSWpIR3dSbDJtcUpoVWM0Mk0wNVA0cXcyZEhCbHhwV3owaXcwbWdfOXRiaHRYMVdmUFdKOGZLSnZFSnJaODR6UVdrbXF2S3RNQ0xWZTB5NFA3eXJYdl8xMGRlNF9DS1VDSWlZeXBleUVkdmdzMzh3cEo0SGtCTll3TS1HWDZXaGNMWXZUMTFYZXVtcmVFR1BIM0FqNi1NUWRsUzhoeHlRenhXTjNIM3JUN0h0UkE?oc=5",
+    "outlet": "Lausitzer Rundschau",
+    "lang": "de",
+    "published": "2026-12-19T14:22:49Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T19:20:43Z"
  },
  {
   "id": "x-6dc0e1782132de91",
@@ -90,6 +209,34 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-19T15:13:02Z"
+ },
+ {
+  "id": "e-172",
+  "title": "討論牆 | 電動車起火連4、5聲爆炸「她近半頭髮燒光露頭皮」 車頂拱起撕裂、座椅只剩鐵架",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JTnhNYXBFWjhUQl9ydVFmcmJkN1RIS2w4di1zbWlCdHlqZUt1aUFqYUh3dWlpeklxeDdHZTNjUWU4QzllNy1jUEpycFE0d29jVUFFSnVGNHdwTGVSWG8zMTFGcjk?oc=5",
+  "date": "2026-12-19T11:58:07Z",
+  "last_update": "2026-12-19T11:58:07Z",
+  "country": "Taiwan",
+  "category": "micromobility",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "討論牆 | 電動車起火連4、5聲爆炸「她近半頭髮燒光露頭皮」 車頂拱起撕裂、座椅只剩鐵架",
+    "title_original": "討論牆 | 電動車起火連4、5聲爆炸「她近半頭髮燒光露頭皮」 車頂拱起撕裂、座椅只剩鐵架",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JTnhNYXBFWjhUQl9ydVFmcmJkN1RIS2w4di1zbWlCdHlqZUt1aUFqYUh3dWlpeklxeDdHZTNjUWU4QzllNy1jUEpycFE0d29jVUFFSnVGNHdwTGVSWG8zMTFGcjk?oc=5",
+    "outlet": "LINE TODAY",
+    "lang": "zh",
+    "published": "2026-12-19T11:58:07Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-19T19:20:43Z",
+  "ingested": "2026-12-19T19:20:43Z"
  },
  {
   "id": "x-e9b565e463c85a26",
@@ -161,39 +308,11 @@
   "ingested": "2026-12-19T13:13:24Z"
  },
  {
-  "id": "e-168",
-  "title": "國道3號轉國道1號新竹系統交流道追撞車禍 電動車翻落邊坡冒煙、2男傷",
-  "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQWGFFOWJaOUtOT0xxTHFnMDNOQnhIMEQ1U0lfVVV6WW11TUNjNVR4SkNOa1BYSk5XQWxpcjVQT1QzWlpzMTlPMVd0TE1XQlBKYzU5UkpMRGRPeGdQbks2ZV9pUzI1WHVFVWhGTHhpUC02WkR0SUw1WjNYQWQ4TjI2cllBTU5SYVhkZGFiWFNVRVRLV1RqLV9SUV9laUpaZHBBZDRNR1IyeWM2cTZUcFRRX01jRm52bm83bFJPckh5SmhUWm9oM3gzbWlRQzJVdFpYb1h0NDIwRTN0UE9Nd1dKUHBDRG9NdHdXTVpOWHZUZ1dvcHpZSlhIOF9KdGVyLThIUlQ3Nk5YX2lyelZ5WHdVWVA2dnFLa2RHMmlncUxaSHQyRDFfdU9rMTNLak9YMzFDbTA5RE1XRU16dVVRWDhpSkhsREJjOWQ0M0JWRS04UXY0Uk1iaVNfN2ppR21oUm9UOXA0aGdnMFFVVC0wVlZMdFpaTGlLT3p6ZEtNcHBLX0xkM2pyWVRxWlB4aUxEc3JYVlFDSGwwaE44RTRjeWgyUnZMUFVIUTQ4R1piSnBZcjNzaXl2Y1B5dDJGa2h5dEM0?oc=5",
-  "date": "2026-12-19T10:50:13Z",
-  "last_update": "2026-12-19T10:50:13Z",
-  "country": "Taiwan",
-  "category": "micromobility",
-  "types": [
-   "crash (no fire reported)"
-  ],
-  "primary_type": "crash (no fire reported)",
-  "lang": "zh",
-  "sources": [
-   {
-    "title": "國道3號轉國道1號新竹系統交流道追撞車禍 電動車翻落邊坡冒煙、2男傷",
-    "title_original": "國道3號轉國道1號新竹系統交流道追撞車禍 電動車翻落邊坡冒煙、2男傷",
-    "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQWGFFOWJaOUtOT0xxTHFnMDNOQnhIMEQ1U0lfVVV6WW11TUNjNVR4SkNOa1BYSk5XQWxpcjVQT1QzWlpzMTlPMVd0TE1XQlBKYzU5UkpMRGRPeGdQbks2ZV9pUzI1WHVFVWhGTHhpUC02WkR0SUw1WjNYQWQ4TjI2cllBTU5SYVhkZGFiWFNVRVRLV1RqLV9SUV9laUpaZHBBZDRNR1IyeWM2cTZUcFRRX01jRm52bm83bFJPckh5SmhUWm9oM3gzbWlRQzJVdFpYb1h0NDIwRTN0UE9Nd1dKUHBDRG9NdHdXTVpOWHZUZ1dvcHpZSlhIOF9KdGVyLThIUlQ3Nk5YX2lyelZ5WHdVWVA2dnFLa2RHMmlncUxaSHQyRDFfdU9rMTNLak9YMzFDbTA5RE1XRU16dVVRWDhpSkhsREJjOWQ0M0JWRS04UXY0Uk1iaVNfN2ppR21oUm9UOXA0aGdnMFFVVC0wVlZMdFpaTGlLT3p6ZEtNcHBLX0xkM2pyWVRxWlB4aUxEc3JYVlFDSGwwaE44RTRjeWgyUnZMUFVIUTQ4R1piSnBZcjNzaXl2Y1B5dDJGa2h5dEM0?oc=5",
-    "outlet": "Yahoo新聞",
-    "lang": "zh",
-    "published": "2026-12-19T10:50:13Z"
-   }
-  ],
-  "feed": "ev",
-  "source_name": "EV Incident Monitor",
-  "first_seen": "2026-12-19T13:13:24Z",
-  "ingested": "2026-12-19T13:13:24Z"
- },
- {
   "id": "e-167",
   "title": "國3新竹匝道追撞車禍！2車劇烈碰撞、特斯拉衝出護欄「墜落邊坡」冒煙",
   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4tblFzcXptYUo2ZHVEczQ1VDhLUENRRkN0YUlXbjlscEZ3NDZab1JrMmo2THJPdEpBV25rd3hwTDJ6TnpUWnlKWNIBTEFVX3lxTE9LbVc1WkZRX212TTFHVXdXekFSWjltYlR3TVB4bDM0UkxZVHg2aVJnMjVBSTNkOFdnSEttX1dqYjgydzZxdm9zd2phTXU?oc=5",
   "date": "2026-12-19T10:35:00Z",
-  "last_update": "2026-12-19T10:35:00Z",
+  "last_update": "2026-12-19T12:58:26Z",
   "country": "Taiwan",
   "category": "passenger EV",
   "types": [
@@ -210,6 +329,58 @@
     "outlet": "三立新聞",
     "lang": "zh",
     "published": "2026-12-19T10:35:00Z"
+   },
+   {
+    "title": "新竹國3交流道追撞車禍 特斯拉翻落邊坡冒煙2人輕傷",
+    "title_original": "新竹國3交流道追撞車禍 特斯拉翻落邊坡冒煙2人輕傷",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KaGpMc1ZRdEdsR2ZZbTVBY2xhYkZxdHNtS0F2c3l5bFExNmdTT0Nxb0JpUzNiNi1qOWFJdmtfaWt2ekZDdHo1YkJIX1J0a1p4TGEwcHdVTHllQjdNVE5QVWlTLVVFRHFGajRyRDV3NGhGcVBlM1HSAXZBVV95cUxOSmhqTHNWUXRHbEdmWW01QWNsYWJGcXRzbUtBdnN5eWxRMTZnU09DcW9CaVMzYjYtajlhSXZrX2lrdnpGQ3R6NWJCSF9SdGtaeExhMHB3VUx5ZUI3TVROUFVpUy1VRURxRmo0ckQ1dzRoRnFQZTNR?oc=5",
+    "outlet": "自由時報",
+    "lang": "zh",
+    "published": "2026-12-19T12:35:19Z"
+   },
+   {
+    "title": "新竹國3交流道追撞車禍特斯拉翻落邊坡冒煙2人輕傷- 股市爆料同學會",
+    "title_original": "新竹國3交流道追撞車禍特斯拉翻落邊坡冒煙2人輕傷- 股市爆料同學會",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FZGpUWTlRTG9xZ3d0WjRPaHdsX1VhM2ZJbmx0eE11dGxGZ0pILWE3SGI3MkN3dWRUOXpTWV9fMVI1SS1zTk5SY3BwWFJlczdOS0Q2ekpwU1Q?oc=5",
+    "outlet": "CMoney",
+    "lang": "zh",
+    "published": "2026-12-19T12:58:26Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-19T13:13:24Z",
+  "ingested": "2026-12-19T13:13:24Z"
+ },
+ {
+  "id": "e-168",
+  "title": "國道3號轉國道1號新竹系統交流道追撞車禍 電動車翻落邊坡冒煙、2男傷",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xWWFPTkdpcFVMUklLM2NRVklaNGZYTjNhSmhGTTNyekd2Z2xTVTFXemNNSEZzRGlYYVRETE1uMkZKbFVJd2N3Qk1FZ29MaERPd05PZW12YmdXbm9BYnRGVlctYmZWNkdQUk9UU1NMWFU1Vng1eExiU2xOVHYyQ3M?oc=5",
+  "date": "2026-12-19T10:09:00Z",
+  "last_update": "2026-12-19T10:50:13Z",
+  "country": "Taiwan",
+  "category": "micromobility",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "國三北上轉國一系統交流道口追撞事故 電動車翻落邊坡釀2傷",
+    "title_original": "國三北上轉國一系統交流道口追撞事故 電動車翻落邊坡釀2傷",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xWWFPTkdpcFVMUklLM2NRVklaNGZYTjNhSmhGTTNyekd2Z2xTVTFXemNNSEZzRGlYYVRETE1uMkZKbFVJd2N3Qk1FZ29MaERPd05PZW12YmdXbm9BYnRGVlctYmZWNkdQUk9UU1NMWFU1Vng1eExiU2xOVHYyQ3M?oc=5",
+    "outlet": "壹蘋新聞網",
+    "lang": "zh",
+    "published": "2026-12-19T10:09:00Z"
+   },
+   {
+    "title": "國道3號轉國道1號新竹系統交流道追撞車禍 電動車翻落邊坡冒煙、2男傷",
+    "title_original": "國道3號轉國道1號新竹系統交流道追撞車禍 電動車翻落邊坡冒煙、2男傷",
+    "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQWGFFOWJaOUtOT0xxTHFnMDNOQnhIMEQ1U0lfVVV6WW11TUNjNVR4SkNOa1BYSk5XQWxpcjVQT1QzWlpzMTlPMVd0TE1XQlBKYzU5UkpMRGRPeGdQbks2ZV9pUzI1WHVFVWhGTHhpUC02WkR0SUw1WjNYQWQ4TjI2cllBTU5SYVhkZGFiWFNVRVRLV1RqLV9SUV9laUpaZHBBZDRNR1IyeWM2cTZUcFRRX01jRm52bm83bFJPckh5SmhUWm9oM3gzbWlRQzJVdFpYb1h0NDIwRTN0UE9Nd1dKUHBDRG9NdHdXTVpOWHZUZ1dvcHpZSlhIOF9KdGVyLThIUlQ3Nk5YX2lyelZ5WHdVWVA2dnFLa2RHMmlncUxaSHQyRDFfdU9rMTNLak9YMzFDbTA5RE1XRU16dVVRWDhpSkhsREJjOWQ0M0JWRS04UXY0Uk1iaVNfN2ppR21oUm9UOXA0aGdnMFFVVC0wVlZMdFpaTGlLT3p6ZEtNcHBLX0xkM2pyWVRxWlB4aUxEc3JYVlFDSGwwaE44RTRjeWgyUnZMUFVIUTQ4R1piSnBZcjNzaXl2Y1B5dDJGa2h5dEM0?oc=5",
+    "outlet": "Yahoo新聞",
+    "lang": "zh",
+    "published": "2026-12-19T10:50:13Z"
    }
   ],
   "feed": "ev",
@@ -278,6 +449,37 @@
   "ingested": "2026-12-19T10:40:36Z"
  },
  {
+  "id": "x-8346fbdf826b1e14",
+  "title": "Head-On Crash Traps Drivers on Maury County's Hampshire Pike, Both Freed",
+  "summary": "A head-on crash on Hampshire Pike near Cross Bridges Road left two drivers trapped in their vehicles Monday morning, prompting a multi-agency response from Maury County emergency crews who worked to ...",
+  "url": "https://hoodline.com/2026/12/head-on-crash-traps-drivers-on-maury-county-s-hampshire-pike-both-freed/",
+  "date": "2026-12-19T09:38:00Z",
+  "first_seen": "2026-12-19T18:46:17Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "image": "https://img.hoodline.com/2026/12/head-on-crash-traps-drivers-on-maury-county-s-hampshire-pike-both-freed.webp",
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Head-On Crash Traps Drivers on Maury County's Hampshire Pike, Both Freed",
+    "url": "https://hoodline.com/2026/12/head-on-crash-traps-drivers-on-maury-county-s-hampshire-pike-both-freed/",
+    "outlet": "Hoodline",
+    "lang": "en",
+    "published": "2026-12-19T09:38:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T19:20:43Z"
+ },
+ {
   "id": "x-746f973c92f285aa",
   "title": "Paluzza, car crashes into a pole: 21 year old boy stuck between the sheets of metal",
   "summary": "Paluzza, car crashes into a pole: 21 year old boy stuck between the sheets of metal Messaggero Veneto",
@@ -336,6 +538,33 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-19T09:17:04Z"
+ },
+ {
+  "id": "t-170",
+  "title": "Moments of fear along the Valsugana: a car skids and overturns in a tunnel. Three people injured and traffic in chaos",
+  "title_original": "Momenti di paura lungo la Valsugana: un'auto sbanda e si cappotta in galleria. Tre persone ferite e traffico in tilt",
+  "url": "https://www.ildolomiti.it/cronaca/2026/momenti-di-paura-lungo-la-valsugana-unauto-sbanda-e-si-cappotta-in-galleria-tre-persone-ferite-e-traffico-in-tilt",
+  "date": "2026-12-19T07:19:00Z",
+  "last_update": "2026-12-19T07:19:00Z",
+  "country": "Italy",
+  "types": [
+   "crash"
+  ],
+  "lang": "it",
+  "sources": [
+   {
+    "title": "Moments of fear along the Valsugana: a car skids and overturns in a tunnel. Three people injured and traffic in chaos",
+    "title_original": "Momenti di paura lungo la Valsugana: un'auto sbanda e si cappotta in galleria. Tre persone ferite e traffico in tilt",
+    "url": "https://www.ildolomiti.it/cronaca/2026/momenti-di-paura-lungo-la-valsugana-unauto-sbanda-e-si-cappotta-in-galleria-tre-persone-ferite-e-traffico-in-tilt",
+    "outlet": "il Dolomiti",
+    "lang": "it",
+    "published": "2026-12-19T07:19:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-19T19:20:43Z",
+  "ingested": "2026-12-19T19:20:43Z"
  },
  {
   "id": "e-162",
@@ -1776,6 +2005,35 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-19T04:22:06Z",
   "ingested": "2026-12-19T04:22:06Z"
+ },
+ {
+  "id": "e-171",
+  "title": "Michigan man repeatedly tries to crash into a self-driving Tesla to test its reaction in real-world scenarios",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrZThSSHYzb3pjOHp5MVhuUk1SNkk1S1F2Zk1lLXN3SU9WYWtXZUF2Vjd3bTc5LXd1bnVyNVQ5dFJWZGEzSEJGdjBkczhPa2dqTnc1Tk1YWm9TTlNsa3BDRjNXSmJ2eEF3WkVMVW1aOGt5SlhIbWlJMkNxVHMxUQ?oc=5",
+  "date": "2026-12-18T10:58:00Z",
+  "last_update": "2026-12-18T10:58:00Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Michigan man repeatedly tries to crash into a self-driving Tesla to test its reaction in real-world scenarios",
+    "title_original": "Michigan man repeatedly tries to crash into a self-driving Tesla to test its reaction in real-world scenarios",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrZThSSHYzb3pjOHp5MVhuUk1SNkk1S1F2Zk1lLXN3SU9WYWtXZUF2Vjd3bTc5LXd1bnVyNVQ5dFJWZGEzSEJGdjBkczhPa2dqTnc1Tk1YWm9TTlNsa3BDRjNXSmJ2eEF3WkVMVW1aOGt5SlhIbWlJMkNxVHMxUQ?oc=5",
+    "outlet": "Supercar Blondie",
+    "lang": "en",
+    "published": "2026-12-18T10:58:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-19T19:20:43Z",
+  "ingested": "2026-12-19T19:20:43Z"
  },
  {
   "id": "e-144",
@@ -5098,7 +5356,7 @@
   "title": "Iglesias, a collision in the tunnel causes traffic to stall on the 130.",
   "url": "https://www.msn.com/en-in/news/other/tunnel-experts-warn-of-2nd-blast-at-asansol-mine-cite-damaged-ventilation-system-fire-hazard/ar-AA2jMyIw",
   "date": "2026-12-17T07:05:25Z",
-  "last_update": "2026-12-19T04:27:41Z",
+  "last_update": "2026-12-19T10:28:00Z",
   "country": "United States",
   "types": [
    "fire",
@@ -5139,6 +5397,14 @@
     "outlet": "American Truck Drivers on MSN",
     "lang": "en",
     "published": "2026-12-19T04:27:41Z"
+   },
+   {
+    "title": "Drunk driver enters tram tunnel and passes three underground stops",
+    "title_original": "Beschonken bestuurder rijdt tramtunnel in en passeert drie ondergrondse haltes",
+    "url": "https://drimble.nl/buitenlands-nieuws/108962160/beschonken-bestuurder-rijdt-tramtunnel-in-en-passeert-drie-ondergrondse-haltes.html",
+    "outlet": "Drimble",
+    "lang": "nl",
+    "published": "2026-12-19T10:28:00Z"
    }
   ],
   "feed": "tunnel",
@@ -10912,6 +11178,14 @@
     "published": "2026-12-18T00:29:52Z"
    },
    {
+    "title": "Viral, Mobil Diduga BYD Seal 06 Terbakar Saat Pengisian Flash Charging",
+    "title_original": "Viral, Mobil Diduga BYD Seal 06 Terbakar Saat Pengisian Flash Charging",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmZyZmRTQXhNcjlsZ3FGOGo2YWxhcnBHU25MR1RMYnBKZHV6UGdHTm9pMzdycVNzYWYzN3ZyVEFGdERPWkJYQk9lVnRTWENsVGtRUkRXMDNiOTc2dVNKOWJ1S2ZJZjN2OTlYMHN4QnpQZVdZOVpnaUFFckNyTGU0ZUhJSWJ2TlNYS1J2OXVRdG1zeEZiOTY5cnk1ZEFubkpXX2N2bDBHbzlZUGxYNXc?oc=5",
+    "outlet": "Newest Indonesia",
+    "lang": "id",
+    "published": "2026-12-18T01:51:07Z"
+   },
+   {
     "title": "Mobil Listrik BYD Diduga Terbakar di Stasiun Flash Charging China",
     "title_original": "Mobil Listrik BYD Diduga Terbakar di Stasiun Flash Charging China",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaU9SLUJCaTZVOXZSbGR0TnEzZkRyMlZaVTZSWEFXdVl5dlJPVWxuR25FYzlRdjdXb0lxYmRwVWJEaVMxR3k0dzB3NlNfUDg5OHZsbWREVU0zVmdQZ3hhTHdwRFhGYW11VWx1aUl2WU9IREVwWHo3Um1tWGNnS3dUTWlOQ29abEQtdzQ5MlZLM3c5N2ZyazcybTgwbERNSXJGcm9DM0E2STZTZw?oc=5",
@@ -13643,6 +13917,14 @@
     "published": "2026-12-15T13:50:41Z"
    },
    {
+    "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+    "title_original": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS3BoT0t3QnlxNXVGTGFCMWpiMGxpVDU4dDRUX2RpVlU3QTNpRHk2YXJuZFg5SUJQUkRUc2RXdFlUVEdIT2pSdEZXWXRwQzdfaV8tbHZ0cE1DSkt5aFdORHhrRUFQb0I1RUY1R1lzUk56dkNIc1NvLU9Wa2EwQTc1OUVMNWV5aUlCMmdpcU9nSWl0SXVITDR3bEVqcW1nb3J2MW11TTVPWkJRamtfbkJR?oc=5",
+    "outlet": "Electrek",
+    "lang": "en",
+    "published": "2026-12-16T23:10:00Z"
+   },
+   {
     "title": "Tesla stoppt Robotaxi in Texas nach Cybercab-Unfall und schränkt autonome Fahrten im Großraum Austin weiter ein",
     "title_original": "Tesla stoppt Robotaxi in Texas nach Cybercab-Unfall und schränkt autonome Fahrten im Großraum Austin weiter ein",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbExaUVNucnVnRF8tQ0tFU2FjN2RhQnVWN0ZPcmdBWUpPOEZIUUNKbkhkUWNsRFItZGNIM1NLNzJUbTloRzZ5UTZFZjY5ZDVvT21oU28wbGJ3ZW5SR0NPZUFWY0szRnFjeVk3YXZ1VmZDUFJEVWxlMHNnbVE5WjZpSThnNG1pODlwTy01Nzk4dHI4dWVIUUNNVXV0T2IxS1RIWlVSbF9aR0Q3WVhOb3JoUGZBR0xCQlVVdVE?oc=5",
@@ -13681,6 +13963,14 @@
     "outlet": "재경일보",
     "lang": "ko",
     "published": "2026-12-17T10:24:00Z"
+   },
+   {
+    "title": "Tesla Robotaxi Riders Saw Round Rock Blocked After a Cybercab Crash",
+    "title_original": "Tesla Robotaxi Riders Saw Round Rock Blocked After a Cybercab Crash",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdTNNN005dUVRbFpGMWZCX1pnY3dCZFg1Zkd3Q0xvTXNDUEFDRTlyZHJRRlh4dDZDejBhalJMRy1ScElYQkZyRWtkLWFRd1I1cmZuWC14VTdnRXNzRnV6cEM2azRWdVpaY2x4RjdLLWQ0U0ZLbENlUktUOW9SQUZLeXdES0lROG14aWlFd01B?oc=5",
+    "outlet": "EVXL.co",
+    "lang": "en",
+    "published": "2026-12-17T13:11:00Z"
    },
    {
     "title": "A Round Rock Cybercab Hit a Crash Cushion Two Weeks After Tesla Arrived. Texas Can Only Step In if Someone Could Get Badly Hurt",
