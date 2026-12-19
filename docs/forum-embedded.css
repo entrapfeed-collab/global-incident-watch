@@ -1,0 +1,52 @@
+/* Global Incident Watch – forum "Embedded CSS"
+   Paste into: Forum Admin → Appearance → Themes → (your active theme) → Edit CSS/HTML → Embedded CSS → Save.
+   Styles the discussion box shown on each incident page so it matches globalincidentwatch.com. */
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap");
+
+html, body {
+  background: transparent;
+  color: #091629;
+  font: 400 15px/1.55 "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+  margin: 0;
+}
+a { color: #1a3460; text-underline-offset: 3px; }
+a:hover { color: #e8731a; }
+
+/* header row: "Start Discussion" / "Continue Discussion" + reply count */
+header.discourse {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  padding: 0 0 12px; margin: 0 0 12px; border-bottom: 1px solid #e2e7ef; background: none;
+}
+header.discourse img, header .logo { display: none; }
+.replies { color: #5b6678; font-size: 14px; }
+
+/* buttons */
+.button, a.button {
+  display: inline-block; background: #f2b33d; color: #091629 !important; border: 0; border-radius: 6px;
+  padding: 9px 18px; font-weight: 700; font-size: 15px; text-decoration: none; line-height: 1.2;
+}
+.button:hover, a.button:hover { background: #ffc552; color: #091629 !important; }
+
+/* posts */
+article.post, .post {
+  display: flex; gap: 12px; padding: 14px 0; border-bottom: 1px solid #edf0f4; background: none;
+}
+article.post:last-of-type { border-bottom: 0; }
+.author { flex: 0 0 44px; }
+.author img, .avatar { width: 40px; height: 40px; border-radius: 50%; background: #e8ecf2; }
+.byline, .post-meta { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; margin-bottom: 4px; }
+.username, .byline a, .poster { font-weight: 600; color: #091629; text-decoration: none; }
+.post-date, .post-date a, .date { color: #5b6678; font-size: 13px; text-decoration: none; }
+.cooked { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.cooked p { margin: 0 0 10px; }
+.cooked img { max-width: 100%; height: auto; border-radius: 6px; }
+.cooked img.emoji { width: 20px; height: 20px; vertical-align: -4px; border-radius: 0; }
+.cooked blockquote, aside.quote { border-left: 3px solid #d0d7e2; margin: 8px 0; padding: 4px 12px; color: #5b6678; background: none; }
+.cooked pre, .cooked code { background: #f3f5f8; border-radius: 4px; font-size: 13px; }
+.cooked pre { padding: 10px; overflow-x: auto; }
+.in-reply-to { color: #5b6678; font-size: 13px; }
+.post-replies, .post-likes { color: #5b6678; font-size: 13px; }
+
+/* footer with "Continue Discussion" */
+footer { padding-top: 12px; margin-top: 4px; border-top: 1px solid #e2e7ef; background: none; }
+footer .powered-by, .powered-by-discourse { display: none; }

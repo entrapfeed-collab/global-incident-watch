@@ -13,7 +13,7 @@ window.GIW_CONFIG = {
     endpoint: "https://formsubmit.co/ajax/bfdd3e7a9654502406f6929187aaa1e8"
   },
   // Discourse forum (member sign-up, profiles, forums, Q&A). Paste the forum's address once it exists,
-  // e.g. "https://globalincidentwatch.discourse.group" or "https://forum.globalincidentwatch.com".
+  // e.g. "https://forum.globalincidentwatch.com".
   // Leave empty to hide the forum buttons.
   forum: {
     url: "https://forum.globalincidentwatch.com"
