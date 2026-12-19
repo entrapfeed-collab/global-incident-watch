@@ -244,7 +244,7 @@
     const embedUrl = `https://${CFG.domain || location.host}/i/${encodeURIComponent(id)}`;
     el.innerHTML = `<iframe class="forum-frame discourse-comments-frame" title="Forum discussion of this incident" loading="lazy" scrolling="no" referrerpolicy="no-referrer-when-downgrade"
         src="${esc(forumUrl)}/embed/comments?embed_url=${encodeURIComponent(embedUrl)}"></iframe>
-      <p class="small muted" style="margin-top:8px">Posting uses your free forum account (email, Google or Facebook). The reply box opens on the forum in a new tab.</p>`;
+      <p class="small muted" style="margin-top:8px">Posting uses your free forum account (email or Google). The reply box opens on the forum in a new tab.</p>`;
   }
 
   // ---------- views
@@ -478,7 +478,7 @@
       <div class="section"><h1 style="font-size:var(--step-3)">Community</h1>
       <p class="muted" style="margin-top:10px">Talk through incidents with responders, instructors and tunnel operators from around the world. One free account covers the forum and the discussion on every incident page.</p></div>
       <div class="panel forum-cta"><div><h2 style="font-size:var(--step-2)">GIW Responder Forum</h2>
-        <p class="muted" style="margin:8px 0 0">Create a free account with your email, Google or Facebook, add your department and location, then start a discussion, ask a question or open a case review.</p></div>
+        <p class="muted" style="margin:8px 0 0">Create a free account with your email or Google, add your department and location, then start a discussion, ask a question or open a case review.</p></div>
         <div class="forum-btns"><a class="btn gold" href="${esc(forumUrl)}/signup" target="_blank" rel="noopener">Join the forum</a>
         <a class="btn" href="${esc(forumUrl)}/new-topic" target="_blank" rel="noopener">Ask a question</a>
         <a class="btn ghost" href="#/forum">Browse discussions</a>
@@ -513,7 +513,7 @@
       const browse = `#/forum${topic && cat ? '/' + topic : ''}`;
       const head = `<div class="section-head" style="margin-bottom:8px"><div><h3>${esc(title)}</h3>${hint || cat ? `<p class="small">${esc(hint || cat.name)}</p>` : ''}</div>
           <div class="forum-btns"><a class="btn gold" href="${esc(forumUrl)}/new-topic${cat ? `?category=${encodeURIComponent(cat.slug)}` : ''}" target="_blank" rel="noopener">Start a discussion</a><a class="btn ghost" href="${esc(browse)}">Browse all</a></div></div>`;
-      const foot = `<p class="small muted" style="margin:10px 0 0">Reading is open to everyone. Posting needs a free forum account (email, Google or Facebook).</p>`;
+      const foot = `<p class="small muted" style="margin:10px 0 0">Reading is open to everyone. Posting needs a free forum account (email or Google).</p>`;
       if (meta.embed_ok) {
         const id = 'de-' + Math.random().toString(36).slice(2, 10);
         const q = new URLSearchParams({ discourse_embed_id: id, per_page: String(per), template: 'complete' });
@@ -588,7 +588,7 @@
           <header><img src="${esc(avatar(p.avatar_template))}" alt="" width="40" height="40" referrerpolicy="no-referrer"><div><b>${esc(p.name || p.username)}</b> <span class="muted small">@${esc(p.username)}</span><div class="muted small">${esc(ago(p.created_at))}</div></div></header>
           <div class="fpost-body">${cleanCooked(p.cooked || '')}</div></article>`).join('')}</div>
         ${(t.posts_count || 0) > posts.length ? `<p class="small muted">Showing the first ${posts.length} posts. <a href="${esc(ext)}" target="_blank" rel="noopener">Read the rest on the forum</a>.</p>` : ''}
-        <div class="panel fpost-reply"><div><h3>Join the discussion</h3><p class="small muted" style="margin:4px 0 0">Replying uses your free forum account (email, Google or Facebook). The reply box opens in a new tab so you keep your place here.</p></div>
+        <div class="panel fpost-reply"><div><h3>Join the discussion</h3><p class="small muted" style="margin:4px 0 0">Replying uses your free forum account (email or Google). The reply box opens in a new tab so you keep your place here.</p></div>
           <a class="btn gold" href="${esc(ext)}" target="_blank" rel="noopener">Reply</a></div>`;
     }).catch(() => {
       $('#ft').innerHTML = `<div class="empty">This discussion couldn't be loaded here. <a href="${esc(ext)}" target="_blank" rel="noopener">Open it on the forum</a>.</div>`;
