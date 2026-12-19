@@ -1,5 +1,94 @@
 [
  {
+  "id": "e-162",
+  "title": "Feuerwehreinsatz bei Thaya: Elektroauto landete im Nebel im Straßengraben",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYmc0bmxvNGUzcHRtZXctWllSU0VpVjluV1pwWlNjTE84OVllY1ZyTTlLWGRaM3h5QUhZRnJ1SnpuQlFhNzRRSWZpbGlEWTJaZHM1dWl0dGM4VGtQVTVkbERRVlBlS1pPNEMxQVRmd3JmNTNWWFdWLS1iUEtUN09hZDQzbF9lbTRzQVVvMFpOeEZZUGhIaFpkc3RycDRVYWcxNXh1WmlxaHY4Zw?oc=5",
+  "date": "2026-12-19T06:59:59Z",
+  "last_update": "2026-12-19T06:59:59Z",
+  "country": "Germany",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Feuerwehreinsatz bei Thaya: Elektroauto landete im Nebel im Straßengraben",
+    "title_original": "Feuerwehreinsatz bei Thaya: Elektroauto landete im Nebel im Straßengraben",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYmc0bmxvNGUzcHRtZXctWllSU0VpVjluV1pwWlNjTE84OVllY1ZyTTlLWGRaM3h5QUhZRnJ1SnpuQlFhNzRRSWZpbGlEWTJaZHM1dWl0dGM4VGtQVTVkbERRVlBlS1pPNEMxQVRmd3JmNTNWWFdWLS1iUEtUN09hZDQzbF9lbTRzQVVvMFpOeEZZUGhIaFpkc3RycDRVYWcxNXh1WmlxaHY4Zw?oc=5",
+    "outlet": "MeinBezirk.at",
+    "lang": "de",
+    "published": "2026-12-19T06:59:59Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-19T07:32:38Z",
+  "ingested": "2026-12-19T07:32:38Z"
+ },
+ {
+  "id": "e-159",
+  "title": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY1NESWxXRndkX3pUMWdwaGFIcHR5YmdlWmxoYndCdWMzZF80YnY4MVZOZGE3ek9wenU4WE1ZeEYtZXc5dmNnR2lmS3NvbWNwbkE4TGhzT0F3Sm1Xc1dWTnFZNDBJS2hCT0s5cnJyZFF4c1lMeEdWcmZLVV9yMXBMLUZ5Q0VrZndEWUxQMWV0WUY5TjNOdml0ZlJPNG9vVTZ1U0c5M0t5U0NRQQ?oc=5",
+  "date": "2026-12-19T06:00:00Z",
+  "last_update": "2026-12-19T06:00:00Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire while charging"
+  ],
+  "primary_type": "fire while charging",
+  "vehicle": "Jaguar",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
+    "title_original": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY1NESWxXRndkX3pUMWdwaGFIcHR5YmdlWmxoYndCdWMzZF80YnY4MVZOZGE3ek9wenU4WE1ZeEYtZXc5dmNnR2lmS3NvbWNwbkE4TGhzT0F3Sm1Xc1dWTnFZNDBJS2hCT0s5cnJyZFF4c1lMeEdWcmZLVV9yMXBMLUZ5Q0VrZndEWUxQMWV0WUY5TjNOdml0ZlJPNG9vVTZ1U0c5M0t5U0NRQQ?oc=5",
+    "outlet": "The Telegraph",
+    "lang": "en",
+    "published": "2026-12-19T06:00:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-19T07:32:38Z",
+  "ingested": "2026-12-19T07:32:38Z"
+ },
+ {
+  "id": "x-68cc306a3db149b9",
+  "title": "Serious accident on the L227: A trapped passenger had to be freed by the fire department",
+  "summary": "Serious accident on the L227: A trapped passenger had to be freed by the fire department salzburg24",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTWRSblpkeW4yOVdEam9fS0hIQ2hEU29Lb0Vqb3hGVUdRdklORGk5akhzOUMxeHNBRHRxZWc2cThSczF3ZS1KeWZvZ3dVdHA5TWRpSkl3UGM2cTBBT2pNTzI1c2dIR3BYM0laWkFlX1M0ZGNhbWVkMUM4czktYmVZdjNBMzlWbkFBNjZicUJqRmxTTGNtT3FJdENsZHl0TV9Wb3NQQ3FZTGRBQWxhU2lBVmVlTDd0RGpTLTItZTFZajJSSXZmN3NZdThVcHVob0Y5WWFTVWNkM3JHMnRweDFtU3FieGw?oc=5",
+  "date": "2026-12-19T05:56:27Z",
+  "first_seen": "2026-12-19T06:55:22Z",
+  "country": "Austria",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 12,
+  "sources": [
+   {
+    "title": "Serious accident on the L227: A trapped passenger had to be freed by the fire department",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTWRSblpkeW4yOVdEam9fS0hIQ2hEU29Lb0Vqb3hGVUdRdklORGk5akhzOUMxeHNBRHRxZWc2cThSczF3ZS1KeWZvZ3dVdHA5TWRpSkl3UGM2cTBBT2pNTzI1c2dIR3BYM0laWkFlX1M0ZGNhbWVkMUM4czktYmVZdjNBMzlWbkFBNjZicUJqRmxTTGNtT3FJdENsZHl0TV9Wb3NQQ3FZTGRBQWxhU2lBVmVlTDd0RGpTLTItZTFZajJSSXZmN3NZdThVcHVob0Y5WWFTVWNkM3JHMnRweDFtU3FieGw?oc=5",
+    "outlet": "salzburg24",
+    "lang": "de",
+    "published": "2026-12-19T05:56:27Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T07:32:38Z"
+ },
+ {
   "id": "x-33ba2151bdbfad96",
   "title": "Car overturns on hills. Husband and wife seriously injured and stuck between the sheets of metal",
   "summary": "Car overturns on hills. Husband and wife seriously injured and stuck between the sheets of metal Il Resto del Carlino",
@@ -28,6 +117,35 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-19T06:15:52Z"
+ },
+ {
+  "id": "e-160",
+  "title": "Tesla filing reveals driver-assist link local reports missed in crash that killed 12-year-old",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcUpFeWxUVVZybnIzYm5razkzcVpOa0VTMGVJYXdtNkt5eGR4Zk1mcnl2MmxzZzJTRG50UmpfMDlvd3NLT1QwZFZsSWY4VTBIZ29DSlFXMW5PYzRIUmxMdThlTkhhbmlSVXVYcTdTNFBydGt5bEZEMzVNMjdvSTl1YUlqRQ?oc=5",
+  "date": "2026-12-19T03:56:00Z",
+  "last_update": "2026-12-19T03:56:00Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Tesla filing reveals driver-assist link local reports missed in crash that killed 12-year-old",
+    "title_original": "Tesla filing reveals driver-assist link local reports missed in crash that killed 12-year-old",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcUpFeWxUVVZybnIzYm5razkzcVpOa0VTMGVJYXdtNkt5eGR4Zk1mcnl2MmxzZzJTRG50UmpfMDlvd3NLT1QwZFZsSWY4VTBIZ29DSlFXMW5PYzRIUmxMdThlTkhhbmlSVXVYcTdTNFBydGt5bEZEMzVNMjdvSTl1YUlqRQ?oc=5",
+    "outlet": "The Cool Down",
+    "lang": "en",
+    "published": "2026-12-19T03:56:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-19T07:32:38Z",
+  "ingested": "2026-12-19T07:32:38Z"
  },
  {
   "id": "x-bb9a89c71e5c5edf",
@@ -122,6 +240,35 @@
   "ingested": "2026-12-19T02:23:36Z"
  },
  {
+  "id": "e-163",
+  "title": "5 Berita Terpopuler Sabtu 19 Desember 2026: Gemini Titanium hingga BYD Terbakar",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ0NTRXAzTXVjTEZVU0x5OWpmbEpSNUpTV05RbkVuX2twb2J1Z01iT25rQUlnNVlFQkZkMUxZX1dSMjVBams2NlpUZlI0TmdTQlFwSzIwdl9iVjRHNkYweEZybnMxNkR4MHVpbllUOTNGdGd0VW44enk3MklOd1pqYnZpWXJpVURVYnlnVFJNSGdOdENTTlItdFViLWRtdGJZZUd2VVQzY3I3Qnlkb3o1MjJacVFURi1oSWlj?oc=5",
+  "date": "2026-12-18T23:45:00Z",
+  "last_update": "2026-12-18T23:45:00Z",
+  "country": "Indonesia",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "id",
+  "sources": [
+   {
+    "title": "5 Berita Terpopuler Sabtu 19 Desember 2026: Gemini Titanium hingga BYD Terbakar",
+    "title_original": "5 Berita Terpopuler Sabtu 19 Desember 2026: Gemini Titanium hingga BYD Terbakar",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ0NTRXAzTXVjTEZVU0x5OWpmbEpSNUpTV05RbkVuX2twb2J1Z01iT25rQUlnNVlFQkZkMUxZX1dSMjVBams2NlpUZlI0TmdTQlFwSzIwdl9iVjRHNkYweEZybnMxNkR4MHVpbllUOTNGdGd0VW44enk3MklOd1pqYnZpWXJpVURVYnlnVFJNSGdOdENTTlItdFViLWRtdGJZZUd2VVQzY3I3Qnlkb3o1MjJacVFURi1oSWlj?oc=5",
+    "outlet": "Berita Nasional - Media Pencerah Bangsa",
+    "lang": "id",
+    "published": "2026-12-18T23:45:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-19T07:32:38Z",
+  "ingested": "2026-12-19T07:32:38Z"
+ },
+ {
   "id": "e-158",
   "title": "충돌 피하려다 충돌…핸들·페달 없는 테슬라 로보택시의 역설",
   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtM1Fyb09vYzlNR1dsRnJqeUpWNlB0QzJRdFNCcGR0QzJZeE9EbnZfOFpqcG91azExVTJDcUJSSTNlcXF4TG84X1RqWDMxNUFqQVIw0gFTQVVfeXFMUC0zUXJvT29jOU1HV2xGcmp5SlY2UHRDMlF0U0JwZHRDMll4T0Rudl84Wmpwb3VrMTFVMkNxQlJJM2VxcXhMbzhfVGpYMzE1QWpBUjA?oc=5",
@@ -179,6 +326,35 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-18T20:17:23Z"
+ },
+ {
+  "id": "e-161",
+  "title": "Tesla driver blames driver-assist system for construction zone crash in Pinal County",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWGlGMXlzUlZCbERLSnUxM0UxZklub0lxaHRHUkw4U2FHdVNvYmd0UXhUdTJNVjZKWjc2b3Nwb0RXNVpHMHEzanpuM2JoZzE0LXVrZW4zU2xZbHFtclU3Q05sQlNvRHRBWFZIRHhXOXJOYjNqQzkzVk5WU3JfT2Nyc0I5MDVsUTFPcWVnYTVzQVVpaDFKNXpEUVdMSFdQLUlSdVV1eG56UHltaUc5U3RVOWc1X2LSAcgBQVVfeXFMTmRrMllfbXNEVTZtSDF2eGRRQ3ctQlYyMklUV3l6dGtvTVRhU1ZFa3RTVENwT2tjTmZqNTg0MEdOUDVfZVNXNE93bkIyX3plTFlMSzVBSms1b3phWWp1VW5GWFJpaWJYcW1qVWNfcDFwOGFFczNKeUNPMmtLazlpcmE0bW9STzZIUF9OOUNIa3ZjMHB2MkhvOWZfY0w3UG8xRkFDd2ZySy1Wd281YUUxMnFwajBIY0MzOFRIbkdqTG1oVHFFdFU1U0w?oc=5",
+  "date": "2026-12-18T18:51:00Z",
+  "last_update": "2026-12-18T18:51:00Z",
+  "country": "India",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Tesla driver blames driver-assist system for construction zone crash in Pinal County",
+    "title_original": "Tesla driver blames driver-assist system for construction zone crash in Pinal County",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWGlGMXlzUlZCbERLSnUxM0UxZklub0lxaHRHUkw4U2FHdVNvYmd0UXhUdTJNVjZKWjc2b3Nwb0RXNVpHMHEzanpuM2JoZzE0LXVrZW4zU2xZbHFtclU3Q05sQlNvRHRBWFZIRHhXOXJOYjNqQzkzVk5WU3JfT2Nyc0I5MDVsUTFPcWVnYTVzQVVpaDFKNXpEUVdMSFdQLUlSdVV1eG56UHltaUc5U3RVOWc1X2LSAcgBQVVfeXFMTmRrMllfbXNEVTZtSDF2eGRRQ3ctQlYyMklUV3l6dGtvTVRhU1ZFa3RTVENwT2tjTmZqNTg0MEdOUDVfZVNXNE93bkIyX3plTFlMSzVBSms1b3phWWp1VW5GWFJpaWJYcW1qVWNfcDFwOGFFczNKeUNPMmtLazlpcmE0bW9STzZIUF9OOUNIa3ZjMHB2MkhvOWZfY0w3UG8xRkFDd2ZySy1Wd281YUUxMnFwajBIY0MzOFRIbkdqTG1oVHFFdFU1U0w?oc=5",
+    "outlet": "AZ Family",
+    "lang": "en",
+    "published": "2026-12-18T18:51:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-19T07:32:38Z",
+  "ingested": "2026-12-19T07:32:38Z"
  },
  {
   "id": "x-356db356b7517f45",
@@ -274,6 +450,34 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-18T19:28:06Z",
   "ingested": "2026-12-18T19:28:06Z"
+ },
+ {
+  "id": "t-159",
+  "title": "G40 Shanghai–Shaanxi Expressway Yangtze River Tunnel: Box truck skids and collides with SUV; fortunately, no injuries or fatalities occurred.",
+  "title_original": "G40沪陕高速长江隧道：厢式货车打滑撞上SUV 幸无人员伤亡",
+  "url": "https://news.qq.com/rain/a/20261219A08OVT00",
+  "date": "2026-12-18T14:05:00Z",
+  "last_update": "2026-12-18T14:05:00Z",
+  "country": "China",
+  "tunnel": "Shaanxi Expressway Yangtze River Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "G40 Shanghai–Shaanxi Expressway Yangtze River Tunnel: Box truck skids and collides with SUV; fortunately, no injuries or fatalities occurred.",
+    "title_original": "G40沪陕高速长江隧道：厢式货车打滑撞上SUV 幸无人员伤亡",
+    "url": "https://news.qq.com/rain/a/20261219A08OVT00",
+    "outlet": "腾讯网",
+    "lang": "zh",
+    "published": "2026-12-18T14:05:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-19T07:32:38Z",
+  "ingested": "2026-12-19T07:32:38Z"
  },
  {
   "id": "x-043e3524b66e533d",
@@ -557,6 +761,60 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-18T12:19:34Z"
+ },
+ {
+  "id": "t-160",
+  "title": "Alarming announcement at KMO: Drivers in the tunnel are urged to abandon their vehicles",
+  "title_original": "KMO’da korkutan anons: Tüneldeki sürücülere araçlarınızı bırakın çağrısı",
+  "url": "https://www.kocaelifikir.com/haber/29361059/kmoda-korkutan-anons-tuneldeki-suruculere-araclarinizi-birakin-cagrisi",
+  "date": "2026-12-18T11:14:00Z",
+  "last_update": "2026-12-18T11:14:00Z",
+  "country": "India",
+  "types": [
+   "fire"
+  ],
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Alarming announcement at KMO: Drivers in the tunnel are urged to abandon their vehicles",
+    "title_original": "KMO’da korkutan anons: Tüneldeki sürücülere araçlarınızı bırakın çağrısı",
+    "url": "https://www.kocaelifikir.com/haber/29361059/kmoda-korkutan-anons-tuneldeki-suruculere-araclarinizi-birakin-cagrisi",
+    "outlet": "Kocaeli Fikir Gazetesi",
+    "lang": "tr",
+    "published": "2026-12-18T11:14:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-19T07:32:38Z",
+  "ingested": "2026-12-19T07:32:38Z"
+ },
+ {
+  "id": "t-161",
+  "title": "Vehicle fire in the KMO tunnel: Evacuation announcement caused panic",
+  "title_original": "KMO tünelinde araç yangını: Tahliye anonsu panik yarattı",
+  "url": "https://www.kocaelikoz.com/haber/29361067/kmo-tunelinde-arac-yangini-tahliye-anonsu-panik-yaratti",
+  "date": "2026-12-18T11:14:00Z",
+  "last_update": "2026-12-18T11:14:00Z",
+  "country": "Turkey",
+  "types": [
+   "fire"
+  ],
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Vehicle fire in the KMO tunnel: Evacuation announcement caused panic",
+    "title_original": "KMO tünelinde araç yangını: Tahliye anonsu panik yarattı",
+    "url": "https://www.kocaelikoz.com/haber/29361067/kmo-tunelinde-arac-yangini-tahliye-anonsu-panik-yaratti",
+    "outlet": "Kocaeli Koz",
+    "lang": "tr",
+    "published": "2026-12-18T11:14:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-19T07:32:38Z",
+  "ingested": "2026-12-19T07:32:38Z"
  },
  {
   "id": "e-141",
@@ -900,6 +1158,38 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-18T13:37:56Z",
   "ingested": "2026-12-18T13:37:56Z"
+ },
+ {
+  "id": "x-07058b83911d614c",
+  "title": "Car occupant trapped in crash in Thalgau, three injured, some seriously",
+  "summary": "Serious traffic accident on Friday evening on Fuschler Straße (L227) in Thalgau: Three people were injured, two of them seriously. One person had to be freed from the wreckage by the fire department using hydraulic rescue equipment.",
+  "url": "https://www.salzburg24.at/news/salzburg/flachgau/schwerer-unfall-auf-der-l227-eingeklemmter-pkw-insasse-musste-von-feuerwehr-befreit-werden-art-348401",
+  "date": "2026-12-18T08:56:00Z",
+  "first_seen": "2026-12-19T06:55:24Z",
+  "country": "Austria",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://www.salzburg24.at/storage/image/7/5/3/0/1170357_vu-in-thalgau_metadaten_1H9xOg_J45XoQ.jpg",
+  "lang": "de",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Car occupant trapped in crash in Thalgau, three injured, some seriously",
+    "url": "https://www.salzburg24.at/news/salzburg/flachgau/schwerer-unfall-auf-der-l227-eingeklemmter-pkw-insasse-musste-von-feuerwehr-befreit-werden-art-348401",
+    "outlet": "SALZBURG24",
+    "lang": "de",
+    "published": "2026-12-18T08:56:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T07:32:38Z"
  },
  {
   "id": "e-157",
@@ -3476,6 +3766,14 @@
     "outlet": "Vietnam.vn",
     "lang": "fr",
     "published": "2026-12-17T08:13:11Z"
+   },
+   {
+    "title": "Une voiture électrique BYD prend feu pendant une recharge rapide.",
+    "title_original": "Une voiture électrique BYD prend feu pendant une recharge rapide.",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0MzNCSGV4V0FrMVdaZ0tLX2RfaFNxOV90alFWdkdZcV9Hd0dJbEhxRVBsbllzZHhEWXM3cUQ3aHczS0VkamFrUm8wNlV2X29BZVFlNEdkYVkzSHpza3VMdmgwVUdQMWxlSFJmUm56TDdWU21LMG04WQ?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "fr",
+    "published": "2026-12-17T14:45:24Z"
    },
    {
     "title": "Une voiture électrique BYD prend feu pendant une recharge rapide en Chine.",
@@ -9354,6 +9652,14 @@
     "published": "2026-12-17T14:24:00Z"
    },
    {
+    "title": "Mobil listrik BYD terbakar saat sedang diisi daya cepat.",
+    "title_original": "Mobil listrik BYD terbakar saat sedang diisi daya cepat.",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lVDNlNUY5c3pQUlpPZ2pieDIzQnJ3M21URG5WbDlrcFFnSjR5OW1NQ2ktV3N3TVpPbGdUZDB5R2k2UzBfRGl2N0hGekwwV2JJNjU0eE4xRXdjcGwtck1UaHhjVUFhazZKeW9takpOT1lvYWp5S25Tdw?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "id",
+    "published": "2026-12-17T14:36:37Z"
+   },
+   {
     "title": "BYD 전기차, 급속 충전 중 화재 발생.",
     "title_original": "BYD 전기차, 급속 충전 중 화재 발생.",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2c0VwazFyUDNCTnVISVF1dExqdXRPVC15UGNaWFhfclF4TEk3M3NXaGxLZk50MzFfR0puaFhoc05RRHIyUDFxaVpqMkFVN25ZYWxrR0ZibWFqc2VNN2Jvd3hnTkltYVBlTG1XNnVOQ1BEREFHT3VCeg?oc=5",
@@ -9434,6 +9740,62 @@
     "published": "2026-12-17T21:48:00Z"
    },
    {
+    "title": "Mobil Listrik BYD Terbakar Saat Isi Daya Flash Charging di China",
+    "title_original": "Mobil Listrik BYD Terbakar Saat Isi Daya Flash Charging di China",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWnlFM29Zd0tQNms0SHNVb3RrN3BXdmdxS3hOU3dyQmwxdjh0SFZqRUhCM1lrSTJtMVNCclRYemUyQ001X1ltUFNtOTVxeFJBSlUwNldHRkhTQ1d5RjN1dmVZR0FMU0ZjUy1ITHNhUVlEXzNQZVZKZHI5Y3BkQUZhY1ZJeG9sV0hRc0FtazhQMHllMTBVeXkwbC1sV1BDVExWQ2NBckxWbXpYaDBWdlppeFJ6TmMtYUsybzNqZTUwQVRpZ2R0U3c?oc=5",
+    "outlet": "Kompas.com",
+    "lang": "id",
+    "published": "2026-12-18T00:02:00Z"
+   },
+   {
+    "title": "BYD Selidiki Dugaan Kebakaran Mobil Saat Flash Charging",
+    "title_original": "BYD Selidiki Dugaan Kebakaran Mobil Saat Flash Charging",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4S2FTZnJnbXJ6VVByNUJiVGJJMXh6V3FxenNzNXRab1pVZTdzOGgxaUVQZFdKYVl1WE9DdnZxQkY4ZW9qaEE0Q0stcXVqSWRyZWJCSXpKamRRb2sw?oc=5",
+    "outlet": "cwibc.co.id",
+    "lang": "id",
+    "published": "2026-12-18T00:05:55Z"
+   },
+   {
+    "title": "Mobil Listrik BYD Terbakar Saat Isi Daya Flash Charging di China Halaman 2",
+    "title_original": "Mobil Listrik BYD Terbakar Saat Isi Daya Flash Charging di China Halaman 2",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbDdWYjNYYnVTdGZ1bzdmTndJT0k4LTFDbzVGSUVSQnNPTmdFTU41b0Q2ZUctdXZOSEU1WFN4TkRnVzJNMFI0bmlCZmlxRGtSRk96REFHQTJkQ1JzcFNVck1vcm1TR0gyeXJxVWdnWWVyS1BDUUtPQlNFM195aFV2S3ZUR2FPV0tKUDNwaWJtcE5iR1gtNE15dzBka2JEV2RqaDh4Z0cxQVVCTmZNVjI2V2hhVVJfanZhREtOZjE0UUN4TGxm?oc=5",
+    "outlet": "Kompas.com",
+    "lang": "id",
+    "published": "2026-12-18T00:14:45Z"
+   },
+   {
+    "title": "Mobil Listrik BYD Terbakar Saat Isi Daya Flash Charging di China Halaman 5",
+    "title_original": "Mobil Listrik BYD Terbakar Saat Isi Daya Flash Charging di China Halaman 5",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRmRHUHUyQzN3QU9QTUtWenNpd1N5Z0ZOY0ZidlVxeUs0Q2VyYzdqR1k1YVMyQ1hjMnhNdEwtVk1jN3hiZzBpT1YtUlY1ZGZOdjRpdmR6RFdnc3E2aEdjZS1sTHhSQm1obGdFV3MtVU1ldVBSZUdNck9sYi1DYVo1YlNUb00yeENSZTF5X0dER21vV0lBaUJfQ0dmSXc0VWE3X0ZndDcwVmt0dHBteVNKX3JTdFhkVzZZb01IVmtWQTJvS25L?oc=5",
+    "outlet": "Kompas.com",
+    "lang": "id",
+    "published": "2026-12-18T00:14:46Z"
+   },
+   {
+    "title": "Mobil Listrik BYD Terbakar Saat Isi Daya Flash Charging di China Halaman 3",
+    "title_original": "Mobil Listrik BYD Terbakar Saat Isi Daya Flash Charging di China Halaman 3",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOURLWndCXzA3SFEtdDBKTkdqZjA2QkU0MldQRThZT0h1dXc3SlJtREhoTkZtb2Q5N0x4TWFqc1FrYUNFVFpQNWpCVDE4TkxxbUpCWkVUUEhxQkRHWlZpeDUxWE5nMXRlUVNvUTZ3aXVWaFo3UlgzVUdFRElOeVA2S2R3bV9HSXJFMHdyUXFSVi00U1NOT3Iwdk5NUkhSZWp2WDViSXVJLUdkazBKUXRkcjlzOGhhTDJlUDdpZ0swd0NYQlhG?oc=5",
+    "outlet": "Kompas.com",
+    "lang": "id",
+    "published": "2026-12-18T00:14:47Z"
+   },
+   {
+    "title": "Mobil BYD Diduga Terbakar Saat Mengisi Daya Flash Charging",
+    "title_original": "Mobil BYD Diduga Terbakar Saat Mengisi Daya Flash Charging",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11bTZwb18xdk1HYUFCRTRXWVJMaVMxUng1QV9KT1VGSE1pb2pPbkRvbm5nTkYyaUdWRm9ILUIyUTI0LWRoNzhyX0pEcE1iNDI2WXRNRDRxVFp3MkVjWUQ3QWRWWkVndFR0?oc=5",
+    "outlet": "Limapagi",
+    "lang": "id",
+    "published": "2026-12-18T00:29:52Z"
+   },
+   {
+    "title": "Mobil Listrik BYD Diduga Terbakar di Stasiun Flash Charging China",
+    "title_original": "Mobil Listrik BYD Diduga Terbakar di Stasiun Flash Charging China",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaU9SLUJCaTZVOXZSbGR0TnEzZkRyMlZaVTZSWEFXdVl5dlJPVWxuR25FYzlRdjdXb0lxYmRwVWJEaVMxR3k0dzB3NlNfUDg5OHZsbWREVU0zVmdQZ3hhTHdwRFhGYW11VWx1aUl2WU9IREVwWHo3Um1tWGNnS3dUTWlOQ29abEQtdzQ5MlZLM3c5N2ZyazcybTgwbERNSXJGcm9DM0E2STZTZw?oc=5",
+    "outlet": "Berita Nasional - Media Pencerah Bangsa",
+    "lang": "id",
+    "published": "2026-12-18T05:31:00Z"
+   },
+   {
     "title": "Xe điện bốc cháy khi đang cắm sạc siêu nhanh ở Trung Quốc",
     "title_original": "Xe điện bốc cháy khi đang cắm sạc siêu nhanh ở Trung Quốc",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVWl3amtpWVNBem9oRVprYmJoVkxtRHhiM2l2MXUzRVpxc3k0cVg0SzVHZ2NQdVRqcmszVGRLc3ZJYWx1RVpmemdIc2RCemd4QUFXNzR3cS1GcVEzeF8yRDI5Z1FnOWpZd3NjSFVfc3dsMEtPclNvXy16T2xJNS1semxwTHlfb19wdnRhNWE1Q1BPNVE4X21fY1hn?oc=5",
@@ -9450,12 +9812,36 @@
     "published": "2026-12-18T06:47:00Z"
    },
    {
+    "title": "​Mobil Listrik BYD Diduga Terbakar saat Isi Daya di Stasiun Flash Charging",
+    "title_original": "​Mobil Listrik BYD Diduga Terbakar saat Isi Daya di Stasiun Flash Charging",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS3NmMVpzQ05WYTczVHVfRnE4aEpDTi1YVTlKSW01QU52Wk5GelNWR2swY3VYenlOdzZ2WU5PQzFUUXdkZ3BOeGlwSmhBMXA0NWRlWGNNNjdpSkNyS1l3RlJHbFdMRkhyNXZiVlAtZ1JlaU9ORkwzUmJlWWFXQ3RPN3ZRZGVQcFFha0E4UjhoVHJaTWFPZ3VLLVNvR0xEbkFCOUQ1UEw2T1YtVkFSZFktVEhrNHo4NXR0MnlR?oc=5",
+    "outlet": "Medcom.id",
+    "lang": "id",
+    "published": "2026-12-18T06:55:00Z"
+   },
+   {
     "title": "BYD Seal 06 전기차가 급속 충전 중 연기가 나기 시작하더니 화재가 발생했습니다.",
     "title_original": "BYD Seal 06 전기차가 급속 충전 중 연기가 나기 시작하더니 화재가 발생했습니다.",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORUNYVU45OEdZZFdvaVJrcDRQQ0ZCcGlCalV1SkZHU3p0aEl6YzNwUi04MXRaTGFfbXZiRktyeDhuVFpjNXJzckJSMmlYb1JiMGIxV2gzMUpUelBkQ1NKM042dWstTkxoOTZaakpmb01xdXJOSWxjYUlYT1dvUzlMaVVlZU5kYmo5elJCdzA4dnAzd3M?oc=5",
     "outlet": "Vietnam.vn",
     "lang": "ko",
     "published": "2026-12-18T08:36:59Z"
+   },
+   {
+    "title": "Mobil listrik BYD Seal 06 mengeluarkan asap dan kemudian terbakar saat sedang diisi daya cepat.",
+    "title_original": "Mobil listrik BYD Seal 06 mengeluarkan asap dan kemudian terbakar saat sedang diisi daya cepat.",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQWRhYlVyNTdXZFFTWV9tV0xEdEFfQThHck1ZTTRMYUR1aWVRWTFKb1BLRFRpRWRidXdURUk2emlYa1AtTVJDNjQ0QWZtaUVFeURkV19jaC1SeW5Vam1BbEdVZ0xFNnptdmJBRFlIME90bWZoY04yNktydHdCLWJMSmYyZ0l3bHZYLU1qdVlqd1BiSFk?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "id",
+    "published": "2026-12-18T09:08:59Z"
+   },
+   {
+    "title": "Dugaan Kebakaran Mobil BYD Soroti Teknologi Flash Charging",
+    "title_original": "Dugaan Kebakaran Mobil BYD Soroti Teknologi Flash Charging",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUamhwdkNydTVjdDdQemJoeFN4Nm51aFVtanptMEFid1JISGRaY0t2ZjVOVFVvN1hhbVdla21fOF81TDJ3QVhhbkVDUDdyX0hUSXFadVpnZ25IZnB2emhwRjlKQ0VZa1hHTmY1Qw?oc=5",
+    "outlet": "MediaKompeten",
+    "lang": "id",
+    "published": "2026-12-18T09:40:07Z"
    },
    {
     "title": "Xe BYD bất ngờ bốc cháy khi đang sạc nhanh",
@@ -12050,7 +12436,7 @@
   "title": "Tesla Cybercab Involved in Miami Crash, But Human Driver in Pickup to Blame",
   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVXJpLU1xZXRvdm01UnFTN1RnYVRMTkIxVE5nUWpmbFVSemVhVE12S3d6XzhEcUZDV2RoMHFCT25ZUUFRbjhsWDhoV3YtbHh3ajVtTXpsLWlIMFFYMDdRVTFZN3prbjY3dHZOS2syaTEzMV9sa19TNU90aTlsNXhRSFBTUQ?oc=5",
   "date": "2026-12-13T20:59:30Z",
-  "last_update": "2026-12-18T12:31:28Z",
+  "last_update": "2026-12-19T03:58:30Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -12141,6 +12527,30 @@
     "published": "2026-12-16T23:26:45Z"
    },
    {
+    "title": "테슬라 사이버캡 가드레일 충돌…美 오스틴 북부 로보택시 중단",
+    "title_original": "테슬라 사이버캡 가드레일 충돌…美 오스틴 북부 로보택시 중단",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01Q3BmT21Ydm12UDFEY0ZFdm1VNDhIZG9BeXdXNVlNcjItdTN5WjAzTUNWUDVwcnQ4STRGY2RoVXkzdzcwYXpzajZHRFlBSjAzazk1Vg?oc=5",
+    "outlet": "AI 매터스",
+    "lang": "ko",
+    "published": "2026-12-17T07:58:40Z"
+   },
+   {
+    "title": "테슬라 사이버캡, 가드레일 충돌 뒤 로보택시 운행 중단",
+    "title_original": "테슬라 사이버캡, 가드레일 충돌 뒤 로보택시 운행 중단",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3S1dSbFd5WDhtT3RoVWk3NWFwd29qZHFvMHlUWHBOYU9aT2xJaE5OQXd5QzZsY3BzTUJLOHUxcnBTOG5zbzlESkRUZVVscWRjMV85N2VDZUtDRDdvWTY5cUduWmhkdw?oc=5",
+    "outlet": "제민일보",
+    "lang": "ko",
+    "published": "2026-12-17T10:12:01Z"
+   },
+   {
+    "title": "테슬라 사이버캡 가드레일 정면 충돌…인명 피해는 공식 확인 안 돼",
+    "title_original": "테슬라 사이버캡 가드레일 정면 충돌…인명 피해는 공식 확인 안 돼",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoSXNSWWdqNHFiWE0xT0FPdS05cXhhc3ZGM0YxZnZLaUZiRU5rYmFEYWl2SUw2UEZ5ZHA3LTY0QUo2VzRjaTNlRkZ1QQ?oc=5",
+    "outlet": "재경일보",
+    "lang": "ko",
+    "published": "2026-12-17T10:24:00Z"
+   },
+   {
     "title": "A Round Rock Cybercab Hit a Crash Cushion Two Weeks After Tesla Arrived. Texas Can Only Step In if Someone Could Get Badly Hurt",
     "title_original": "A Round Rock Cybercab Hit a Crash Cushion Two Weeks After Tesla Arrived. Texas Can Only Step In if Someone Could Get Badly Hurt",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa1h3Y1ZKUDNnZ1k2UDk2RzVxOGc5Z1otMlpQdUlhVFFyY2t1a2tHT0tJLVpCRGpkXzdNaV84djNsTXlZTnBIM2lmdFYtZWJSNXl5X3JOVzZHUE10bWZ6bXR6NG1oYzVreGNfYlZYQnVZOUhSbmFGUjRYUFdjMXBLeHR5WmExLW01R2RJ?oc=5",
@@ -12221,6 +12631,14 @@
     "published": "2026-12-18T04:42:44Z"
    },
    {
+    "title": "테슬라 무인택시, ‘회피 기동’ 뒤 방호벽 충돌…사고 지역 운행 중단",
+    "title_original": "테슬라 무인택시, ‘회피 기동’ 뒤 방호벽 충돌…사고 지역 운행 중단",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EWFNlRE83WElqOE5PMWlha0ljVVVoTzF0V2FYajJ2YVBxdFJzdzc1ekJxUkRyOTBQLVQ4eF9PNVJOakFZRVE1WDQxQzFFd29jV1FBb3BTQ3lldzd1MVRDRDh3?oc=5",
+    "outlet": "한겨레",
+    "lang": "ko",
+    "published": "2026-12-18T05:16:00Z"
+   },
+   {
     "title": "Video shows aftermath of collision involving Tesla Cybercab in Round Rock",
     "title_original": "Video shows aftermath of collision involving Tesla Cybercab in Round Rock",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN3JJdzIwRmtZZURFZlNDSWlrWFc4bFk0NmRYRldJV0hFMldTdzMtenJtc2JOU2NDeTY3dHhvN2RScm1HVV9JbVFKYTU0Z241QnJLODVQNXktRDFqdkdIYnQ0dmJhaWM5c0tXcU5ZczB4UTdCYTJPdTRXUld1NVRMdUtjeHh5RGFpdDVkT1JvMzE0Y2dCNUxWc1ZXSTFZT2lpcVRyWkpZblZLSlh5TlBKcUxmUTM3bl9VLXhoMFNKRXZHWXM?oc=5",
@@ -12243,6 +12661,14 @@
     "outlet": "Quartz auf Deutsch",
     "lang": "de",
     "published": "2026-12-18T12:31:28Z"
+   },
+   {
+    "title": "운전대 없는 테슬라 '사이버캡', 텍사스서 방호벽 충돌…서비스 2주 만에 일부 지역 중단",
+    "title_original": "운전대 없는 테슬라 '사이버캡', 텍사스서 방호벽 충돌…서비스 2주 만에 일부 지역 중단",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqMF85clowT01tUWVVQjFoNmpwcWY3azRpOEJQOXVWNEdVWnRxb2o3X3ozektzdVZBc3pwVGQ0X2JuOW05WFo4UEdTUl9FMS12RDBZeHhBZTl3Tmt1ZzI1N01aT01pRW5FdUpIbFBDVdIBc0FVX3lxTFBtQzRlbkUxaGFGeC1QSW1mZy1TMjRvcjBmaUV1UlE4UFA1SGwxYmlxcWt6SElSY01VYUZqMXJVRzc5VTlDT0o5bTYwSVV4QkgyREZsTjF6dlZpcnYyLXAzQ0xwSlItUTl0VlRwNW8wbms0NUU?oc=5",
+    "outlet": "시애틀코리안데일리",
+    "lang": "ko",
+    "published": "2026-12-19T03:58:30Z"
    }
   ],
   "feed": "ev",
