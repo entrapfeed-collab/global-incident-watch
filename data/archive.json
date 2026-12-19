@@ -1,5 +1,36 @@
 [
  {
+  "id": "x-64d824955fb0cf50",
+  "title": "Man is trapped in wreckage after collision between car and trailer in Coruripe",
+  "summary": "A 50-year-old victim was rescued by Samu with serious injuries in the village of Poxim and transferred by helicopter to HGE, in Maceió.",
+  "url": "https://francesnews.com.br/post/2026/12/19/50234-homem-fica-preso-as-ferragens-apos-colisao-entre-carro-e-carreta-em-coruripe",
+  "date": "2026-12-19T20:50:00Z",
+  "first_seen": "2026-12-19T21:38:43Z",
+  "country": "Brazil",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "preso às ferragens"
+  ],
+  "image": "https://img.dhost.cloud/eHXwVFxTngwlx2J-RW5-r9SFKyo=/1200x630/smart/https://fcomunic.s3.us-west-004.backblazeb2.com/images/04650/9723b9695b45c1950f2c9eea813ad543fb2.png?name=homem-fica-preso-as-ferragens.png",
+  "lang": "pt",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Man is trapped in wreckage after collision between car and trailer in Coruripe",
+    "url": "https://francesnews.com.br/post/2026/12/19/50234-homem-fica-preso-as-ferragens-apos-colisao-entre-carro-e-carreta-em-coruripe",
+    "outlet": "Francês News",
+    "lang": "pt",
+    "published": "2026-12-19T20:50:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T22:10:57Z"
+ },
+ {
   "id": "x-c29d46b798236ef9",
   "title": "Maury County Crash: 2 Drivers Extricated on Hampshire Pike",
   "summary": "Maury County Crash: 2 Drivers Extricated on Hampshire Pike Hoodline",
@@ -565,6 +596,34 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-19T19:20:43Z",
   "ingested": "2026-12-19T19:20:43Z"
+ },
+ {
+  "id": "t-172",
+  "title": "[Breaking News] Accident on Pyeongtaek–Hwaseong Expressway [23K], Seongchae Tunnel, Lane 1, toward Gwangmyeong (Suwon–Gwangmyeong)",
+  "title_original": "[속보] 평택화성고속도로 [23K] 광명방향 성채터널 1차로 사고발생(수원광명)",
+  "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=500243",
+  "date": "2026-12-19T07:00:00Z",
+  "last_update": "2026-12-19T07:00:00Z",
+  "country": "South Korea",
+  "tunnel": "Seongchae Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "[Breaking News] Accident on Pyeongtaek–Hwaseong Expressway [23K], Seongchae Tunnel, Lane 1, toward Gwangmyeong (Suwon–Gwangmyeong)",
+    "title_original": "[속보] 평택화성고속도로 [23K] 광명방향 성채터널 1차로 사고발생(수원광명)",
+    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=500243",
+    "outlet": "스페셜타임스",
+    "lang": "ko",
+    "published": "2026-12-19T07:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-19T22:10:57Z",
+  "ingested": "2026-12-19T22:10:57Z"
  },
  {
   "id": "e-162",
@@ -1162,6 +1221,34 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-19T09:17:04Z"
+ },
+ {
+  "id": "t-171",
+  "title": "[Breaking News] \"Severe congestion\" due to a traffic accident in the Jeongwoo Tunnel on the Cheonan-Nonsan Expressway",
+  "title_original": "[속보] 천안논산고속도로 정우터널 교통사고 '극심한 정체'",
+  "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787158",
+  "date": "2026-12-19T00:22:00Z",
+  "last_update": "2026-12-19T00:22:00Z",
+  "country": "South Korea",
+  "tunnel": "Jeongwoo Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "[Breaking News] \"Severe congestion\" due to a traffic accident in the Jeongwoo Tunnel on the Cheonan-Nonsan Expressway",
+    "title_original": "[속보] 천안논산고속도로 정우터널 교통사고 '극심한 정체'",
+    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787158",
+    "outlet": "국제뉴스",
+    "lang": "ko",
+    "published": "2026-12-19T00:22:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-19T22:10:57Z",
+  "ingested": "2026-12-19T22:10:57Z"
  },
  {
   "id": "x-d1a628f04aa9b58b",
@@ -2616,8 +2703,8 @@
  },
  {
   "id": "x-91c89785b7a24744",
-  "title": "Unfall auf der L 583 zwischen Stadtoldendorf und Arholzen: Feuerwehr befreit Fahrer aus Pkw",
-  "summary": "Die Feuerwehr befreite den Mann aus dem Fahrzeug, versorgte und betreute ihn bis zum Eintreffen des Rettungsdienstes. Dieser brachte ihn in ein nahegelegenes Krankenhaus. Während der Rettungsarbeiten ...",
+  "title": "Accident on the L 583 between Stadtoldendorf and Arholzen: Fire brigade frees driver from car",
+  "summary": "The fire department freed the man from the vehicle and looked after him until the emergency services arrived. He took him to a nearby hospital. During the rescue work...",
   "url": "https://www.meine-onlinezeitung.de/weser-ith-news/eschershausen-stadtoldendorf/blaulicht/unfall-auf-der-l-583-zwischen-stadtoldendorf-und-arholzen-feuerwehr-befreit-fahrer-aus-pkw",
   "date": "2026-12-18T05:46:00Z",
   "first_seen": "2026-12-19T20:41:32Z",
@@ -2634,16 +2721,17 @@
   "score": 8,
   "sources": [
    {
-    "title": "Unfall auf der L 583 zwischen Stadtoldendorf und Arholzen: Feuerwehr befreit Fahrer aus Pkw",
+    "title": "Accident on the L 583 between Stadtoldendorf and Arholzen: Fire brigade frees driver from car",
     "url": "https://www.meine-onlinezeitung.de/weser-ith-news/eschershausen-stadtoldendorf/blaulicht/unfall-auf-der-l-583-zwischen-stadtoldendorf-und-arholzen-feuerwehr-befreit-fahrer-aus-pkw",
     "outlet": "Meine Onlinezeitung",
-    "lang": null,
+    "lang": "de",
     "published": "2026-12-18T05:46:00Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-19T21:11:41Z"
+  "ingested": "2026-12-19T21:11:41Z",
+  "lang": "de"
  },
  {
   "id": "t-151",
@@ -3638,18 +3726,18 @@
  },
  {
   "id": "t-141",
-  "title": "Following another accident in the Monaco Grand Prix tunnel, the government is considering several options to make the site safer.",
+  "title": "Monaco Weighs Safety Measures for Grand Prix Tunnel After Another Serious Crash",
   "title_original": "Après un nouvel accident dans le tunnel du Grand Prix à Monaco, le gouvernement étudie plusieurs options pour sécuriser le lieu",
   "url": "https://www.nicematin.com/societe/securite/apres-un-nouvel-accident-dans-le-tunnel-du-grand-prix-a-monaco-le-gouvernement-etudie-diverses-options-pour-securiser-le-lieu-10777799",
   "date": "2026-12-17T16:06:00Z",
-  "last_update": "2026-12-17T16:06:00Z",
+  "last_update": "2026-12-19T11:21:00Z",
   "country": "Monaco",
   "tunnel": "Tunnel Grand Prix",
   "types": [
    "crash"
   ],
   "injured": 4,
-  "lang": "fr",
+  "lang": "en",
   "sources": [
    {
     "title": "Following another accident in the Monaco Grand Prix tunnel, the government is considering several options to make the site safer.",
@@ -3658,6 +3746,14 @@
     "outlet": "Nice-Matin",
     "lang": "fr",
     "published": "2026-12-17T16:06:00Z"
+   },
+   {
+    "title": "Monaco Weighs Safety Measures for Grand Prix Tunnel After Another Serious Crash",
+    "title_original": "Monaco Weighs Safety Measures for Grand Prix Tunnel After Another Serious Crash",
+    "url": "https://www.nicematin.com/en/local-news/monaco-weighs-safety-measures-for-grand-prix-tunnel-after-another-serious-crash-10778114",
+    "outlet": "Nice-Matin",
+    "lang": "en",
+    "published": "2026-12-19T11:21:00Z"
    }
   ],
   "feed": "tunnel",
@@ -4520,13 +4616,14 @@
     "title": "Woman cut free from car after collision with parked van in Luton",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUIzNklBSURfSjlCeGlfdjItelpnY2RINE93cGhObXhxcHVING9pYTctTXA4THg3bWtRZkwwYkZiZWJWZmswaGxCZmxBWVQ4aWlRRVlIbDBHWFhNM0VMeUhHVnY3OGNmNFV4WDRnN3RMNkdObktBWC1Ba003RjViNFVFQVM4WGdnTFdQWE52Wnk3aUZRYnN0NW1tRzJBOFdyS1I5M2VCQU1fZw?oc=5",
     "outlet": "Luton Today",
-    "lang": null,
+    "lang": "en",
     "published": "2026-12-17T12:11:00Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-19T21:11:41Z"
+  "ingested": "2026-12-19T21:11:41Z",
+  "lang": "en"
  },
  {
   "id": "t-135",
