@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-7fb9ac7fa5163392",
+  "title": "Car crashes into a pole in Paluzza: driver pulled from the wreckage",
+  "summary": "Car crashes into a pole in Paluzza: driver pulled from the wreckage UdineToday",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGphb21KMGd4cXNHNTBJcjZYYlh0WER2U0lEdm5VQi1pb2FEZnlERE0wTWRzaHJVU0M1NTNBNmQ5TkowNlZwWmJTRFFxakZ1ZTFaR0hUMHJ0Z0Z1VXE0RmU0S29OVXY4TE9sWWt0OXJ2ZTNzaEpIbXhNbXNEZU43TkdoTVpGVWR0WWVCMW9SRHZtV2FpNTl1bVRwWnE0UW5QelpKcEFKbXpEaU04c2h4X0FB?oc=5",
+  "date": "2026-12-19T14:34:15Z",
+  "first_seen": "2026-12-19T15:40:03Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "estratt"
+  ],
+  "lang": "it",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Car crashes into a pole in Paluzza: driver pulled from the wreckage",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGphb21KMGd4cXNHNTBJcjZYYlh0WER2U0lEdm5VQi1pb2FEZnlERE0wTWRzaHJVU0M1NTNBNmQ5TkowNlZwWmJTRFFxakZ1ZTFaR0hUMHJ0Z0Z1VXE0RmU0S29OVXY4TE9sWWt0OXJ2ZTNzaEpIbXhNbXNEZU43TkdoTVpGVWR0WWVCMW9SRHZtV2FpNTl1bVRwWnE0UW5QelpKcEFKbXpEaU04c2h4X0FB?oc=5",
+    "outlet": "UdineToday",
+    "lang": "it",
+    "published": "2026-12-19T14:34:15Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T16:14:22Z"
+ },
+ {
   "id": "x-9f9cd304a2d6990b",
   "title": "Serious traffic accident as a practice scenario - several people trapped - kfv-ab.de",
   "summary": "Serious traffic accident as a practice scenario - several people trapped kfv-ab.de",
@@ -302,6 +332,43 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-19T07:32:38Z",
   "ingested": "2026-12-19T07:32:38Z"
+ },
+ {
+  "id": "t-169",
+  "title": "Man drives car through light rail tunnel – video goes viral",
+  "title_original": "Mann fährt mit Auto durch Stadtbahntunnel – Video geht viral",
+  "url": "https://home.1und1.de/magazine/panorama/unfaelle-ungluecke/faehrt-auto-stadtbahntunnel-video-viral-43069516",
+  "date": "2026-12-19T06:13:00Z",
+  "last_update": "2026-12-19T07:29:00Z",
+  "country": "Germany",
+  "tunnel": "Stadtbahntunnel",
+  "types": [
+   "crash",
+   "rail"
+  ],
+  "lang": "ar",
+  "sources": [
+   {
+    "title": "Man drives car through light rail tunnel – video goes viral",
+    "title_original": "Mann fährt mit Auto durch Stadtbahntunnel – Video geht viral",
+    "url": "https://home.1und1.de/magazine/panorama/unfaelle-ungluecke/faehrt-auto-stadtbahntunnel-video-viral-43069516",
+    "outlet": "1&1",
+    "lang": "de",
+    "published": "2026-12-19T06:13:00Z"
+   },
+   {
+    "title": "A car mistakenly enters the underground railway tunnel in Stuttgart.",
+    "title_original": "سيارة تدخل نفق السكك الحديدية تحت الأرض في شتوتجارت بشكل خاطئ",
+    "url": "https://www.almesasports.com/1299738/%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AA%D8%AF%D8%AE%D9%84-%D9%86%D9%81%D9%82-%D8%A7%D9%84%D8%B3%D9%83%D9%83-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AD%D8%AA-%D8%A7%D9%84%D8%A3%D8%B1/",
+    "outlet": "almesasports",
+    "lang": "ar",
+    "published": "2026-12-19T07:29:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-19T16:14:22Z",
+  "ingested": "2026-12-19T16:14:22Z"
  },
  {
   "id": "e-159",
