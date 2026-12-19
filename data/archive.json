@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-746f973c92f285aa",
+  "title": "Paluzza, car crashes into a pole: 21 year old boy stuck between the sheets of metal",
+  "summary": "Paluzza, car crashes into a pole: 21 year old boy stuck between the sheets of metal Messaggero Veneto",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeXdPUHNFX25RY044Qzh5em95M2d5bjg2YjZLNEx4SkdCWS1OVC1YaUg4SkRFc2xDb3ZLejd4bUhXTGVpT1MtNlpwMWNFRlNhS1lBLVdrU21nOFU1MUoxWmswVGtJVWZQbnc0dEFJaEctZi1FcVF6RnBnbE1VZXczSXZQWjZjUFZZdzliemUwbnQ5M2d3YlN1SUtzV3p1MG56ZmhwQmlUczlzYVlOR1NnTGJhMGFwM1ltZVNCT2FPUm1NTDliVkE3QjhhZTVadw?oc=5",
+  "date": "2026-12-19T08:41:35Z",
+  "first_seen": "2026-12-19T09:42:59Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat"
+  ],
+  "lang": "it",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Paluzza, car crashes into a pole: 21 year old boy stuck between the sheets of metal",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeXdPUHNFX25RY044Qzh5em95M2d5bjg2YjZLNEx4SkdCWS1OVC1YaUg4SkRFc2xDb3ZLejd4bUhXTGVpT1MtNlpwMWNFRlNhS1lBLVdrU21nOFU1MUoxWmswVGtJVWZQbnc0dEFJaEctZi1FcVF6RnBnbE1VZXczSXZQWjZjUFZZdzliemUwbnQ5M2d3YlN1SUtzV3p1MG56ZmhwQmlUczlzYVlOR1NnTGJhMGFwM1ltZVNCT2FPUm1NTDliVkE3QjhhZTVadw?oc=5",
+    "outlet": "Messaggero Veneto",
+    "lang": "it",
+    "published": "2026-12-19T08:41:35Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T10:14:11Z"
+ },
+ {
   "id": "x-fea72cfdb0dfec54",
   "title": "Off the road on the snowy slope: the car gets stuck in the ditch",
   "summary": "Off the road on the snowy climb: the car gets stuck in the ditch BresciaToday",
@@ -270,6 +300,102 @@
   "ingested": "2026-12-19T02:23:36Z"
  },
  {
+  "id": "x-9e2b52020e594470",
+  "title": "Fatal accident in Isla Mayor: a driver dies after overturning on the Rincón curve",
+  "summary": "The car left the road and was left in a mess, with the driver trapped inside. The Civil Traffic Guard investigates the fatal accident on Isla Mayor...",
+  "url": "https://www.lavozdelsur.es/ediciones/sevilla-provincia/accidente-mortal-en-isla-mayor-muere-un-conductor-al-volcar-en-la-curva-del-rincon.html",
+  "date": "2026-12-19T01:28:00Z",
+  "first_seen": "2026-12-19T09:42:58Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad"
+  ],
+  "image": "https://d2mqpxndxh0mbq.cloudfront.net/articulos/articulos-212997.jpg",
+  "lang": "es",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Fatal accident in Isla Mayor: a driver dies after overturning on the Rincón curve",
+    "url": "https://www.lavozdelsur.es/ediciones/sevilla-provincia/accidente-mortal-en-isla-mayor-muere-un-conductor-al-volcar-en-la-curva-del-rincon.html",
+    "outlet": "lavozdelsur.es",
+    "lang": "es",
+    "published": "2026-12-19T01:28:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T10:14:11Z"
+ },
+ {
+  "id": "x-58ed3d9adc3b2c33",
+  "title": "Serious accident on the A661 near Offenbach brings rush-hour traffic to a standstill",
+  "summary": "Three cars collide on the A661 near Offenbach. The fire brigade frees a trapped person and the motorway is temporarily completely closed.",
+  "url": "https://ms-aktuell.de/welt/a661-offenbach-unfall-19-12-2026/",
+  "date": "2026-12-19T00:55:00Z",
+  "first_seen": "2026-12-19T09:42:51Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://ms-aktuell.de/wp-content/uploads/2023/07/technology-g04fd6cc6a_1280.jpg",
+  "lang": "de",
+  "score": 13,
+  "sources": [
+   {
+    "title": "Serious accident on the A661 near Offenbach brings rush-hour traffic to a standstill",
+    "url": "https://ms-aktuell.de/welt/a661-offenbach-unfall-19-12-2026/",
+    "outlet": "Münster Aktuell",
+    "lang": "de",
+    "published": "2026-12-19T00:55:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T10:14:11Z"
+ },
+ {
+  "id": "x-f94f9d77ce64d67f",
+  "title": "A driver dies after overturning his vehicle in a traffic accident on Isla Mayor",
+  "summary": "The vehicle went off the road and overturned on the Rincón curve, where it was completely deformed and its driver trapped inside. Firefighters...",
+  "url": "https://www.diarioavanza.es/provincia/muere-conductor-volcar-vehiculo-accidente-trafico-isla-mayor/20261219095230032928.html",
+  "date": "2026-12-19T00:52:00Z",
+  "first_seen": "2026-12-19T09:42:58Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad",
+   "bomberos"
+  ],
+  "image": "https://www.diarioavanza.es/media/diarioavanza/images/2026/12/19/2026121909502628460.jpg",
+  "lang": "es",
+  "score": 9,
+  "sources": [
+   {
+    "title": "A driver dies after overturning his vehicle in a traffic accident on Isla Mayor",
+    "url": "https://www.diarioavanza.es/provincia/muere-conductor-volcar-vehiculo-accidente-trafico-isla-mayor/20261219095230032928.html",
+    "outlet": "Diario Avanza",
+    "lang": "es",
+    "published": "2026-12-19T00:52:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T10:14:11Z"
+ },
+ {
   "id": "x-40a5bd95f74b7940",
   "title": "He crashes into a pole in Paluzza, the driver stuck between the sheets of metal",
   "summary": "In Paluzza a motorist was injured and trapped in the car after crashing into a pole. Freed by firefighters.",
@@ -360,6 +486,33 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-19T07:32:38Z",
   "ingested": "2026-12-19T07:32:38Z"
+ },
+ {
+  "id": "t-164",
+  "title": "Bengal mine accident: Where are the 8 bodies in the tunnel? Efforts are underway to ascertain...",
+  "title_original": "बंगाल खदान हादसा: सुरंग में 8 शव कहां हैं? पता लगाने में जुटी ...",
+  "url": "https://www.msn.com/hi-in/sports/general/%E0%A4%AC%E0%A4%82%E0%A4%97-%E0%A4%B2-%E0%A4%96%E0%A4%A6-%E0%A4%A8-%E0%A4%B9-%E0%A4%A6%E0%A4%B8-%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%82%E0%A4%97-%E0%A4%AE%E0%A5%87%E0%A4%82-8-%E0%A4%B6%E0%A4%B5-%E0%A4%95%E0%A4%B9-%E0%A4%82-%E0%A4%B9%E0%A5%88%E0%A4%82-%E0%A4%AA%E0%A4%A4-%E0%A4%B2%E0%A4%97-%E0%A4%A8%E0%A5%87-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%9C%E0%A5%81%E0%A4%9F-%E0%A4%B0%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A5%82-%E0%A4%9F-%E0%A4%AE-%E0%A4%97-%E0%A4%82%E0%A4%B5-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%95-%E0%A4%AF-%E0%A4%9C-%E0%A4%8F%E0%A4%97-%E0%A4%AC-%E0%A4%B0%E0%A4%B9-%E0%A4%B2/ar-AA2jV2O7",
+  "date": "2026-12-18T23:29:21Z",
+  "last_update": "2026-12-18T23:29:21Z",
+  "country": "India",
+  "types": [
+   "crash"
+  ],
+  "lang": "hi",
+  "sources": [
+   {
+    "title": "Bengal mine accident: Where are the 8 bodies in the tunnel? Efforts are underway to ascertain...",
+    "title_original": "बंगाल खदान हादसा: सुरंग में 8 शव कहां हैं? पता लगाने में जुटी ...",
+    "url": "https://www.msn.com/hi-in/sports/general/%E0%A4%AC%E0%A4%82%E0%A4%97-%E0%A4%B2-%E0%A4%96%E0%A4%A6-%E0%A4%A8-%E0%A4%B9-%E0%A4%A6%E0%A4%B8-%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%82%E0%A4%97-%E0%A4%AE%E0%A5%87%E0%A4%82-8-%E0%A4%B6%E0%A4%B5-%E0%A4%95%E0%A4%B9-%E0%A4%82-%E0%A4%B9%E0%A5%88%E0%A4%82-%E0%A4%AA%E0%A4%A4-%E0%A4%B2%E0%A4%97-%E0%A4%A8%E0%A5%87-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%9C%E0%A5%81%E0%A4%9F-%E0%A4%B0%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A5%82-%E0%A4%9F-%E0%A4%AE-%E0%A4%97-%E0%A4%82%E0%A4%B5-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%95-%E0%A4%AF-%E0%A4%9C-%E0%A4%8F%E0%A4%97-%E0%A4%AC-%E0%A4%B0%E0%A4%B9-%E0%A4%B2/ar-AA2jV2O7",
+    "outlet": "TV9 भारतवर्ष on MSN",
+    "lang": "hi",
+    "published": "2026-12-18T23:29:21Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-19T10:14:11Z",
+  "ingested": "2026-12-19T10:14:11Z"
  },
  {
   "id": "e-158",
@@ -480,6 +633,42 @@
   "ingested": "2026-12-18T20:17:23Z"
  },
  {
+  "id": "t-162",
+  "title": "Accident in the Piumogna tunnel",
+  "title_original": "Incidente nella galleria della Piumogna",
+  "url": "https://www.laregione.ch/tio/ticino/1969558/servizi",
+  "date": "2026-12-18T16:00:00Z",
+  "last_update": "2026-12-19T01:24:00Z",
+  "country": "Italy",
+  "tunnel": "Galleria Piumogna",
+  "types": [
+   "crash"
+  ],
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Accident in the Piumogna tunnel",
+    "title_original": "Incidente nella galleria della Piumogna",
+    "url": "https://www.laregione.ch/tio/ticino/1969558/servizi",
+    "outlet": "laRegione",
+    "lang": "it",
+    "published": "2026-12-18T16:00:00Z"
+   },
+   {
+    "title": "80-year-old Carinthian made a U-turn on the A2 and drove into a tunnel",
+    "title_original": "80-jähriger Kärntner drehte auf A2 um und fuhr in Tunnel",
+    "url": "https://www.derstandard.at/story/3000000355122/80-j228hriger-k228rntner-drehte-auf-a2-um-und-fuhr-in-tunnel",
+    "outlet": "derStandard.at",
+    "lang": "de",
+    "published": "2026-12-19T01:24:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-19T10:14:11Z",
+  "ingested": "2026-12-19T10:14:11Z"
+ },
+ {
   "id": "e-153",
   "title": "Another Threat to Its Future, Tesla Robotaxi Crash",
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbnIxU3RDa3ZnXzZORFd5SjF5Ukx6TGlSM3IycFhvTEptZzBHaU8zRWRhSzdiT1JXWUlVUXZFWjZGT0RCQy1VbVdHWFBOUVB2TENpSlZrVUJZMlY0aVBSWi1aZVZWMGtPaXNCZTlCUzhpMklRNVRhZ0h4MjRsdGdRdk1HYWNJR3MxUGdQUWdfcHZRRTNIbmV6bA?oc=5",
@@ -543,6 +732,33 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-18T19:28:06Z",
   "ingested": "2026-12-18T19:28:06Z"
+ },
+ {
+  "id": "t-163",
+  "title": "Fire panic in the Northern Marmara Highway tunnel! They abandoned their vehicles and ran to the emergency exit",
+  "title_original": "Kuzey Marmara Otoyolu tünelinde yangın paniği! Araçları bırakıp acil çıkışa koştular",
+  "url": "https://medyabar.com/haber/29362533/kuzey-marmara-otoyolu-tunelinde-yangin-panigi-araclari-birakip-acil-cikisa-kostular",
+  "date": "2026-12-18T14:26:00Z",
+  "last_update": "2026-12-18T14:26:00Z",
+  "country": "Turkey",
+  "types": [
+   "fire"
+  ],
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Fire panic in the Northern Marmara Highway tunnel! They abandoned their vehicles and ran to the emergency exit",
+    "title_original": "Kuzey Marmara Otoyolu tünelinde yangın paniği! Araçları bırakıp acil çıkışa koştular",
+    "url": "https://medyabar.com/haber/29362533/kuzey-marmara-otoyolu-tunelinde-yangin-panigi-araclari-birakip-acil-cikisa-kostular",
+    "outlet": "Medyabar",
+    "lang": "tr",
+    "published": "2026-12-18T14:26:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-19T10:14:11Z",
+  "ingested": "2026-12-19T10:14:11Z"
  },
  {
   "id": "t-159",
@@ -639,6 +855,38 @@
   "first_seen": "2026-12-18T13:37:56Z",
   "ingested": "2026-12-18T13:37:56Z",
   "title_original": "Tesla retire les robotaxis des routes rapides après un accident de Cybercab près d'Austin."
+ },
+ {
+  "id": "x-375d20159eeb916f",
+  "title": "Serious accident in Flachgau: 3 injured, person trapped",
+  "summary": "Three people were injured in a traffic accident in Thalgau on Friday evening, two of them seriously. The fire department had to free one person from the car.",
+  "url": "https://www.weekend.at/bundesland/salzburg/unfall-thalgau-fuschler-strasse-loeschzug-unterdorf",
+  "date": "2026-12-18T12:22:00Z",
+  "first_seen": "2026-12-19T09:42:53Z",
+  "country": "Austria",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://s3.eu-central-1.amazonaws.com/at-wknd-s3/production/s3fs-public/sites/default/files/styles/facebook/public/2026-12/unfall-thalgau-fuschler-strasse.jpeg",
+  "lang": "de",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Serious accident in Flachgau: 3 injured, person trapped",
+    "url": "https://www.weekend.at/bundesland/salzburg/unfall-thalgau-fuschler-strasse-loeschzug-unterdorf",
+    "outlet": "weekend.at",
+    "lang": "de",
+    "published": "2026-12-18T12:22:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T10:14:11Z"
  },
  {
   "id": "e-132",
