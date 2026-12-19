@@ -1,5 +1,42 @@
 {
  "url": "https://globalincidentwatch.discourse.group",
- "categories": {},
- "embed_ok": false
+ "categories": {
+  "extrication": {
+   "id": 4,
+   "name": "Vehicle Extrication",
+   "slug": "vehicle-extrication",
+   "topics": []
+  },
+  "tunnel": {
+   "id": 5,
+   "name": "Tunnel Emergencies",
+   "slug": "tunnel-emergencie",
+   "topics": []
+  },
+  "ev": {
+   "id": 6,
+   "name": "EV & Lithium Ion",
+   "slug": "ev-lithium-ion",
+   "topics": []
+  },
+  "training": {
+   "id": 7,
+   "name": "Training and Drills",
+   "slug": "training-and-drills",
+   "topics": []
+  }
+ },
+ "embed_ok": false,
+ "latest": [
+  {
+   "title": "Welcome to Global Incident Watch!",
+   "url": "https://globalincidentwatch.discourse.group/t/welcome-to-global-incident-watch/5",
+   "replies": 0,
+   "views": 0,
+   "last": "2026-12-18T13:40:51.613Z",
+   "category": "General",
+   "excerpt": "We are so glad you joined us. Here are some things you can do to get started:  Introduce yourself by adding your picture and information about yourself and your interests to your p",
+   "pinned": true
+  }
+ ]
 }

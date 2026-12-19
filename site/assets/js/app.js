@@ -515,7 +515,7 @@
       $('#ch-title').textContent = ch.find((c) => c[0] === k)[1];
       discussion($('#ch-thread'), 'community-' + k, '', true);
     };
-    forumPanel($('#comm-forum'), { per: 12, title: 'Latest forum discussions', hint: 'Live from the GIW Responder Forum' });
+    forumPanel($('#comm-forum'), { per: 12, title: 'Latest forum discussions', hint: 'Latest threads from the GIW Responder Forum' });
     document.querySelectorAll('[data-ch]').forEach((b) => b.addEventListener('click', () => open(b.dataset.ch)));
     open('general');
   }
@@ -530,17 +530,25 @@
   function forumPanel(el, { topic = '', per = 6, title = 'From the forum', hint = '', create = true } = {}) {
     if (!el || !forumUrl) { if (el) el.remove(); return; }
     loadForum().then((meta) => {
-      if (!meta.embed_ok) { el.remove(); return; }
       const cat = topic ? (meta.categories || {})[topic] : null;
-      const id = 'de-' + Math.random().toString(36).slice(2, 10);
-      const q = new URLSearchParams({ discourse_embed_id: id, per_page: String(per), template: 'complete' });
-      if (cat) q.set('category', String(cat.id));
-      if (create) q.set('allow_create', 'true');
       const browse = cat ? `${forumUrl}/c/${cat.slug}/${cat.id}` : `${forumUrl}/latest`;
-      el.innerHTML = `<div class="panel forum-embed"><div class="section-head" style="margin-bottom:8px"><div><h3>${esc(title)}</h3>${hint || cat ? `<p class="small">${esc(hint || cat.name)}</p>` : ''}</div>
-          <div class="forum-btns"><a class="btn gold" href="${esc(forumUrl)}/new-topic${cat ? `?category=${encodeURIComponent(cat.slug)}` : ''}" target="_blank" rel="noopener">Start a discussion</a><a class="btn ghost" href="${esc(browse)}" target="_blank" rel="noopener">Browse all</a></div></div>
-        <iframe id="${id}" class="forum-frame" title="${esc(title)}" src="${esc(forumUrl)}/embed/topics?${q}" loading="lazy" scrolling="no"></iframe>
-        <p class="small muted" style="margin:8px 0 0">Reading is open to everyone. Posting needs a free forum account (email, Google or Facebook).</p></div>`;
+      const head = `<div class="section-head" style="margin-bottom:8px"><div><h3>${esc(title)}</h3>${hint || cat ? `<p class="small">${esc(hint || cat.name)}</p>` : ''}</div>
+          <div class="forum-btns"><a class="btn gold" href="${esc(forumUrl)}/new-topic${cat ? `?category=${encodeURIComponent(cat.slug)}` : ''}" target="_blank" rel="noopener">Start a discussion</a><a class="btn ghost" href="${esc(browse)}" target="_blank" rel="noopener">Browse all</a></div></div>`;
+      const foot = `<p class="small muted" style="margin:10px 0 0">Reading is open to everyone. Posting needs a free forum account (email, Google or Facebook).</p>`;
+      if (meta.embed_ok) {
+        const id = 'de-' + Math.random().toString(36).slice(2, 10);
+        const q = new URLSearchParams({ discourse_embed_id: id, per_page: String(per), template: 'complete' });
+        if (cat) q.set('category', String(cat.id));
+        if (create) q.set('allow_create', 'true');
+        el.innerHTML = `<div class="panel forum-embed">${head}<iframe id="${id}" class="forum-frame" title="${esc(title)}" src="${esc(forumUrl)}/embed/topics?${q}" loading="lazy" scrolling="no"></iframe>${foot}</div>`;
+        return;
+      }
+      const list = ((cat ? cat.topics : meta.latest) || []).filter((t) => safeUrl(t.url)).slice(0, per);
+      const rows = list.length ? `<ul class="forum-list">${list.map((t) => `<li><a href="${esc(t.url)}" target="_blank" rel="noopener"><span class="ft-title">${t.pinned ? '<span class="tag k">Pinned</span> ' : ''}${esc(t.title)}</span>
+          ${t.excerpt ? `<span class="ft-ex">${esc(t.excerpt)}</span>` : ''}
+          <span class="ft-meta">${!cat && t.category ? `<span>${esc(t.category)}</span>` : ''}<span>${plural(t.replies || 0, 'reply')}</span>${t.last ? `<span>active ${esc(ago(t.last))}</span>` : ''}</span></a></li>`).join('')}</ul>`
+        : `<div class="empty" style="padding:18px">No discussions here yet. Be the first: start one and other responders can weigh in.</div>`;
+      el.innerHTML = `<div class="panel forum-embed">${head}${rows}${foot}</div>`;
     });
   }
 

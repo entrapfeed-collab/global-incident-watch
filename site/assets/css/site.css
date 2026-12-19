@@ -369,3 +369,10 @@ pre { background: var(--deep); color: #dfe7f4; padding: 16px; border-radius: var
 .forum-embed .section-head { align-items: start; }
 .forum-embed .forum-btns { display: flex; gap: 8px; flex-wrap: wrap; }
 .train-side .forum-embed .section-head { flex-direction: column; }
+.forum-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.forum-list li { border-top: 1px solid #edf0f4; }
+.forum-list a { display: block; padding: 10px 0; color: inherit; text-decoration: none; }
+.forum-list a:hover .ft-title { color: var(--navy); text-decoration: underline; text-underline-offset: 3px; }
+.ft-title { display: block; font-weight: 600; line-height: 1.35; }
+.ft-ex { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 0.88rem; color: var(--muted); margin-top: 2px; }
+.ft-meta { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 0.8rem; color: var(--muted); margin-top: 3px; }

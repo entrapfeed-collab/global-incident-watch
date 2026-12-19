@@ -33,6 +33,23 @@ def main():
         out["embed_ok"] = r.status == 200
     except Exception:
         out["embed_ok"] = False
+    # topic lists the site renders in its own style (works on every Discourse plan)
+    def topics(path, n):
+        try:
+            d = json.load(urllib.request.urlopen(urllib.request.Request(url + path, headers={"User-Agent": "GlobalIncidentWatch/1.0"}), timeout=30))
+        except Exception:
+            return []
+        names = {c["id"]: c["name"] for c in cats}
+        out_t = []
+        for t in d.get("topic_list", {}).get("topics", [])[:n]:
+            ex = re.sub(r":[a-z_]+:", "", re.sub(r"\s+", " ", (t.get("excerpt") or "").replace("&hellip;", "…"))).strip()
+            out_t.append({"title": re.sub(r"\s*:[a-z_]+:", "", t["title"]).strip(), "url": f"{url}/t/{t['slug']}/{t['id']}",
+                          "replies": t.get("reply_count", 0), "views": t.get("views", 0), "last": t.get("last_posted_at"),
+                          "category": names.get(t.get("category_id"), ""), "excerpt": ex[:180], "pinned": bool(t.get("pinned"))})
+        return out_t
+    out["latest"] = topics("/latest.json", 12)
+    for key, c in out["categories"].items():
+        c["topics"] = topics(f"/c/{c['slug']}/{c['id']}/l/latest.json", 6)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(out, f, indent=1)
     print("embed enabled:", out["embed_ok"], "| forum categories:", {k: v["name"] for k, v in out["categories"].items()} or "none matched yet")
