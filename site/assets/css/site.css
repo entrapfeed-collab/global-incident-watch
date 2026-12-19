@@ -315,3 +315,22 @@ pre { background: var(--deep); color: #dfe7f4; padding: 16px; border-radius: var
 .train-grid .toolbar label:first-child { flex: 1 1 240px; }
 .train-grid .toolbar select { max-width: 260px; }
 @media (max-width: 640px) { .tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .tab { white-space: nowrap; padding: 10px 10px; } }
+
+/* email sign-up */
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.nl-form { display: flex; flex-wrap: wrap; gap: 8px; }
+.nl-form input[type="email"] { flex: 1 1 220px; font: inherit; font-size: 1rem; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--r-s); background: #fff; color: var(--ink); min-width: 0; }
+.nl-form .btn { padding: 10px 18px; }
+.nl-form .nl-msg { flex-basis: 100%; margin: 0; font-weight: 600; }
+.nl-form .nl-msg:empty { display: none; }
+.feed-hero .nl-form .nl-msg { color: #9fe0c8; }
+.nl-form.compact input[type="email"] { flex-basis: 180px; }
+.sub-strip { background: linear-gradient(90deg, #0f2547, #163a5c); color: #d2dbea; border-top: 4px solid var(--gold); }
+.sub-strip-in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 460px); gap: 24px; align-items: center; padding: 26px 0; }
+.sub-strip-title { font-family: var(--display); font-size: 1.6rem; font-weight: 700; color: #fff; margin: 0 0 4px; }
+.sub-strip p { margin: 0; }
+.sub-strip a { color: #ffd27a; }
+.sub-strip .nl-msg { color: #9fe0c8; }
+.hero-sub { display: inline-block; margin-top: 16px; color: var(--gold); font-weight: 600; text-decoration: none; border: 1px solid rgba(242,179,61,.5); border-radius: 999px; padding: 6px 16px; }
+.hero-sub:hover { background: rgba(242,179,61,.12); color: #ffd27a; }
+@media (max-width: 760px) { .sub-strip-in { grid-template-columns: 1fr; } }

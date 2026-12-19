@@ -1,0 +1,42 @@
+name: Daily email digest
+
+on:
+  schedule:
+    - cron: "7 11 * * *"          # 6:07 AM Eastern (EST); 7:07 AM during daylight time
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "send = email subscribers, draft = create a draft in Buttondown to preview, build = save only"
+        default: draft
+        type: choice
+        options: [draft, send, build]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aggregate                 # never runs at the same moment as the hourly data update
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Build and send the digest
+        env:
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+        run: |
+          MODE="${{ github.event.inputs.mode || 'send' }}"
+          if [ "$MODE" = "send" ]; then python3 aggregator/digest.py --send
+          elif [ "$MODE" = "draft" ]; then python3 aggregator/digest.py --send --test
+          else python3 aggregator/digest.py; fi
+      - name: Save the digest to the site archive
+        run: |
+          git config user.name "giw-bot"
+          git config user.email "giw-bot@users.noreply.github.com"
+          git add site/digest site/digest.xml site/data/digests.json
+          git diff --cached --quiet || git commit -m "Daily digest $(date -u +%Y-%m-%d)"
+          git push || (git pull --rebase && git push)

@@ -78,6 +78,17 @@ Add the GVEI Facebook group, Facebook Page and Instagram URLs to `gvei` in `site
 - To hide one article, add its URL to `hidden_urls` in `training_sources.json`.
 - First run or after adding a feed: `python3 aggregator/training.py --backfill 5` pages back through older search results.
 
+## Daily email digest
+
+Visitors sign up on `#/subscribe`, in the strip above the footer, or in the Training page sidebar. Every morning at about 6 AM Eastern, `.github/workflows/digest.yml` builds a digest of the last 24 hours (up to 10 incidents per feed, the most significant first, plus new training articles), saves it to `site/digest/` and `site/digest.xml`, and emails it through Buttondown.
+
+1. Create a free account at https://buttondown.com (free up to 100 subscribers). Set the newsletter name to Global Incident Watch.
+2. Put your Buttondown username in `site/assets/js/config.js` → `newsletter.username`. The sign-up forms appear on the site.
+3. Sending by API needs Buttondown's Basic plan, or ask Buttondown for free API access. Then Buttondown → Settings → API → copy the key, and in GitHub: repo → Settings → Secrets and variables → Actions → New repository secret, name `BUTTONDOWN_API_KEY`.
+4. Test: Actions → **Daily email digest** → Run workflow → mode **draft**. A draft appears in Buttondown to preview. After that the 6 AM run sends automatically.
+
+Without the API key the digest is still built and published each day (web page plus RSS); only the email step is skipped.
+
 ## Files
 
 ```

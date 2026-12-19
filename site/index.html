@@ -15,6 +15,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#091629">
 <link rel="alternate" type="application/json" title="All incidents (JSON)" href="data/incidents.json">
+<link rel="alternate" type="application/rss+xml" title="Global Incident Watch daily digest" href="digest.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
@@ -49,6 +50,13 @@
   <div class="loading" id="boot">Loading incidents…</div>
 </main>
 
+<section class="sub-strip" id="sub-strip" aria-label="Daily email">
+  <div class="wrap sub-strip-in">
+    <div><p class="sub-strip-title">Get the daily email</p><p class="small">New extrication, tunnel and EV incidents from the last 24 hours, plus new training articles. Every morning, free. <a href="#/subscribe">See a sample</a></p></div>
+    <div id="sub-strip-form"></div>
+  </div>
+</section>
+
 <footer class="footer">
   <div class="wrap footer-in">
     <div>
@@ -65,7 +73,7 @@
     </div>
     <div>
       <p class="footer-title">About</p>
-      <p><a href="#/about">About the creator</a><br><a href="#/about/contact">Contact &amp; feedback</a><br><a href="#/report">Report an incident</a></p>
+      <p><a href="#/about">About the creator</a><br><a href="#/about/contact">Contact &amp; feedback</a><br><a href="#/report">Report an incident</a><br><a href="#/subscribe">Daily email</a></p>
     </div>
   </div>
   <div class="wrap footer-base"><span class="copy">&copy; <span id="copy-year">2026</span> Global Incident Watch &middot; Created by Keith Badler. All rights reserved. Incident reports remain the property of their original publishers.</span><span id="built">—</span></div>

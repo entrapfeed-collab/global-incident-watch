@@ -27,6 +27,13 @@ window.GIW_CONFIG = {
   forum: {
     url: "https://globalincidentwatch.discourse.group"
   },
+  // Daily email digest (Buttondown, https://buttondown.com). Create a free account, then put your
+  // Buttondown username here. The sign-up forms on the site post straight to Buttondown, which sends a
+  // confirmation email. The daily digest is built and sent by .github/workflows/digest.yml once the
+  // repo secret BUTTONDOWN_API_KEY is added. Leave username empty to hide the sign-up forms.
+  newsletter: {
+    username: ""
+  },
   // Google Analytics 4 measurement ID (starts with G-). Leave empty to turn analytics off.
   ga4Id: "G-DD75BETSP5",
   // Links shown on the extrication (GVEI) section.

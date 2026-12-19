@@ -270,6 +270,7 @@
               <span><span class="name" style="display:block">${esc(FEEDS[f].long)}</span><span class="sub">${plural(S[f]?.last7d || 0, 'incident')} this week · ${plural(S[f]?.countries || 0, 'country')}</span></span>
               <span class="count">${fmtN(S[f]?.last24h || 0)}<small>last 24 h</small></span></a>`).join('')}
           </div>
+          <a class="hero-sub" href="#/subscribe">&#9993; Get a daily email of new incidents</a>
         </div>
         <div>
           <div class="map-box" id="home-map"></div>
@@ -512,6 +513,53 @@
     open('general');
   }
 
+  // ---------- email sign-up
+  const nlUser = (CFG.newsletter && /^[A-Za-z0-9_-]+$/.test(CFG.newsletter.username || '')) ? CFG.newsletter.username : null;
+  const nlAction = nlUser ? `https://buttondown.com/api/emails/embed-subscribe/${nlUser}` : null;
+  function signupForm(id, compact) {
+    if (!nlAction) return `<p class="small muted">Email sign-up is being set up. Check back soon, or follow the <a href="digest.xml">daily digest RSS feed</a>.</p>`;
+    return `<form class="nl-form${compact ? ' compact' : ''}" action="${nlAction}" method="post" target="nl-${id}" data-nl>
+      <label class="sr" for="nl-email-${id}">Email address</label>
+      <input id="nl-email-${id}" type="email" name="email" required autocomplete="email" placeholder="you@department.org">
+      <input type="hidden" name="embed" value="1"><input type="hidden" name="tag" value="site-${id}">
+      <button class="btn gold" type="submit">Get the daily email</button>
+      <iframe name="nl-${id}" title="" hidden></iframe>
+      <p class="nl-msg small" role="status" aria-live="polite"></p></form>`;
+  }
+  function wireSignup(root) {
+    (root || document).querySelectorAll('form[data-nl]').forEach((f) => {
+      if (f.dataset.wired) return; f.dataset.wired = '1';
+      f.addEventListener('submit', () => {
+        const msg = f.querySelector('.nl-msg');
+        setTimeout(() => { msg.textContent = 'Almost done: check your inbox and click the confirmation link.'; f.querySelector('input[type=email]').value = ''; }, 600);
+        if (window.gtag) window.gtag('event', 'sign_up', { method: 'newsletter', form: f.querySelector('[name=tag]').value });
+      });
+    });
+  }
+  function viewSubscribe() {
+    setTitle('Daily email');
+    main.innerHTML = `<section class="feed-hero tr"><div class="wrap feed-hero-in">
+        <svg class="icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><rect x="6" y="14" width="52" height="36" rx="4"/><path d="m8 17 24 18 24-18"/></svg>
+        <div><p class="kicker">Daily email</p><h1>The world's incidents, in your inbox every morning</h1>
+        <p>One email a day at about 6 AM Eastern: the new vehicle extrication, tunnel and EV/lithium-ion incidents from the last 24 hours, the most significant first, plus new training articles. Free, no ads, unsubscribe with one click.</p>
+        <div style="margin-top:18px;max-width:560px">${signupForm('subscribe')}</div></div>
+      </div></section>
+      <div class="wrap"><div class="grid-2 section">
+        <div class="panel"><h3>What's in it</h3><ul class="res-list" style="margin-top:10px">
+          <li><b>Vehicle extrication (GVEI)</b><span>Collisions with entrapment worldwide, with location and outcome</span></li>
+          <li><b>Tunnel fires and accidents</b><span>Road and rail tunnel fires, crashes, hazmat and collapses</span></li>
+          <li><b>EV and lithium-ion</b><span>EV, bus, e-bike and battery storage fires and crashes</span></li>
+          <li><b>New training articles</b><span>Tactics, research and lessons learned from the trade press</span></li></ul>
+          <p class="small muted" style="margin-top:12px">Every headline links to the incident page with its original sources and a discussion thread. Your address is used only for this email and is never sold or shared.</p></div>
+        <div class="panel"><h3>Recent digests</h3><div id="digest-list" style="margin-top:10px"><p class="small muted">Loading…</p></div>
+          <p class="small muted" style="margin-top:12px">Prefer a feed reader? <a href="digest.xml">Daily digest RSS</a></p></div>
+      </div></div>`;
+    wireSignup(main);
+    getJSON('data/digests.json').then((list) => {
+      $('#digest-list').innerHTML = list.length ? `<ul class="res-list">${list.slice(0, 10).map((d) => `<li><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(new Date(d.day + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }))}</a><span>${fmtN(d.total)} incidents: ${fmtN(d.counts.extrication)} extrication, ${fmtN(d.counts.tunnel)} tunnel, ${fmtN(d.counts.ev)} EV/battery${d.articles ? `, ${d.articles} training articles` : ''}</span></li>`).join('')}</ul>` : '<p class="small muted">The first digest goes out tomorrow morning.</p>';
+    }).catch(() => { $('#digest-list').innerHTML = '<p class="small muted">The first digest goes out tomorrow morning.</p>'; });
+  }
+
   // ---------- training
   const TOPIC_FEED = { extrication: 'extrication', tunnel: 'tunnel', ev: 'ev' };
   const TOPIC_LABEL = { extrication: 'Extrication & vehicle rescue', tunnel: 'Tunnel firefighting', ev: 'EV & lithium-ion' };
@@ -569,13 +617,15 @@
     loadTraining().then(([data, lib]) => {
       const arts = (data.articles || []).filter((a) => !topic || a.topics.includes(topic));
       main.querySelectorAll('[data-n]').forEach((s) => { const k = s.dataset.n; const n = k ? (data.articles || []).filter((a) => a.topics.includes(k)).length : (data.articles || []).length; s.textContent = n; });
-      $('#train-side').innerHTML = `${libraryHTML(lib, topic ? [topic] : ['extrication', 'tunnel', 'ev'])}
+      $('#train-side').innerHTML = `<div class="panel nl-panel"><h3>Get the daily email</h3><p class="small muted" style="margin:6px 0 12px">New incidents and training articles every morning.</p>${signupForm('training', true)}</div>
+        ${libraryHTML(lib, topic ? [topic] : ['extrication', 'tunnel', 'ev'])}
         <div class="panel"><h3>Suggest an article</h3><p class="small muted" style="margin:6px 0 12px">Wrote something, or found a report, SOG, case study or research paper other responders should read? Send the link.</p>
         <a class="btn" href="#/about/contact">Send a link</a></div>
         <div class="panel"><h3>More</h3><ul class="res-list" style="margin-top:8px">
           <li><a href="#/resources">Resources</a><span>Standards, research institutes, ERGs and free courses</span></li>
           ${forumUrl ? `<li><a href="${esc(forumUrl)}" target="_blank" rel="noopener">Forum</a><span>Training and drills discussion</span></li>` : ''}
           <li><a href="#/community">Community</a><span>Lesson plans, evolutions, props and drill ideas</span></li></ul></div>`;
+      wireSignup($('#train-side'));
       const el = $('#train-list');
       const st = { q: '', src: '', days: 0, n: 20 };
       const sources = [...new Set(arts.map((a) => a.source))].sort((a, b) => a.localeCompare(b));
@@ -797,11 +847,13 @@
     const h = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
     const [page, ...rest] = h.split('/');
     document.querySelectorAll('#nav a').forEach((a) => { if (a.dataset.route === page) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    { const ss = $('#sub-strip'); if (ss) ss.hidden = page === 'subscribe'; }
     $('#nav').classList.remove('open'); $('.nav-toggle').setAttribute('aria-expanded', 'false');
     if (FEEDS[page]) viewFeed(page);
     else if (page === 'incident') viewIncident(rest.join('/'));
     else if (page === 'community') viewCommunity();
     else if (page === 'training') viewTraining(rest[0]);
+    else if (page === 'subscribe') viewSubscribe();
     else if (page === 'resources') viewResources();
     else if (page === 'data') viewData();
     else if (page === 'report') viewReport();
@@ -811,12 +863,13 @@
     if (!keepScroll && !(page === 'about' && rest[0] === 'contact')) window.scrollTo(0, 0);
   }
   $('.nav-toggle').addEventListener('click', (e) => { const o = $('#nav').classList.toggle('open'); e.currentTarget.setAttribute('aria-expanded', String(o)); });
-  let rz, lastW = window.innerWidth; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (Math.abs(window.innerWidth - lastW) < 40) return; lastW = window.innerWidth; if (!/incident|community|training|resources|data|report|about/.test(location.hash)) route(true); }, 300); });
+  let rz, lastW = window.innerWidth; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (Math.abs(window.innerWidth - lastW) < 40) return; lastW = window.innerWidth; if (!/incident|community|training|subscribe|resources|data|report|about/.test(location.hash)) route(true); }, 300); });
 
   // hide photos whose source no longer loads
   document.addEventListener('error', (e) => { const t = e.target; if (t && t.tagName === 'IMG') { const tile = t.closest('.photo'); if (tile) tile.remove(); else t.style.display = 'none'; } }, true);
 
   // ---------- boot
+  { const st = $('#sub-strip-form'); if (st) { st.innerHTML = signupForm('footer', true); wireSignup(st); } }
   if (forumUrl) { const f = $('#nav-forum'); if (f) { f.href = forumUrl; f.hidden = false; } }
   { const y = new Date().getFullYear(), el = $('#copy-year'); if (el && y > 2026) el.textContent = '2026–' + y; }
   Promise.all([getJSON('data/incidents.json'), getJSON('data/stats.json').catch(() => null), getJSON('data/meta.json').catch(() => null), getJSON('data/reference/tunnel-history.json').catch(() => [])])
