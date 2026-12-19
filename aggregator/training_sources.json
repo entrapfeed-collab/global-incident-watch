@@ -1,0 +1,197 @@
+{
+  "_help": "Feeds for the Training page. Each run pulls every feed, keeps articles that match a topic, and adds them to data/training_archive.json (kept forever). 'kind': 'press' = a fire service training publication (topic may appear in the summary); 'news' = general or industry news (topic must be in the title). Every article must also carry a training word (tactics, drill, research, lessons...) and must not look like incident news (see exclude_titles); incidents belong on the feed pages. 'topics' limits a feed to some topics. 'search' feeds use WordPress search; {q} is replaced by each topic's search terms, and backfill runs (python3 aggregator/training.py --backfill 5) page back through older results. Add or remove feeds here; nothing else needs to change. To drop a specific article from the site, add its URL to 'hidden_urls'.",
+  "topics": {
+    "extrication": {
+      "label": "Extrication & vehicle rescue",
+      "search": [
+        "vehicle extrication",
+        "vehicle rescue",
+        "vehicle stabilization",
+        "heavy vehicle rescue"
+      ],
+      "match": "extricat|vehicle rescue|auto(motive)? rescue|vehicle stabili[sz]|stabili[sz]ation|entrapment|entrapped|pinned|rescue tools?|hydraulic tools?|battery[- ]powered tools?|e-?tools?\\b|spreaders?|cutters?\\b|rams?\\b.*(rescue|dash)|dash (roll|lift|displacement)|roof (flap|removal)|side[- ]out|third[- ]door|b-?(post|pillar)|nader bolt|cribbing|struts|heavy (vehicle|truck|bus) rescue|large vehicle rescue|new vehicle technology|advanced (high-strength )?steel|airbags?|\\bSRS\\b|jaws of life|crash rescue|tunnel(l)?ing (operations|for vehicle|through)|trunk tunnel"
+    },
+    "tunnel": {
+      "label": "Tunnel firefighting",
+      "search": [
+        "tunnel fire",
+        "tunnel firefighting",
+        "subway fire",
+        "tunnel emergency",
+        "tunnel ventilation",
+        "rail tunnel",
+        "underground"
+      ],
+      "match": "(tunnel|subway|underground (station|rail|structure)|metro (station|tunnel)|rail tunnel|road tunnel)",
+      "context": "fire|smoke|ventilat|jet fan|emergency|evacuat|rescue|firefight|suppression|deluge|sprinkler|responder|incident|safety|egress|drill|exercise|hazmat",
+      "exclude": "tunnel vision|tunnels? to towers|wind tunnel|carpal tunnel|light at the end of the tunnel|tunnel[- ]boring machine (launch|breakthrough|arriv)|tunnel(l)?ing (operations|for vehicle|through)|trunk tunnel"
+    },
+    "ev": {
+      "label": "Electric vehicles & lithium-ion",
+      "search": [
+        "electric vehicle fire",
+        "lithium-ion battery",
+        "thermal runaway",
+        "energy storage system fire"
+      ],
+      "match": "electric vehicles?|\\bEVs?\\b|lithium|li-ion|thermal runaway|battery (fire|pack|electric|energy storage)|high[- ]voltage|hybrid vehicles?|\\bBESS\\b|energy storage systems?|e-?bikes?|e-?scooters?|micromobility|fuel cell|hydrogen vehicle|alternative[- ]fuel|alt[- ]fuel|\\bxEVs?\\b|\\bBEVs?\\b|\\bPHEVs?\\b"
+    }
+  },
+  "training_words": "train|drill|tactic|lesson|consider|operation|technique|tips?\\b|best practice|course|research|study|studies|report|guide|guidance|how to|size-?up|evolution|skill|instructor|class\\b|academy|\\bSOPs?\\b|\\bSOGs?\\b|procedure|mitigat|strateg|hazard|myth|science|testing|exercise|scenario|webinar|standard|NFPA|SAE|J2990|checklist|fundamental|basics|approach|response to|responding|what (you|firefighters) need|explained|understanding",
+  "exclude_titles": "\\b(dies|died|dead|death|deaths|killed|kills|injur(e|ed|es|ies)|hospitali[sz]ed|charged|arrested|lawsuit|sues|funeral|obituar\\w*|procession|fallen|honou?red|donat\\w*|recall(s|ed)?|stock|shares|earnings|sales|price|appoint\\w*|named (new|as)|promot(ed|ion)|places .{0,30}(first|second|third|in service)|wins|award(s|ed)?|contract|orders?|receives|purchases?|adds|fleet|unveils|launches|introduces|now available|for sale|today in .* history|firefighter history|secret list|battles?|fights?|blaze|sparks?|caused|suspected|evacuat\\w*|frees?|freed|searching|stolen|body found|blamed|delays|closure|closes|jumps|bursts|chaos|dangles|video:|man under|image \\d+ of \\d+|mulls|proposal|cutting torches|broken|arraign\\w*|suspects?|shuts?|reported at|burns for|passes|placed into service|lane closures?|after crash|closing|closed|to close|alert:|do not be alarmed)\\b|^also,|\\b(rescues?|rescued|extricates?|extricated) (a |an |two |three |four |one |the )?(man|woman|men|women|driver|child|infant|teen|girl|boy|people|occupants?|victims?|folks|patient|two|three|four|trapped)\\b",
+  "feeds": [
+    {
+      "name": "Fire Engineering",
+      "kind": "press",
+      "url": "https://www.fireengineering.com/feed/"
+    },
+    {
+      "name": "Fire Engineering",
+      "kind": "press",
+      "url": "https://www.fireengineering.com/tag/electric-vehicles/feed/",
+      "topics": [
+        "ev"
+      ]
+    },
+    {
+      "name": "Fire Engineering",
+      "kind": "press",
+      "url": "https://www.fireengineering.com/tag/lithium-ion-batteries/feed/",
+      "topics": [
+        "ev"
+      ]
+    },
+    {
+      "name": "Fire Engineering",
+      "kind": "press",
+      "search": "https://www.fireengineering.com/?s={q}&feed=rss2"
+    },
+    {
+      "name": "Firefighter Nation",
+      "kind": "press",
+      "url": "https://www.firefighternation.com/feed/"
+    },
+    {
+      "name": "Firefighter Nation",
+      "kind": "press",
+      "search": "https://www.firefighternation.com/?s={q}&feed=rss2"
+    },
+    {
+      "name": "Fire Apparatus Magazine",
+      "kind": "press",
+      "url": "https://www.fireapparatusmagazine.com/feed/"
+    },
+    {
+      "name": "Fire Apparatus Magazine",
+      "kind": "press",
+      "search": "https://www.fireapparatusmagazine.com/?s={q}&feed=rss2"
+    },
+    {
+      "name": "Firehouse",
+      "kind": "press",
+      "url": "https://www.firehouse.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22operations-training%22%7D"
+    },
+    {
+      "name": "Firehouse",
+      "kind": "news",
+      "url": "https://www.firehouse.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22rescue%2Fvehicle-extrication%22%7D",
+      "topics": [
+        "extrication"
+      ]
+    },
+    {
+      "name": "International Fire & Safety Journal",
+      "kind": "news",
+      "url": "https://internationalfireandsafetyjournal.com/feed/"
+    },
+    {
+      "name": "Emergency Services Times",
+      "kind": "news",
+      "url": "https://www.emergencyservicestimes.com/feed/"
+    },
+    {
+      "name": "HazmatNation",
+      "kind": "news",
+      "url": "https://www.hazmatnation.com/feed/",
+      "topics": [
+        "ev",
+        "tunnel"
+      ]
+    },
+    {
+      "name": "Tunnels and Tunnelling",
+      "kind": "news",
+      "url": "https://www.tunnelsonline.info/rss",
+      "topics": [
+        "tunnel"
+      ]
+    },
+    {
+      "name": "Tunnel Business Magazine",
+      "kind": "news",
+      "url": "https://tunnelingonline.com/feed/",
+      "topics": [
+        "tunnel"
+      ]
+    },
+    {
+      "name": "electrive",
+      "kind": "news",
+      "url": "https://www.electrive.com/feed/",
+      "topics": [
+        "ev"
+      ],
+      "require": "fire|firefight|thermal runaway|responder|rescue|first responder"
+    },
+    {
+      "name": "Google News",
+      "kind": "news",
+      "url": "https://news.google.com/rss/search?q=%22vehicle+extrication%22+(training+OR+tactics+OR+techniques)&hl=en-US&gl=US&ceid=US:en",
+      "topics": [
+        "extrication"
+      ]
+    },
+    {
+      "name": "Google News",
+      "kind": "news",
+      "url": "https://news.google.com/rss/search?q=(%22tunnel+fire%22+OR+%22tunnel+firefighting%22)+(training+OR+drill+OR+exercise+OR+tactics+OR+lessons)&hl=en-US&gl=US&ceid=US:en",
+      "topics": [
+        "tunnel"
+      ]
+    },
+    {
+      "name": "Google News",
+      "kind": "news",
+      "url": "https://news.google.com/rss/search?q=(%22electric+vehicle+fire%22+OR+%22lithium-ion%22)+firefighters+(training+OR+tactics+OR+research)&hl=en-US&gl=US&ceid=US:en",
+      "topics": [
+        "ev"
+      ]
+    },
+    {
+      "name": "Google News",
+      "kind": "news",
+      "url": "https://news.google.com/rss/search?q=(%22tunnel%22+OR+%22subway%22+OR+%22metro%22)+(%22fire+drill%22+OR+%22emergency+exercise%22+OR+%22fire+safety+exercise%22)&hl=en-US&gl=US&ceid=US:en",
+      "topics": [
+        "tunnel"
+      ]
+    },
+    {
+      "name": "Google News",
+      "kind": "news",
+      "url": "https://news.google.com/rss/search?q=%22energy+storage%22+OR+%22e-bike%22+firefighters+(training+OR+tactics+OR+research+OR+lessons)&hl=en-US&gl=US&ceid=US:en",
+      "topics": [
+        "ev"
+      ]
+    }
+  ],
+  "blocked_sources": [
+    "Facebook",
+    "DVIDS",
+    "YouTube",
+    "Instagram",
+    "TikTok",
+    "X",
+    "Reddit"
+  ],
+  "hidden_urls": []
+}
