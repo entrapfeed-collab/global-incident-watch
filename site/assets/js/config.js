@@ -32,7 +32,7 @@ window.GIW_CONFIG = {
   // confirmation email. The daily digest is built and sent by .github/workflows/digest.yml once the
   // repo secret BUTTONDOWN_API_KEY is added. Leave username empty to hide the sign-up forms.
   newsletter: {
-    username: ""
+    username: "extrik8t"
   },
   // Google Analytics 4 measurement ID (starts with G-). Leave empty to turn analytics off.
   ga4Id: "G-DD75BETSP5",
