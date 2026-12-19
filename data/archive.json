@@ -1621,6 +1621,37 @@
   "ingested": "2026-12-18T13:37:56Z"
  },
  {
+  "id": "x-5614c04585806761",
+  "title": "Unconscious trapped in the accident car: Fire brigade opens the roof for a quick rescue",
+  "summary": "(Emmerthal-Grohnde, Lower Saxony). On Friday, December 18th, 2026, emergency services from the Emmerthal municipal fire department were called to the Federal ...",
+  "url": "https://polizei.news/2026/12/19/bewusstlos-im-unfallauto-eingeklemmt-feuerwehr-klappt-dach-fuer-schnelle-rettung-auf/",
+  "date": "2026-12-18T03:41:00Z",
+  "first_seen": "2026-12-19T07:51:35Z",
+  "country": "Switzerland",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Unconscious trapped in the accident car: Fire brigade opens the roof for a quick rescue",
+    "url": "https://polizei.news/2026/12/19/bewusstlos-im-unfallauto-eingeklemmt-feuerwehr-klappt-dach-fuer-schnelle-rettung-auf/",
+    "outlet": "polizei",
+    "lang": "de",
+    "published": "2026-12-18T03:41:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T08:22:19Z"
+ },
+ {
   "id": "x-16a0b2663598780e",
   "title": "Accident during beet harvest in the Helmstedt district: arm caught in the conveyor belt",
   "summary": "The fire department responds to a beet harvesting accident. The emergency services have to use a saw.",
