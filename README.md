@@ -89,6 +89,16 @@ Visitors sign up on `#/subscribe`, in the strip above the footer, or in the Trai
 
 Without the API key the digest is still built and published each day (web page plus RSS); only the email step is skipped.
 
+## Forum discussions inside the site
+
+The home, Community, feed and Training pages show live topic lists from the Discourse forum. They appear automatically once:
+1. Forum admin → Admin → Advanced → Embedding: add `globalincidentwatch.com` (and `www.globalincidentwatch.com`) under **Allowed hosts**, and turn on **embed topics list** in the settings tab.
+2. Forum categories exist whose names contain Extrication, Tunnel, EV/Electric/Lithium and Training. `aggregator/forum_meta.py` matches them every hour; until then the panels show the latest topics from the whole forum.
+
+## Hosting on Cloudflare Pages
+
+The hourly workflow deploys to Cloudflare Pages when the repo secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` exist, and keeps deploying to GitHub Pages as a backup. `site/_headers` sets caching on Cloudflare (pages always fresh, versioned CSS/JS cached for a year, data for 5 minutes).
+
 ## Files
 
 ```

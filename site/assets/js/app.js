@@ -301,6 +301,8 @@
         <div id="home-countries"></div></div>
     </div></section>
 
+    <section class="section" style="padding-bottom:0"><div class="wrap"><div id="home-forum"></div></div></section>
+
     <section class="section" id="latest"><div class="wrap">
       <div class="section-head"><div><h2>Latest incidents</h2><p>Every incident links to the original reports. Pick one to see details and discuss it.</p></div></div>
       <div id="home-list"></div>
@@ -315,6 +317,7 @@
 
     const recent = D.incidents.filter((r) => ageDays(r) <= 30);
     const list = mountList($('#home-list'), D.incidents, { feedChips: true, days: 7 });
+    forumPanel($('#home-forum'), { per: 5, title: 'Latest from the forum', hint: 'What responders are discussing on the GIW Responder Forum' });
     drawMap($('#home-map'), recent, (c) => { list.setCountry(c); $('#latest').scrollIntoView(); });
     stackedDaily($('#home-daily'), FEED_ORDER);
     const byC = new Map();
@@ -364,10 +367,12 @@
       <div class="panel"><h3>Where</h3><p class="hint">${feed === 'extrication' ? 'By search region, all time' : 'By country, all time'}</p><div id="f-countries"></div></div>
     </div></section>
     <div id="f-extra"></div>
+    <section class="section" style="padding-bottom:0"><div class="wrap"><div id="f-forum"></div></div></section>
     <section class="section"><div class="wrap">
       <div class="section-head"><div><h2>All ${esc(FEEDS[feed].long.toLowerCase())}</h2><p>Newest first. Pick an incident for its sources and discussion thread.</p></div></div>
       <div id="f-list"></div>
     </div></section>`;
+    forumPanel($('#f-forum'), { topic: feed, title: `${FEEDS[feed].long}: forum discussions`, hint: 'Latest threads from the GIW Responder Forum' });
     stackedDaily($('#f-daily'), [feed], 30);
     $('#f-types').innerHTML = barsHTML(feed === 'extrication' ? countBy(rows, (r) => r.tags, 12) : countBy(rows, (r) => r.types, 10), c);
     $('#f-countries').innerHTML = barsHTML(countBy(rows, (r) => r.country, 12), c);
@@ -492,6 +497,7 @@
         <a class="btn" href="${esc(forumUrl)}/new-topic" target="_blank" rel="noopener">Ask a question</a>
         <a class="btn ghost" href="${esc(forumUrl)}/latest" target="_blank" rel="noopener">Browse discussions</a>
         <a class="btn ghost" href="${esc(forumUrl)}/login" target="_blank" rel="noopener">Log in</a></div></div>
+        <div id="comm-forum" style="margin-top:24px"></div>
         <h2 style="font-size:var(--step-1);margin:28px 0 10px">Quick comment threads</h2>` : ''}
       <div class="channels" role="group" aria-label="Discussion channels">${ch.map(([k, n, d], i) => `<button class="channel" data-ch="${k}" aria-pressed="${i === 0}" style="border-left-color:${{ extrication: FEEDS.extrication.color, tunnels: FEEDS.tunnel.color, ev: FEEDS.ev.color }[k] || 'var(--line)'}"><b>${esc(n)}</b><span>${esc(d)}</span></button>`).join('')}</div>
       <div class="grid-2" style="grid-template-columns:minmax(0,2fr) minmax(0,1fr)">
@@ -509,8 +515,33 @@
       $('#ch-title').textContent = ch.find((c) => c[0] === k)[1];
       discussion($('#ch-thread'), 'community-' + k, '', true);
     };
+    forumPanel($('#comm-forum'), { per: 12, title: 'Latest forum discussions', hint: 'Live from the GIW Responder Forum' });
     document.querySelectorAll('[data-ch]').forEach((b) => b.addEventListener('click', () => open(b.dataset.ch)));
     open('general');
+  }
+
+  // ---------- forum embeds (Discourse topic lists shown inside the site)
+  let FORUM = null;
+  const loadForum = () => (FORUM ||= getJSON('data/forum.json').catch(() => ({ categories: {} })));
+  window.addEventListener('message', (e) => {
+    if (!forumUrl || !e.origin || forumUrl.indexOf(e.origin) !== 0) return;
+    const d = e.data; if (d && d.type === 'discourse-resize' && d.embedId) { const f = document.getElementById(d.embedId); if (f) f.style.height = d.height + 'px'; }
+  });
+  function forumPanel(el, { topic = '', per = 6, title = 'From the forum', hint = '', create = true } = {}) {
+    if (!el || !forumUrl) { if (el) el.remove(); return; }
+    loadForum().then((meta) => {
+      if (!meta.embed_ok) { el.remove(); return; }
+      const cat = topic ? (meta.categories || {})[topic] : null;
+      const id = 'de-' + Math.random().toString(36).slice(2, 10);
+      const q = new URLSearchParams({ discourse_embed_id: id, per_page: String(per), template: 'complete' });
+      if (cat) q.set('category', String(cat.id));
+      if (create) q.set('allow_create', 'true');
+      const browse = cat ? `${forumUrl}/c/${cat.slug}/${cat.id}` : `${forumUrl}/latest`;
+      el.innerHTML = `<div class="panel forum-embed"><div class="section-head" style="margin-bottom:8px"><div><h3>${esc(title)}</h3>${hint || cat ? `<p class="small">${esc(hint || cat.name)}</p>` : ''}</div>
+          <div class="forum-btns"><a class="btn gold" href="${esc(forumUrl)}/new-topic${cat ? `?category=${encodeURIComponent(cat.slug)}` : ''}" target="_blank" rel="noopener">Start a discussion</a><a class="btn ghost" href="${esc(browse)}" target="_blank" rel="noopener">Browse all</a></div></div>
+        <iframe id="${id}" class="forum-frame" title="${esc(title)}" src="${esc(forumUrl)}/embed/topics?${q}" loading="lazy" scrolling="no"></iframe>
+        <p class="small muted" style="margin:8px 0 0">Reading is open to everyone. Posting needs a free forum account (email, Google or Facebook).</p></div>`;
+    });
   }
 
   // ---------- email sign-up
@@ -626,6 +657,8 @@
           ${forumUrl ? `<li><a href="${esc(forumUrl)}" target="_blank" rel="noopener">Forum</a><span>Training and drills discussion</span></li>` : ''}
           <li><a href="#/community">Community</a><span>Lesson plans, evolutions, props and drill ideas</span></li></ul></div>`;
       wireSignup($('#train-side'));
+      const tf = document.createElement('div'); $('#train-side').prepend(tf);
+      forumPanel(tf, { topic: 'training', per: 4, title: 'Training talk', hint: 'Lesson plans, evolutions and drill ideas from the forum' });
       const el = $('#train-list');
       const st = { q: '', src: '', days: 0, n: 20 };
       const sources = [...new Set(arts.map((a) => a.source))].sort((a, b) => a.localeCompare(b));

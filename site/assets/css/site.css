@@ -363,3 +363,9 @@ pre { background: var(--deep); color: #dfe7f4; padding: 16px; border-radius: var
 .masthead-in { gap: 24px; }
 .brand { flex-shrink: 0; }
 .feed-hero p a, .sub-strip p a { color: #ffd27a; }
+
+/* forum embeds */
+.forum-frame { width: 100%; height: 360px; border: 0; display: block; background: transparent; }
+.forum-embed .section-head { align-items: start; }
+.forum-embed .forum-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+.train-side .forum-embed .section-head { flex-direction: column; }

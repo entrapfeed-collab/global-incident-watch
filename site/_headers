@@ -1,0 +1,19 @@
+# Cloudflare Pages caching rules (ignored by GitHub Pages)
+/
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/assets/js/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/css/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/vendor/*
+  Cache-Control: public, max-age=2592000
+/data/*
+  Cache-Control: public, max-age=300
+  Access-Control-Allow-Origin: *
+/digest.xml
+  Cache-Control: public, max-age=1800
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

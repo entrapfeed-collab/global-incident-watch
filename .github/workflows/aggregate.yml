@@ -25,6 +25,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -35,6 +37,9 @@ jobs:
         run: python3 aggregator/issues_to_manual.py
       - name: Pull every scraper and rebuild site data
         run: python3 aggregator/aggregate.py
+      - name: Match forum categories to feeds
+        continue-on-error: true
+        run: python3 aggregator/forum_meta.py
       - name: Pull training article feeds
         continue-on-error: true          # a slow publisher never blocks the incident update
         run: python3 aggregator/training.py
@@ -47,6 +52,15 @@ jobs:
           git push || (git pull --rebase && git push)
       - name: Stamp asset versions so browsers load the newest CSS and JS
         run: sed -i -E "s/\?v=[A-Za-z0-9]+\"/?v=${GITHUB_SHA::8}\"/g" site/index.html
+      - name: Deploy to Cloudflare Pages
+        if: env.CF_TOKEN != ''
+        continue-on-error: true          # GitHub Pages below stays as the backup until the switch is final
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          npx --yes wrangler@4 pages project create global-incident-watch --production-branch=main >/dev/null 2>&1 || true
+          npx --yes wrangler@4 pages deploy site --project-name=global-incident-watch --branch=main --commit-dirty=true
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with: {path: site}
