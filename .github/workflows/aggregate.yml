@@ -45,6 +45,8 @@ jobs:
           git add data site/data
           git diff --cached --quiet || git commit -m "Data update $(date -u +%Y-%m-%dT%H:%MZ)"
           git push || (git pull --rebase && git push)
+      - name: Stamp asset versions so browsers load the newest CSS and JS
+        run: sed -i -E "s/\?v=[A-Za-z0-9]+\"/?v=${GITHUB_SHA::8}\"/g" site/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with: {path: site}
