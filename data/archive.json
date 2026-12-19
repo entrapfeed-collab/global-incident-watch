@@ -1,5 +1,34 @@
 [
  {
+  "id": "e-158",
+  "title": "충돌 피하려다 충돌…핸들·페달 없는 테슬라 로보택시의 역설",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtM1Fyb09vYzlNR1dsRnJqeUpWNlB0QzJRdFNCcGR0QzJZeE9EbnZfOFpqcG91azExVTJDcUJSSTNlcXF4TG84X1RqWDMxNUFqQVIw0gFTQVVfeXFMUC0zUXJvT29jOU1HV2xGcmp5SlY2UHRDMlF0U0JwZHRDMll4T0Rudl84Wmpwb3VrMTFVMkNxQlJJM2VxcXhMbzhfVGpYMzE1QWpBUjA?oc=5",
+  "date": "2026-12-18T21:00:00Z",
+  "last_update": "2026-12-18T21:00:00Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "충돌 피하려다 충돌…핸들·페달 없는 테슬라 로보택시의 역설",
+    "title_original": "충돌 피하려다 충돌…핸들·페달 없는 테슬라 로보택시의 역설",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtM1Fyb09vYzlNR1dsRnJqeUpWNlB0QzJRdFNCcGR0QzJZeE9EbnZfOFpqcG91azExVTJDcUJSSTNlcXF4TG84X1RqWDMxNUFqQVIw0gFTQVVfeXFMUC0zUXJvT29jOU1HV2xGcmp5SlY2UHRDMlF0U0JwZHRDMll4T0Rudl84Wmpwb3VrMTFVMkNxQlJJM2VxcXhMbzhfVGpYMzE1QWpBUjA?oc=5",
+    "outlet": "서울경제",
+    "lang": "ko",
+    "published": "2026-12-18T21:00:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-19T01:40:17Z",
+  "ingested": "2026-12-19T01:40:17Z"
+ },
+ {
   "id": "x-cbb611a33a4e0f36",
   "title": "Serious accident on the A661: Three cars collided, person trapped - full closure",
   "summary": "Serious accident on the A661: Three cars collided, person trapped - complete closure of the Frankfurter Rundschau",
@@ -58,6 +87,35 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-18T20:17:23Z"
+ },
+ {
+  "id": "e-153",
+  "title": "Another Threat to Its Future, Tesla Robotaxi Crash",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbnIxU3RDa3ZnXzZORFd5SjF5Ukx6TGlSM3IycFhvTEptZzBHaU8zRWRhSzdiT1JXWUlVUXZFWjZGT0RCQy1VbVdHWFBOUVB2TENpSlZrVUJZMlY0aVBSWi1aZVZWMGtPaXNCZTlCUzhpMklRNVRhZ0h4MjRsdGdRdk1HYWNJR3MxUGdQUWdfcHZRRTNIbmV6bA?oc=5",
+  "date": "2026-12-18T15:38:00Z",
+  "last_update": "2026-12-18T15:38:00Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Another Threat to Its Future, Tesla Robotaxi Crash",
+    "title_original": "Another Threat to Its Future, Tesla Robotaxi Crash",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbnIxU3RDa3ZnXzZORFd5SjF5Ukx6TGlSM3IycFhvTEptZzBHaU8zRWRhSzdiT1JXWUlVUXZFWjZGT0RCQy1VbVdHWFBOUVB2TENpSlZrVUJZMlY0aVBSWi1aZVZWMGtPaXNCZTlCUzhpMklRNVRhZ0h4MjRsdGdRdk1HYWNJR3MxUGdQUWdfcHZRRTNIbmV6bA?oc=5",
+    "outlet": "24/7 Wall St.",
+    "lang": "en",
+    "published": "2026-12-18T15:38:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-19T01:40:17Z",
+  "ingested": "2026-12-19T01:40:17Z"
  },
  {
   "id": "e-151",
@@ -694,6 +752,35 @@
   "ingested": "2026-12-18T13:37:56Z"
  },
  {
+  "id": "e-157",
+  "title": "De elektrische auto BYD Seal 06 begon te roken en vloog vervolgens in brand tijdens het snelladen.",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTkhkdW1tZmJLd19GZDhETnU0dnMxdDh5aU1jTkRZSFBTRHNqZ2pCcWJFS3R0N2hscFNUY0dVR2lYZ0FBRGp0enV5SDBkTDNBQV9ZbUVWdzF6UFM2cTd4dXowdE9vWEFjaDNTUUxGUkgwX0pUTzhOVGlNVExBNmdybGFlS1piZ1o1bUVLWERtQVlZbjQ?oc=5",
+  "date": "2026-12-18T08:53:51Z",
+  "last_update": "2026-12-18T08:53:51Z",
+  "country": "Netherlands",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD SEAL",
+  "lang": "nl",
+  "sources": [
+   {
+    "title": "De elektrische auto BYD Seal 06 begon te roken en vloog vervolgens in brand tijdens het snelladen.",
+    "title_original": "De elektrische auto BYD Seal 06 begon te roken en vloog vervolgens in brand tijdens het snelladen.",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTkhkdW1tZmJLd19GZDhETnU0dnMxdDh5aU1jTkRZSFBTRHNqZ2pCcWJFS3R0N2hscFNUY0dVR2lYZ0FBRGp0enV5SDBkTDNBQV9ZbUVWdzF6UFM2cTd4dXowdE9vWEFjaDNTUUxGUkgwX0pUTzhOVGlNVExBNmdybGFlS1piZ1o1bUVLWERtQVlZbjQ?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "nl",
+    "published": "2026-12-18T08:53:51Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-19T01:40:17Z",
+  "ingested": "2026-12-19T01:40:17Z"
+ },
+ {
   "id": "x-2ba54383403e7999",
   "title": "Accident in Charente-Maritime: two dead after a head-on collision between two vehicles in Boutenac-Touvent",
   "summary": "A terrible accident took place this Friday, December 18, 2026 on departmental road 730 involving two vehicles. The toll is heavy with two victims and a third in the process of being extricated...",
@@ -869,6 +956,34 @@
   "ingested": "2026-12-18T19:28:06Z"
  },
  {
+  "id": "t-156",
+  "title": "Vehicle catches fire in the Boquerón I tunnel, causing alarm in the area",
+  "title_original": "Vehículo se incendia en el túnel Boquerón I y causa alarma en la zona",
+  "url": "https://elaragueno.com.ve/vehiculo-se-incendia-en-el-tunel-boqueron-i-y-causa-alarma-en-la-zona/",
+  "date": "2026-12-18T06:38:00Z",
+  "last_update": "2026-12-18T06:38:00Z",
+  "country": "Spain",
+  "tunnel": "Túnel Boquerón",
+  "types": [
+   "fire"
+  ],
+  "lang": "es",
+  "sources": [
+   {
+    "title": "Vehicle catches fire in the Boquerón I tunnel, causing alarm in the area",
+    "title_original": "Vehículo se incendia en el túnel Boquerón I y causa alarma en la zona",
+    "url": "https://elaragueno.com.ve/vehiculo-se-incendia-en-el-tunel-boqueron-i-y-causa-alarma-en-la-zona/",
+    "outlet": "El Aragueño",
+    "lang": "es",
+    "published": "2026-12-18T06:38:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-19T01:40:17Z",
+  "ingested": "2026-12-19T01:40:17Z"
+ },
+ {
   "id": "e-137",
   "title": "Aktuell: Tesla schränkt Robotaxi-Dienst in Austin nach Cybercab-Aufprall auf Barriere ein",
   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY0p2WVZEaXlZSlFQcHotR2I2RDRDNy1MZ1dzN2RvMFhDakNlaGtIaDN1UVJIdzdKNXVtaHB2Y01pNDVvTVdtMGc2T084R29IUjlKLTVjQ1FTcUJ6UXpfZkJsNGNDMERpSWhsY0twRzY1d1JIVVYyN0I2SjJ6VFVGUFZUeWJqWUdkV25NdTR2YXZxTkNTcU9rVktQWGlxcmZGeURV0gGoAUFVX3lxTE9ZUnV2alZWalljbXROaVpWNUtUMmIzZThpakRuU21zRVNmeDA0SWZocFo3aG15YlhpYUtWZm0zMmlYSHIyLXllYmZZbFlyWXNfNUdTaWhVVTVGZE5sbnRvLXdCZm95Qm1NUGRVdVN6cUVNR3d2dFpVLUZ0ek52bTNudEhaSU4wUW9Sc1piSnNRWlpIRGN5UVhIelRscU5DOVNRamJ5N1RUSQ?oc=5",
@@ -1009,6 +1124,33 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-18T13:37:56Z",
   "ingested": "2026-12-18T13:37:56Z"
+ },
+ {
+  "id": "t-157",
+  "title": "Vehicle fire panic in the Northern Marmara Highway tunnel: Drivers abandoned their vehicles and fled!",
+  "title_original": "Kuzey Marmara Otoyolu tünelinde araç yangını paniği: Sürücüler araçlarını bırakıp kaçtı!",
+  "url": "https://www.cagdaskocaeli.com.tr/haber/29360847/kuzey-marmara-otoyolu-tunelinde-arac-yangini-panigi-suruculer-araclarini-birakip-kacti",
+  "date": "2026-12-18T04:51:00Z",
+  "last_update": "2026-12-18T04:51:00Z",
+  "country": "India",
+  "types": [
+   "fire"
+  ],
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Vehicle fire panic in the Northern Marmara Highway tunnel: Drivers abandoned their vehicles and fled!",
+    "title_original": "Kuzey Marmara Otoyolu tünelinde araç yangını paniği: Sürücüler araçlarını bırakıp kaçtı!",
+    "url": "https://www.cagdaskocaeli.com.tr/haber/29360847/kuzey-marmara-otoyolu-tunelinde-arac-yangini-panigi-suruculer-araclarini-birakip-kacti",
+    "outlet": "Çağdaş Kocaeli",
+    "lang": "tr",
+    "published": "2026-12-18T04:51:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-19T01:40:17Z",
+  "ingested": "2026-12-19T01:40:17Z"
  },
  {
   "id": "t-143",
@@ -1366,7 +1508,7 @@
   "title_original": "Frontale tra due auto nella galleria di Bogliasco, un ferito al San Martino",
   "url": "https://genovaquotidiana.com/2026/12/18/scontro-frontale-nella-galleria-dellaurelia-a-bogliasco-un-ferito-al-san-martino/",
   "date": "2026-12-18T00:35:00Z",
-  "last_update": "2026-12-18T09:11:00Z",
+  "last_update": "2026-12-18T10:10:00Z",
   "country": "Italy",
   "tunnel": "Galleria Bogliasco",
   "types": [
@@ -1398,6 +1540,14 @@
     "outlet": "GenovaToday",
     "lang": "it",
     "published": "2026-12-18T09:11:00Z"
+   },
+   {
+    "title": "He suffers a medical episode while driving: head-on collision in the Bogliasco tunnel, one person injured at San Martino hospital",
+    "title_original": "Ha un malore mentre guida l’auto: scontro frontale nella galleria di Bogliasco, un ferito al San Martino",
+    "url": "https://www.ilsecoloxix.it/genova/news/frontale-aurelia-bogliasco-ferito-aqqu71um/",
+    "outlet": "Il Secolo XIX",
+    "lang": "it",
+    "published": "2026-12-18T10:10:00Z"
    }
   ],
   "feed": "tunnel",
@@ -2160,14 +2310,14 @@
   "title": "Um carro elétrico da BYD pegou fogo durante um carregamento rápido.",
   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sZUtrVjJNcGRDLUpGXzVkOWRzYlltZ2VvblNXdHAyVUxsRERFLXZJd19RcUV4OElHWHlOVDZJMk80Vzg5N09DMHhISXppWjhmbVVNc3lha3Q2SDJJOWVHME5Oa0toSDRIMmhmdjVoUm13Vk4wS181SA?oc=5",
   "date": "2026-12-17T14:38:54Z",
-  "last_update": "2026-12-17T14:38:54Z",
+  "last_update": "2026-12-18T08:43:57Z",
   "country": "Brazil",
   "category": "passenger EV",
   "types": [
    "fire (unspecified)"
   ],
   "primary_type": "fire (unspecified)",
-  "vehicle": "BYD",
+  "vehicle": "BYD SEAL",
   "lang": "pt",
   "sources": [
    {
@@ -2177,6 +2327,14 @@
     "outlet": "Vietnam.vn",
     "lang": "pt",
     "published": "2026-12-17T14:38:54Z"
+   },
+   {
+    "title": "O carro elétrico BYD Seal 06 começou a soltar fumaça e pegou fogo enquanto estava sendo carregado rapidamente.",
+    "title_original": "O carro elétrico BYD Seal 06 começou a soltar fumaça e pegou fogo enquanto estava sendo carregado rapidamente.",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHpPbm1DQWVNTGlZRVBfMUdKWEZUa1d6U3M2MFJtMWFHekR3MmlSVERpcUM5Q05RZzhpaTRsSGNlZVRDX2VQODlQSnA4alhtT3B5WWxpVTBhdEZPcW4wS0hXRWNEYlBtOFN6UHM5TVhtbllIMEFxQnY4N0wycmVyZ2lfMk01QV9GU0RsUEJYTjlpM3c?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "pt",
+    "published": "2026-12-18T08:43:57Z"
    }
   ],
   "feed": "ev",
@@ -3996,6 +4154,35 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-17T07:43:50Z",
   "ingested": "2026-12-17T07:43:50Z"
+ },
+ {
+  "id": "e-155",
+  "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS3BoT0t3QnlxNXVGTGFCMWpiMGxpVDU4dDRUX2RpVlU3QTNpRHk2YXJuZFg5SUJQUkRUc2RXdFlUVEdIT2pSdEZXWXRwQzdfaV8tbHZ0cE1DSkt5aFdORHhrRUFQb0I1RUY1R1lzUk56dkNIc1NvLU9Wa2EwQTc1OUVMNWV5aUlCMmdpcU9nSWl0SXVITDR3bEVqcW1nb3J2MW11TTVPWkJRamtfbkJR?oc=5",
+  "date": "2026-12-16T23:10:00Z",
+  "last_update": "2026-12-16T23:10:00Z",
+  "country": "India",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+    "title_original": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS3BoT0t3QnlxNXVGTGFCMWpiMGxpVDU4dDRUX2RpVlU3QTNpRHk2YXJuZFg5SUJQUkRUc2RXdFlUVEdIT2pSdEZXWXRwQzdfaV8tbHZ0cE1DSkt5aFdORHhrRUFQb0I1RUY1R1lzUk56dkNIc1NvLU9Wa2EwQTc1OUVMNWV5aUlCMmdpcU9nSWl0SXVITDR3bEVqcW1nb3J2MW11TTVPWkJRamtfbkJR?oc=5",
+    "outlet": "Electrek",
+    "lang": "en",
+    "published": "2026-12-16T23:10:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-19T01:40:17Z",
+  "ingested": "2026-12-19T01:40:17Z"
  },
  {
   "id": "t-113",
@@ -7384,6 +7571,14 @@
     "published": "2026-12-16T13:44:48Z"
    },
    {
+    "title": "Tesla Reports Fatal Model Y Crash as Driver Assist Records Rise",
+    "title_original": "Tesla Reports Fatal Model Y Crash as Driver Assist Records Rise",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14RVBVbzR2dVFJZWlWN1BBenV2c3pMQ3VZNXppNmR6VnA0UWdwVmdLT3VfcnphZ0xwOXZrNzNnRkdrQ3E0U19fOUFwek1QMHlxSWRwM2dtNThRLXZJM0hBVlJTRmFzVTZud2ZmWXJ3?oc=5",
+    "outlet": "cwibc.co.id",
+    "lang": "en",
+    "published": "2026-12-16T13:47:29Z"
+   },
+   {
     "title": "Tesla Crash Report Reveals Driver Assist Before Fatal Florida Collision",
     "title_original": "Tesla Crash Report Reveals Driver Assist Before Fatal Florida Collision",
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQcFhBRml0Tjc5azVuS2FMT1JPWEUyR3dpZGJBQXVZTTktNWhkdzBOUWo0cmV1ejZxRGc3WWllRGRCLVFuOUFxNFNrN3EzejlvVUR5Z3R4U2VwcGRLUGRvZnExM2tZclg0Y2tQZmxqRzRianM?oc=5",
@@ -8605,7 +8800,7 @@
   "title": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xclZIa21kR3Fhd0laWHFsWVlITUdwa3pjM0d4cjNwSVVhYXAtNFgzM1BjRWdvNWRUYWN1dENMNUc1aVdYQl9MalYycHloYVp0aHgzenc3QVpoMTZ6a0d1SA?oc=5",
   "date": "2026-12-15T04:00:00Z",
-  "last_update": "2026-12-18T15:00:22Z",
+  "last_update": "2026-12-18T18:09:00Z",
   "country": "China",
   "category": "passenger EV",
   "types": [
@@ -8702,6 +8897,22 @@
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOWJRTGFURVVkMlBVR1h6QTJlWk1hVDd5bVZSQmFTVVk5M0d4YXlXTnZQcHNvS2VPRjdlcWRDV2lEeEJEWGNuYlhxYjhfNTlLTERBYkFuVTdnNjN6aG9ySm85SzA5aGtwNFhwQVBuRGJsT2FPZHJtWHR1RWR1MXdWckNfZ0ZzdDJkVW5SUzVqN1o?oc=5",
     "outlet": "Motor.es",
     "lang": "es",
+    "published": "2026-12-16T17:00:00Z"
+   },
+   {
+    "title": "Xe điện bốc cháy ở trạm sạc siêu nhanh",
+    "title_original": "Xe điện bốc cháy ở trạm sạc siêu nhanh",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JMWg2bC1VWFZndjdKYzU2ZGM4Y2l2N2FVdnh0V19fX3JveVFVVlFGN0NUYi1weHBOUS1pOWJFNlhMNm54UFRraUpyM3d4dlprb1FEcXRQUGwxdWpRb0Z1RVJCS3RFaE0wV2taelM1aDNteU11cE9qdVNxU1FZZw?oc=5",
+    "outlet": "VnExpress",
+    "lang": "vi",
+    "published": "2026-12-16T17:00:00Z"
+   },
+   {
+    "title": "Xe điện bốc cháy ở trạm sạc siêu nhanh ở Trung Quốc",
+    "title_original": "Xe điện bốc cháy ở trạm sạc siêu nhanh ở Trung Quốc",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMy1hNTdObFRQaHNka1h5ZUIyMU5lcWxqc29KeGFtNjJTdnR1MDJTZXk3Y0dBeExkSlNqR2ZySF9ScHNkdmhxRm1GVG9ZUXZBZlNFV1Zlb2Q1N3ZOVDFvMURod3kwNllKeDhYT3ZjZFI2MzNDM0J0MFJBdHBKRHd6cFg3SnBkd2dxWGtJaWw0VQ?oc=5",
+    "outlet": "VnExpress",
+    "lang": "vi",
     "published": "2026-12-16T17:00:00Z"
    },
    {
@@ -8897,6 +9108,22 @@
     "published": "2026-12-17T05:22:00Z"
    },
    {
+    "title": "Ô tô điện bốc cháy khi đang sạc tại trạm sạc nhanh",
+    "title_original": "Ô tô điện bốc cháy khi đang sạc tại trạm sạc nhanh",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWlc2TUNlZ21leGNKbVl6ZWVTcmpRY0pFMkxVbVdPWk1PallpN0J1Q1lRLXdBejhYQzJiMnp1WE1SQ2VzSzlFLUlNYV80dTNVQ0QzN0RHeTlpU2szejhaVzkyM0RWNFdWdUU1ZnFmendLd1BwUnBQX3pHNzc3d29aSHZGWFZMdWVjV0JXc1JCQndnejIzUFQzYVNB?oc=5",
+    "outlet": "Báo Thanh Niên",
+    "lang": "vi",
+    "published": "2026-12-17T06:19:00Z"
+   },
+   {
+    "title": "Ô tô điện bốc cháy khi đang sạc tại trạm sạc nhanh ở Trung Quốc",
+    "title_original": "Ô tô điện bốc cháy khi đang sạc tại trạm sạc nhanh ở Trung Quốc",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWlc2TUNlZ21leGNKbVl6ZWVTcmpRY0pFMkxVbVdPWk1PallpN0J1Q1lRLXdBejhYQzJiMnp1WE1SQ2VzSzlFLUlNYV80dTNVQ0QzN0RHeTlpU2szejhaVzkyM0RWNFdWdUU1ZnFmendLd1BwUnBQX3pHNzc3d29aSHZGWFZMdWVjV0JXc1JCQndnejIzUFQzYVNB?oc=5",
+    "outlet": "Báo Thanh Niên",
+    "lang": "vi",
+    "published": "2026-12-17T06:19:00Z"
+   },
+   {
     "title": "Mobil Listrik BYD Diduga Terbakar Saat Isi Daya Flash Charging di China",
     "title_original": "Mobil Listrik BYD Diduga Terbakar Saat Isi Daya Flash Charging di China",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZTBZSEdzXzVfckxpLWpUVlNTaUxNMy15QzZoRmFBazk3X1haMjdOQ3hSVVJGRzF2ekdqX3UtbFAxRUtIS2lmaEJaeVV4T0EtdmVkNTNfdXVlSjh2Z3MweVZyd3pQNE9vTWJjaFF5bEszdEF1dlZxdnNlcjhITGljUGlTSmIzXzJqWkVwLUt3X2pvUlVlbHdEUjhSUURFMzV6OF81dExFaGhDNGZlbWVIT0VyaEE0RHJNRHB4djNLLW03UQ?oc=5",
@@ -8959,6 +9186,22 @@
     "outlet": "Auto+ TV",
     "lang": "pt",
     "published": "2026-12-17T12:01:00Z"
+   },
+   {
+    "title": "Xe điện BYD bốc cháy khi cắm sạc siêu nhanh",
+    "title_original": "Xe điện BYD bốc cháy khi cắm sạc siêu nhanh",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeUQ2UGY1N0I3TXFFWXoxWGtFV1JHQlYwVzFrMmpZUXBYcmpGOURuLXhWaWRBSGJDY1RPZnNDRHYwN3VhRUFidkNaVzkyWXktNm1CMXlMUzlta1Z0aTNuLURyNlVVUkgxbWRXcjhOZEVEVVUyRnhpWDB3c28ySFNIZzVVbWItZXh1b3FFNFl3?oc=5",
+    "outlet": "Báo Tuổi Trẻ",
+    "lang": "vi",
+    "published": "2026-12-17T14:00:00Z"
+   },
+   {
+    "title": "Xe điện BYD bốc cháy khi đang cắm sạc siêu nhanh ở Trung Quốc",
+    "title_original": "Xe điện BYD bốc cháy khi đang cắm sạc siêu nhanh ở Trung Quốc",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY1FHOElfUmEtZ29JZWFic082cEpJUUlFR3oyT3F6ZHFlRlF1NGlSUVR1bzdjbU1sUXhNSENOdTAwT1E1VmVqcWEzeFFzV0NpTFZfWjBFS3kyVVR1UnlVRGdTSFdNWXNRcURwMmNwVTZoRDdLaVVsNTdFZnJvX3hzX0hNZmVpWW5mak8zaHQ4aVJNdjg5MC12TFZ3OXJQb0hWTTBnNHd0OU41WFl1QW1rN3ZLdHFZRi1O?oc=5",
+    "outlet": "Báo Dân trí",
+    "lang": "vi",
+    "published": "2026-12-17T14:24:00Z"
    },
    {
     "title": "BYD 전기차, 급속 충전 중 화재 발생.",
@@ -9041,12 +9284,36 @@
     "published": "2026-12-17T21:48:00Z"
    },
    {
+    "title": "Xe điện bốc cháy khi đang cắm sạc siêu nhanh ở Trung Quốc",
+    "title_original": "Xe điện bốc cháy khi đang cắm sạc siêu nhanh ở Trung Quốc",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVWl3amtpWVNBem9oRVprYmJoVkxtRHhiM2l2MXUzRVpxc3k0cVg0SzVHZ2NQdVRqcmszVGRLc3ZJYWx1RVpmemdIc2RCemd4QUFXNzR3cS1GcVEzeF8yRDI5Z1FnOWpZd3NjSFVfc3dsMEtPclNvXy16T2xJNS1semxwTHlfb19wdnRhNWE1Q1BPNVE4X21fY1hn?oc=5",
+    "outlet": "Báo Tiền Phong",
+    "lang": "vi",
+    "published": "2026-12-18T06:09:24Z"
+   },
+   {
+    "title": "Ô tô điện BYD Seal 06 bốc khói rồi cháy khi đang sạc siêu nhanh",
+    "title_original": "Ô tô điện BYD Seal 06 bốc khói rồi cháy khi đang sạc siêu nhanh",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQWZCdl8yN1NOUFFNMGEwZHZFbnljcHBBUUg5TjJ2Njh6alFhczJEbUdoZmNPNmZVTHA3bHR3VlBnU2tvRnJqTWF4U0pjMXVKS0RDU2xZOU5pakVobWVCOXZ3QTZlRDZDb0JyNUlPR3cwSGd6bUtVOW5KbTlsSjZlWldGZnprNFRvNnE2R3NSSE1YeE5r?oc=5",
+    "outlet": "Báo VietNamNet",
+    "lang": "vi",
+    "published": "2026-12-18T06:47:00Z"
+   },
+   {
     "title": "BYD Seal 06 전기차가 급속 충전 중 연기가 나기 시작하더니 화재가 발생했습니다.",
     "title_original": "BYD Seal 06 전기차가 급속 충전 중 연기가 나기 시작하더니 화재가 발생했습니다.",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORUNYVU45OEdZZFdvaVJrcDRQQ0ZCcGlCalV1SkZHU3p0aEl6YzNwUi04MXRaTGFfbXZiRktyeDhuVFpjNXJzckJSMmlYb1JiMGIxV2gzMUpUelBkQ1NKM042dWstTkxoOTZaakpmb01xdXJOSWxjYUlYT1dvUzlMaVVlZU5kYmo5elJCdzA4dnAzd3M?oc=5",
     "outlet": "Vietnam.vn",
     "lang": "ko",
     "published": "2026-12-18T08:36:59Z"
+   },
+   {
+    "title": "Xe BYD bất ngờ bốc cháy khi đang sạc nhanh",
+    "title_original": "Xe BYD bất ngờ bốc cháy khi đang sạc nhanh",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUTNOdDlrWnRNNEl3VlUxZDhTcV9qcmdkTTdqbEg3SmZxZWxFaVR1MkprNkw1azdKcUxjdk1reU9LckxSSDFKenNOOUh2WU85TnFxdDhtWjZwVDEwcHVLaTdFQVlTdFYxUUpFb29sRlItNXZsRFc1bWZlZlZvTm83UnBLcm43N1JCbkE?oc=5",
+    "outlet": "CafeF",
+    "lang": "vi",
+    "published": "2026-12-18T10:26:00Z"
    },
    {
     "title": "Vídeo mostra sedan da BYD pegando fogo em carregador ultrarrápido; veja o que se sabe",
@@ -9063,6 +9330,14 @@
     "outlet": "Diário do Estado",
     "lang": "pt",
     "published": "2026-12-18T15:00:22Z"
+   },
+   {
+    "title": "Xe điện BYD đầu tiên bốc cháy khi đang sạc tại trạm sạc nhanh Flash Charging của hãng",
+    "title_original": "Xe điện BYD đầu tiên bốc cháy khi đang sạc tại trạm sạc nhanh Flash Charging của hãng",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPc09CT0xKdGJCNlhBYnNNTmhqSWEzVFN0U1dYVGQ5clMydVctTjdZR1dUOXNfdm1HTkgwSzN6dUNhZlA4dDB4YmxwaFZfQWhwX0llSW9ycE1FRkNaQWtaSEJlMzMtTVRobkVuaktweF9PLUdBRVl3WjY5U3hIUnRhMG1DelpKeDAxVXA5bGV0RWk4TW0zRUl1R2xsV2plc2w0cTl4bG9vZUU1YWItbE9UTU02YlhVVkFIblNmcUZGaVhRXy1IZVdibUR3?oc=5",
+    "outlet": "Tinxe.vn",
+    "lang": "vi",
+    "published": "2026-12-18T18:09:00Z"
    }
   ],
   "feed": "ev",
@@ -11692,6 +11967,14 @@
     "published": "2026-12-14T13:54:32Z"
    },
    {
+    "title": "테슬라 EU 승인 뒤, 유럽교통안전위 사고 공개·독립 조사 요구",
+    "title_original": "테슬라 EU 승인 뒤, 유럽교통안전위 사고 공개·독립 조사 요구",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DRFNJeDRzRmFHaW0wSjVfWWttaWFlejFLVkF1cDNaVHZTNUhfNXhlYnVydTFDa0VHVEg0ZUI0eFpSSW0teEpBNVVXN1d3Snh2d2x4cWNR0gFbQVVfeXFMTnI2VzdWY0ZHWFhtSVNGNzRNc2N6N2pGQ1M4MnlFbkpZM1dycU0yUTdBNmtQU0JqTXpDa3Z4NF8tV1Z1X3NISG5xNGtabEVJWWRwZGl4OHdYZzRwOA?oc=5",
+    "outlet": "토큰포스트",
+    "lang": "ko",
+    "published": "2026-12-15T13:50:41Z"
+   },
+   {
     "title": "Tesla stoppt Robotaxi in Texas nach Cybercab-Unfall und schränkt autonome Fahrten im Großraum Austin weiter ein",
     "title_original": "Tesla stoppt Robotaxi in Texas nach Cybercab-Unfall und schränkt autonome Fahrten im Großraum Austin weiter ein",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbExaUVNucnVnRF8tQ0tFU2FjN2RhQnVWN0ZPcmdBWUpPOEZIUUNKbkhkUWNsRFItZGNIM1NLNzJUbTloRzZ5UTZFZjY5ZDVvT21oU28wbGJ3ZW5SR0NPZUFWY0szRnFjeVk3YXZ1VmZDUFJEVWxlMHNnbVE5WjZpSThnNG1pODlwTy01Nzk4dHI4dWVIUUNNVXV0T2IxS1RIWlVSbF9aR0Q3WVhOb3JoUGZBR0xCQlVVdVE?oc=5",
@@ -11708,6 +11991,22 @@
     "published": "2026-12-16T23:26:45Z"
    },
    {
+    "title": "A Round Rock Cybercab Hit a Crash Cushion Two Weeks After Tesla Arrived. Texas Can Only Step In if Someone Could Get Badly Hurt",
+    "title_original": "A Round Rock Cybercab Hit a Crash Cushion Two Weeks After Tesla Arrived. Texas Can Only Step In if Someone Could Get Badly Hurt",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa1h3Y1ZKUDNnZ1k2UDk2RzVxOGc5Z1otMlpQdUlhVFFyY2t1a2tHT0tJLVpCRGpkXzdNaV84djNsTXlZTnBIM2lmdFYtZWJSNXl5X3JOVzZHUE10bWZ6bXR6NG1oYzVreGNfYlZYQnVZOUhSbmFGUjRYUFdjMXBLeHR5WmExLW01R2RJ?oc=5",
+    "outlet": "Yahoo",
+    "lang": "en",
+    "published": "2026-12-17T13:49:24Z"
+   },
+   {
+    "title": "Tesla Cybercab Crashes in Austin Suburb After Taking ‘Evasive Action’",
+    "title_original": "Tesla Cybercab Crashes in Austin Suburb After Taking ‘Evasive Action’",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRFhCejVnWTZOdGUxUjk4T0lBWTFWOUdtcXh1eThSM3Ewd1UxR0hLU1dWRXktLWV4Q0Y5eURjSGdKaVFsaGFadENIVHdYdWdMSkh6dUJPWWh6RnJ1dVdTNDVCVTRCXzlqWFBjRENTNnRpVVVVWm1uZDNIbkVvUnJxc2pyUlVEcVh2aVNZa3hiampYNVFXbkNJYndGd2ZXSDl0VEJoTTZnUmV3VGJPNVNHMA?oc=5",
+    "outlet": "WSJ",
+    "lang": "en",
+    "published": "2026-12-17T19:21:00Z"
+   },
+   {
     "title": "Tesla Blocks Robotaxi Service After Texas Cybercab Crash",
     "title_original": "Tesla Blocks Robotaxi Service After Texas Cybercab Crash",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tNlRSSmoyOGxpd1RlUm40U0JXZGhndklCWU5DSGFYWVJlTnRXMXROcUNfVUMtTkZFWEZBRTQ2S1hVbEhGdUNaYXVFQzE2T3VIeHlrZjV0S1lkaE8tU1RJWU1pdDljUQ?oc=5",
@@ -11722,6 +12021,14 @@
     "outlet": "cwibc.co.id",
     "lang": "en",
     "published": "2026-12-17T22:09:00Z"
+   },
+   {
+    "title": "Tesla Restricts Texas Robotaxis After Cybercab Crashes",
+    "title_original": "Tesla Restricts Texas Robotaxis After Cybercab Crashes",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwdzNMRFJaYTk5anlybV9UOHctcHllNDFJc2ZHekJUZGppazkxVVBiUjU4THZiazlBaVJ2djZORF9iODJ6MTliVjQ2ZXJpYnBYTkpLRnZzZ0hGcnpMLXRWVTE3eS0zTC1RSmRFRWlyTEdXUGM?oc=5",
+    "outlet": "BeritaJejaring.co.id",
+    "lang": "en",
+    "published": "2026-12-17T22:15:00Z"
    },
    {
     "title": "Tesla Cybercab: Unfall in Texas und App-Sperren",
@@ -11756,12 +12063,28 @@
     "published": "2026-12-18T04:42:44Z"
    },
    {
+    "title": "테슬라 사이버캡 미국 텍사스서 방호벽 충돌 : 자율주행 기술 안전성 시험대 올라",
+    "title_original": "테슬라 사이버캡 미국 텍사스서 방호벽 충돌 : 자율주행 기술 안전성 시험대 올라",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QRlpGWkpaTzN0UVdBbUQ1TnJaZG9Bb2tOb0t2T3FqcTE0MEQ5N1UwWlNrRjJQa3hCVU1VN01hWDlMZFcxRXBHeC0wM0F5M244RGZPa0NWMA?oc=5",
+    "outlet": "허프포스트코리아",
+    "lang": "ko",
+    "published": "2026-12-18T04:42:44Z"
+   },
+   {
     "title": "Video shows aftermath of collision involving Tesla Cybercab in Round Rock",
     "title_original": "Video shows aftermath of collision involving Tesla Cybercab in Round Rock",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN3JJdzIwRmtZZURFZlNDSWlrWFc4bFk0NmRYRldJV0hFMldTdzMtenJtc2JOU2NDeTY3dHhvN2RScm1HVV9JbVFKYTU0Z241QnJLODVQNXktRDFqdkdIYnQ0dmJhaWM5c0tXcU5ZczB4UTdCYTJPdTRXUld1NVRMdUtjeHh5RGFpdDVkT1JvMzE0Y2dCNUxWc1ZXSTFZT2lpcVRyWkpZblZLSlh5TlBKcUxmUTM3bl9VLXhoMFNKRXZHWXM?oc=5",
     "outlet": "NewsBreak: Local News & Alerts",
     "lang": "en",
     "published": "2026-12-18T11:26:03Z"
+   },
+   {
+    "title": "테슬라, 사이버캡 안전성 시험대…무인주행 사고에 美 교통당국 자료 요구",
+    "title_original": "테슬라, 사이버캡 안전성 시험대…무인주행 사고에 美 교통당국 자료 요구",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xM1hqU2pPQTdfWm91SlBuS2x0WE1FSTRiVzgzYXdycXptNTlIZDV6cGdWSUhGYm04LTdmaGlHdEtrVVdXeFlrSEhNVG1xNjJsc2NDNlNPNlg3SlM1cmtlaThKdm1XcEU?oc=5",
+    "outlet": "제민일보",
+    "lang": "ko",
+    "published": "2026-12-18T12:16:06Z"
    },
    {
     "title": "Tesla nimmt Robotaxis nach Cybercab-Unfall in Texas von schnellen Straßen zurück.",
