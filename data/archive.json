@@ -31,6 +31,130 @@
   "ingested": "2026-12-19T11:57:22Z"
  },
  {
+  "id": "e-166",
+  "title": "國道3號追撞特斯拉翻落邊坡冒煙 2駕駛受傷1人受困",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IdVBSREhtMHhCcTFUVVhlZkNpcklDdXpZdnRkLWgwamJLT2luWERPUV9SdXVrVjJtd1VZLUdoeldSQXdlMHBReDZZcXY1MVFzak03c0dR?oc=5",
+  "date": "2026-12-19T11:02:00Z",
+  "last_update": "2026-12-19T12:28:12Z",
+  "country": "Taiwan",
+  "category": "passenger EV",
+  "types": [
+   "entrapment/extrication",
+   "crash (no fire reported)"
+  ],
+  "primary_type": "entrapment/extrication",
+  "vehicle": "Tesla",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "國道恐怖車禍！特斯拉遭撞墜邊坡 駕駛一度受困送醫",
+    "title_original": "國道恐怖車禍！特斯拉遭撞墜邊坡 駕駛一度受困送醫",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IdVBSREhtMHhCcTFUVVhlZkNpcklDdXpZdnRkLWgwamJLT2luWERPUV9SdXVrVjJtd1VZLUdoeldSQXdlMHBReDZZcXY1MVFzak03c0dR?oc=5",
+    "outlet": "東森新聞",
+    "lang": "zh",
+    "published": "2026-12-19T11:02:00Z"
+   },
+   {
+    "title": "國道3號追撞特斯拉翻落邊坡冒煙 2駕駛受傷1人受困",
+    "title_original": "國道3號追撞特斯拉翻落邊坡冒煙 2駕駛受傷1人受困",
+    "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQZGp3dDBSNThGNjVpS2RqcUtvWENBQ3A1b3NvS0Eta1d6WHg2UE5aUmRzcjNRMVBhRDdYNDJObkJmTmZGX3hHdTY1cmNwank3Ti1zbTlVNVhNNndaWTRuNlIzZlZycmxnYWcxYlBFWEkweUpjSW4xZ3pIQTlGWk9NUmVoQ0hZUlJDUUp3RVJCcDBfS3pCMXBBV0hUaS01ekxxMTFuU3hPOHpPeS10TTlsZmd5NC14M2FLTWdCejRiYVB2V1A5MFZDVlB5Unk2MjlxSkFWbk0tWEtudEtBWDhNWDBUUWN4QzlNYVNqdkxYT0ZIeENkbWZwb1BoYld4TjVpcTF2UXF5X1QxZGExYjBlODhCSUxwOElLSTJyT0R4dlpUV2s4Z2N5SXlvX2Z3YTVRY2ktYXoxV2hjUFYzcGFPZmlvcFVCc1RrdC1rWmFuZjZOcWUt?oc=5",
+    "outlet": "Yahoo新聞",
+    "lang": "zh",
+    "published": "2026-12-19T12:28:12Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-19T13:13:24Z",
+  "ingested": "2026-12-19T13:13:24Z"
+ },
+ {
+  "id": "e-168",
+  "title": "國道3號轉國道1號新竹系統交流道追撞車禍 電動車翻落邊坡冒煙、2男傷",
+  "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQWGFFOWJaOUtOT0xxTHFnMDNOQnhIMEQ1U0lfVVV6WW11TUNjNVR4SkNOa1BYSk5XQWxpcjVQT1QzWlpzMTlPMVd0TE1XQlBKYzU5UkpMRGRPeGdQbks2ZV9pUzI1WHVFVWhGTHhpUC02WkR0SUw1WjNYQWQ4TjI2cllBTU5SYVhkZGFiWFNVRVRLV1RqLV9SUV9laUpaZHBBZDRNR1IyeWM2cTZUcFRRX01jRm52bm83bFJPckh5SmhUWm9oM3gzbWlRQzJVdFpYb1h0NDIwRTN0UE9Nd1dKUHBDRG9NdHdXTVpOWHZUZ1dvcHpZSlhIOF9KdGVyLThIUlQ3Nk5YX2lyelZ5WHdVWVA2dnFLa2RHMmlncUxaSHQyRDFfdU9rMTNLak9YMzFDbTA5RE1XRU16dVVRWDhpSkhsREJjOWQ0M0JWRS04UXY0Uk1iaVNfN2ppR21oUm9UOXA0aGdnMFFVVC0wVlZMdFpaTGlLT3p6ZEtNcHBLX0xkM2pyWVRxWlB4aUxEc3JYVlFDSGwwaE44RTRjeWgyUnZMUFVIUTQ4R1piSnBZcjNzaXl2Y1B5dDJGa2h5dEM0?oc=5",
+  "date": "2026-12-19T10:50:13Z",
+  "last_update": "2026-12-19T10:50:13Z",
+  "country": "Taiwan",
+  "category": "micromobility",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "國道3號轉國道1號新竹系統交流道追撞車禍 電動車翻落邊坡冒煙、2男傷",
+    "title_original": "國道3號轉國道1號新竹系統交流道追撞車禍 電動車翻落邊坡冒煙、2男傷",
+    "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQWGFFOWJaOUtOT0xxTHFnMDNOQnhIMEQ1U0lfVVV6WW11TUNjNVR4SkNOa1BYSk5XQWxpcjVQT1QzWlpzMTlPMVd0TE1XQlBKYzU5UkpMRGRPeGdQbks2ZV9pUzI1WHVFVWhGTHhpUC02WkR0SUw1WjNYQWQ4TjI2cllBTU5SYVhkZGFiWFNVRVRLV1RqLV9SUV9laUpaZHBBZDRNR1IyeWM2cTZUcFRRX01jRm52bm83bFJPckh5SmhUWm9oM3gzbWlRQzJVdFpYb1h0NDIwRTN0UE9Nd1dKUHBDRG9NdHdXTVpOWHZUZ1dvcHpZSlhIOF9KdGVyLThIUlQ3Nk5YX2lyelZ5WHdVWVA2dnFLa2RHMmlncUxaSHQyRDFfdU9rMTNLak9YMzFDbTA5RE1XRU16dVVRWDhpSkhsREJjOWQ0M0JWRS04UXY0Uk1iaVNfN2ppR21oUm9UOXA0aGdnMFFVVC0wVlZMdFpaTGlLT3p6ZEtNcHBLX0xkM2pyWVRxWlB4aUxEc3JYVlFDSGwwaE44RTRjeWgyUnZMUFVIUTQ4R1piSnBZcjNzaXl2Y1B5dDJGa2h5dEM0?oc=5",
+    "outlet": "Yahoo新聞",
+    "lang": "zh",
+    "published": "2026-12-19T10:50:13Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-19T13:13:24Z",
+  "ingested": "2026-12-19T13:13:24Z"
+ },
+ {
+  "id": "e-167",
+  "title": "國3新竹匝道追撞車禍！2車劇烈碰撞、特斯拉衝出護欄「墜落邊坡」冒煙",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4tblFzcXptYUo2ZHVEczQ1VDhLUENRRkN0YUlXbjlscEZ3NDZab1JrMmo2THJPdEpBV25rd3hwTDJ6TnpUWnlKWNIBTEFVX3lxTE9LbVc1WkZRX212TTFHVXdXekFSWjltYlR3TVB4bDM0UkxZVHg2aVJnMjVBSTNkOFdnSEttX1dqYjgydzZxdm9zd2phTXU?oc=5",
+  "date": "2026-12-19T10:35:00Z",
+  "last_update": "2026-12-19T10:35:00Z",
+  "country": "Taiwan",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "國3新竹匝道追撞車禍！2車劇烈碰撞、特斯拉衝出護欄「墜落邊坡」冒煙",
+    "title_original": "國3新竹匝道追撞車禍！2車劇烈碰撞、特斯拉衝出護欄「墜落邊坡」冒煙",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4tblFzcXptYUo2ZHVEczQ1VDhLUENRRkN0YUlXbjlscEZ3NDZab1JrMmo2THJPdEpBV25rd3hwTDJ6TnpUWnlKWNIBTEFVX3lxTE9LbVc1WkZRX212TTFHVXdXekFSWjltYlR3TVB4bDM0UkxZVHg2aVJnMjVBSTNkOFdnSEttX1dqYjgydzZxdm9zd2phTXU?oc=5",
+    "outlet": "三立新聞",
+    "lang": "zh",
+    "published": "2026-12-19T10:35:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-19T13:13:24Z",
+  "ingested": "2026-12-19T13:13:24Z"
+ },
+ {
+  "id": "e-165",
+  "title": "Tesla, maniglie delle portiere di nuovo sotto accusa: padre e figlio intrappolati nelle fiamme",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUlB6TXBFTTE3UlViWS03VE5KeVlOZ1JmWUpQbUNhSXJFZkRjSGgxN0dSLXBvUGVkLUlXVHprVzVydzFxcFBmay1hV3ZXRW50VGJHdjBMZEhEdzZzblplaDY4ai1hOTZPQ3JwNnlIeGhVb1hoaEdBRVZMLU93a0dyZTk1RHBqTUM5QmwyMmxRMU15ZU5fTzExVFBBTkJZci1KNlFGTVBTcno3Y0VM?oc=5",
+  "date": "2026-12-19T10:08:00Z",
+  "last_update": "2026-12-19T10:08:00Z",
+  "country": "Italy",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Tesla",
+  "lang": "it",
+  "sources": [
+   {
+    "title": "Tesla, maniglie delle portiere di nuovo sotto accusa: padre e figlio intrappolati nelle fiamme",
+    "title_original": "Tesla, maniglie delle portiere di nuovo sotto accusa: padre e figlio intrappolati nelle fiamme",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUlB6TXBFTTE3UlViWS03VE5KeVlOZ1JmWUpQbUNhSXJFZkRjSGgxN0dSLXBvUGVkLUlXVHprVzVydzFxcFBmay1hV3ZXRW50VGJHdjBMZEhEdzZzblplaDY4ai1hOTZPQ3JwNnlIeGhVb1hoaEdBRVZMLU93a0dyZTk1RHBqTUM5QmwyMmxRMU15ZU5fTzExVFBBTkJZci1KNlFGTVBTcno3Y0VM?oc=5",
+    "outlet": "Everyeye Auto",
+    "lang": "it",
+    "published": "2026-12-19T10:08:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-19T13:13:24Z",
+  "ingested": "2026-12-19T13:13:24Z"
+ },
+ {
   "id": "x-9df1973475936f34",
   "title": "Rescue operation - Fire brigade freed injured people from accident wreckage",
   "summary": "Rescue operation - Fire brigade freed injured people from accident wreck Kronen Zeitung",
@@ -270,6 +394,33 @@
   "ingested": "2026-12-19T07:32:38Z"
  },
  {
+  "id": "t-168",
+  "title": "Accident with injuries on Coentunnelweg in Oostzaan",
+  "title_original": "Ongeval met letsel op Coentunnelweg in Oostzaan",
+  "url": "https://alarmeringen.nl/noord-holland/zaanstreek-waterland/oostzaan/56259071/p2000-ambulance-naar-coentunnelweg-in-oostzaan-voor-ongeval-met-letsel.html",
+  "date": "2026-12-19T03:39:00Z",
+  "last_update": "2026-12-19T03:39:00Z",
+  "country": "Netherlands",
+  "types": [
+   "crash"
+  ],
+  "lang": "nl",
+  "sources": [
+   {
+    "title": "Accident with injuries on Coentunnelweg in Oostzaan",
+    "title_original": "Ongeval met letsel op Coentunnelweg in Oostzaan",
+    "url": "https://alarmeringen.nl/noord-holland/zaanstreek-waterland/oostzaan/56259071/p2000-ambulance-naar-coentunnelweg-in-oostzaan-voor-ongeval-met-letsel.html",
+    "outlet": "Alarmeringen.nl",
+    "lang": "nl",
+    "published": "2026-12-19T03:39:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-19T13:13:24Z",
+  "ingested": "2026-12-19T13:13:24Z"
+ },
+ {
   "id": "x-bb9a89c71e5c5edf",
   "title": "Driver extricated from car after crashing into Brownsburg building",
   "summary": "Driver extricated from car after crashing into Brownsburg building WTHR",
@@ -457,6 +608,44 @@
   "ingested": "2026-12-19T10:14:11Z"
  },
  {
+  "id": "t-167",
+  "title": "Oil tanker hit by mine in Strait of Hormuz",
+  "title_original": "होर्मुज जलडमरूमध्य में बारूदी सुरंग से टकराया तेल टैंकर",
+  "url": "https://deshajtimes.com/news/lead-story/hormuz-strait-oil-tanker-sea-mine-explosion-fire/360799/",
+  "date": "2026-12-19T01:14:00Z",
+  "last_update": "2026-12-19T01:57:00Z",
+  "country": "India",
+  "types": [
+   "fire",
+   "explosion",
+   "hazmat",
+   "crash"
+  ],
+  "lang": "hi",
+  "sources": [
+   {
+    "title": "Oil tanker hit by a mine in the Strait of Hormuz: Explosion...",
+    "title_original": "होर्मुज जलडमरूमध्य में बारूदी सुरंग से टकराया तेल टैंकर: धमाके के ...",
+    "url": "https://deshajtimes.com/news/lead-story/hormuz-strait-oil-tanker-sea-mine-explosion-fire/360799/",
+    "outlet": "देशज टाइम्स",
+    "lang": "hi",
+    "published": "2026-12-19T01:14:00Z"
+   },
+   {
+    "title": "Oil tanker hit by mine in Strait of Hormuz",
+    "title_original": "होर्मुज जलडमरूमध्य में बारूदी सुरंग से टकराया तेल टैंकर",
+    "url": "https://indiagroundreport.com/oil-tanker-hits-landmine-in-strait-of-hormuz/",
+    "outlet": "इंडिया ग्राउंड रिपोर्ट",
+    "lang": "hi",
+    "published": "2026-12-19T01:57:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-19T13:13:24Z",
+  "ingested": "2026-12-19T13:13:24Z"
+ },
+ {
   "id": "x-58ed3d9adc3b2c33",
   "title": "Serious accident on the A661 near Offenbach brings rush-hour traffic to a standstill",
   "summary": "Three cars collide on the A661 near Offenbach. The fire brigade frees a trapped person and the motorway is temporarily completely closed.",
@@ -641,6 +830,34 @@
   "ingested": "2026-12-19T10:14:11Z"
  },
  {
+  "id": "e-164",
+  "title": "Foton EV Hiace catches fire while traveling from Kohalpur to Dhangadhi; no human casualties reported.",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM1Bhd01kcVBJQi1hbTJUb210NWI5akhzdlpRNFJLdFk3Yk1KdTFybnZMa1VtMjBEQUFKOHhSRnRkb2NiREdFUThUZnpnamhlVWhibjcwTFhfekZuS01CWVNzWUZvY2xuY1dyQjljTDMzbWUxRjBwTHB4bGFzenU4YnduRzJjVE5XOF9mLXZlU193UWk2MkxFSnVn?oc=5",
+  "date": "2026-12-18T21:26:16Z",
+  "last_update": "2026-12-18T21:26:16Z",
+  "country": "United Kingdom",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Foton EV Hiace catches fire while traveling from Kohalpur to Dhangadhi; no human casualties reported.",
+    "title_original": "Foton EV Hiace catches fire while traveling from Kohalpur to Dhangadhi; no human casualties reported.",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM1Bhd01kcVBJQi1hbTJUb210NWI5akhzdlpRNFJLdFk3Yk1KdTFybnZMa1VtMjBEQUFKOHhSRnRkb2NiREdFUThUZnpnamhlVWhibjcwTFhfekZuS01CWVNzWUZvY2xuY1dyQjljTDMzbWUxRjBwTHB4bGFzenU4YnduRzJjVE5XOF9mLXZlU193UWk2MkxFSnVn?oc=5",
+    "outlet": "TechPana",
+    "lang": "en",
+    "published": "2026-12-18T21:26:16Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-19T13:13:24Z",
+  "ingested": "2026-12-19T13:13:24Z"
+ },
+ {
   "id": "e-158",
   "title": "충돌 피하려다 충돌…핸들·페달 없는 테슬라 로보택시의 역설",
   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtM1Fyb09vYzlNR1dsRnJqeUpWNlB0QzJRdFNCcGR0QzJZeE9EbnZfOFpqcG91azExVTJDcUJSSTNlcXF4TG84X1RqWDMxNUFqQVIw0gFTQVVfeXFMUC0zUXJvT29jOU1HV2xGcmp5SlY2UHRDMlF0U0JwZHRDMll4T0Rudl84Wmpwb3VrMTFVMkNxQlJJM2VxcXhMbzhfVGpYMzE1QWpBUjA?oc=5",
@@ -668,6 +885,34 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-19T01:40:17Z",
   "ingested": "2026-12-19T01:40:17Z"
+ },
+ {
+  "id": "t-166",
+  "title": "[Sanyo Expressway] Accident involving a kei car near the Kasaiyama Tunnel (northbound)...",
+  "title_original": "【山陽自動車道】笠井山トンネル付近（上り）で軽自動車の事故 ...",
+  "url": "https://newsdig.tbs.co.jp/articles/-/3169786?page=2",
+  "date": "2026-12-18T20:40:00Z",
+  "last_update": "2026-12-18T20:40:00Z",
+  "country": "Japan",
+  "tunnel": "Kasaiyama Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "[Sanyo Expressway] Accident involving a kei car near the Kasaiyama Tunnel (northbound)...",
+    "title_original": "【山陽自動車道】笠井山トンネル付近（上り）で軽自動車の事故 ...",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3169786?page=2",
+    "outlet": "TBS NEWS DIG",
+    "lang": "ja",
+    "published": "2026-12-18T20:40:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-19T13:13:24Z",
+  "ingested": "2026-12-19T13:13:24Z"
  },
  {
   "id": "x-cbb611a33a4e0f36",
@@ -4076,6 +4321,34 @@
   "ingested": "2026-12-17T20:16:10Z"
  },
  {
+  "id": "t-165",
+  "title": "Disaster in the ICE tunnel How many people would die in an emergency?",
+  "title_original": "Debakel im ICE-Tunnel Wie viele Tote wären es im Ernstfall?",
+  "url": "https://www.insuedthueringen.de/inhalt.debakel-im-ice-tunnel-wie-viele-tote-waeren-es-im-ernstfall.624be1ff-4be5-4f05-b139-1234c2086cb1.html",
+  "date": "2026-12-17T09:59:00Z",
+  "last_update": "2026-12-17T09:59:00Z",
+  "country": "Germany",
+  "tunnel": "Sandbergtunnel",
+  "types": [
+   "other"
+  ],
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Disaster in the ICE tunnel How many people would die in an emergency?",
+    "title_original": "Debakel im ICE-Tunnel Wie viele Tote wären es im Ernstfall?",
+    "url": "https://www.insuedthueringen.de/inhalt.debakel-im-ice-tunnel-wie-viele-tote-waeren-es-im-ernstfall.624be1ff-4be5-4f05-b139-1234c2086cb1.html",
+    "outlet": "inSüdthüringen",
+    "lang": "de",
+    "published": "2026-12-17T09:59:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-19T13:13:24Z",
+  "ingested": "2026-12-19T13:13:24Z"
+ },
+ {
   "id": "x-bcb6a96a00f73f6b",
   "title": "Accident in Alincthun: after several rollovers, a woman extricated and a man taken to hospital",
   "summary": "An accident between two cars occurred around 5:15 p.m. this Thursday on the D206 in Alincthun. Traffic was completely blocked in both directions.",
@@ -4633,7 +4906,7 @@
   "title": "Iglesias, a collision in the tunnel causes traffic to stall on the 130.",
   "url": "https://www.msn.com/en-in/news/other/tunnel-experts-warn-of-2nd-blast-at-asansol-mine-cite-damaged-ventilation-system-fire-hazard/ar-AA2jMyIw",
   "date": "2026-12-17T07:05:25Z",
-  "last_update": "2026-12-18T02:26:00Z",
+  "last_update": "2026-12-19T04:27:41Z",
   "country": "United States",
   "types": [
    "fire",
@@ -4666,6 +4939,14 @@
     "outlet": "L'Unione Sarda",
     "lang": "en",
     "published": "2026-12-18T02:26:00Z"
+   },
+   {
+    "title": "Officer rushes drivers out as trucks catch fire in Nevada’s I-80 tunnel",
+    "title_original": "Officer rushes drivers out as trucks catch fire in Nevada’s I-80 tunnel",
+    "url": "https://www.msn.com/en-us/news/other/officer-rushes-drivers-out-as-trucks-catch-fire-in-nevada-s-i-80-tunnel/vi-AA2jVNPD",
+    "outlet": "American Truck Drivers on MSN",
+    "lang": "en",
+    "published": "2026-12-19T04:27:41Z"
    }
   ],
   "feed": "tunnel",
@@ -11372,7 +11653,7 @@
   "title_original": "【平安黔西南】望谟县开展隧道突发事故应急演练",
   "url": "https://www.sohu.com/a/1114989283_122475294",
   "date": "2026-12-14T13:15:00Z",
-  "last_update": "2026-12-17T21:56:00Z",
+  "last_update": "2026-12-18T15:55:00Z",
   "country": "Taiwan",
   "tunnel": "Fenghuangling Tunnel",
   "types": [
@@ -11454,6 +11735,14 @@
     "outlet": "搜狐",
     "lang": "zh",
     "published": "2026-12-17T21:56:00Z"
+   },
+   {
+    "title": "Practice makes perfect! A fire emergency drill was held in this tunnel leading to Guangzhou.",
+    "title_original": "以练为战！往广州的这条隧道举行火灾事故应急演练",
+    "url": "https://www.xkb.com.cn/articleDetail/546006",
+    "outlet": "新快网",
+    "lang": "zh",
+    "published": "2026-12-18T15:55:00Z"
    }
   ],
   "feed": "tunnel",
@@ -13178,6 +13467,14 @@
     "published": "2026-12-17T13:49:24Z"
    },
    {
+    "title": "테슬라, 사이버캡 충돌사고 후 텍사스 라운드록 로보택시 서비스 중단",
+    "title_original": "테슬라, 사이버캡 충돌사고 후 텍사스 라운드록 로보택시 서비스 중단",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbzV0UDZDQXMyUUVYQ29OdE9UYy1NTVpQM1FnOVZ6d3RPUDFjNWY0bHNRNGRPdEZVckVBazg2YWtjQkFuLUtfUTdmaElrVmxNSGxvR1RkeVpwbkNXMWxJTUNhUFo2X0ptdHpNcFlmU1N2YkVWUU5yRU9lUmw3cVhPWnZfWTFxay11MWJJQ0NUWDZpSFZEZm43Yzc1WDhqVmd4UlBjUDF0TVJOUQ?oc=5",
+    "outlet": "CEO Economy",
+    "lang": "ko",
+    "published": "2026-12-17T15:55:54Z"
+   },
+   {
     "title": "Tesla Cybercab Crashes in Austin Suburb After Taking ‘Evasive Action’",
     "title_original": "Tesla Cybercab Crashes in Austin Suburb After Taking ‘Evasive Action’",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRFhCejVnWTZOdGUxUjk4T0lBWTFWOUdtcXh1eThSM3Ewd1UxR0hLU1dWRXktLWV4Q0Y5eURjSGdKaVFsaGFadENIVHdYdWdMSkh6dUJPWWh6RnJ1dVdTNDVCVTRCXzlqWFBjRENTNnRpVVVVWm1uZDNIbkVvUnJxc2pyUlVEcVh2aVNZa3hiampYNVFXbkNJYndGd2ZXSDl0VEJoTTZnUmV3VGJPNVNHMA?oc=5",
@@ -13280,6 +13577,14 @@
     "outlet": "Quartz auf Deutsch",
     "lang": "de",
     "published": "2026-12-18T12:31:28Z"
+   },
+   {
+    "title": "충돌 피하려다 충돌…핸들·페달 없는 테슬라 로보택시의 역설",
+    "title_original": "충돌 피하려다 충돌…핸들·페달 없는 테슬라 로보택시의 역설",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtM1Fyb09vYzlNR1dsRnJqeUpWNlB0QzJRdFNCcGR0QzJZeE9EbnZfOFpqcG91azExVTJDcUJSSTNlcXF4TG84X1RqWDMxNUFqQVIw0gFTQVVfeXFMUC0zUXJvT29jOU1HV2xGcmp5SlY2UHRDMlF0U0JwZHRDMll4T0Rudl84Wmpwb3VrMTFVMkNxQlJJM2VxcXhMbzhfVGpYMzE1QWpBUjA?oc=5",
+    "outlet": "서울경제",
+    "lang": "ko",
+    "published": "2026-12-18T21:00:00Z"
    },
    {
     "title": "운전대 없는 테슬라 '사이버캡', 텍사스서 방호벽 충돌…서비스 2주 만에 일부 지역 중단",
@@ -15344,7 +15649,7 @@
   "title": "Major fire hits Nevada tunnel on I-80",
   "url": "https://www.8newsnow.com/news/local-news/14-car-crash-causes-massive-fire-in-carlin-tunnel-near-reno-9-patients-transported/",
   "date": "2026-12-12T09:13:00Z",
-  "last_update": "2026-12-17T16:51:00Z",
+  "last_update": "2026-12-19T04:07:40Z",
   "country": "United States",
   "tunnel": "Carlin Tunnel",
   "types": [
@@ -15352,7 +15657,8 @@
    "explosion",
    "hazmat",
    "crash",
-   "collapse"
+   "collapse",
+   "other"
   ],
   "lang": "en",
   "sources": [
@@ -15603,6 +15909,14 @@
     "outlet": "Reno Gazette-Journal",
     "lang": "en",
     "published": "2026-12-17T16:51:00Z"
+   },
+   {
+    "title": "Carlin Tunnel incident, goats on road, and an I-80 tire blowout",
+    "title_original": "Carlin Tunnel incident, goats on road, and an I-80 tire blowout",
+    "url": "https://www.msn.com/en-us/travel/travel-preparation/carlin-tunnel-incident-goats-on-road-and-an-i-80-tire-blowout/vi-AA2jV2lv",
+    "outlet": "American Truck Drivers on MSN",
+    "lang": "en",
+    "published": "2026-12-19T04:07:40Z"
    }
   ],
   "feed": "tunnel",
