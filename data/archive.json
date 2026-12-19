@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-9f9cd304a2d6990b",
+  "title": "Serious traffic accident as a practice scenario - several people trapped - kfv-ab.de",
+  "summary": "Serious traffic accident as a practice scenario - several people trapped kfv-ab.de",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZmxYYklSa2MxekkxbkdXUExhQkl0bTdFSEM4b3ducVVBOURqRndpUUlHUDlZdjFqbTVyNnJaR1dLSDZnMi1uc1hCU0JYSGstMk8yZWRFUGZmaWx1d2h3WHRHYmJqOXhOWHRjX0owTHNEY21PRG1UbXFBTU5Jc2FKZTFXRmFwb2VrV1RKT3NnU2lpVk5kOGw4MGdSUjhrMnJwdnQ0MlBSaXRGQkxkTkoxb3hZOWVscjBSSDZzbG03RmlMejhLbDZwcXFGOGxCQQ?oc=5",
+  "date": "2026-12-19T13:08:56Z",
+  "first_seen": "2026-12-19T14:40:27Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Serious traffic accident as a practice scenario - several people trapped - kfv-ab.de",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZmxYYklSa2MxekkxbkdXUExhQkl0bTdFSEM4b3ducVVBOURqRndpUUlHUDlZdjFqbTVyNnJaR1dLSDZnMi1uc1hCU0JYSGstMk8yZWRFUGZmaWx1d2h3WHRHYmJqOXhOWHRjX0owTHNEY21PRG1UbXFBTU5Jc2FKZTFXRmFwb2VrV1RKT3NnU2lpVk5kOGw4MGdSUjhrMnJwdnQ0MlBSaXRGQkxkTkoxb3hZOWVscjBSSDZzbG03RmlMejhLbDZwcXFGOGxCQQ?oc=5",
+    "outlet": "kfv-ab.de",
+    "lang": "de",
+    "published": "2026-12-19T13:08:56Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T15:13:02Z"
+ },
+ {
   "id": "x-e9b565e463c85a26",
   "title": "Man trapped in car crash in Thalgau, three injured, some seriously",
   "summary": "Serious traffic accident on Friday evening on Fuschler Straße (L227) in Thalgau: Three men between the ages of 23 and 26 were injured, two of them seriously. One person had to be freed from the wreckage by the fire department using hydraulic rescue equipment.",
