@@ -2615,6 +2615,37 @@
   "ingested": "2026-12-18T13:37:56Z"
  },
  {
+  "id": "x-91c89785b7a24744",
+  "title": "Unfall auf der L 583 zwischen Stadtoldendorf und Arholzen: Feuerwehr befreit Fahrer aus Pkw",
+  "summary": "Die Feuerwehr befreite den Mann aus dem Fahrzeug, versorgte und betreute ihn bis zum Eintreffen des Rettungsdienstes. Dieser brachte ihn in ein nahegelegenes Krankenhaus. Während der Rettungsarbeiten ...",
+  "url": "https://www.meine-onlinezeitung.de/weser-ith-news/eschershausen-stadtoldendorf/blaulicht/unfall-auf-der-l-583-zwischen-stadtoldendorf-und-arholzen-feuerwehr-befreit-fahrer-aus-pkw",
+  "date": "2026-12-18T05:46:00Z",
+  "first_seen": "2026-12-19T20:41:32Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "image": "https://meine-onlinezeitung.de/images/2026/71/1837.jpg#joomlaImage://local-images/2026/71/1837.jpg?width=1600&height=900",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Unfall auf der L 583 zwischen Stadtoldendorf und Arholzen: Feuerwehr befreit Fahrer aus Pkw",
+    "url": "https://www.meine-onlinezeitung.de/weser-ith-news/eschershausen-stadtoldendorf/blaulicht/unfall-auf-der-l-583-zwischen-stadtoldendorf-und-arholzen-feuerwehr-befreit-fahrer-aus-pkw",
+    "outlet": "Meine Onlinezeitung",
+    "lang": null,
+    "published": "2026-12-18T05:46:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T21:11:41Z"
+ },
+ {
   "id": "t-151",
   "title": "Famalicão: Motorcyclist injured in a crash followed by a collision in the tunnel on Av. Carlos Bacelar",
   "title_original": "Famalicão: Motociclista ferido em despiste seguido de colisão no túnel da Av. Carlos Bacelar",
@@ -4467,6 +4498,35 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-17T13:42:01Z"
+ },
+ {
+  "id": "x-5996469b9124c784",
+  "title": "Woman cut free from car after collision with parked van in Luton",
+  "summary": "Woman cut free from car after collision with parked van in Luton Luton Today",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUIzNklBSURfSjlCeGlfdjItelpnY2RINE93cGhObXhxcHVING9pYTctTXA4THg3bWtRZkwwYkZiZWJWZmswaGxCZmxBWVQ4aWlRRVlIbDBHWFhNM0VMeUhHVnY3OGNmNFV4WDRnN3RMNkdObktBWC1Ba003RjViNFVFQVM4WGdnTFdQWE52Wnk3aUZRYnN0NW1tRzJBOFdyS1I5M2VCQU1fZw?oc=5",
+  "date": "2026-12-17T12:11:00Z",
+  "first_seen": "2026-12-19T20:41:22Z",
+  "country": "United Kingdom",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "cut free"
+  ],
+  "score": 7,
+  "sources": [
+   {
+    "title": "Woman cut free from car after collision with parked van in Luton",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUIzNklBSURfSjlCeGlfdjItelpnY2RINE93cGhObXhxcHVING9pYTctTXA4THg3bWtRZkwwYkZiZWJWZmswaGxCZmxBWVQ4aWlRRVlIbDBHWFhNM0VMeUhHVnY3OGNmNFV4WDRnN3RMNkdObktBWC1Ba003RjViNFVFQVM4WGdnTFdQWE52Wnk3aUZRYnN0NW1tRzJBOFdyS1I5M2VCQU1fZw?oc=5",
+    "outlet": "Luton Today",
+    "lang": null,
+    "published": "2026-12-17T12:11:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T21:11:41Z"
  },
  {
   "id": "t-135",
