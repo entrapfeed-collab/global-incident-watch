@@ -30,6 +30,38 @@
   "ingested": "2026-12-19T16:14:22Z"
  },
  {
+  "id": "x-6dc0e1782132de91",
+  "title": "Three injured after a refusal of priority in Longuenesse: a young woman extricated",
+  "summary": "Three people were injured this Saturday morning in Longuenesse after a collision on Avenue Georges-Clemenceau. A 26-year-old young woman had to be extricated.",
+  "url": "https://www.deltafm.fr/trois-blesses-apres-un-refus-de-priorite-a-longuenesse-un-jeune-homme-desincarcere",
+  "date": "2026-12-19T13:27:47Z",
+  "first_seen": "2026-12-19T17:36:46Z",
+  "country": "France",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "désincarcér",
+   "incarcéré"
+  ],
+  "image": "https://medias.lesindesradios.fr/t:app(web)/t:r(unknown)/filters:format(jpeg)/medias/ZXlfPmROz9/image/bocid-688-908d07028274-format16by9.jpg",
+  "lang": "fr",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Three injured after a refusal of priority in Longuenesse: a young woman extricated",
+    "url": "https://www.deltafm.fr/trois-blesses-apres-un-refus-de-priorite-a-longuenesse-un-jeune-homme-desincarcere",
+    "outlet": "Delta FM",
+    "lang": "fr",
+    "published": "2026-12-19T13:27:47Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T17:39:56Z"
+ },
+ {
   "id": "x-9f9cd304a2d6990b",
   "title": "Serious traffic accident as a practice scenario - several people trapped - kfv-ab.de",
   "summary": "Serious traffic accident as a practice scenario - several people trapped kfv-ab.de",
@@ -661,7 +693,7 @@
    "extricated"
   ],
   "lang": "en",
-  "score": 9,
+  "score": 11,
   "sources": [
    {
     "title": "2 people extricated after Monday crash in Maury County",
@@ -5304,6 +5336,38 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-16T12:14:30Z"
+ },
+ {
+  "id": "x-3965b5b2551903d3",
+  "title": "A delivery van collided with a truck. The driver was trapped in the crashed car",
+  "summary": "A serious accident near Sawymi in the Pieniężno commune. A delivery van collided with a truck. Firefighters freed the stuck driver.",
+  "url": "https://www.portalbraniewo.pl/artykul/8587,dostawczak-zderzyl-sie-z-ciezarowka-kierowca-byl-uwieziony-w-rozbitym-aucie",
+  "date": "2026-12-17T04:46:00Z",
+  "first_seen": "2026-12-19T17:36:54Z",
+  "country": "Poland",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "strażacy",
+   "uwięzion",
+   "zakleszcz"
+  ],
+  "lang": "pl",
+  "score": 11,
+  "sources": [
+   {
+    "title": "A delivery van collided with a truck. The driver was trapped in the crashed car",
+    "url": "https://www.portalbraniewo.pl/artykul/8587,dostawczak-zderzyl-sie-z-ciezarowka-kierowca-byl-uwieziony-w-rozbitym-aucie",
+    "outlet": "portalbraniewo",
+    "lang": "pl",
+    "published": "2026-12-17T04:46:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T17:39:56Z"
  },
  {
   "id": "x-690bc19b8f9c1d2f",
