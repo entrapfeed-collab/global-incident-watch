@@ -613,6 +613,38 @@
   "ingested": "2026-12-19T11:57:22Z"
  },
  {
+  "id": "x-981948b5fe24fac0",
+  "title": "Trapped person dies after car accident on the B6",
+  "summary": "A traffic accident on the B6 was fatal. Emergency services freed a person who was trapped in a car on a steep embankment.",
+  "url": "https://nachrichten.jetzt/2026/12/eingeklemmte-person-stirbt-nach-pkw-unfall-auf-der-b6/",
+  "date": "2026-12-19T03:02:00Z",
+  "first_seen": "2026-12-19T16:44:12Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt"
+  ],
+  "image": "https://nachrichten.jetzt/wp-json/nachrichten-jetzt/v1/og/162413-84f2f78d9d5fdc88.jpg",
+  "lang": "de",
+  "score": 11,
+  "sources": [
+   {
+    "title": "Trapped person dies after car accident on the B6",
+    "url": "https://nachrichten.jetzt/2026/12/eingeklemmte-person-stirbt-nach-pkw-unfall-auf-der-b6/",
+    "outlet": "Nachrichten.jetzt",
+    "lang": "de",
+    "published": "2026-12-19T03:02:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T17:13:29Z"
+ },
+ {
   "id": "x-113c64ac9dd952be",
   "title": "2 people extricated after Monday crash in Maury County",
   "summary": "2 people extricated after Monday crash in Maury County WSMV",
