@@ -11,7 +11,8 @@ export async function onRequestGet({ params, request, env }) {
   const data = res.ok ? await res.json() : { incidents: [] };
   const r = (data.incidents || []).find((x) => x.id === id);
   const app = `${origin}/#/incident/${encodeURIComponent(id)}`;
-  if (!r) return Response.redirect(`${origin}/#/`, 302);
+  // Unknown id: plain 404 so the forum never creates a topic for the wrong page
+  if (!r) return new Response('<!DOCTYPE html><title>Incident not found</title><meta name="robots" content="noindex"><p>Incident not found. <a href="/">Global Incident Watch</a></p>', { status: 404, headers: { 'Content-Type': 'text/html; charset=utf-8' } });
   const where = [r.tunnel, r.country].filter(Boolean).join(', ');
   const when = (r.date || r.first_seen || '').slice(0, 10);
   const facts = [FEED[r.feed], where, when, r.vehicle, r.dead ? `${r.dead} dead` : '', r.injured ? `${r.injured} injured` : ''].filter(Boolean).join(' · ');
