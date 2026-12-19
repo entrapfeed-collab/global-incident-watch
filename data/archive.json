@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-4922878bb2f8c452",
+  "title": "Persoon bekneld bij ongeval in sorteercentrum PostNL Hoogeveen",
+  "summary": "Persoon bekneld bij ongeval in sorteercentrum PostNL Hoogeveen Numeppel",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMV9EYTR6UFctNVk2ZUhQWmk5Yk9rSUM0azJlRlZzSUdJS0pQM0Zub0pBS0VjLVRlOEpCNG1JOTF5UnZGV2tkYUJJNVRZVTQzcEhXWW80THF2N2dhenBhdl9TTTMtUnZGeWVTTGdodm1kNnhhRDNRcWsxRnFUN2llMldSS1VDNkdPQUJV?oc=5",
+  "date": "2026-12-19T22:21:56Z",
+  "first_seen": "2026-12-19T22:38:59Z",
+  "country": "Netherlands",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "score": 9,
+  "sources": [
+   {
+    "title": "Persoon bekneld bij ongeval in sorteercentrum PostNL Hoogeveen",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMV9EYTR6UFctNVk2ZUhQWmk5Yk9rSUM0azJlRlZzSUdJS0pQM0Zub0pBS0VjLVRlOEpCNG1JOTF5UnZGV2tkYUJJNVRZVTQzcEhXWW80THF2N2dhenBhdl9TTTMtUnZGeWVTTGdodm1kNnhhRDNRcWsxRnFUN2llMldSS1VDNkdPQUJV?oc=5",
+    "outlet": "Numeppel",
+    "lang": null,
+    "published": "2026-12-19T22:21:56Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T23:10:31Z"
+ },
+ {
   "id": "x-64d824955fb0cf50",
   "title": "Man is trapped in wreckage after collision between car and trailer in Coruripe",
   "summary": "A 50-year-old victim was rescued by Samu with serious injuries in the village of Poxim and transferred by helicopter to HGE, in Maceió.",
