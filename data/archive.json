@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-33ba2151bdbfad96",
+  "title": "Car overturns on hills. Husband and wife seriously injured and stuck between the sheets of metal",
+  "summary": "Car overturns on hills. Husband and wife seriously injured and stuck between the sheets of metal Il Resto del Carlino",
+  "url": "https://www.msn.com/it-it/notizie/other/auto-si-ribalta-sulle-colline-marito-e-moglie-feriti-gravi-e-incastrati-tra-le-lamiere/ar-AA2jU1RV",
+  "date": "2026-12-19T05:14:27Z",
+  "first_seen": "2026-12-19T05:43:35Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat"
+  ],
+  "lang": "it",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Car overturns on hills. Husband and wife seriously injured and stuck between the sheets of metal",
+    "url": "https://www.msn.com/it-it/notizie/other/auto-si-ribalta-sulle-colline-marito-e-moglie-feriti-gravi-e-incastrati-tra-le-lamiere/ar-AA2jU1RV",
+    "outlet": "Il Resto del Carlino",
+    "lang": "it",
+    "published": "2026-12-19T05:14:27Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T06:15:52Z"
+ },
+ {
   "id": "x-bb9a89c71e5c5edf",
   "title": "Driver extricated from car after crashing into Brownsburg building",
   "summary": "Driver extricated from car after crashing into Brownsburg building WTHR",
