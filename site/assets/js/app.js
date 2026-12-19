@@ -495,7 +495,7 @@
         <p class="muted" style="margin:8px 0 0">Create a free account with your email, Google or Facebook, add your department and location, then start a discussion, ask a question or open a case review. Forums for extrication, tunnels, EV and lithium-ion, training and more.</p></div>
         <div class="forum-btns"><a class="btn gold" href="${esc(forumUrl)}/signup" target="_blank" rel="noopener">Join the forum</a>
         <a class="btn" href="${esc(forumUrl)}/new-topic" target="_blank" rel="noopener">Ask a question</a>
-        <a class="btn ghost" href="${esc(forumUrl)}/latest" target="_blank" rel="noopener">Browse discussions</a>
+        <a class="btn ghost" href="#/forum">Browse discussions</a>
         <a class="btn ghost" href="${esc(forumUrl)}/login" target="_blank" rel="noopener">Log in</a></div></div>
         <div id="comm-forum" style="margin-top:24px"></div>
         <h2 style="font-size:var(--step-1);margin:28px 0 10px">Quick comment threads</h2>` : ''}
@@ -531,9 +531,9 @@
     if (!el || !forumUrl) { if (el) el.remove(); return; }
     loadForum().then((meta) => {
       const cat = topic ? (meta.categories || {})[topic] : null;
-      const browse = cat ? `${forumUrl}/c/${cat.slug}/${cat.id}` : `${forumUrl}/latest`;
+      const browse = `#/forum${topic && cat ? '/' + topic : ''}`;
       const head = `<div class="section-head" style="margin-bottom:8px"><div><h3>${esc(title)}</h3>${hint || cat ? `<p class="small">${esc(hint || cat.name)}</p>` : ''}</div>
-          <div class="forum-btns"><a class="btn gold" href="${esc(forumUrl)}/new-topic${cat ? `?category=${encodeURIComponent(cat.slug)}` : ''}" target="_blank" rel="noopener">Start a discussion</a><a class="btn ghost" href="${esc(browse)}" target="_blank" rel="noopener">Browse all</a></div></div>`;
+          <div class="forum-btns"><a class="btn gold" href="${esc(forumUrl)}/new-topic${cat ? `?category=${encodeURIComponent(cat.slug)}` : ''}" target="_blank" rel="noopener">Start a discussion</a><a class="btn ghost" href="${esc(browse)}">Browse all</a></div></div>`;
       const foot = `<p class="small muted" style="margin:10px 0 0">Reading is open to everyone. Posting needs a free forum account (email, Google or Facebook).</p>`;
       if (meta.embed_ok) {
         const id = 'de-' + Math.random().toString(36).slice(2, 10);
@@ -544,11 +544,75 @@
         return;
       }
       const list = ((cat ? cat.topics : meta.latest) || []).filter((t) => safeUrl(t.url)).slice(0, per);
-      const rows = list.length ? `<ul class="forum-list">${list.map((t) => `<li><a href="${esc(t.url)}" target="_blank" rel="noopener"><span class="ft-title">${t.pinned ? '<span class="tag k">Pinned</span> ' : ''}${esc(t.title)}</span>
+      const rows = list.length ? `<ul class="forum-list">${list.map((t) => `<li><a href="#/forum/t/${esc(String(t.url).split('/').pop())}"><span class="ft-title">${t.pinned ? '<span class="tag k">Pinned</span> ' : ''}${esc(t.title)}</span>
           ${t.excerpt ? `<span class="ft-ex">${esc(t.excerpt)}</span>` : ''}
           <span class="ft-meta">${!cat && t.category ? `<span>${esc(t.category)}</span>` : ''}<span>${plural(t.replies || 0, 'reply')}</span>${t.last ? `<span>active ${esc(ago(t.last))}</span>` : ''}</span></a></li>`).join('')}</ul>`
         : `<div class="empty" style="padding:18px">No discussions here yet. Be the first: start one and other responders can weigh in.</div>`;
       el.innerHTML = `<div class="panel forum-embed">${head}${rows}${foot}</div>`;
+    });
+  }
+
+  // ---------- in-site forum reader (via /api/forum, a Cloudflare function that proxies the public forum)
+  const FTOPICS = { extrication: 'Vehicle extrication', tunnel: 'Tunnel emergencies', ev: 'EV & lithium-ion', training: 'Training & drills' };
+  const forumApi = (path) => getJSON('api/forum/' + path);
+  const avatar = (tpl, size = 48) => tpl ? (tpl.startsWith('http') ? '' : forumUrl) + tpl.replace('{size}', size) : '';
+  function cleanCooked(html) {
+    const doc = new DOMParser().parseFromString(`<div>${html}</div>`, 'text/html');
+    doc.querySelectorAll('script,style,iframe,object,embed,form,input,button,link,meta').forEach((n) => n.remove());
+    doc.querySelectorAll('*').forEach((n) => {
+      [...n.attributes].forEach((a) => { if (/^on/i.test(a.name) || (/^(href|src)$/i.test(a.name) && /^\s*javascript:/i.test(a.value))) n.removeAttribute(a.name); });
+      for (const at of ['href', 'src']) { const v = n.getAttribute(at); if (v && v.startsWith('/') && !v.startsWith('//')) n.setAttribute(at, forumUrl + v); }
+      if (n.tagName === 'A') {
+        const m = (n.getAttribute('href') || '').match(/discourse\.group\/t\/[^/]+\/(\d+)/);
+        if (m) { n.setAttribute('href', `#/forum/t/${m[1]}`); n.removeAttribute('target'); }
+        else { n.setAttribute('target', '_blank'); n.setAttribute('rel', 'noopener nofollow'); }
+      }
+      if (n.tagName === 'IMG') { n.setAttribute('loading', 'lazy'); n.setAttribute('referrerpolicy', 'no-referrer'); }
+    });
+    return doc.body.firstChild.innerHTML;
+  }
+  function viewForum(topic) {
+    if (!FTOPICS[topic]) topic = '';
+    setTitle(topic ? `Forum: ${FTOPICS[topic]}` : 'Forum');
+    const tabs = [['', 'All discussions'], ...Object.entries(FTOPICS)];
+    main.innerHTML = `<div class="wrap"><div class="section" style="padding-bottom:16px"><div class="section-head"><div><h1 style="font-size:var(--step-3)">GIW Responder Forum</h1>
+        <p>Case reviews, tactics, equipment and training talk from responders worldwide. Read here; posting uses a free forum account.</p></div>
+        <div class="forum-btns"><a class="btn gold" href="${esc(forumUrl)}/new-topic" target="_blank" rel="noopener">Start a discussion</a><a class="btn ghost" href="${esc(forumUrl)}/signup" target="_blank" rel="noopener">Join the forum</a></div></div>
+      <div class="tabs" role="tablist">${tabs.map(([k, l]) => `<a class="tab" role="tab" href="#/forum${k ? '/' + k : ''}" aria-selected="${k === topic}" ${k ? `style="--tc:${(FEEDS[k] || { color: '#2f8f73' }).color}"` : ''}>${esc(l)}</a>`).join('')}</div></div>
+      <div class="panel" id="forum-list"><div class="loading" style="padding:40px">Loading discussions…</div></div></div>`;
+    loadForum().then((meta) => {
+      const cat = topic ? (meta.categories || {})[topic] : null;
+      const path = cat ? `c/${cat.slug}/${cat.id}/l/latest.json` : 'latest.json';
+      const names = {}; Object.values(meta.categories || {}).forEach((c) => { names[c.id] = c.name; });
+      const render = (rows) => {
+        $('#forum-list').innerHTML = rows.length ? `<ul class="forum-list big">${rows.map((t) => `<li><a href="#/forum/t/${t.id}">
+            <span class="ft-title">${t.pinned ? '<span class="tag k">Pinned</span> ' : ''}${esc(t.title)}</span>${t.excerpt ? `<span class="ft-ex">${esc(t.excerpt)}</span>` : ''}
+            <span class="ft-meta">${t.category ? `<span>${esc(t.category)}</span>` : ''}<span>${plural(t.replies || 0, 'reply')}</span><span>${plural(t.views || 0, 'view')}</span>${t.last ? `<span>active ${esc(ago(t.last))}</span>` : ''}</span></a></li>`).join('')}</ul>`
+          : `<div class="empty">No discussions here yet. <a href="${esc(forumUrl)}/new-topic${cat ? `?category=${encodeURIComponent(cat.slug)}` : ''}" target="_blank" rel="noopener">Start the first one</a>.</div>`;
+      };
+      forumApi(path).then((d) => render((d.topic_list?.topics || []).map((t) => ({ id: t.id, title: t.title.replace(/\s*:[a-z_]+:/g, ''), pinned: t.pinned, replies: t.reply_count, views: t.views, last: t.last_posted_at,
+          category: cat ? '' : (names[t.category_id] || ''), excerpt: (t.excerpt || '').replace(/&hellip;/g, '…').replace(/:[a-z_]+:/g, '').replace(/<[^>]+>/g, '').slice(0, 200) }))))
+        .catch(() => render(((cat ? cat.topics : meta.latest) || []).map((t) => ({ ...t, id: String(t.url).split('/').pop() }))));
+    });
+  }
+  function viewForumTopic(id) {
+    setTitle('Forum');
+    id = String(id || '').replace(/\D/g, '');
+    const ext = `${forumUrl}/t/${id}`;
+    main.innerHTML = `<div class="wrap"><p class="crumb" style="margin-top:24px"><a href="#/forum">Forum</a></p><div id="ft" class="section" style="padding-top:8px"><div class="loading" style="padding:40px">Loading discussion…</div></div></div>`;
+    forumApi(`t/${id}.json`).then((t) => {
+      setTitle(t.title);
+      const posts = t.post_stream?.posts || [];
+      $('#ft').innerHTML = `<h1 style="font-size:var(--step-3)">${esc(t.title.replace(/\s*:[a-z_]+:/g, ''))}</h1>
+        <p class="small muted" style="margin-top:6px">${plural(t.posts_count || posts.length, 'post')} · ${plural(t.views || 0, 'view')} · started ${esc(ago(t.created_at))}</p>
+        <div class="forum-posts">${posts.map((p) => `<article class="panel fpost">
+          <header><img src="${esc(avatar(p.avatar_template))}" alt="" width="40" height="40" referrerpolicy="no-referrer"><div><b>${esc(p.name || p.username)}</b> <span class="muted small">@${esc(p.username)}</span><div class="muted small">${esc(ago(p.created_at))}</div></div></header>
+          <div class="fpost-body">${cleanCooked(p.cooked || '')}</div></article>`).join('')}</div>
+        ${(t.posts_count || 0) > posts.length ? `<p class="small muted">Showing the first ${posts.length} posts. <a href="${esc(ext)}" target="_blank" rel="noopener">Read the rest on the forum</a>.</p>` : ''}
+        <div class="panel fpost-reply"><div><h3>Join the discussion</h3><p class="small muted" style="margin:4px 0 0">Replying uses your free forum account (email, Google or Facebook). The reply box opens in a new tab so you keep your place here.</p></div>
+          <a class="btn gold" href="${esc(ext)}" target="_blank" rel="noopener">Reply</a></div>`;
+    }).catch(() => {
+      $('#ft').innerHTML = `<div class="empty">This discussion couldn't be loaded here. <a href="${esc(ext)}" target="_blank" rel="noopener">Open it on the forum</a>.</div>`;
     });
   }
 
@@ -895,6 +959,7 @@
     else if (page === 'community') viewCommunity();
     else if (page === 'training') viewTraining(rest[0]);
     else if (page === 'subscribe') viewSubscribe();
+    else if (page === 'forum' && forumUrl) (rest[0] === 't' ? viewForumTopic(rest[1]) : viewForum(rest[0]));
     else if (page === 'resources') viewResources();
     else if (page === 'data') viewData();
     else if (page === 'report') viewReport();
@@ -904,14 +969,14 @@
     if (!keepScroll && !(page === 'about' && rest[0] === 'contact')) window.scrollTo(0, 0);
   }
   $('.nav-toggle').addEventListener('click', (e) => { const o = $('#nav').classList.toggle('open'); e.currentTarget.setAttribute('aria-expanded', String(o)); });
-  let rz, lastW = window.innerWidth; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (Math.abs(window.innerWidth - lastW) < 40) return; lastW = window.innerWidth; if (!/incident|community|training|subscribe|resources|data|report|about/.test(location.hash)) route(true); }, 300); });
+  let rz, lastW = window.innerWidth; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (Math.abs(window.innerWidth - lastW) < 40) return; lastW = window.innerWidth; if (!/incident|community|forum|training|subscribe|resources|data|report|about/.test(location.hash)) route(true); }, 300); });
 
   // hide photos whose source no longer loads
   document.addEventListener('error', (e) => { const t = e.target; if (t && t.tagName === 'IMG') { const tile = t.closest('.photo'); if (tile) tile.remove(); else t.style.display = 'none'; } }, true);
 
   // ---------- boot
   { const st = $('#sub-strip-form'); if (st) { st.innerHTML = signupForm('footer', true); wireSignup(st); } }
-  if (forumUrl) { const f = $('#nav-forum'); if (f) { f.href = forumUrl; f.hidden = false; } }
+  if (forumUrl) { const f = $('#nav-forum'); if (f) f.hidden = false; }
   { const y = new Date().getFullYear(), el = $('#copy-year'); if (el && y > 2026) el.textContent = '2026–' + y; }
   Promise.all([getJSON('data/incidents.json'), getJSON('data/stats.json').catch(() => null), getJSON('data/meta.json').catch(() => null), getJSON('data/reference/tunnel-history.json').catch(() => [])])
     .then(([inc, stats, meta, hist]) => {

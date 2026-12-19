@@ -376,3 +376,14 @@ pre { background: var(--deep); color: #dfe7f4; padding: 16px; border-radius: var
 .ft-title { display: block; font-weight: 600; line-height: 1.35; }
 .ft-ex { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 0.88rem; color: var(--muted); margin-top: 2px; }
 .ft-meta { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 0.8rem; color: var(--muted); margin-top: 3px; }
+.forum-list.big a { padding: 14px 4px; }
+.forum-posts { display: grid; gap: 14px; margin: 20px 0; max-width: 860px; }
+.fpost header { display: flex; gap: 12px; align-items: center; margin-bottom: 10px; }
+.fpost header img { border-radius: 50%; background: #e8ecf2; }
+.fpost-body { line-height: 1.6; overflow-wrap: anywhere; }
+.fpost-body img { max-width: 100%; height: auto; }
+.fpost-body img.emoji { width: 20px; height: 20px; vertical-align: -4px; }
+.fpost-body pre { overflow-x: auto; background: #f3f5f8; padding: 10px; border-radius: 6px; }
+.fpost-body blockquote, .fpost-body aside.quote { border-left: 3px solid var(--line); margin: 10px 0; padding: 4px 12px; color: var(--muted); }
+.fpost-reply { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; max-width: 860px; }
+.fpost-body svg { width: 1em; height: 1em; vertical-align: -2px; }

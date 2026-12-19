@@ -10,7 +10,7 @@ on:
     types: [labeled, unlabeled, edited]
   push:
     branches: [main]
-    paths: ["site/**", "aggregator/**", "data/manual.json"]
+    paths: ["site/**", "aggregator/**", "functions/**", "data/manual.json"]
 
 permissions:
   contents: write
