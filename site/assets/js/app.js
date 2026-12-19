@@ -512,11 +512,103 @@
     open('general');
   }
 
+  // ---------- training
+  const TOPIC_FEED = { extrication: 'extrication', tunnel: 'tunnel', ev: 'ev' };
+  const TOPIC_LABEL = { extrication: 'Extrication & vehicle rescue', tunnel: 'Tunnel firefighting', ev: 'EV & lithium-ion' };
+  let TRAINING = null;
+  function loadTraining() {
+    if (!TRAINING) TRAINING = Promise.all([getJSON('data/training.json'), getJSON('data/training-library.json').catch(() => ({}))]);
+    return TRAINING;
+  }
+  function articleDate(s) {
+    if (!s) return '';
+    const d = new Date(s), days = (Date.now() - d) / 864e5;
+    return days < 30 ? ago(s) : d.toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
+  }
+  function articleHTML(a) {
+    const f = FEEDS[TOPIC_FEED[a.topics[0]]] || FEEDS.extrication;
+    const img = safeUrl(a.image) ? `<img class="item-img" src="${esc(a.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : '';
+    return `<a class="item" href="${esc(safeUrl(a.url) || '#')}" target="_blank" rel="noopener" data-out="${esc(a.source)}">
+      <span class="item-bar" style="background:${f.color}"></span>
+      <span class="item-body">
+        <span class="item-meta">${a.topics.map((t) => tagFeed(TOPIC_FEED[t])).join('')}<span><b>${esc(a.source)}</b></span><span>${esc(articleDate(a.date))}</span></span>
+        <span class="item-title" style="display:block">${esc(a.title)}</span>
+        ${a.summary ? `<span class="item-sum">${esc(a.summary)}</span>` : ''}
+      </span>
+      <span class="item-side">${img}<span class="ext">Read at source &#8599;</span></span>
+    </a>`;
+  }
+  function libraryHTML(lib, topics) {
+    return topics.map((t) => {
+      const items = (lib[t] || []).filter((x) => safeUrl(x.url));
+      if (!items.length) return '';
+      return `<div class="panel lib" style="border-top:4px solid ${FEEDS[TOPIC_FEED[t]].color}"><h3>${esc(TOPIC_LABEL[t])}</h3>
+        <p class="hint">Essential reading</p>
+        <ul class="lib-list">${items.map((x) => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>
+          <span class="lib-meta">${esc(x.source)}${x.year ? ' · ' + esc(x.year) : ''}${x.type ? ` · <span class="tag k">${esc(x.type)}</span>` : ''}</span>
+          ${x.note ? `<span class="lib-note">${esc(x.note)}</span>` : ''}</li>`).join('')}</ul></div>`;
+    }).join('');
+  }
+  function viewTraining(topic) {
+    if (!TOPIC_FEED[topic]) topic = '';
+    setTitle(topic ? `Training: ${TOPIC_LABEL[topic]}` : 'Training');
+    const tabs = [['', 'All topics'], ...Object.entries(TOPIC_LABEL)];
+    main.innerHTML = `<section class="feed-hero tr"><div class="wrap feed-hero-in">
+        <svg class="icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M8 14h20a6 6 0 0 1 6 6v32a5 5 0 0 0-5-5H8z"/><path d="M56 14H36a6 6 0 0 0-6 6v32a5 5 0 0 1 5-5h21z"/><path d="M14 24h12M14 32h12M38 24h12M38 32h12"/></svg>
+        <div><p class="kicker">Training resources</p><h1>Learn from what others have written</h1>
+        <p>Articles, research and guidance on vehicle extrication and rescue, tunnel firefighting, and electric vehicle and lithium-ion battery incidents, gathered from fire service trade press, research institutes and news worldwide. New articles are added automatically every hour; the essential reading is picked by hand.</p></div>
+      </div></section>
+      <div class="wrap">
+        <div class="tabs" role="tablist" aria-label="Training topic">${tabs.map(([k, l]) => `<a class="tab" role="tab" href="#/training${k ? '/' + k : ''}" aria-selected="${k === topic}" ${k ? `style="--tc:${FEEDS[TOPIC_FEED[k]].color}"` : ''}>${esc(l)}<span class="tab-n" data-n="${k}"></span></a>`).join('')}</div>
+        <div class="train-grid">
+          <div><div class="section-head" style="margin:22px 0 10px"><div><h2 style="font-size:var(--step-2)">Latest articles</h2><p class="small">Summaries are short excerpts; each link opens the full article at its publisher.</p></div></div>
+            <div id="train-list"><div class="loading">Loading articles…</div></div></div>
+          <aside class="train-side" id="train-side"></aside>
+        </div>
+      </div>`;
+    loadTraining().then(([data, lib]) => {
+      const arts = (data.articles || []).filter((a) => !topic || a.topics.includes(topic));
+      main.querySelectorAll('[data-n]').forEach((s) => { const k = s.dataset.n; const n = k ? (data.articles || []).filter((a) => a.topics.includes(k)).length : (data.articles || []).length; s.textContent = n; });
+      $('#train-side').innerHTML = `${libraryHTML(lib, topic ? [topic] : ['extrication', 'tunnel', 'ev'])}
+        <div class="panel"><h3>Suggest an article</h3><p class="small muted" style="margin:6px 0 12px">Wrote something, or found a report, SOG, case study or research paper other responders should read? Send the link.</p>
+        <a class="btn" href="#/about/contact">Send a link</a></div>
+        <div class="panel"><h3>More</h3><ul class="res-list" style="margin-top:8px">
+          <li><a href="#/resources">Resources</a><span>Standards, research institutes, ERGs and free courses</span></li>
+          ${forumUrl ? `<li><a href="${esc(forumUrl)}" target="_blank" rel="noopener">Forum</a><span>Training and drills discussion</span></li>` : ''}
+          <li><a href="#/community">Community</a><span>Lesson plans, evolutions, props and drill ideas</span></li></ul></div>`;
+      const el = $('#train-list');
+      const st = { q: '', src: '', days: 0, n: 20 };
+      const sources = [...new Set(arts.map((a) => a.source))].sort((a, b) => a.localeCompare(b));
+      el.innerHTML = `<div class="toolbar">
+          <label>Search<input type="search" data-q placeholder="Tool, tactic, tunnel, battery, author…"></label>
+          <label>Source<select data-src><option value="">All sources</option>${sources.map((s) => `<option>${esc(s)}</option>`).join('')}</select></label>
+          <label>Published<select data-days><option value="0">Any time</option><option value="30">Last 30 days</option><option value="365">Last 12 months</option><option value="1825">Last 5 years</option></select></label>
+        </div><p class="small muted" data-count aria-live="polite"></p><div class="list" data-list></div>
+        <div class="more"><button class="btn ghost" data-more hidden>Show more</button></div>`;
+      const sel = (s) => el.querySelector(s);
+      function draw() {
+        const q = st.q.toLowerCase(), cut = st.days ? Date.now() - st.days * 864e5 : 0;
+        const out = arts.filter((a) => (!st.src || a.source === st.src) && (!cut || new Date(a.date) >= cut)
+          && (!q || `${a.title} ${a.summary || ''} ${a.source}`.toLowerCase().includes(q)));
+        sel('[data-count]').textContent = `${plural(out.length, 'article')}${out.length > st.n ? `, showing the newest ${st.n}` : ''}${data.generated ? ` · updated ${ago(data.generated)}` : ''}`;
+        sel('[data-list]').innerHTML = out.length ? out.slice(0, st.n).map(articleHTML).join('') : `<div class="empty">No articles match. Clear the search or pick another source.</div>`;
+        sel('[data-more]').hidden = out.length <= st.n;
+      }
+      let t;
+      sel('[data-q]').addEventListener('input', (e) => { clearTimeout(t); t = setTimeout(() => { st.q = e.target.value.trim(); st.n = 20; draw(); }, 150); });
+      sel('[data-src]').addEventListener('change', (e) => { st.src = e.target.value; st.n = 20; draw(); });
+      sel('[data-days]').addEventListener('change', (e) => { st.days = Number(e.target.value); st.n = 20; draw(); });
+      sel('[data-more]').addEventListener('click', () => { st.n += 20; draw(); });
+      el.addEventListener('click', (e) => { const a = e.target.closest('a[data-out]'); if (a && window.gtag) window.gtag('event', 'training_article_click', { source: a.dataset.out, topic: topic || 'all' }); });
+      draw();
+    }).catch((e) => { $('#train-list').innerHTML = `<div class="empty">Training articles could not load (${esc(e.message)}). Try again in a minute.</div>`; });
+  }
+
   function viewResources() {
     setTitle('Resources');
     const group = (title, items) => `<div class="panel"><h3>${esc(title)}</h3><ul class="res-list" style="margin-top:10px">${items.map(([n, u, d]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a><span>${esc(d)}</span></li>`).join('')}</ul></div>`;
     main.innerHTML = `<div class="wrap"><div class="section"><h1 style="font-size:var(--step-3)">Resources</h1>
-      <p class="muted" style="margin-top:10px">Standards bodies, research, training and response guides for tunnel, EV and lithium-ion, and vehicle extrication incidents. Know a resource that belongs here? <a href="#/about/contact">Let us know</a>.</p></div>
+      <p class="muted" style="margin-top:10px">Standards bodies, research, training and response guides for tunnel, EV and lithium-ion, and vehicle extrication incidents. Know a resource that belongs here? <a href="#/about/contact">Let us know</a>. For articles and research to read, see <a href="#/training">Training</a>.</p></div>
       <div class="grid-3">
         ${group('Standards & codes', [
           ['NFPA', 'https://www.nfpa.org/', 'Codes and standards including NFPA 1006, 1670, 502 (road tunnels), 855 (ESS) and the upcoming 1701 EV firefighting guide'],
@@ -709,6 +801,7 @@
     if (FEEDS[page]) viewFeed(page);
     else if (page === 'incident') viewIncident(rest.join('/'));
     else if (page === 'community') viewCommunity();
+    else if (page === 'training') viewTraining(rest[0]);
     else if (page === 'resources') viewResources();
     else if (page === 'data') viewData();
     else if (page === 'report') viewReport();
@@ -718,7 +811,7 @@
     if (!keepScroll && !(page === 'about' && rest[0] === 'contact')) window.scrollTo(0, 0);
   }
   $('.nav-toggle').addEventListener('click', (e) => { const o = $('#nav').classList.toggle('open'); e.currentTarget.setAttribute('aria-expanded', String(o)); });
-  let rz, lastW = window.innerWidth; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (Math.abs(window.innerWidth - lastW) < 40) return; lastW = window.innerWidth; if (!/incident|community|resources|data|report|about/.test(location.hash)) route(true); }, 300); });
+  let rz, lastW = window.innerWidth; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (Math.abs(window.innerWidth - lastW) < 40) return; lastW = window.innerWidth; if (!/incident|community|training|resources|data|report|about/.test(location.hash)) route(true); }, 300); });
 
   // hide photos whose source no longer loads
   document.addEventListener('error', (e) => { const t = e.target; if (t && t.tagName === 'IMG') { const tile = t.closest('.photo'); if (tile) tile.remove(); else t.style.display = 'none'; } }, true);

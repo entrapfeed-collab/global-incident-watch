@@ -14,6 +14,7 @@ The site is static (HTML, CSS, JavaScript and JSON), hosted free on GitHub Pages
 - a history of major tunnel disasters since 1949
 - a page for every incident with its original sources and its own discussion thread
 - a community area with discussion channels
+- a Training page: articles on extrication/vehicle rescue, tunnel firefighting and EV/lithium-ion, pulled hourly from trade press, research and news feeds, plus hand-picked essential reading
 - a moderated "Report an incident" form
 - a data page with source health and open JSON downloads
 
@@ -68,6 +69,14 @@ Discussion threads use **giscus**, which stores comments in GitHub Discussions. 
 
 ### 6. GVEI links
 Add the GVEI Facebook group, Facebook Page and Instagram URLs to `gvei` in `site/assets/js/config.js`; they appear as buttons on the extrication page.
+
+## Training page
+
+- `aggregator/training_sources.json` lists the article feeds (Fire Engineering, Firefighter Nation, Fire Apparatus, Firehouse, tunnel and EV trade press, Google News searches) and the keyword rules for each topic. Add or remove feeds there.
+- `aggregator/training.py` runs after the incident update each hour. It keeps training-type articles (tactics, drills, research, lessons, techniques), drops incident news (those belong on the feed pages), and stores everything in `data/training_archive.json` so older articles stay.
+- `site/data/training-library.json` is the hand-picked **Essential reading** for each topic. Edit it directly on GitHub.
+- To hide one article, add its URL to `hidden_urls` in `training_sources.json`.
+- First run or after adding a feed: `python3 aggregator/training.py --backfill 5` pages back through older search results.
 
 ## Files
 

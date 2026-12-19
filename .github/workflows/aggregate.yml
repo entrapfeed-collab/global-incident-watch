@@ -35,6 +35,9 @@ jobs:
         run: python3 aggregator/issues_to_manual.py
       - name: Pull every scraper and rebuild site data
         run: python3 aggregator/aggregate.py
+      - name: Pull training article feeds
+        continue-on-error: true          # a slow publisher never blocks the incident update
+        run: python3 aggregator/training.py
       - name: Commit the archive and data
         run: |
           git config user.name "giw-bot"
