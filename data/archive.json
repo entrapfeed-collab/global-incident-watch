@@ -1,5 +1,36 @@
 [
  {
+  "id": "x-e9b565e463c85a26",
+  "title": "Man trapped in car crash in Thalgau, three injured, some seriously",
+  "summary": "Serious traffic accident on Friday evening on Fuschler Straße (L227) in Thalgau: Three men between the ages of 23 and 26 were injured, two of them seriously. One person had to be freed from the wreckage by the fire department using hydraulic rescue equipment.",
+  "url": "https://www.salzburg24.at/news/salzburg/flachgau/mann-bei-auto-crash-in-thalgau-eingeklemmt-drei-teils-schwerverletzte-art-348401",
+  "date": "2026-12-19T11:04:30Z",
+  "first_seen": "2026-12-19T11:39:48Z",
+  "country": "Austria",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "image": "https://www.salzburg24.at/storage/image/8/5/3/0/1170358_vu-in-thalgau_metadaten_1H9xOh_tLQiH5.jpg",
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Man trapped in car crash in Thalgau, three injured, some seriously",
+    "url": "https://www.salzburg24.at/news/salzburg/flachgau/mann-bei-auto-crash-in-thalgau-eingeklemmt-drei-teils-schwerverletzte-art-348401",
+    "outlet": "SALZBURG24",
+    "lang": "de",
+    "published": "2026-12-19T11:04:30Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T11:57:22Z"
+ },
+ {
   "id": "x-9df1973475936f34",
   "title": "Rescue operation - Fire brigade freed injured people from accident wreckage",
   "summary": "Rescue operation - Fire brigade freed injured people from accident wreck Kronen Zeitung",
@@ -268,6 +299,39 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-19T04:22:06Z"
+ },
+ {
+  "id": "x-119de74e2301e8f4",
+  "title": "Car hits a pole in Paluzza. Stuck driver freed by police",
+  "summary": "The accident during the night on the SS52 bis. The Fire Brigade used shears and a spreader and extracted the injured person with the medical staff...",
+  "url": "https://www.rainews.it/tgr/fvg/articoli/2026/12/auto-contro-un-palo-a-paluzza-conducente-incastrato-liberato-dai-vigili--b1060aa7-102b-4414-ad07-e012b6d1f612.html",
+  "date": "2026-12-19T03:19:00Z",
+  "first_seen": "2026-12-19T11:39:57Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "estratt",
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "image": "https://www.rainews.it/cropgd/1200x630/dl/img/2023/12/28/1703791207482_Intervento_vigili_del_fuoco.PNG",
+  "lang": "it",
+  "score": 13,
+  "sources": [
+   {
+    "title": "Car hits a pole in Paluzza. Stuck driver freed by police",
+    "url": "https://www.rainews.it/tgr/fvg/articoli/2026/12/auto-contro-un-palo-a-paluzza-conducente-incastrato-liberato-dai-vigili--b1060aa7-102b-4414-ad07-e012b6d1f612.html",
+    "outlet": "RaiNews",
+    "lang": "it",
+    "published": "2026-12-19T03:19:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T11:57:22Z"
  },
  {
   "id": "x-113c64ac9dd952be",

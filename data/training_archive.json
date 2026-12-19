@@ -300,6 +300,19 @@
    "added": "2026-12-19T09:48:51Z"
   },
   {
+   "id": "765f7e63d77e",
+   "title": "Trauma training: Central Florida emergency crews conduct car, e-bike crash simulation",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZmU4UUVUbXFOTEp1ZTRNcDlES0pzTmgtcU9FYUQ2d3g5NmU5MFBSZUpsSEJhSUkzNC02Q3BpMXNGbjdPa0dEVi1jd0lMbkVyWUJfeS0xRnptbUdYU2JGXzNVeGdXTENPR25nbV82YmlxSG1FTXIxOGUtdjVPMTNfSzdZV051bUdIQ3ZoUFV2Ujk?oc=5",
+   "source": "WESH",
+   "date": "2026-08-11T07:00:00Z",
+   "summary": "",
+   "image": null,
+   "topics": [
+    "ev"
+   ],
+   "added": "2026-12-19T11:57:23Z"
+  },
+  {
    "id": "a6226f749ea2",
    "title": "New Tactical Considerations Report Addresses EV Firefighting",
    "url": "https://www.fireengineering.com/fire-safety/new-tactical-considerations-report-addresses-ev-firefighting/",
@@ -454,6 +467,19 @@
     "ev"
    ],
    "added": "2026-12-19T09:43:53Z"
+  },
+  {
+   "id": "714b87e93e44",
+   "title": "Fire chiefs update BESS guidance",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYy1UcTRHS0YyVHk3TGJ5Q2RobG1RYk5MUFFienlOa2o1eFYwVWZsZHUwcXhqVXZCTDBmS1Y4LXd4SlBrV2RWOVJsN1J5X3hRYnFyTDNVbExncVE4c25UUnB6SWpROEtCWTJSdzlzWi1wMGJJYzEyUUFseEpreG9ZWFh4SlhZeUJUTFRQQnFyNTQyMEpCWjJmUVgtLTI?oc=5",
+   "source": "the Fire Protection Association.",
+   "date": "2026-02-11T08:00:00Z",
+   "summary": "",
+   "image": null,
+   "topics": [
+    "ev"
+   ],
+   "added": "2026-12-19T11:57:23Z"
   },
   {
    "id": "6c60f8a42862",
@@ -3822,5 +3848,5 @@
    "added": "2026-12-19T09:43:53Z"
   }
  ],
- "updated": "2026-12-19T11:31:08Z"
+ "updated": "2026-12-19T11:57:23Z"
 }
