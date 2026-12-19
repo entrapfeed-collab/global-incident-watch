@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-fea72cfdb0dfec54",
+  "title": "Off the road on the snowy slope: the car gets stuck in the ditch",
+  "summary": "Off the road on the snowy climb: the car gets stuck in the ditch BresciaToday",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGJyb0dUb0JkMGdBbndySjlZTFQ5ZkdlWmNCVnBrY0lHdTlQQXdIUnZSRlRTSkUwUnZrM0xlTlJTXzUtTGk1bkNPQnBPSzV3VTZWYXNMMXhTUnNENUhWTXdHSVJNbEhWVVBJLWdSQ0tiYWRncEVGM2kxWkZ5TmNlZzVJWG5xajJwNFItNW1qZ2FPSDlpR0FpdQ?oc=5",
+  "date": "2026-12-19T08:01:53Z",
+  "first_seen": "2026-12-19T08:46:13Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat"
+  ],
+  "lang": "it",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Off the road on the snowy slope: the car gets stuck in the ditch",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGJyb0dUb0JkMGdBbndySjlZTFQ5ZkdlWmNCVnBrY0lHdTlQQXdIUnZSRlRTSkUwUnZrM0xlTlJTXzUtTGk1bkNPQnBPSzV3VTZWYXNMMXhTUnNENUhWTXdHSVJNbEhWVVBJLWdSQ0tiYWRncEVGM2kxWkZ5TmNlZzVJWG5xajJwNFItNW1qZ2FPSDlpR0FpdQ?oc=5",
+    "outlet": "BresciaToday",
+    "lang": "it",
+    "published": "2026-12-19T08:01:53Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T09:17:04Z"
+ },
+ {
   "id": "e-162",
   "title": "Feuerwehreinsatz bei Thaya: Elektroauto landete im Nebel im Straßengraben",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYmc0bmxvNGUzcHRtZXctWllSU0VpVjluV1pwWlNjTE84OVllY1ZyTTlLWGRaM3h5QUhZRnJ1SnpuQlFhNzRRSWZpbGlEWTJaZHM1dWl0dGM4VGtQVTVkbERRVlBlS1pPNEMxQVRmd3JmNTNWWFdWLS1iUEtUN09hZDQzbF9lbTRzQVVvMFpOeEZZUGhIaFpkc3RycDRVYWcxNXh1WmlxaHY4Zw?oc=5",
@@ -238,6 +268,69 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-19T02:23:36Z"
+ },
+ {
+  "id": "x-40a5bd95f74b7940",
+  "title": "He crashes into a pole in Paluzza, the driver stuck between the sheets of metal",
+  "summary": "In Paluzza a motorist was injured and trapped in the car after crashing into a pole. Freed by firefighters.",
+  "url": "https://www.friulioggi.it/cronaca/incidente-schianta-contro-palo-paluzza-automobilista-incastrato-lamiere-19-dicembre-2026/",
+  "date": "2026-12-19T00:22:00Z",
+  "first_seen": "2026-12-19T08:46:13Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "image": "https://www.friulioggi.it/wp-content/uploads/2023/03/incidente-vigili-del-fuoco-carabinieri-notte-gen.jpg?v=1680031617",
+  "lang": "it",
+  "score": 9,
+  "sources": [
+   {
+    "title": "He crashes into a pole in Paluzza, the driver stuck between the sheets of metal",
+    "url": "https://www.friulioggi.it/cronaca/incidente-schianta-contro-palo-paluzza-automobilista-incastrato-lamiere-19-dicembre-2026/",
+    "outlet": "Friuli Oggi - Il quotidiano del Friuli | Notizie dal Friuli",
+    "lang": "it",
+    "published": "2026-12-19T00:22:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T09:17:04Z"
+ },
+ {
+  "id": "x-d1a628f04aa9b58b",
+  "title": "A 56-year-old man dies in a traffic accident on Isla Mayor",
+  "summary": "The accident occurred after leaving the road and the subsequent overturning of the car, which was severely deformed and with the driver trapped inside, according to sources from the Consortium. The victim...",
+  "url": "https://www.diariodesevilla.es/provincia/muere-hombre-accidente-trafico-isla_0_2008776443.html",
+  "date": "2026-12-19T00:12:00Z",
+  "first_seen": "2026-12-19T08:46:12Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad"
+  ],
+  "image": "https://static.grupojoly.com/clip/cb97a41c-dceb-438d-adf6-7b8d8074509d_facebook-aspect-ratio_default_0.jpg",
+  "lang": "es",
+  "score": 6,
+  "sources": [
+   {
+    "title": "A 56-year-old man dies in a traffic accident on Isla Mayor",
+    "url": "https://www.diariodesevilla.es/provincia/muere-hombre-accidente-trafico-isla_0_2008776443.html",
+    "outlet": "Diario de Sevilla",
+    "lang": "es",
+    "published": "2026-12-19T00:12:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T09:17:04Z"
  },
  {
   "id": "e-163",
@@ -2088,6 +2181,67 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-18T19:28:06Z"
+ },
+ {
+  "id": "x-e2942c0b26653f09",
+  "title": "Two-vehicle crash with passenger trapped in SUV, Lansing MI",
+  "summary": "Two-vehicle crash with passenger trapped in SUV, Lansing MI NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcGF2WGNLX2VaaGo3MVV0eDlGNHRzRGtFYjI4QlhEWTRab1A5MlZYcmtTZVFRR3oxZzM1bTFXUU5fVFBkVDR4am54aFZuY1JPNUtzWGlxTnFOTDdtWEVNNUo1Nlg5ZE9iTnc0bDE3UFpFN25sSTV6LV9nMThWU3EtYnZFNFNRWWdOX09La3ozUGpqVFRJc0NjX1diWXZKcWVXd1FWb2hDaGU1RTF3bnNsZVZJTjRaVUpTeVE?oc=5",
+  "date": "2026-12-17T23:15:19Z",
+  "first_seen": "2026-12-19T08:46:01Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Two-vehicle crash with passenger trapped in SUV, Lansing MI",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcGF2WGNLX2VaaGo3MVV0eDlGNHRzRGtFYjI4QlhEWTRab1A5MlZYcmtTZVFRR3oxZzM1bTFXUU5fVFBkVDR4am54aFZuY1JPNUtzWGlxTnFOTDdtWEVNNUo1Nlg5ZE9iTnc0bDE3UFpFN25sSTV6LV9nMThWU3EtYnZFNFNRWWdOX09La3ozUGpqVFRJc0NjX1diWXZKcWVXd1FWb2hDaGU1RTF3bnNsZVZJTjRaVUpTeVE?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-17T23:15:19Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T09:17:04Z"
+ },
+ {
+  "id": "x-7284e791627d748b",
+  "title": "Cherry Valley Crash: Patient Extricated, Two Hospitalized",
+  "summary": "Cherry Valley Crash: Patient Extricated, Two Hospitalized Hoodline",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUcydmwxdjI0Y2JlLTVnaXdHZjIzUW9IM1VCdUdKWmN5emxvTWN3dmxiOHI5NmxDcWZKMmgwajdKa0prc3habG9UTTYxN3JMUUxYaF85Wno1TFV1dV9Xb2htN24yYlZicjBBTnJsSWtTdUlvWDVzMFNTaGVDM2tjcnk2QlpCMUVESGF1U050NFIyMFFxWWpVSzIxQWN5RHdQYnM5cmFDNGZORG8?oc=5",
+  "date": "2026-12-17T22:21:54Z",
+  "first_seen": "2026-12-19T08:46:01Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "lang": "en",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Cherry Valley Crash: Patient Extricated, Two Hospitalized",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUcydmwxdjI0Y2JlLTVnaXdHZjIzUW9IM1VCdUdKWmN5emxvTWN3dmxiOHI5NmxDcWZKMmgwajdKa0prc3habG9UTTYxN3JMUUxYaF85Wno1TFV1dV9Xb2htN24yYlZicjBBTnJsSWtTdUlvWDVzMFNTaGVDM2tjcnk2QlpCMUVESGF1U050NFIyMFFxWWpVSzIxQWN5RHdQYnM5cmFDNGZORG8?oc=5",
+    "outlet": "Hoodline",
+    "lang": "en",
+    "published": "2026-12-17T22:21:54Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T09:17:04Z"
  },
  {
   "id": "x-a368c7d3ad972ab4",
@@ -4539,6 +4693,36 @@
   "ingested": "2026-12-17T19:27:42Z"
  },
  {
+  "id": "x-81be0c7cabeb45bc",
+  "title": "Vehicle crash with person trapped on Oak Street, Queens NY",
+  "summary": "Vehicle crash with person trapped on Oak Street, Queens NY NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV3JTc0pEU1E0YmFFRnZEOGpGU2FFc09sSGd4MlhzZi1WdUxqQVdoQnZyTWdfMEpHeDR1dV91X1RGUlFPcFBzV0dSQTBIY3NNZnpWaW9yWXJLZWw5TjVobDJ1MnVKSXZEa2t6QURod3Z3Mm91REhuUW5aNFMzZWtiMkFQaElvTWZqcmo4ekVfSkVOaHBRclc4UHVsREplQkxneDZHd2hCbmxxclh0Nm5Eb2RiTXd4dw?oc=5",
+  "date": "2026-12-17T01:19:47Z",
+  "first_seen": "2026-12-19T08:46:01Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Vehicle crash with person trapped on Oak Street, Queens NY",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV3JTc0pEU1E0YmFFRnZEOGpGU2FFc09sSGd4MlhzZi1WdUxqQVdoQnZyTWdfMEpHeDR1dV91X1RGUlFPcFBzV0dSQTBIY3NNZnpWaW9yWXJLZWw5TjVobDJ1MnVKSXZEa2t6QURod3Z3Mm91REhuUW5aNFMzZWtiMkFQaElvTWZqcmo4ekVfSkVOaHBRclc4UHVsREplQkxneDZHd2hCbmxxclh0Nm5Eb2RiTXd4dw?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-17T01:19:47Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T09:17:04Z"
+ },
+ {
   "id": "t-149",
   "title": "The right-hand lane is closed on the R3, in the Couillet/Hublinbu tunnel",
   "title_original": "La bande de droite fermée sur le R3, dans le tunnel de Couillet/Hublinbu",
@@ -4868,6 +5052,36 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-17T10:26:02Z",
   "ingested": "2026-12-17T10:26:02Z"
+ },
+ {
+  "id": "x-bc9e926bfed0f845",
+  "title": "Crash with extrication on North Ohio and East Broad, Columbus OH",
+  "summary": "Crash with extrication on North Ohio and East Broad, Columbus OH NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOWVGQ2ZZRWh1aW5FTEVZd0tZdXpab1N0anhxRjRkV091VG5pd3pQdnZfcVZVMHI4eGxaTzBmYnNEbkREMUJjbjBWR1V6X2hXMndHSTZfQU5RV3hkb0k1WGFrMFd2YXF6MVZmenNNakc5MXRDYzZsd3RGT29WTlgzYmNudDJVeHhzNVIzZEN3ME91dkRJRzcyZGlrMTF3OHRtWXFKUDdFRTdxX0NLRWpxaEtoNGdhRVFyci01R21mcXJxNnVk?oc=5",
+  "date": "2026-12-16T20:51:52Z",
+  "first_seen": "2026-12-19T08:46:01Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extrication"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Crash with extrication on North Ohio and East Broad, Columbus OH",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOWVGQ2ZZRWh1aW5FTEVZd0tZdXpab1N0anhxRjRkV091VG5pd3pQdnZfcVZVMHI4eGxaTzBmYnNEbkREMUJjbjBWR1V6X2hXMndHSTZfQU5RV3hkb0k1WGFrMFd2YXF6MVZmenNNakc5MXRDYzZsd3RGT29WTlgzYmNudDJVeHhzNVIzZEN3ME91dkRJRzcyZGlrMTF3OHRtWXFKUDdFRTdxX0NLRWpxaEtoNGdhRVFyci01R21mcXJxNnVk?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-16T20:51:52Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T09:17:04Z"
  },
  {
   "id": "e-94",
