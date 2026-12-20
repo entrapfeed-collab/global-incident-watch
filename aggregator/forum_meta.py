@@ -11,7 +11,43 @@ OUT = os.path.join(ROOT, "site", "data", "forum.json")
 RULES = {"extrication": r"extricat|vehicle rescue|gvei|mvc",
          "tunnel": r"tunnel",
          "ev": r"\bev\b|electric|lithium|batter",
-         "training": r"train|drill"}
+         "training": r"train|drill",
+         "articles": r"^articles?\b|editorial|commentary|feature"}
+
+
+def get(url):
+    return json.load(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "GlobalIncidentWatch/1.0"}), timeout=30))
+
+
+def articles(url, cat, n):
+    try:
+        d = get(f"{url}/c/{cat['slug']}/{cat['id']}/l/latest.json")
+    except Exception:
+        return []
+    rows = [t for t in d.get("topic_list", {}).get("topics", [])
+            if t["id"] != cat.get("about_id") and not re.match(r"about the .+ category$", t["title"], re.I)]
+    rows.sort(key=lambda t: t.get("created_at") or "", reverse=True)
+    out = []
+    for t in rows[:n]:
+        a = {"id": t["id"], "title": re.sub(r"\s*:[a-z_]+:", "", t["title"]).strip(), "url": f"{url}/t/{t['slug']}/{t['id']}",
+             "created": t.get("created_at"), "last": t.get("last_posted_at"), "replies": t.get("reply_count", 0),
+             "views": t.get("views", 0), "excerpt": "", "image": t.get("image_url") or "", "author": ""}
+        try:
+            p = get(f"{url}/t/{t['id']}.json")["post_stream"]["posts"][0]
+            a["author"] = p.get("name") or p.get("username") or ""
+            html = p.get("cooked") or ""
+            if not a["image"]:
+                im = re.search(r'<img(?![^>]*class="[^"]*(?:emoji|avatar|site-icon))[^>]*src="([^"]+)"', html)
+                a["image"] = im.group(1) if im else ""
+            txt = re.sub(r"<aside.*?</aside>|<[^>]+>", " ", html, flags=re.S)
+            txt = re.sub(r"\s+", " ", txt.replace("&amp;", "&").replace("&nbsp;", " ").replace("&#39;", "'").replace("&quot;", '"')).strip()
+            a["excerpt"] = txt[:280] + ("…" if len(txt) > 280 else "")
+        except Exception:
+            pass
+        if a["image"].startswith("/") and not a["image"].startswith("//"):
+            a["image"] = url + a["image"]
+        out.append(a)
+    return out
 
 
 def main():
@@ -25,7 +61,8 @@ def main():
     for key, rx in RULES.items():
         hit = next((c for c in cats if re.search(rx, c["name"] + " " + c["slug"], re.I)), None)
         if hit:
-            out["categories"][key] = {"id": hit["id"], "name": hit["name"], "slug": hit["slug"]}
+            out["categories"][key] = {"id": hit["id"], "name": hit["name"], "slug": hit["slug"],
+                                      "about_id": int(m2.group(1)) if (m2 := re.search(r"/(\d+)$", hit.get("topic_url") or "")) else None}
     # the topic-list embed only answers once "embed topics list" is switched on in the forum admin
     try:
         r = urllib.request.urlopen(urllib.request.Request(url + "/embed/topics?discourse_embed_id=check&per_page=1",
@@ -50,6 +87,10 @@ def main():
     out["latest"] = topics("/latest.json", 12)
     for key, c in out["categories"].items():
         c["topics"] = topics(f"/c/{c['slug']}/{c['id']}/l/latest.json", 6)
+    # front-page articles: newest first, with an excerpt, cover image and author from each first post
+    art = out["categories"].get("articles")
+    if art:
+        art["topics"] = articles(url, art, 6)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(out, f, indent=1)
     print("embed enabled:", out["embed_ok"], "| forum categories:", {k: v["name"] for k, v in out["categories"].items()} or "none matched yet")

@@ -387,3 +387,32 @@ pre { background: var(--deep); color: #dfe7f4; padding: 16px; border-radius: var
 .fpost-body blockquote, .fpost-body aside.quote { border-left: 3px solid var(--line); margin: 10px 0; padding: 4px 12px; color: var(--muted); }
 .fpost-reply { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; max-width: 860px; }
 .fpost-body svg { width: 1em; height: 1em; vertical-align: -2px; }
+
+/* articles */
+.articles-sec { padding-bottom: 40px; }
+.articles { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 20px; }
+.acard { display: flex; flex-direction: column; background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--gold); border-radius: var(--r-m); overflow: hidden; color: inherit; text-decoration: none; min-width: 0; }
+.acard:hover { border-color: #b9c3d3; border-top-color: var(--gold); box-shadow: 0 6px 18px rgba(9, 22, 41, .08); color: inherit; }
+.acard:hover .acard-title { color: var(--navy); text-decoration: underline; text-underline-offset: 3px; }
+.acard-img { display: block; aspect-ratio: 16 / 9; background: #e3e8f0; overflow: hidden; }
+.acard-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.acard-body { display: flex; flex-direction: column; gap: 8px; padding: 16px 18px 18px; flex: 1; }
+.acard-title { font-family: var(--display); font-weight: 600; font-size: var(--step-1); line-height: 1.12; }
+.acard-ex { color: var(--muted); font-size: var(--step--1); line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.acard-meta { margin-top: auto; display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 0.8rem; color: var(--muted); }
+.acard-talk { color: #93430a; font-weight: 600; }
+@media (min-width: 900px) {
+  .articles .acard.feature { grid-column: span 2; flex-direction: row; }
+  .acard.feature .acard-img { flex: 0 0 52%; aspect-ratio: auto; min-height: 260px; }
+  .acard.feature .acard-title { font-size: var(--step-2); }
+  .acard.feature .acard-ex { -webkit-line-clamp: 7; font-size: var(--step-0); }
+}
+.article { max-width: 760px; }
+.article h1 { font-size: var(--step-4); }
+.article-by { display: flex; gap: 10px; align-items: center; margin: 16px 0 22px; }
+.article-by img { border-radius: 50%; background: #e8ecf2; }
+.article-body { font-size: 1.125rem; line-height: 1.7; }
+.article-body p { max-width: none; }
+.article-body h2, .article-body h3 { margin: 1.4em 0 .5em; }
+.article-cta { border-left: 5px solid var(--gold); margin: 28px 0 8px; max-width: 760px; }
+.article-disc { font-size: var(--step-2); margin-top: 28px; }

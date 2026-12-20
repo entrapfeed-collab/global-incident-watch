@@ -67,6 +67,17 @@ Discussions run on the GIW Responder Forum (Discourse, hosted by Communiteq) at 
 ### 6. GVEI links
 Add the GVEI Facebook group, Facebook Page and Instagram URLs to `gvei` in `site/assets/js/config.js`; they appear as buttons on the extrication page.
 
+## Articles (front page)
+
+Articles are topics in the forum's **Articles** category. The newest three show on the front page under the stats, all of them on `#/articles`, and each one opens as a full article on the site with its forum replies underneath as the discussion. The section stays hidden until the category has at least one article.
+
+Set up once (forum admin):
+1. **Categories → New category**: name it `Articles` (slug `articles`).
+2. **Security** tab: `everyone` → *Reply* and *See*; `staff` → *Create / Reply / See*. Members can comment but only you post articles.
+3. Save. The next hourly run picks the category up (or run *Aggregate feeds and publish site* by hand).
+
+To publish: on the forum, **New Topic** → category *Articles*. The first image in the post becomes the card photo; the opening text becomes the card summary. End with a question to get replies going.
+
 ## Training page
 
 - `aggregator/training_sources.json` lists the article feeds (Fire Engineering, Firefighter Nation, Fire Apparatus, Firehouse, tunnel and EV trade press, Google News searches) and the keyword rules for each topic. Add or remove feeds there.

@@ -286,6 +286,8 @@
       </div></div>
     </div></section>
 
+    <section class="section articles-sec" id="home-articles-sec" hidden><div class="wrap"><div id="home-articles"></div></div></section>
+
     <section class="section"><div class="wrap grid-2">
       <div class="panel"><h3>Incidents per day</h3><p class="hint">All three feeds. The range grows as the archive builds up, to the last 60 days.</p>
         <div class="legend">${FEED_ORDER.map((f) => `<span><span class="dot" style="background:${FEEDS[f].color}"></span>${esc(FEEDS[f].long)}</span>`).join('')}</div>
@@ -310,6 +312,7 @@
 
     const recent = D.incidents.filter((r) => ageDays(r) <= 30);
     const list = mountList($('#home-list'), D.incidents, { feedChips: true, days: 7 });
+    articlesBlock($('#home-articles'), { n: 3, home: true });
     forumPanel($('#home-forum'), { per: 5, title: 'Latest from the forum', hint: 'What responders are discussing on the GIW Responder Forum' });
     drawMap($('#home-map'), recent, (c) => { list.setCountry(c); $('#latest').scrollIntoView(); });
     stackedDaily($('#home-daily'), FEED_ORDER);
@@ -574,14 +577,32 @@
         .catch(() => render(((cat ? cat.topics : meta.latest) || []).map((t) => ({ ...t, id: String(t.url).split('/').pop() }))));
     });
   }
-  function viewForumTopic(id) {
-    setTitle('Forum');
+  function viewForumTopic(id, asArticle) {
+    setTitle(asArticle ? 'Articles' : 'Forum');
     id = String(id || '').replace(/\D/g, '');
     const ext = `${forumUrl}/t/${id}`;
-    main.innerHTML = `<div class="wrap"><p class="crumb" style="margin-top:24px"><a href="#/forum">Forum</a></p><div id="ft" class="section" style="padding-top:8px"><div class="loading" style="padding:40px">Loading discussion…</div></div></div>`;
-    forumApi(`t/${id}.json`).then((t) => {
+    main.innerHTML = `<div class="wrap"><p class="crumb" style="margin-top:24px"><a href="${asArticle ? '#/articles">Articles' : '#/forum">Forum'}</a></p><div id="ft" class="section" style="padding-top:8px"><div class="loading" style="padding:40px">Loading…</div></div></div>`;
+    Promise.all([forumApi(`t/${id}.json`), loadForum()]).then(([t, meta]) => {
       setTitle(t.title);
       const posts = t.post_stream?.posts || [];
+      const art = (meta.categories || {}).articles;
+      if (art && t.category_id === art.id && posts.length) {
+        if (!asArticle) { history.replaceState(null, '', `#/articles/${id}`); const c = $('.crumb'); if (c) c.innerHTML = '<a href="#/articles">Articles</a>'; }
+        const [p, ...replies] = posts;
+        const n = Math.max(0, (t.posts_count || posts.length) - 1);
+        $('#ft').innerHTML = `<article class="article"><h1>${esc(t.title.replace(/\s*:[a-z_]+:/g, ''))}</h1>
+          <p class="article-by"><img src="${esc(avatar(p.avatar_template))}" alt="" width="36" height="36" referrerpolicy="no-referrer"><span><b>${esc(p.name || p.username)}</b><br><span class="muted small">${esc(fmtDay(new Date(p.created_at)))} · ${plural(t.views || 0, 'view')}</span></span></p>
+          <div class="fpost-body article-body">${cleanCooked(p.cooked || '')}</div></article>
+          <div class="panel fpost-reply article-cta"><div><h3>What's your take?</h3><p class="small muted" style="margin:4px 0 0">Share how your department handles this. Commenting uses your free forum account (email or Google); the reply box opens in a new tab so you keep your place here.</p></div>
+            <a class="btn gold" href="${esc(ext)}" target="_blank" rel="noopener">Comment</a></div>
+          <h2 class="article-disc">Discussion <span class="muted">(${n})</span></h2>
+          ${replies.length ? `<div class="forum-posts">${replies.map((r) => `<article class="panel fpost">
+            <header><img src="${esc(avatar(r.avatar_template))}" alt="" width="40" height="40" referrerpolicy="no-referrer"><div><b>${esc(r.name || r.username)}</b> <span class="muted small">@${esc(r.username)}</span><div class="muted small">${esc(ago(r.created_at))}</div></div></header>
+            <div class="fpost-body">${cleanCooked(r.cooked || '')}</div></article>`).join('')}</div>
+            ${n > replies.length ? `<p class="small muted">Showing the first ${replies.length} comments. <a href="${esc(ext)}" target="_blank" rel="noopener">Read the rest on the forum</a>.</p>` : ''}`
+          : '<p class="muted" style="margin:12px 0 24px">No comments yet. Start the conversation.</p>'}`;
+        return;
+      }
       $('#ft').innerHTML = `<h1 style="font-size:var(--step-3)">${esc(t.title.replace(/\s*:[a-z_]+:/g, ''))}</h1>
         <p class="small muted" style="margin-top:6px">${plural(t.posts_count || posts.length, 'post')} · ${plural(t.views || 0, 'view')} · started ${esc(ago(t.created_at))}</p>
         <div class="forum-posts">${posts.map((p) => `<article class="panel fpost">
@@ -592,6 +613,64 @@
           <a class="btn gold" href="${esc(ext)}" target="_blank" rel="noopener">Reply</a></div>`;
     }).catch(() => {
       $('#ft').innerHTML = `<div class="empty">This discussion couldn't be loaded here. <a href="${esc(ext)}" target="_blank" rel="noopener">Open it on the forum</a>.</div>`;
+    });
+  }
+
+  // ---------- articles (topics in the forum's Articles category; replies are the discussion)
+  const fullUrl = (u) => (u && u.startsWith('/') && !u.startsWith('//') ? forumUrl + u : u || '');
+  const isAboutTopic = (t, cat) => t.id === cat.about_id || /^about the .+ category$/i.test(t.title || '');
+  function postSummary(cooked) {
+    const doc = new DOMParser().parseFromString(`<div>${cooked || ''}</div>`, 'text/html');
+    const img = [...doc.querySelectorAll('img')].find((i) => !/emoji|avatar|site-icon/.test(i.className) && !i.closest('.onebox-avatar'));
+    doc.querySelectorAll('aside, img, .lightbox-wrapper .meta').forEach((n) => n.remove());
+    const txt = (doc.body.textContent || '').replace(/\s+/g, ' ').trim();
+    return { image: img ? fullUrl(img.getAttribute('src')) : '', excerpt: txt.length > 280 ? txt.slice(0, 280).replace(/\s\S*$/, '') + '…' : txt };
+  }
+  function loadArticles(n) {
+    return loadForum().then((meta) => {
+      const cat = (meta.categories || {}).articles;
+      if (!cat) return { cat: null, rows: [] };
+      const snap = () => ({ cat, rows: (cat.topics || []).slice(0, n) });
+      return forumApi(`c/${cat.slug}/${cat.id}/l/latest.json`).then((d) => {
+        const list = (d.topic_list?.topics || []).filter((t) => !isAboutTopic(t, cat))
+          .sort((a, b) => (b.created_at || '').localeCompare(a.created_at || '')).slice(0, n);
+        return Promise.all(list.map((t) => forumApi(`t/${t.id}.json`).then((full) => {
+          const p = full.post_stream?.posts?.[0] || {};
+          const sum = postSummary(p.cooked);
+          return { id: t.id, title: t.title.replace(/\s*:[a-z_]+:/g, ''), created: t.created_at, last: t.last_posted_at, replies: t.reply_count || 0, views: t.views || 0,
+            author: p.name || p.username || '', image: fullUrl(t.image_url) || sum.image, excerpt: sum.excerpt };
+        }).catch(() => ({ id: t.id, title: t.title, created: t.created_at, last: t.last_posted_at, replies: t.reply_count || 0, views: t.views || 0, author: '', image: fullUrl(t.image_url), excerpt: '' }))))
+          .then((rows) => ({ cat, rows }));
+      }).catch(snap);
+    });
+  }
+  function articleCard(a, feature) {
+    const img = safeUrl(a.image);
+    return `<a class="acard${feature ? ' feature' : ''}" href="#/articles/${esc(String(a.id))}">
+      ${img ? `<span class="acard-img"><img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer"></span>` : ''}
+      <span class="acard-body"><span class="acard-title">${esc(a.title)}</span>
+      ${a.excerpt ? `<span class="acard-ex">${esc(a.excerpt)}</span>` : ''}
+      <span class="acard-meta">${a.author ? `<span>By ${esc(a.author)}</span>` : ''}${a.created ? `<span>${esc(fmtDay(new Date(a.created)))}</span>` : ''}
+        <span class="acard-talk">${a.replies ? `${plural(a.replies, 'reply')} · join the discussion` : 'Be the first to comment'}</span></span></span></a>`;
+  }
+  function articlesBlock(el, { n = 3, home = false } = {}) {
+    if (!el || !forumUrl) return;
+    loadArticles(n).then(({ rows }) => {
+      if (!rows.length) return;
+      if (home) { const sec = $('#home-articles-sec'); if (sec) sec.hidden = false; }
+      el.innerHTML = `<div class="section-head"><div><h2>Articles &amp; discussion</h2><p>Lessons learned, tactics and questions for the responder community. Read, then tell us how your department handles it.</p></div>
+          <div class="forum-btns"><a class="btn ghost" href="#/articles">All articles</a></div></div>
+        <div class="articles">${rows.map((a, i) => articleCard(a, home && i === 0)).join('')}</div>`;
+    });
+  }
+  function viewArticles() {
+    setTitle('Articles');
+    main.innerHTML = `<div class="wrap"><div class="section" style="padding-bottom:12px"><h1 style="font-size:var(--step-3)">Articles &amp; discussion</h1>
+      <p class="muted" style="margin-top:10px">Lessons learned, tactics, equipment and open questions for extrication, tunnel and EV responders. Every article has its own discussion: reading is open to all, commenting needs a free forum account (email or Google).</p></div>
+      <div id="art-list"><div class="loading" style="padding:40px">Loading articles…</div></div></div>`;
+    loadArticles(30).then(({ rows }) => {
+      $('#art-list').innerHTML = rows.length ? `<div class="articles">${rows.map((a, i) => articleCard(a, i === 0)).join('')}</div>`
+        : '<div class="empty">The first articles are on their way. In the meantime, <a href="#/forum">see what responders are discussing on the forum</a>.</div>';
     });
   }
 
@@ -938,6 +1017,7 @@
     else if (page === 'community') viewCommunity();
     else if (page === 'training') viewTraining(rest[0]);
     else if (page === 'subscribe') viewSubscribe();
+    else if (page === 'articles' && forumUrl) (rest[0] ? viewForumTopic(rest[0], true) : viewArticles());
     else if (page === 'forum' && forumUrl) (rest[0] === 't' ? viewForumTopic(rest[1]) : viewForum(rest[0]));
     else if (page === 'resources') viewResources();
     else if (page === 'data') viewData();
@@ -948,14 +1028,14 @@
     if (!keepScroll && !(page === 'about' && rest[0] === 'contact')) window.scrollTo(0, 0);
   }
   $('.nav-toggle').addEventListener('click', (e) => { const o = $('#nav').classList.toggle('open'); e.currentTarget.setAttribute('aria-expanded', String(o)); });
-  let rz, lastW = window.innerWidth; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (Math.abs(window.innerWidth - lastW) < 40) return; lastW = window.innerWidth; if (!/incident|community|forum|training|subscribe|resources|data|report|about/.test(location.hash)) route(true); }, 300); });
+  let rz, lastW = window.innerWidth; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (Math.abs(window.innerWidth - lastW) < 40) return; lastW = window.innerWidth; if (!/incident|community|forum|articles|training|subscribe|resources|data|report|about/.test(location.hash)) route(true); }, 300); });
 
   // hide photos whose source no longer loads
   document.addEventListener('error', (e) => { const t = e.target; if (t && t.tagName === 'IMG') { const tile = t.closest('.photo'); if (tile) tile.remove(); else t.style.display = 'none'; } }, true);
 
   // ---------- boot
   { const st = $('#sub-strip-form'); if (st) { st.innerHTML = signupForm('footer', true); wireSignup(st); } }
-  if (forumUrl) { const f = $('#nav-forum'); if (f) f.hidden = false; }
+  if (forumUrl) { ['#nav-forum', '#nav-articles'].forEach((s) => { const f = $(s); if (f) f.hidden = false; }); }
   { const y = new Date().getFullYear(), el = $('#copy-year'); if (el && y > 2026) el.textContent = '2026–' + y; }
   Promise.all([getJSON('data/incidents.json'), getJSON('data/stats.json').catch(() => null), getJSON('data/meta.json').catch(() => null), getJSON('data/reference/tunnel-history.json').catch(() => [])])
     .then(([inc, stats, meta, hist]) => {
