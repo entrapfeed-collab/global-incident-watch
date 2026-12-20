@@ -1,8 +1,39 @@
 [
  {
+  "id": "x-00b0779412ba3305",
+  "title": "Person gets trapped at PostNL parcel depot",
+  "summary": "Person becomes trapped at PostNL Drimble parcel depot",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWVFpVFQyVHJxSGpVcDRwS0pZUkZIV0FXcGVhZEd4VzZMdFJibllpekE1N2lmdnQyRU8xWUpPRkpUUFpBTnQtM01jRUIxTlE5aDllSWZiM280QXQ4SGV2aG8telFlN21DNy1DOXZPVVVhcHA2SGotRUt1a00zbERaWEVjY3Y4VkwzbUpLdE5TU2FKUWJGSC1jQkEtdl9FMVVzTkNla1ZLY2l5Zw?oc=5",
+  "date": "2026-12-19T22:49:44Z",
+  "first_seen": "2026-12-19T23:37:13Z",
+  "country": "Netherlands",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "lang": "nl",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Person gets trapped at PostNL parcel depot",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWVFpVFQyVHJxSGpVcDRwS0pZUkZIV0FXcGVhZEd4VzZMdFJibllpekE1N2lmdnQyRU8xWUpPRkpUUFpBTnQtM01jRUIxTlE5aDllSWZiM280QXQ4SGV2aG8telFlN21DNy1DOXZPVVVhcHA2SGotRUt1a00zbERaWEVjY3Y4VkwzbUpLdE5TU2FKUWJGSC1jQkEtdl9FMVVzTkNla1ZLY2l5Zw?oc=5",
+    "outlet": "Drimble",
+    "lang": "nl",
+    "published": "2026-12-19T22:49:44Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T00:03:30Z"
+ },
+ {
   "id": "x-4922878bb2f8c452",
-  "title": "Persoon bekneld bij ongeval in sorteercentrum PostNL Hoogeveen",
-  "summary": "Persoon bekneld bij ongeval in sorteercentrum PostNL Hoogeveen Numeppel",
+  "title": "Person trapped in accident in PostNL Hoogeveen sorting center",
+  "summary": "Person trapped in accident in PostNL Hoogeveen Numeppel sorting center",
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMV9EYTR6UFctNVk2ZUhQWmk5Yk9rSUM0azJlRlZzSUdJS0pQM0Zub0pBS0VjLVRlOEpCNG1JOTF5UnZGV2tkYUJJNVRZVTQzcEhXWW80THF2N2dhenBhdl9TTTMtUnZGeWVTTGdodm1kNnhhRDNRcWsxRnFUN2llMldSS1VDNkdPQUJV?oc=5",
   "date": "2026-12-19T22:21:56Z",
   "first_seen": "2026-12-19T22:38:59Z",
@@ -18,16 +49,17 @@
   "score": 9,
   "sources": [
    {
-    "title": "Persoon bekneld bij ongeval in sorteercentrum PostNL Hoogeveen",
+    "title": "Person trapped in accident in PostNL Hoogeveen sorting center",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMV9EYTR6UFctNVk2ZUhQWmk5Yk9rSUM0azJlRlZzSUdJS0pQM0Zub0pBS0VjLVRlOEpCNG1JOTF5UnZGV2tkYUJJNVRZVTQzcEhXWW80THF2N2dhenBhdl9TTTMtUnZGeWVTTGdodm1kNnhhRDNRcWsxRnFUN2llMldSS1VDNkdPQUJV?oc=5",
     "outlet": "Numeppel",
-    "lang": null,
+    "lang": "nl",
     "published": "2026-12-19T22:21:56Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-19T23:10:31Z"
+  "ingested": "2026-12-19T23:10:31Z",
+  "lang": "nl"
  },
  {
   "id": "x-64d824955fb0cf50",
