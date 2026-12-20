@@ -339,6 +339,33 @@
   "ingested": "2026-12-20T19:25:35Z"
  },
  {
+  "id": "t-184",
+  "title": "Winter salad vegetables in a plastic tunnel – without tilling the soil",
+  "title_original": "Zimowe warzywa na sałatki w tunelu foliowym – bez przekopywania gleby",
+  "url": "https://www.msn.com/pl-pl/jedzenie-i-picie/zdrowe-gotowanie-i-jedzenie/zimowe-warzywa-na-sa%C5%82atki-w-tunelu-foliowym-bez-przekopywania-gleby/vi-AA2jZwpT",
+  "date": "2026-12-20T11:51:45Z",
+  "last_update": "2026-12-20T11:51:45Z",
+  "country": "Poland",
+  "types": [
+   "other"
+  ],
+  "lang": "pl",
+  "sources": [
+   {
+    "title": "Winter salad vegetables in a plastic tunnel – without tilling the soil",
+    "title_original": "Zimowe warzywa na sałatki w tunelu foliowym – bez przekopywania gleby",
+    "url": "https://www.msn.com/pl-pl/jedzenie-i-picie/zdrowe-gotowanie-i-jedzenie/zimowe-warzywa-na-sa%C5%82atki-w-tunelu-foliowym-bez-przekopywania-gleby/vi-AA2jZwpT",
+    "outlet": "YouTube on MSN",
+    "lang": "pl",
+    "published": "2026-12-20T11:51:45Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-20T22:23:31Z",
+  "ingested": "2026-12-20T22:23:31Z"
+ },
+ {
   "id": "x-fcc8cd4922444dcf",
   "title": "Driver extricated from overturned vehicle after early morning crash in Menifee",
   "summary": "A driver was extricated from an overturned vehicle and hospitalized with injuries of unknown severity following a two-vehicle collision early Saturday morning. Cal Fire crews responded around 2 a.m.",
@@ -1207,7 +1234,7 @@
   "title_original": "Araklı’da tünel çıkışındaki kazada iki genç yaralandı",
   "url": "https://www.haberport.com/haber/araklida-tunel-cikisindaki-kazada-iki-genc-yaralandi/91716",
   "date": "2026-12-19T23:33:00Z",
-  "last_update": "2026-12-19T23:33:00Z",
+  "last_update": "2026-12-20T13:33:00Z",
   "country": "Turkey",
   "types": [
    "crash"
@@ -1221,12 +1248,21 @@
     "outlet": "Haberport",
     "lang": "tr",
     "published": "2026-12-19T23:33:00Z"
+   },
+   {
+    "title": "Two people were injured in the accident at the exit of the Araklı Tunnel, one of them is in serious condition.",
+    "title_original": "Araklı Tüneli çıkışındaki kazada 2 kişi yaralandı, birinin durumu ağır",
+    "url": "https://www.haberkenti.com/arakli-tuneli-cikisindaki-kazada-2-kisi-yaralandi-birinin-durumu-agir",
+    "outlet": "haberkenti.com",
+    "lang": "tr",
+    "published": "2026-12-20T13:33:00Z"
    }
   ],
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-20T19:25:35Z",
-  "ingested": "2026-12-20T19:25:35Z"
+  "ingested": "2026-12-20T19:25:35Z",
+  "tunnel": "Araklı Tunnel"
  },
  {
   "id": "x-9510458dc1f4c40e",
@@ -2359,7 +2395,7 @@
   "title_original": "Mann fährt mit Auto durch Stadtbahntunnel – Video geht viral",
   "url": "https://www.t-online.de/nachrichten/panorama/ungluecke/id_101585440/stuttgart-irrfahrt-von-auto-in-stadtbahntunnel-geht-viral.html",
   "date": "2026-12-19T04:12:00Z",
-  "last_update": "2026-12-19T07:29:00Z",
+  "last_update": "2026-12-20T11:45:00Z",
   "country": "Germany",
   "tunnel": "Stadtbahntunnel",
   "types": [
@@ -2391,6 +2427,14 @@
     "outlet": "almesasports",
     "lang": "ar",
     "published": "2026-12-19T07:29:00Z"
+   },
+   {
+    "title": "Man drives car through Stuttgart subway tunnel – video gets millions of views",
+    "title_original": "Mann fährt mit Auto durch Stuttgarter U-Bahn-Tunnel – Video wird millionenfach geklickt",
+    "url": "https://www.rnd.de/panorama/mann-faehrt-mit-auto-durch-stuttgarter-u-bahn-tunnel-video-wird-millionenfach-geklickt-GFJTREPYLZESJMFXFE2D5WIXRE.html",
+    "outlet": "RND",
+    "lang": "de",
+    "published": "2026-12-20T11:45:00Z"
    }
   ],
   "feed": "tunnel",
