@@ -623,7 +623,13 @@
     const doc = new DOMParser().parseFromString(`<div>${cooked || ''}</div>`, 'text/html');
     const img = [...doc.querySelectorAll('img')].find((i) => !/emoji|avatar|site-icon/.test(i.className) && !i.closest('.onebox-avatar'));
     doc.querySelectorAll('aside, img, .lightbox-wrapper .meta').forEach((n) => n.remove());
-    const txt = (doc.body.textContent || '').replace(/\s+/g, ' ').trim();
+    // summary = real paragraphs only: skip image captions and italic one-liners (subtitles)
+    const paras = [...doc.querySelectorAll('p')].map((q) => {
+      const t = (q.textContent || '').replace(/\s+/g, ' ').trim();
+      const em = [...q.querySelectorAll('em, i')].map((e) => e.textContent).join('').replace(/\s+/g, ' ').trim();
+      return t && em.length < t.length * 0.8 ? t : '';
+    }).filter(Boolean);
+    const txt = (paras.join(' ') || doc.body.textContent || '').replace(/\s+/g, ' ').trim();
     return { image: img ? fullUrl(img.getAttribute('src')) : '', excerpt: txt.length > 280 ? txt.slice(0, 280).replace(/\s\S*$/, '') + '…' : txt };
   }
   function loadArticles(n) {

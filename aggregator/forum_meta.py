@@ -39,7 +39,10 @@ def articles(url, cat, n):
             if not a["image"]:
                 im = re.search(r'<img(?![^>]*class="[^"]*(?:emoji|avatar|site-icon))[^>]*src="([^"]+)"', html)
                 a["image"] = im.group(1) if im else ""
-            txt = re.sub(r"<aside.*?</aside>|<[^>]+>", " ", html, flags=re.S)
+            body = re.sub(r"<aside.*?</aside>", " ", html, flags=re.S)
+            paras = [p for p in re.findall(r"<p>(.*?)</p>", body, flags=re.S)
+                     if not re.fullmatch(r"\s*(<em>.*?</em>|<i>.*?</i>|<div.*|<img[^>]*>|<a[^>]*><img.*)\s*", re.sub(r"<br\s*/?>", "", p), flags=re.S)]
+            txt = re.sub(r"<[^>]+>", " ", " ".join(paras) or body)
             txt = re.sub(r"\s+", " ", txt.replace("&amp;", "&").replace("&nbsp;", " ").replace("&#39;", "'").replace("&quot;", '"')).strip()
             a["excerpt"] = txt[:280] + ("…" if len(txt) > 280 else "")
         except Exception:
