@@ -200,6 +200,103 @@
   "ingested": "2026-12-20T07:36:29Z"
  },
  {
+  "id": "x-ecf1bcb1734a2ce1",
+  "title": "Accident in the roundabout: Four injured on Airportallee",
+  "summary": "Four people were injured in an accident in the roundabout at Airportallee and Schmedehausener Straße. The fire department had to free a trapped passenger.",
+  "url": "https://www.wn.de/muensterland/kreis-steinfurt/greven/unfall-im-kreisverkehr-vier-verletzte-an-der-airportallee-3764120?pid=true&ueg=default",
+  "date": "2026-12-20T00:47:00Z",
+  "first_seen": "2026-12-20T08:49:16Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://asc-images.forward-publishing.io/2026/12/20/e2ae36cf-4806-4dcd-889f-25861866a606.jpg?rect=150%2C0%2C1620%2C1080&w=1024&auto=compress%2Cformat",
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Accident in the roundabout: Four injured on Airportallee",
+    "url": "https://www.wn.de/muensterland/kreis-steinfurt/greven/unfall-im-kreisverkehr-vier-verletzte-an-der-airportallee-3764120?pid=true&ueg=default",
+    "outlet": "Westfälische Nachrichten",
+    "lang": "de",
+    "published": "2026-12-20T00:47:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T09:16:13Z"
+ },
+ {
+  "id": "x-8c94c93bc6090c5b",
+  "title": "BavariaTwo seriously injured after accident on the B15",
+  "summary": "A car skids and a second car overturns. The fire department has to free two trapped people from the wreckage.",
+  "url": "https://www.n-tv.de/regionales/bayern/Zwei-Schwerverletzte-nach-Unfall-auf-der-B15-id31664873.html",
+  "date": "2026-12-20T00:25:00Z",
+  "first_seen": "2026-12-20T08:49:15Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://www.n-tv.de/img/31664872/1797755115/Img_16_9/1200/image.jpg",
+  "lang": "de",
+  "score": 9,
+  "sources": [
+   {
+    "title": "BavariaTwo seriously injured after accident on the B15",
+    "url": "https://www.n-tv.de/regionales/bayern/Zwei-Schwerverletzte-nach-Unfall-auf-der-B15-id31664873.html",
+    "outlet": "n-tv.de",
+    "lang": "de",
+    "published": "2026-12-20T00:25:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T09:16:13Z"
+ },
+ {
+  "id": "x-c835715048547ae2",
+  "title": "Accident in Neu-Ulm: 87-year-old crashes his motorhome into a tree",
+  "summary": "An old driver loses control of his motorhome. The man is trapped inside the vehicle and has to be freed by the fire department.",
+  "url": "https://www.frankenpost.de/inhalt.unfall-in-neu-ulm-87-jaehriger-rast-mit-wohnmobil-gegen-baum.5d6f5a20-340b-436d-ade3-24ee8c7e00f2.html",
+  "date": "2026-12-20T00:08:00Z",
+  "first_seen": "2026-12-20T08:49:18Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://www.frankenpost.de/media.media.c05e8f6a-6541-4f3d-bc55-14d9881ca537.original1024.jpg",
+  "lang": "de",
+  "score": 13,
+  "sources": [
+   {
+    "title": "Accident in Neu-Ulm: 87-year-old crashes his motorhome into a tree",
+    "url": "https://www.frankenpost.de/inhalt.unfall-in-neu-ulm-87-jaehriger-rast-mit-wohnmobil-gegen-baum.5d6f5a20-340b-436d-ade3-24ee8c7e00f2.html",
+    "outlet": "Frankenpost",
+    "lang": "de",
+    "published": "2026-12-20T00:08:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T09:16:13Z"
+ },
+ {
   "id": "x-9510458dc1f4c40e",
   "title": "Two seriously injured after accident on the B15",
   "summary": "A car skids and a second car overturns. The fire department has to free two trapped people from the wreckage.",
@@ -1775,6 +1872,36 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-19T07:32:38Z",
   "ingested": "2026-12-19T07:32:38Z"
+ },
+ {
+  "id": "x-36417f7e2f1835cc",
+  "title": "Vehicle extrication incident on West Case Road, Columbus OH",
+  "summary": "Vehicle extrication incident on West Case Road, Columbus OH NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa2gzR19sWkgtZ25mQnBhSnJVTVdTV0V4MnFkLXBCYkowSTBmbGtGeHQxU01NOThDX2NuazkyV2RkZG5uSTZZWUFPSjc0RXBVaGQ4czJLS205SmhfYk05VnJyZ3BEa0ZGakRPWHphTmFrUlpIV2x0WXhyenZpaVpoRFY3bFUwUG85eEhjRU5PZGlVa0hROXJFZ09CTGFSZkQ1U1BXb0E0VzdFbWlpc0dXazY3T3E4RDlUYTM0bFpB?oc=5",
+  "date": "2026-12-18T23:42:26Z",
+  "first_seen": "2026-12-20T08:49:02Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extrication"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Vehicle extrication incident on West Case Road, Columbus OH",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa2gzR19sWkgtZ25mQnBhSnJVTVdTV0V4MnFkLXBCYkowSTBmbGtGeHQxU01NOThDX2NuazkyV2RkZG5uSTZZWUFPSjc0RXBVaGQ4czJLS205SmhfYk05VnJyZ3BEa0ZGakRPWHphTmFrUlpIV2x0WXhyenZpaVpoRFY3bFUwUG85eEhjRU5PZGlVa0hROXJFZ09CTGFSZkQ1U1BXb0E0VzdFbWlpc0dXazY3T3E4RDlUYTM0bFpB?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-18T23:42:26Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T09:16:13Z"
  },
  {
   "id": "t-164",
