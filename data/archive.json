@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-e53deda6d280513d",
+  "title": "Arezzo, the car overturns and gets stuck in the passenger compartment: 42-year-old in hospital",
+  "summary": "Arezzo, the car overturns and gets stuck in the passenger compartment: 42-year-old in hospital Il Tirreno",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSlRhVTN1MWIzbkhUR2N5bVJjdmI1S0E4WHNpbzg1Q1MzUDUxcHl3bXZjUjU5bF96cXNKSmNnQXZhUi0yckdTbEFLcDRSY0FCcW5rOGdrb2dCaVMxVDFHVHNzU0pITEtWSXNWRXRjR1NmNXMyVUliVDE2OVk0NmtpOUlGYi1mckp2dElwcVFLT1JJdU1BbG9hVXRkZVplT1ljbWZwQmZSUkswOElvS0dzZnhyN1YxdG5ENFlEMl8wUmxIRElUaXFEbF9rZElwU0tSLWVmei0tRnk3Zw?oc=5",
+  "date": "2026-12-20T12:44:00Z",
+  "first_seen": "2026-12-20T12:55:35Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat"
+  ],
+  "lang": "it",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Arezzo, the car overturns and gets stuck in the passenger compartment: 42-year-old in hospital",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSlRhVTN1MWIzbkhUR2N5bVJjdmI1S0E4WHNpbzg1Q1MzUDUxcHl3bXZjUjU5bF96cXNKSmNnQXZhUi0yckdTbEFLcDRSY0FCcW5rOGdrb2dCaVMxVDFHVHNzU0pITEtWSXNWRXRjR1NmNXMyVUliVDE2OVk0NmtpOUlGYi1mckp2dElwcVFLT1JJdU1BbG9hVXRkZVplT1ljbWZwQmZSUkswOElvS0dzZnhyN1YxdG5ENFlEMl8wUmxIRElUaXFEbF9rZElwU0tSLWVmei0tRnk3Zw?oc=5",
+    "outlet": "Il Tirreno",
+    "lang": "it",
+    "published": "2026-12-20T12:44:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T13:31:40Z"
+ },
+ {
   "id": "x-7c138cf86b11d2c0",
   "title": "Santa Ana: Officer Injured, Civilian Trapped Following Crash Involving Police Vehicle",
   "summary": "Santa Ana: Officer Injured, Civilian Trapped Following Crash Involving Police Vehicle County News Service",
@@ -28,6 +58,37 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-20T12:12:53Z"
+ },
+ {
+  "id": "x-7a8cd1110ca0d635",
+  "title": "Crashed car and stuck driver - accident on the route between Lubawa and Nowe Miasto!",
+  "summary": "The Sunday morning before Christmas begins anxiously on the roads of our region. In Rakowice, on national road number 15, an accident occurred",
+  "url": "https://www.infoilawa.pl/aktualnosci/item/83920-rozbite-auto-i-zakleszczony-kierowca-wypadek-na-trasie-miedzy-lubawa-a-nowym-miastem",
+  "date": "2026-12-20T07:35:00Z",
+  "first_seen": "2026-12-20T12:55:37Z",
+  "country": "Poland",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "zakleszcz"
+  ],
+  "image": "http://www.infoilawa.pl/img/artykuly/83920_rozbite-auto-i-zakleszczony-kierowca-wypad_1.jpg",
+  "lang": "pl",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Crashed car and stuck driver - accident on the route between Lubawa and Nowe Miasto!",
+    "url": "https://www.infoilawa.pl/aktualnosci/item/83920-rozbite-auto-i-zakleszczony-kierowca-wypadek-na-trasie-miedzy-lubawa-a-nowym-miastem",
+    "outlet": "Info Iława",
+    "lang": "pl",
+    "published": "2026-12-20T07:35:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T13:31:40Z"
  },
  {
   "id": "x-5156ac4921aff571",
@@ -175,6 +236,34 @@
   "ingested": "2026-12-20T07:36:29Z"
  },
  {
+  "id": "t-177",
+  "title": "Construction of the Machi-ri Tunnel in Buk-myeon, Yeongwol-gun, suspended due to \"inconvenience to residents\"... Concerns about road safety during winter",
+  "title_original": "영월군 북면 마치리 터널 공사 중단 \"주민 불편\"… 겨울철 도로 안전 우려",
+  "url": "https://www.gwunion.co.kr/news/articleView.html?idxno=28634",
+  "date": "2026-12-20T04:06:00Z",
+  "last_update": "2026-12-20T04:06:00Z",
+  "country": "South Korea",
+  "tunnel": "Machi-ri Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "Construction of the Machi-ri Tunnel in Buk-myeon, Yeongwol-gun, suspended due to \"inconvenience to residents\"... Concerns about road safety during winter",
+    "title_original": "영월군 북면 마치리 터널 공사 중단 \"주민 불편\"… 겨울철 도로 안전 우려",
+    "url": "https://www.gwunion.co.kr/news/articleView.html?idxno=28634",
+    "outlet": "gwunion",
+    "lang": "ko",
+    "published": "2026-12-20T04:06:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-20T13:31:40Z",
+  "ingested": "2026-12-20T13:31:40Z"
+ },
+ {
   "id": "e-192",
   "title": "特斯拉Cybercab以2.999萬美元（約99萬新台幣）開放私人買家，德州車禍考驗無人駕駛布局",
   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QWjllcGFfcFVXRU1tbWhzS2JmalV1VE1UeXhQTC13WXJydFBLWG55d2NNUkRVeUczX2J5SEs0MmpCVEg5N3FyVW5Bd1hkeW5jWXdVXzBaejNlWXp2d3NWbVptVnlNby0xVGdiOTJkY3N4XzFucjVadjVn?oc=5",
@@ -259,6 +348,38 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-20T07:36:29Z",
   "ingested": "2026-12-20T07:36:29Z"
+ },
+ {
+  "id": "x-c0bea4e37d6f9603",
+  "title": "Four injured in an accident at the roundabout in Greven",
+  "summary": "Four people were injured in an accident in Greven on Saturday evening. The fire department had to free a trapped passenger.",
+  "url": "https://ms-aktuell.de/region/unfall-greven-kreisverkehr-airportallee/",
+  "date": "2026-12-20T03:30:00Z",
+  "first_seen": "2026-12-20T12:55:28Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://ms-aktuell.de/wp-content/uploads/2026/12/Feuerwehr-Geraet-MarIna-Zvada-28495265.jpg",
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Four injured in an accident at the roundabout in Greven",
+    "url": "https://ms-aktuell.de/region/unfall-greven-kreisverkehr-airportallee/",
+    "outlet": "Münster Aktuell",
+    "lang": "de",
+    "published": "2026-12-20T03:30:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T13:31:40Z"
  },
  {
   "id": "x-ecf1bcb1734a2ce1",
@@ -837,6 +958,34 @@
   "ingested": "2026-12-19T19:20:43Z"
  },
  {
+  "id": "t-178",
+  "title": "Simulated emergency in the Casacastalda tunnel, a new test for the emergency services of the Umbria 1 Local Health Authority",
+  "title_original": "Emergenza simulata nella galleria di Casacastalda, nuova prova per i soccorsi dell’Usl Umbria 1",
+  "url": "https://gualdonews.it/2026/12/19/emergenza-simulata-nella-galleria-di-casacastalda-nuova-prova-per-i-soccorsi-dellusl-umbria-1/",
+  "date": "2026-12-19T11:18:00Z",
+  "last_update": "2026-12-19T11:18:00Z",
+  "country": "Italy",
+  "tunnel": "Galleria Casacastalda",
+  "types": [
+   "crash"
+  ],
+  "lang": "it",
+  "sources": [
+   {
+    "title": "Simulated emergency in the Casacastalda tunnel, a new test for the emergency services of the Umbria 1 Local Health Authority",
+    "title_original": "Emergenza simulata nella galleria di Casacastalda, nuova prova per i soccorsi dell’Usl Umbria 1",
+    "url": "https://gualdonews.it/2026/12/19/emergenza-simulata-nella-galleria-di-casacastalda-nuova-prova-per-i-soccorsi-dellusl-umbria-1/",
+    "outlet": "gualdonews",
+    "lang": "it",
+    "published": "2026-12-19T11:18:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-20T13:31:40Z",
+  "ingested": "2026-12-20T13:31:40Z"
+ },
+ {
   "id": "x-e9b565e463c85a26",
   "title": "Man trapped in car crash in Thalgau, three injured, some seriously",
   "summary": "Serious traffic accident on Friday evening on Fuschler Straße (L227) in Thalgau: Three men between the ages of 23 and 26 were injured, two of them seriously. One person had to be freed from the wreckage by the fire department using hydraulic rescue equipment.",
@@ -1234,6 +1383,35 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-19T09:17:04Z"
+ },
+ {
+  "id": "e-195",
+  "title": "Key facts: Tesla's appeal stalls; EU clears supervised FSD; taxi ops paused after crash",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdDRWV3ViYV82U1R1LVVhanN5MmZqQjhPMEhTelBZcExPdExuM3Y0SF9QNFdvZndaVjBiRTN5UXVxTWtQVDhqdzBWNkR4c0ZERXNGVnJsYWgxekFCSDdXWVpMSGhmWkJlMGN6VUNtZWZIRU1KWDczVmRaNm1Dd0F6TnVfNVNiaFJ3MmlaanBNcEVDbFJqdkVnZy11Umx2d2x6bjdzYzRQS1hCUHcycDJTQ0lUOWlOM3JFNkJmMGNhaUVrUmlwc3hVLXdyZWdEU0dKNW5zcXVPaHpFZUNMQ0cw?oc=5",
+  "date": "2026-12-19T08:00:00Z",
+  "last_update": "2026-12-19T08:00:00Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Key facts: Tesla's appeal stalls; EU clears supervised FSD; taxi ops paused after crash",
+    "title_original": "Key facts: Tesla's appeal stalls; EU clears supervised FSD; taxi ops paused after crash",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdDRWV3ViYV82U1R1LVVhanN5MmZqQjhPMEhTelBZcExPdExuM3Y0SF9QNFdvZndaVjBiRTN5UXVxTWtQVDhqdzBWNkR4c0ZERXNGVnJsYWgxekFCSDdXWVpMSGhmWkJlMGN6VUNtZWZIRU1KWDczVmRaNm1Dd0F6TnVfNVNiaFJ3MmlaanBNcEVDbFJqdkVnZy11Umx2d2x6bjdzYzRQS1hCUHcycDJTQ0lUOWlOM3JFNkJmMGNhaUVrUmlwc3hVLXdyZWdEU0dKNW5zcXVPaHpFZUNMQ0cw?oc=5",
+    "outlet": "TradingView",
+    "lang": "en",
+    "published": "2026-12-19T08:00:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-20T13:31:40Z",
+  "ingested": "2026-12-20T13:31:40Z"
  },
  {
   "id": "e-190",
@@ -2131,6 +2309,34 @@
   "ingested": "2026-12-20T01:31:49Z"
  },
  {
+  "id": "e-196",
+  "title": "Amar Parajuli, former administrator of Narayani Vidya Mandir, died after his EV caught fire while driving.",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLVNlV3RCYWdlWmp3MldCR2Z4NUxVclFTX1Y4RFFtLVhjanlLVlloU0JpN2tKQ01MN0tXRlNiU0FlTGdaMzVrNlhMTnI2VWtWNENxYUhldzRvWXh6cEV3dUMxU3ltcjdKWmdndERpakxuR3ZfeVVXNE0xVjhUbHB5bkhjODl0d3ZsQnBHSjc3cms?oc=5",
+  "date": "2026-12-18T22:37:33Z",
+  "last_update": "2026-12-18T22:37:33Z",
+  "country": "Singapore",
+  "category": "passenger EV",
+  "types": [
+   "fire while driving"
+  ],
+  "primary_type": "fire while driving",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Amar Parajuli, former administrator of Narayani Vidya Mandir, died after his EV caught fire while driving.",
+    "title_original": "Amar Parajuli, former administrator of Narayani Vidya Mandir, died after his EV caught fire while driving.",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLVNlV3RCYWdlWmp3MldCR2Z4NUxVclFTX1Y4RFFtLVhjanlLVlloU0JpN2tKQ01MN0tXRlNiU0FlTGdaMzVrNlhMTnI2VWtWNENxYUhldzRvWXh6cEV3dUMxU3ltcjdKWmdndERpakxuR3ZfeVVXNE0xVjhUbHB5bkhjODl0d3ZsQnBHSjc3cms?oc=5",
+    "outlet": "TechPana",
+    "lang": "en",
+    "published": "2026-12-18T22:37:33Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-20T13:31:40Z",
+  "ingested": "2026-12-20T13:31:40Z"
+ },
+ {
   "id": "e-185",
   "title": "Aion Y EV fire incident in Bharatpur: CG Motors' commitment to support impartial investigation",
   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MX3hXN1ZxLTZZTVc1WXlDLWlmelVJQ0NLVFBCUU9TNnQ4N2Fic1NWb21fUUNoYllwYWxfVXlFNmo4ejNGTTVTMzV1cGstdnF2TERLVW9oUmltb0NrUXFORm81amFPUEhjczRFS1dnWQ?oc=5",
@@ -2337,7 +2543,7 @@
   "title": "Driverless Tesla Cybercab crashes on RM 620 in Round Rock; no one hurt",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTHBnQVdXdFBaU05tNGpJQVY5eTMzQ1dYSVQydmUxNE00ZWlIeGcyaVB1WnFDLUI0X25JY3dQcC1aTTV6eW5mV0hkMGIyaFUzT1A2Vi1VTDNQRWwydkJ1SDZXNllVT0dtekF3X0RxaTJHTkszZlYySXJsQldsMUZ0ZjBkRXFzSllxejF2Nk5BemFiVk5wb2NfN2pRMlNCYW9SZTZiNg?oc=5",
   "date": "2026-12-18T16:22:15Z",
-  "last_update": "2026-12-19T02:15:08Z",
+  "last_update": "2026-12-20T01:30:59Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -2370,6 +2576,14 @@
     "outlet": "Hoodline",
     "lang": "en",
     "published": "2026-12-19T02:15:08Z"
+   },
+   {
+    "title": "Tesla Hentikan Robotaxi Round Rock Usai Cybercab Kecelakaan",
+    "title_original": "Tesla Hentikan Robotaxi Round Rock Usai Cybercab Kecelakaan",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZWnVkVGtmaFpWVmMxSzZaUXRwbjVGN2JxZ2gxVTc2bm84cWYtSURFU3ZhNXZheXUzSEszaHMwc1NMNFNqdzhTNWhoOE8zQ2U1TFB2YUNtTWNOWUtxZkMySVlfNUd3VEJvZVBicUtjdG16Mmds?oc=5",
+    "outlet": "MediaKompeten",
+    "lang": "id",
+    "published": "2026-12-20T01:30:59Z"
    }
   ],
   "feed": "ev",
@@ -4250,8 +4464,8 @@
  {
   "id": "e-182",
   "title": "Mobil BYD Diduga Terbakar Saat Menggunakan Flash Charging",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdlZhNUlvN0RnSjJ5VDJjaUdyOGRNV3JFUFRpdmtERjhVcEswaVlkT2xaa0lMQ1h3aE43Qmc4YmFTbVY2blhBWFlnYlNzVE52UW5za3lVRHVCMklNbmpJNHFUVmVXelZ2aWFXVVM4YzVIaG9PZm9UaXRBRVhTendma3pPZDE?oc=5",
-  "date": "2026-12-18T00:12:08Z",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLUdMNlBHQ0pSUmREWWZtaFFxRjl3NXF6ZmdPZHJzR21GYUV0aDgwWmZ1bFp2TlJ1ODVra2MzZGI5eVZnUzZ5d19GUWpnMTF4a1k5RUJTekRDeDRDemVGMVVqSVFpT3YzMGlRMWpnRHQxbzM4elZnenNvd2VOVUE5bDBsaEp0NllNSEN0Njgzb3ZSRUxTd2c?oc=5",
+  "date": "2026-12-18T00:09:43Z",
   "last_update": "2026-12-18T09:34:51Z",
   "country": "Indonesia",
   "category": "passenger EV",
@@ -4263,12 +4477,28 @@
   "lang": "id",
   "sources": [
    {
+    "title": "Mobil BYD Diduga Terbakar Saat Mengisi Daya di Stasiun Flash Charging",
+    "title_original": "Mobil BYD Diduga Terbakar Saat Mengisi Daya di Stasiun Flash Charging",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLUdMNlBHQ0pSUmREWWZtaFFxRjl3NXF6ZmdPZHJzR21GYUV0aDgwWmZ1bFp2TlJ1ODVra2MzZGI5eVZnUzZ5d19GUWpnMTF4a1k5RUJTekRDeDRDemVGMVVqSVFpT3YzMGlRMWpnRHQxbzM4elZnenNvd2VOVUE5bDBsaEp0NllNSEN0Njgzb3ZSRUxTd2c?oc=5",
+    "outlet": "gadget.qoo10.co.id",
+    "lang": "id",
+    "published": "2026-12-18T00:09:43Z"
+   },
+   {
     "title": "Mobil BYD Diduga Terbakar Saat Menggunakan Flash Charging",
     "title_original": "Mobil BYD Diduga Terbakar Saat Menggunakan Flash Charging",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdlZhNUlvN0RnSjJ5VDJjaUdyOGRNV3JFUFRpdmtERjhVcEswaVlkT2xaa0lMQ1h3aE43Qmc4YmFTbVY2blhBWFlnYlNzVE52UW5za3lVRHVCMklNbmpJNHFUVmVXelZ2aWFXVVM4YzVIaG9PZm9UaXRBRVhTendma3pPZDE?oc=5",
     "outlet": "Peradaban.id",
     "lang": "id",
     "published": "2026-12-18T00:12:08Z"
+   },
+   {
+    "title": "Mobil BYD Diduga Terbakar Saat Terhubung Flash Charging di China",
+    "title_original": "Mobil BYD Diduga Terbakar Saat Terhubung Flash Charging di China",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNFJrNFo2b1htQ1B6a1FIemxLZHpLMkJNT2ZUTlJVS0xxVEZxN3ZBOTBkeUpCQlEzMzBkY2JzTkl5emxMZkdDU1JTY3NxY2VUZF9vWjdVSE1CaUd4aEh5S2pIVkVyMjZxZk1fRHRpTHY5cUNEME9fSkdSZGIyQXY0UTQ3MmFyR2hFVVV6T2tpMm8?oc=5",
+    "outlet": "gadget.qoo10.co.id",
+    "lang": "id",
+    "published": "2026-12-18T00:38:40Z"
    },
    {
     "title": "Dugaan Kebakaran BYD Saat Flash Charging Picu Sorotan",
@@ -4315,6 +4545,35 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-18T08:32:20Z"
+ },
+ {
+  "id": "e-198",
+  "title": "테슬라·코스트코 등 장애인 고용의무 불이행…노동부, 기관·기업 267곳 명단 공개",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93UkhFeW5oTjc4ZUNVZzVZOTJsdFVTQi04eTNrM2VKWm1FNUdXN0FuYmZqYl8wZXQzWXg5bUNjR3F4MmIyeEY5bVpKUnhCMFM4MktFeDl0MWpEQdIBWEFVX3lxTE1laVFrSkRTUTNqZmpGb0w3aGZBTU1tS0ZiTW5WWnlrV0JsUEVCMW1icm4xZHNlN1RjY0FoT2RzS3dxSnYyU2JkYmMwVFB6RVBqdnc4WDNIbUw?oc=5",
+  "date": "2026-12-18T00:00:00Z",
+  "last_update": "2026-12-18T00:00:00Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Tesla",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "테슬라·코스트코 등 장애인 고용의무 불이행…노동부, 기관·기업 267곳 명단 공개",
+    "title_original": "테슬라·코스트코 등 장애인 고용의무 불이행…노동부, 기관·기업 267곳 명단 공개",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93UkhFeW5oTjc4ZUNVZzVZOTJsdFVTQi04eTNrM2VKWm1FNUdXN0FuYmZqYl8wZXQzWXg5bUNjR3F4MmIyeEY5bVpKUnhCMFM4MktFeDl0MWpEQdIBWEFVX3lxTE1laVFrSkRTUTNqZmpGb0w3aGZBTU1tS0ZiTW5WWnlrV0JsUEVCMW1icm4xZHNlN1RjY0FoT2RzS3dxSnYyU2JkYmMwVFB6RVBqdnc4WDNIbUw?oc=5",
+    "outlet": "아주경제",
+    "lang": "ko",
+    "published": "2026-12-18T00:00:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-20T13:31:40Z",
+  "ingested": "2026-12-20T13:31:40Z"
  },
  {
   "id": "x-d56fd58e4ef49305",
@@ -4444,7 +4703,7 @@
   "title": "Tesla Employee Killed In PA Paraglider Crash, Brother In ICU As Family Mourns",
   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLWphZlpuc0FXWFJtaWFtUnJwVVdZSnUxQmU3NUZGcTlldU95ZlQ1YWI3UzdtN09qZFJsTUFsMDBvZnFNQTdmdU8xZW5hWTdkYndIcE5lVmhBYmFVdkNpQnlBS0gxY3hLcmtnNy11LXRoVXk4ckNJWHJuTml2YU1KMlVEOW50RXFVemdPY3lENnR1Sjh5WE1BdkozN2NsSnFvVTRXdS1TYXV2UDNfcVVsWjBDbnRHb3RJaTBsbl9oQ0YzVWJhVjIzanJiY3dsSWxU?oc=5",
   "date": "2026-12-17T21:50:07Z",
-  "last_update": "2026-12-17T21:50:07Z",
+  "last_update": "2026-12-20T13:00:00Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -4461,6 +4720,14 @@
     "outlet": "NewsBreak: Local News & Alerts",
     "lang": "en",
     "published": "2026-12-17T21:50:07Z"
+   },
+   {
+    "title": "Army Staff Sergeant Survives PA Paraglider Crash That Killed His Brother, A Tesla Employee",
+    "title_original": "Army Staff Sergeant Survives PA Paraglider Crash That Killed His Brother, A Tesla Employee",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT3VwbWFEczZfdnZEUk9SMWhnYXdHNnYtUHBsZ0VyVnIxUHU4RUYxdU9RNlRENlhNTzdaM3B1MmZIdlh6RU5Ja28yODhoNmtXXzZlSktteWhkUVRxeEk0RE9DWUR3eExDcmF2cUFIR2NkeEVvN0hoNXJvbF9JRW0wMVVPYzQ0QVhHTFNyaHU1SQ?oc=5",
+    "outlet": "DailyVoice.com",
+    "lang": "en",
+    "published": "2026-12-20T13:00:00Z"
    }
   ],
   "feed": "ev",
@@ -11890,7 +12157,7 @@
   "title": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xclZIa21kR3Fhd0laWHFsWVlITUdwa3pjM0d4cjNwSVVhYXAtNFgzM1BjRWdvNWRUYWN1dENMNUc1aVdYQl9MalYycHloYVp0aHgzenc3QVpoMTZ6a0d1SA?oc=5",
   "date": "2026-12-15T04:00:00Z",
-  "last_update": "2026-12-18T18:09:00Z",
+  "last_update": "2026-12-20T12:43:28Z",
   "country": "China",
   "category": "passenger EV",
   "types": [
@@ -12548,6 +12815,14 @@
     "outlet": "Tinxe.vn",
     "lang": "vi",
     "published": "2026-12-18T18:09:00Z"
+   },
+   {
+    "title": "Incendio de 320 coches BYD en el puerto de Gijón",
+    "title_original": "Incendio de 320 coches BYD en el puerto de Gijón",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObGtYZXV5WkJhd3JvdlpwS0tGRXl0a3NGWkM3cUlfbF9YNGlQNmZydDZNdl9RRW9iSmcxOWQzYWN5Y1ZCUHo1M0pDQjNmTFZrU2p4YVExbzdOWGJBNTNqbzhpVWgxdWFxSWFEdXhWTlFVVTN5SE92OTRtUzV1QnRKN1dKajg4QTBjTjJUTUQ2eDhhYW51dmQ3djV3bWF2SWVESGZxa0FlbmxSWXdyM29oOXJQZWZsby1MUWfSAb8BQVVfeXFMT3NkWllUd2p1dXpCaGNvY2NxUGFEaUs0MF9veno0UjZlWXE4MlBDRVNRUlN3djFJMTY0b3dUVmhmaXFwQ0p1MzQ4anZ1bFZMN2JWRDRzQTd2T1Vta2Rfc1dvZWVfUFB3SkxhX0lkTGR6VHRKb25QYVVrcGhfczR1Wjh2MDFxWnhQOHl2aGQ3eUFMN3lxXzNGWHVmQ3pSZHRVdDhWZ3JPVjlDUmhCUGN0eTg4NnJDZFJ5cXdtWGkyekU?oc=5",
+    "outlet": "MUNDIARIO",
+    "lang": "es",
+    "published": "2026-12-20T12:43:28Z"
    }
   ],
   "feed": "ev",
@@ -15319,6 +15594,14 @@
     "outlet": "BeritaJejaring.co.id",
     "lang": "en",
     "published": "2026-12-17T22:15:00Z"
+   },
+   {
+    "title": "Deputies seek video after deadly Tesla, motorcycle crash in West Palm Beach",
+    "title_original": "Deputies seek video after deadly Tesla, motorcycle crash in West Palm Beach",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWl8tR0tzMW5ZRTBvbk9sT09WZlJmc0t3RjlDVEVzd1hFTGw3VmE3TkgzVnpETEVYRTFrX2VXMDN4LUdaYU1LSnpmQk9KU0lCbnhuX3ZMcVV3amtyb1JjeGVRUG5UcEFWS2pOWFRsUmt5LWdfWWFnWVpxSXFTUXkwSEtSMnA0N2ZMY003NXZKZHMzY094Rk9hdFFvTEJ3ak5UeDQ0aldlVENFY0owNV92S3BVc2xMRFVyWFE?oc=5",
+    "outlet": "cw34.com",
+    "lang": "en",
+    "published": "2026-12-18T01:22:01Z"
    },
    {
     "title": "Tesla Cybercab: Unfall in Texas und App-Sperren",
