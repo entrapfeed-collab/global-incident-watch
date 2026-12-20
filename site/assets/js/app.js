@@ -268,6 +268,7 @@
         <div>
           <div class="map-box" id="home-map"></div>
           <div class="map-legend">${FEED_ORDER.map((f) => `<span><span class="dot" style="background:${FEEDS[f].color}"></span>${esc(FEEDS[f].long)}</span>`).join('')}<span>Circle size = incidents. Last 30 days.</span></div>
+          <div id="hero-article"></div>
         </div>
       </div>
       <div class="ticker" aria-label="Newest incidents"><div class="ticker-in">
@@ -312,6 +313,7 @@
 
     const recent = D.incidents.filter((r) => ageDays(r) <= 30);
     const list = mountList($('#home-list'), D.incidents, { feedChips: true, days: 7 });
+    heroArticle($('#hero-article'));
     articlesBlock($('#home-articles'), { n: 3, home: true });
     forumPanel($('#home-forum'), { per: 5, title: 'Latest from the forum', hint: 'What responders are discussing on the GIW Responder Forum' });
     drawMap($('#home-map'), recent, (c) => { list.setCountry(c); $('#latest').scrollIntoView(); });
@@ -667,6 +669,24 @@
       el.innerHTML = `<div class="section-head"><div><h2>Articles &amp; discussion</h2><p>Lessons learned, tactics and questions for the responder community. Read, then tell us how your department handles it.</p></div>
           <div class="forum-btns"><a class="btn ghost" href="#/articles">All articles</a></div></div>
         <div class="articles">${rows.map((a, i) => articleCard(a, home && i === 0)).join('')}</div>`;
+    });
+  }
+  // newest article, featured in the hero; drawn from the hourly snapshot first so it shows instantly
+  function heroArticle(el) {
+    if (!el || !forumUrl) return;
+    const draw = (a) => {
+      if (!a || !el.isConnected) return;
+      const img = safeUrl(a.image);
+      el.innerHTML = `<a class="hero-article" href="#/articles/${esc(String(a.id))}">
+        ${img ? `<span class="ha-img"><img src="${esc(img)}" alt="" referrerpolicy="no-referrer"></span>` : ''}
+        <span class="ha-body"><span class="ha-kicker">New article</span><span class="ha-title">${esc(a.title)}</span>
+        ${a.excerpt ? `<span class="ha-ex">${esc(a.excerpt)}</span>` : ''}
+        <span class="ha-meta">${a.replies ? plural(a.replies, 'reply') : 'Be the first to comment'} &middot; Read &amp; discuss &rarr;</span></span></a>`;
+    };
+    loadForum().then((meta) => {
+      const snap = ((meta.categories || {}).articles || {}).topics || [];
+      if (snap[0]) draw(snap[0]);
+      loadArticles(1).then(({ rows }) => { if (rows[0]) draw(rows[0]); });
     });
   }
   function viewArticles() {
