@@ -1,5 +1,205 @@
 [
  {
+  "id": "e-188",
+  "title": "Tesla-Woche 51/26: FSD für EU, Grünheide auf Kapazität, Cybercab-Crash, Aus für Wallbox",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUk5QU3pwbkhOWEE1U3hHVEpSTDZDV2FoZlNCVVNaaGNSN2REak5MRkFiMmZlMV92X3FXNWRfZ2ZJUGlLczBlcFlrNnk1X1JFTWxVYmNBTGdTTktMYzBxWXI0S1JBZ0NiRE8tYlJYSHZWZkNVS0xyRHo0SDVUTWd3dmpjc1V0RDd6MEoxcElpby13UHM3dGdQeGtaMkhFREHSAaQBQVVfeXFMTUhXdnBIZk9JZ3hGdWw4UVRjanl2dlF5bURXVy1aSm03eHVJTjZ0T0pSbVVWeE44bVJyZ3o2ZlpNakVqcEhXNmF3XzZ2cHFtTHUtcHI1LXVGNFdIVUNIcm9sZUVUZ2V5RDhIZEtPTk90ZVAtdnB4RjBxNXdCVGFxRThkMnB3MDJ4N0Q2SjVtUnZMcXJkR0ZjMjM2QjdxVktxRjdRMmg?oc=5",
+  "date": "2026-12-20T06:24:53Z",
+  "last_update": "2026-12-20T06:24:53Z",
+  "country": "Germany",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Tesla-Woche 51/26: FSD für EU, Grünheide auf Kapazität, Cybercab-Crash, Aus für Wallbox",
+    "title_original": "Tesla-Woche 51/26: FSD für EU, Grünheide auf Kapazität, Cybercab-Crash, Aus für Wallbox",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUk5QU3pwbkhOWEE1U3hHVEpSTDZDV2FoZlNCVVNaaGNSN2REak5MRkFiMmZlMV92X3FXNWRfZ2ZJUGlLczBlcFlrNnk1X1JFTWxVYmNBTGdTTktMYzBxWXI0S1JBZ0NiRE8tYlJYSHZWZkNVS0xyRHo0SDVUTWd3dmpjc1V0RDd6MEoxcElpby13UHM3dGdQeGtaMkhFREHSAaQBQVVfeXFMTUhXdnBIZk9JZ3hGdWw4UVRjanl2dlF5bURXVy1aSm03eHVJTjZ0T0pSbVVWeE44bVJyZ3o2ZlpNakVqcEhXNmF3XzZ2cHFtTHUtcHI1LXVGNFdIVUNIcm9sZUVUZ2V5RDhIZEtPTk90ZVAtdnB4RjBxNXdCVGFxRThkMnB3MDJ4N0Q2SjVtUnZMcXJkR0ZjMjM2QjdxVktxRjdRMmg?oc=5",
+    "outlet": "Teslamag.de",
+    "lang": "de",
+    "published": "2026-12-20T06:24:53Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-20T07:36:29Z",
+  "ingested": "2026-12-20T07:36:29Z"
+ },
+ {
+  "id": "e-183",
+  "title": "Electric vehicle fire spreads to house in Harrogate",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMlB0bTdlZW9IbmRXU2cyUGtJWFR2Uy1tSDZmSHRiNHBhTVJkb1I1aVQzVWwtMkczOXRHRGlPTE1IWmlfRnBOazM3VE5NNVlmQVlOdEZ1RXB4QV9QUjRUZ1ZuUkxyMkNOZDdzWVluWmdOWGtfLWlGN192Z1VjcWx2V21Ibmk0SDJYRjIzX1pn?oc=5",
+  "date": "2026-12-20T06:20:50Z",
+  "last_update": "2026-12-20T06:20:50Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Electric vehicle fire spreads to house in Harrogate",
+    "title_original": "Electric vehicle fire spreads to house in Harrogate",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMlB0bTdlZW9IbmRXU2cyUGtJWFR2Uy1tSDZmSHRiNHBhTVJkb1I1aVQzVWwtMkczOXRHRGlPTE1IWmlfRnBOazM3VE5NNVlmQVlOdEZ1RXB4QV9QUjRUZ1ZuUkxyMkNOZDdzWVluWmdOWGtfLWlGN192Z1VjcWx2V21Ibmk0SDJYRjIzX1pn?oc=5",
+    "outlet": "The Stray Ferret",
+    "lang": "en",
+    "published": "2026-12-20T06:20:50Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-20T07:36:29Z",
+  "ingested": "2026-12-20T07:36:29Z"
+ },
+ {
+  "id": "e-191",
+  "title": "國3轉國1車禍! 特斯拉撞破護欄 掉落樹叢｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Fam9ubWc5UzFyeVpEcGs0SHRkZnh2X0FYQmd6OTdacUI5YTA0RWZtcDRQUmU1Z0VjUG5QbTY3Qjc5cUhRRmIyYnZ6RE82OVk0dEdNX2NB?oc=5",
+  "date": "2026-12-20T06:12:43Z",
+  "last_update": "2026-12-20T06:12:43Z",
+  "country": "Taiwan",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "國3轉國1車禍! 特斯拉撞破護欄 掉落樹叢｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+    "title_original": "國3轉國1車禍! 特斯拉撞破護欄 掉落樹叢｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Fam9ubWc5UzFyeVpEcGs0SHRkZnh2X0FYQmd6OTdacUI5YTA0RWZtcDRQUmU1Z0VjUG5QbTY3Qjc5cUhRRmIyYnZ6RE82OVk0dEdNX2NB?oc=5",
+    "outlet": "TVBS新聞",
+    "lang": "zh",
+    "published": "2026-12-20T06:12:43Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-20T07:36:29Z",
+  "ingested": "2026-12-20T07:36:29Z"
+ },
+ {
+  "id": "e-184",
+  "title": "Skywell EV Explodes in Türkiye Car Park Fire, Destroying 7 Cars",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVHVMTGdJUEZiZVJwbE5jaGFxZDBUWWhhbm5Pc0l2VEs4dGFjYW4tNDdzaXI2eldJb1RpS3ZFdDgzWGVHUUFPLUp1RkVfTnpaNWFUWm1tRG1FaTBrOGMyMXVDMmcxWHcweEh0WTY5ckIwak5MbExDSXhBMWJaY0ZYa0N2YXpSN3Z0ZnpIUlpB?oc=5",
+  "date": "2026-12-20T05:57:51Z",
+  "last_update": "2026-12-20T05:57:51Z",
+  "country": "Turkey",
+  "category": "passenger EV",
+  "types": [
+   "fire in structure/garage"
+  ],
+  "primary_type": "fire in structure/garage",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Skywell EV Explodes in Türkiye Car Park Fire, Destroying 7 Cars",
+    "title_original": "Skywell EV Explodes in Türkiye Car Park Fire, Destroying 7 Cars",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVHVMTGdJUEZiZVJwbE5jaGFxZDBUWWhhbm5Pc0l2VEs4dGFjYW4tNDdzaXI2eldJb1RpS3ZFdDgzWGVHUUFPLUp1RkVfTnpaNWFUWm1tRG1FaTBrOGMyMXVDMmcxWHcweEh0WTY5ckIwak5MbExDSXhBMWJaY0ZYa0N2YXpSN3Z0ZnpIUlpB?oc=5",
+    "outlet": "ShiftDelete.Net",
+    "lang": "en",
+    "published": "2026-12-20T05:57:51Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-20T07:36:29Z",
+  "ingested": "2026-12-20T07:36:29Z"
+ },
+ {
+  "id": "e-192",
+  "title": "特斯拉Cybercab以2.999萬美元（約99萬新台幣）開放私人買家，德州車禍考驗無人駕駛布局",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QWjllcGFfcFVXRU1tbWhzS2JmalV1VE1UeXhQTC13WXJydFBLWG55d2NNUkRVeUczX2J5SEs0MmpCVEg5N3FyVW5Bd1hkeW5jWXdVXzBaejNlWXp2d3NWbVptVnlNby0xVGdiOTJkY3N4XzFucjVadjVn?oc=5",
+  "date": "2026-12-20T04:05:00Z",
+  "last_update": "2026-12-20T04:05:00Z",
+  "country": "Taiwan",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "特斯拉Cybercab以2.999萬美元（約99萬新台幣）開放私人買家，德州車禍考驗無人駕駛布局",
+    "title_original": "特斯拉Cybercab以2.999萬美元（約99萬新台幣）開放私人買家，德州車禍考驗無人駕駛布局",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QWjllcGFfcFVXRU1tbWhzS2JmalV1VE1UeXhQTC13WXJydFBLWG55d2NNUkRVeUczX2J5SEs0MmpCVEg5N3FyVW5Bd1hkeW5jWXdVXzBaejNlWXp2d3NWbVptVnlNby0xVGdiOTJkY3N4XzFucjVadjVn?oc=5",
+    "outlet": "BigGo 財經",
+    "lang": "zh",
+    "published": "2026-12-20T04:05:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-20T07:36:29Z",
+  "ingested": "2026-12-20T07:36:29Z"
+ },
+ {
+  "id": "e-193",
+  "title": "國道突遭特斯拉飛撞 恐怖撞擊畫面曝｜民視新聞｜",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRR0VZR1M4OXRJSFZvcmx0TE00RGFJazNOUWNEX0R6d0hlVmlScHg4Y1hOdVAwOU9FYXBZQUxHN2VpQXBwWmJqa0ZHUXV6bEthZXItZmdZakRxUnd0eDJiU1FsUXRWVzQ?oc=5",
+  "date": "2026-12-20T03:58:06Z",
+  "last_update": "2026-12-20T03:58:06Z",
+  "country": "Taiwan",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "國道突遭特斯拉飛撞 恐怖撞擊畫面曝｜民視新聞｜",
+    "title_original": "國道突遭特斯拉飛撞 恐怖撞擊畫面曝｜民視新聞｜",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRR0VZR1M4OXRJSFZvcmx0TE00RGFJazNOUWNEX0R6d0hlVmlScHg4Y1hOdVAwOU9FYXBZQUxHN2VpQXBwWmJqa0ZHUXV6bEthZXItZmdZakRxUnd0eDJiU1FsUXRWVzQ?oc=5",
+    "outlet": "民視新聞網",
+    "lang": "zh",
+    "published": "2026-12-20T03:58:06Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-20T07:36:29Z",
+  "ingested": "2026-12-20T07:36:29Z"
+ },
+ {
+  "id": "e-194",
+  "title": "Xe điện bốc cháy khi sạc trong hầm, 7 ôtô bị thiêu rụi",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUzc0YW9Nc2s0b1JZSDNGaloyb05Udlg1MTI0blUxRFBkZzF2YnFOYl9nMTBUdDZib0E3Q3ZKdE9hcTlsQldvYkFIb2RlSFJ1VU9lQ1h1T0V3T1gwTEM5b1Rua19ZYUhWbjVnQ0RjalBRRDBfSi00RlBRa2pKNDVPSUl6cHNpb3dkMk1sYWh6LUJ3Zw?oc=5",
+  "date": "2026-12-20T03:30:00Z",
+  "last_update": "2026-12-20T03:30:00Z",
+  "country": "Vietnam",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "vi",
+  "sources": [
+   {
+    "title": "Xe điện bốc cháy khi sạc trong hầm, 7 ôtô bị thiêu rụi",
+    "title_original": "Xe điện bốc cháy khi sạc trong hầm, 7 ôtô bị thiêu rụi",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUzc0YW9Nc2s0b1JZSDNGaloyb05Udlg1MTI0blUxRFBkZzF2YnFOYl9nMTBUdDZib0E3Q3ZKdE9hcTlsQldvYkFIb2RlSFJ1VU9lQ1h1T0V3T1gwTEM5b1Rua19ZYUhWbjVnQ0RjalBRRDBfSi00RlBRa2pKNDVPSUl6cHNpb3dkMk1sYWh6LUJ3Zw?oc=5",
+    "outlet": "VnExpress",
+    "lang": "vi",
+    "published": "2026-12-20T03:30:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-20T07:36:29Z",
+  "ingested": "2026-12-20T07:36:29Z"
+ },
+ {
   "id": "x-00b0779412ba3305",
   "title": "Person gets trapped at PostNL parcel depot",
   "summary": "Person becomes trapped at PostNL Drimble parcel depot",
@@ -481,7 +681,7 @@
   "title_original": "부산 황령터널 전포방향, 노후 소화전 교체로 12월 28일부터 부분 교통통제",
   "url": "https://www.wbcb.co.kr/news/articleView.html?idxno=108695",
   "date": "2026-12-19T10:32:00Z",
-  "last_update": "2026-12-19T10:32:00Z",
+  "last_update": "2026-12-19T23:13:00Z",
   "country": "South Korea",
   "tunnel": "Busan Hwangryeong Tunnel",
   "types": [
@@ -496,6 +696,14 @@
     "outlet": "wbcb",
     "lang": "ko",
     "published": "2026-12-19T10:32:00Z"
+   },
+   {
+    "title": "부산시 건설본부, 황령터널 전포 방향 28일부터 야간 통제",
+    "title_original": "부산시 건설본부, 황령터널 전포 방향 28일부터 야간 통제",
+    "url": "https://www.metroseoul.co.kr/article/20261220500416",
+    "outlet": "메트로신문",
+    "lang": "ko",
+    "published": "2026-12-19T23:13:00Z"
    }
   ],
   "feed": "tunnel",
@@ -525,13 +733,14 @@
     "title": "Driver rescued after vehicle hits Brownsburg building",
     "url": "https://www.msn.com/en-us/news/other/driver-rescued-after-vehicle-hits-brownsburg-building/ar-AA2jWQWW",
     "outlet": "WRTV on MSN",
-    "lang": null,
+    "lang": "en",
     "published": "2026-12-19T10:13:00Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-20T06:15:48Z"
+  "ingested": "2026-12-20T06:15:48Z",
+  "lang": "en"
  },
  {
   "id": "x-584fd619af91917c",
@@ -752,6 +961,34 @@
   "ingested": "2026-12-19T09:17:04Z"
  },
  {
+  "id": "e-190",
+  "title": "Explosie in garage bij woningbrand in Cadier en Keer: elektrische auto's in brand",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUmNTTzB4YTFUV1Qwb1R6SmdPS1hxQ2xvdjVMMS1lTlFVeWZVby1ZcDhLRUNIdHhjY0tMM2pFUU1SUDczNmpqX2tWcEZSSGFGTDJWdjhEZUVSSGZWQ25YRWtvSnA0OTlVcFF0QmVTQ29jRmFlRW5LZjZiZ0I5Y19hdU83MWlqT1lHa0Q5MW9yd2xZd0xUY1VsZ0pQaEtTOHBTMHpLMW5fOXIxaVA4VzRyY3VEWQ?oc=5",
+  "date": "2026-12-19T07:29:29Z",
+  "last_update": "2026-12-19T07:29:29Z",
+  "country": "Netherlands",
+  "category": "passenger EV",
+  "types": [
+   "fire in structure/garage"
+  ],
+  "primary_type": "fire in structure/garage",
+  "lang": "nl",
+  "sources": [
+   {
+    "title": "Explosie in garage bij woningbrand in Cadier en Keer: elektrische auto's in brand",
+    "title_original": "Explosie in garage bij woningbrand in Cadier en Keer: elektrische auto's in brand",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUmNTTzB4YTFUV1Qwb1R6SmdPS1hxQ2xvdjVMMS1lTlFVeWZVby1ZcDhLRUNIdHhjY0tMM2pFUU1SUDczNmpqX2tWcEZSSGFGTDJWdjhEZUVSSGZWQ25YRWtvSnA0OTlVcFF0QmVTQ29jRmFlRW5LZjZiZ0I5Y19hdU83MWlqT1lHa0Q5MW9yd2xZd0xUY1VsZ0pQaEtTOHBTMHpLMW5fOXIxaVA4VzRyY3VEWQ?oc=5",
+    "outlet": "L1",
+    "lang": "nl",
+    "published": "2026-12-19T07:29:29Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-20T07:36:29Z",
+  "ingested": "2026-12-20T07:36:29Z"
+ },
+ {
   "id": "t-170",
   "title": "Moments of fear along the Valsugana: a car skids and overturns in a tunnel. Three people injured and traffic in chaos",
   "title_original": "Momenti di paura lungo la Valsugana: un'auto sbanda e si cappotta in galleria. Tre persone ferite e traffico in tilt",
@@ -833,43 +1070,6 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-19T07:32:38Z",
   "ingested": "2026-12-19T07:32:38Z"
- },
- {
-  "id": "t-169",
-  "title": "Man drives car through light rail tunnel – video goes viral",
-  "title_original": "Mann fährt mit Auto durch Stadtbahntunnel – Video geht viral",
-  "url": "https://home.1und1.de/magazine/panorama/unfaelle-ungluecke/faehrt-auto-stadtbahntunnel-video-viral-43069516",
-  "date": "2026-12-19T06:13:00Z",
-  "last_update": "2026-12-19T07:29:00Z",
-  "country": "Germany",
-  "tunnel": "Stadtbahntunnel",
-  "types": [
-   "crash",
-   "rail"
-  ],
-  "lang": "ar",
-  "sources": [
-   {
-    "title": "Man drives car through light rail tunnel – video goes viral",
-    "title_original": "Mann fährt mit Auto durch Stadtbahntunnel – Video geht viral",
-    "url": "https://home.1und1.de/magazine/panorama/unfaelle-ungluecke/faehrt-auto-stadtbahntunnel-video-viral-43069516",
-    "outlet": "1&1",
-    "lang": "de",
-    "published": "2026-12-19T06:13:00Z"
-   },
-   {
-    "title": "A car mistakenly enters the underground railway tunnel in Stuttgart.",
-    "title_original": "سيارة تدخل نفق السكك الحديدية تحت الأرض في شتوتجارت بشكل خاطئ",
-    "url": "https://www.almesasports.com/1299738/%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AA%D8%AF%D8%AE%D9%84-%D9%86%D9%81%D9%82-%D8%A7%D9%84%D8%B3%D9%83%D9%83-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AD%D8%AA-%D8%A7%D9%84%D8%A3%D8%B1/",
-    "outlet": "almesasports",
-    "lang": "ar",
-    "published": "2026-12-19T07:29:00Z"
-   }
-  ],
-  "feed": "tunnel",
-  "source_name": "Tunnel Incident Monitor",
-  "first_seen": "2026-12-19T16:14:22Z",
-  "ingested": "2026-12-19T16:14:22Z"
  },
  {
   "id": "e-159",
@@ -992,6 +1192,51 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-19T14:12:48Z"
+ },
+ {
+  "id": "t-169",
+  "title": "Man drives car through light rail tunnel – video goes viral",
+  "title_original": "Mann fährt mit Auto durch Stadtbahntunnel – Video geht viral",
+  "url": "https://www.t-online.de/nachrichten/panorama/ungluecke/id_101585440/stuttgart-irrfahrt-von-auto-in-stadtbahntunnel-geht-viral.html",
+  "date": "2026-12-19T04:12:00Z",
+  "last_update": "2026-12-19T07:29:00Z",
+  "country": "Germany",
+  "tunnel": "Stadtbahntunnel",
+  "types": [
+   "crash",
+   "rail"
+  ],
+  "lang": "ar",
+  "sources": [
+   {
+    "title": "Stuttgart: Irrfahrt von Auto in Stadtbahntunnel geht viral",
+    "title_original": "Stuttgart: Irrfahrt von Auto in Stadtbahntunnel geht viral",
+    "url": "https://www.t-online.de/nachrichten/panorama/ungluecke/id_101585440/stuttgart-irrfahrt-von-auto-in-stadtbahntunnel-geht-viral.html",
+    "outlet": "t-online.de",
+    "lang": "de",
+    "published": "2026-12-19T04:12:00Z"
+   },
+   {
+    "title": "Man drives car through light rail tunnel – video goes viral",
+    "title_original": "Mann fährt mit Auto durch Stadtbahntunnel – Video geht viral",
+    "url": "https://home.1und1.de/magazine/panorama/unfaelle-ungluecke/faehrt-auto-stadtbahntunnel-video-viral-43069516",
+    "outlet": "1&1",
+    "lang": "de",
+    "published": "2026-12-19T06:13:00Z"
+   },
+   {
+    "title": "A car mistakenly enters the underground railway tunnel in Stuttgart.",
+    "title_original": "سيارة تدخل نفق السكك الحديدية تحت الأرض في شتوتجارت بشكل خاطئ",
+    "url": "https://www.almesasports.com/1299738/%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AA%D8%AF%D8%AE%D9%84-%D9%86%D9%81%D9%82-%D8%A7%D9%84%D8%B3%D9%83%D9%83-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AD%D8%AA-%D8%A7%D9%84%D8%A3%D8%B1/",
+    "outlet": "almesasports",
+    "lang": "ar",
+    "published": "2026-12-19T07:29:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-19T16:14:22Z",
+  "ingested": "2026-12-19T16:14:22Z"
  },
  {
   "id": "e-160",
@@ -1553,6 +1798,34 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-20T01:31:49Z",
   "ingested": "2026-12-20T01:31:49Z"
+ },
+ {
+  "id": "e-185",
+  "title": "Aion Y EV fire incident in Bharatpur: CG Motors' commitment to support impartial investigation",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MX3hXN1ZxLTZZTVc1WXlDLWlmelVJQ0NLVFBCUU9TNnQ4N2Fic1NWb21fUUNoYllwYWxfVXlFNmo4ejNGTTVTMzV1cGstdnF2TERLVW9oUmltb0NrUXFORm81amFPUEhjczRFS1dnWQ?oc=5",
+  "date": "2026-12-18T22:07:24Z",
+  "last_update": "2026-12-18T22:07:24Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Aion Y EV fire incident in Bharatpur: CG Motors' commitment to support impartial investigation",
+    "title_original": "Aion Y EV fire incident in Bharatpur: CG Motors' commitment to support impartial investigation",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MX3hXN1ZxLTZZTVc1WXlDLWlmelVJQ0NLVFBCUU9TNnQ4N2Fic1NWb21fUUNoYllwYWxfVXlFNmo4ejNGTTVTMzV1cGstdnF2TERLVW9oUmltb0NrUXFORm81amFPUEhjczRFS1dnWQ?oc=5",
+    "outlet": "TechPana",
+    "lang": "en",
+    "published": "2026-12-18T22:07:24Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-20T07:36:29Z",
+  "ingested": "2026-12-20T07:36:29Z"
  },
  {
   "id": "e-164",
@@ -2912,7 +3185,7 @@
   "title_original": "Vehículo se incendia en el túnel Boquerón I y causa alarma en la zona",
   "url": "https://elaragueno.com.ve/vehiculo-se-incendia-en-el-tunel-boqueron-i-y-causa-alarma-en-la-zona/",
   "date": "2026-12-18T06:38:00Z",
-  "last_update": "2026-12-18T06:38:00Z",
+  "last_update": "2026-12-18T09:42:00Z",
   "country": "Spain",
   "tunnel": "Túnel Boquerón",
   "types": [
@@ -2927,6 +3200,14 @@
     "outlet": "El Aragueño",
     "lang": "es",
     "published": "2026-12-18T06:38:00Z"
+   },
+   {
+    "title": "Vehículo se incendia en el túnel Boquerón I",
+    "title_original": "Vehículo se incendia en el túnel Boquerón I",
+    "url": "https://diarioavance.com/vehiculo-se-incendia-en-el-tunel-boqueron-i/",
+    "outlet": "Diario Avance",
+    "lang": "es",
+    "published": "2026-12-18T09:42:00Z"
    }
   ],
   "feed": "tunnel",
@@ -3552,6 +3833,35 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-18T19:28:06Z",
   "ingested": "2026-12-18T19:28:06Z"
+ },
+ {
+  "id": "e-189",
+  "title": "Tesla Cybercab fährt in Miami Beach auf den Gehweg und wird von Radfahrern gestoppt, um einen Unfall zu vermeiden.",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0weTRSeU9uXzh0ZjhyRHJpVTl4VDNiQ1A1ZVh5TDg1cnFYMUN5eVhTdGxvZW43SnZkS1dwUUQ1bFRVLUJMckVicWgwOHppc19KNHZ2SkY3c2FtMEpfQXV6Tk9hTVN4YzUwTTFqRFR5dw?oc=5",
+  "date": "2026-12-18T00:35:55Z",
+  "last_update": "2026-12-18T00:35:55Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Tesla Cybercab fährt in Miami Beach auf den Gehweg und wird von Radfahrern gestoppt, um einen Unfall zu vermeiden.",
+    "title_original": "Tesla Cybercab fährt in Miami Beach auf den Gehweg und wird von Radfahrern gestoppt, um einen Unfall zu vermeiden.",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0weTRSeU9uXzh0ZjhyRHJpVTl4VDNiQ1A1ZVh5TDg1cnFYMUN5eVhTdGxvZW43SnZkS1dwUUQ1bFRVLUJMckVicWgwOHppc19KNHZ2SkY3c2FtMEpfQXV6Tk9hTVN4YzUwTTFqRFR5dw?oc=5",
+    "outlet": "TechRitual",
+    "lang": "de",
+    "published": "2026-12-18T00:35:55Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-20T07:36:29Z",
+  "ingested": "2026-12-20T07:36:29Z"
  },
  {
   "id": "t-153",
@@ -12755,7 +13065,7 @@
   "title_original": "【平安黔西南】望谟县开展隧道突发事故应急演练",
   "url": "https://www.sohu.com/a/1114989283_122475294",
   "date": "2026-12-14T13:15:00Z",
-  "last_update": "2026-12-18T15:55:00Z",
+  "last_update": "2026-12-19T12:59:00Z",
   "country": "Taiwan",
   "tunnel": "Fenghuangling Tunnel",
   "types": [
@@ -12845,6 +13155,14 @@
     "outlet": "新快网",
     "lang": "zh",
     "published": "2026-12-18T15:55:00Z"
+   },
+   {
+    "title": "隧道发生汽车事故起火，到底有多恐怖？ #隧道 #涨知识",
+    "title_original": "隧道发生汽车事故起火，到底有多恐怖？ #隧道 #涨知识",
+    "url": "https://www.163.com/v/video/VJDLGV291.html",
+    "outlet": "网易",
+    "lang": "zh",
+    "published": "2026-12-19T12:59:00Z"
    }
   ],
   "feed": "tunnel",
@@ -14446,7 +14764,7 @@
   "title": "Tesla Cybercab Involved in Miami Crash, But Human Driver in Pickup to Blame",
   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVXJpLU1xZXRvdm01UnFTN1RnYVRMTkIxVE5nUWpmbFVSemVhVE12S3d6XzhEcUZDV2RoMHFCT25ZUUFRbjhsWDhoV3YtbHh3ajVtTXpsLWlIMFFYMDdRVTFZN3prbjY3dHZOS2syaTEzMV9sa19TNU90aTlsNXhRSFBTUQ?oc=5",
   "date": "2026-12-13T20:59:30Z",
-  "last_update": "2026-12-19T22:17:00Z",
+  "last_update": "2026-12-20T04:05:00Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -14575,6 +14893,14 @@
     "outlet": "EVXL.co",
     "lang": "en",
     "published": "2026-12-17T13:11:00Z"
+   },
+   {
+    "title": "'It was sheer panic': Tesla Cybercab wanders onto Miami Beach walkway— as videos reveal separate crash on Texas highway",
+    "title_original": "'It was sheer panic': Tesla Cybercab wanders onto Miami Beach walkway— as videos reveal separate crash on Texas highway",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYlVNNHYwejNaTVZpR05hUEdwN0tGUEVSMjd5elYzdDhwMjhZN2tXczRIdml3VExxSmZWX2hZWTZVZWsydWxiUUxBX1ZrS1NtMHZEU3l4enNDR2tORW4zWUh3azJOeWUxMXVVdXhEcTBwMUF6RmJwV28yVldjZVBmUzhtNUlrbTJuVVlIU3JqMkZtZjd5Wm1jZjJqbGhmdWFMMnA4?oc=5",
+    "outlet": "Yahoo Autos",
+    "lang": "en",
+    "published": "2026-12-17T13:21:41Z"
    },
    {
     "title": "A Round Rock Cybercab Hit a Crash Cushion Two Weeks After Tesla Arrived. Texas Can Only Step In if Someone Could Get Badly Hurt",
@@ -14743,6 +15069,14 @@
     "outlet": "재경일보",
     "lang": "ko",
     "published": "2026-12-19T22:17:00Z"
+   },
+   {
+    "title": "Tesla's $29,990 Cybercab Hits Private Buyers as Texas Crash Tests Driverless Push",
+    "title_original": "Tesla's $29,990 Cybercab Hits Private Buyers as Texas Crash Tests Driverless Push",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4Y0VWQUU2U2tuYnBkbElxUHZFMEpVUFZmU1NPWUhJTWdzU3VYenVuQ29TMUZhOURKeHlhT0JGcUsxQVRBbE92RkgyMktsYUZhM0FsSzlSSklucnluSmY5cVlxeHlLazJEWUp2a3Y0aDZCZVh3aHc?oc=5",
+    "outlet": "BigGo Finance",
+    "lang": "en",
+    "published": "2026-12-20T04:05:00Z"
    }
   ],
   "feed": "ev",
