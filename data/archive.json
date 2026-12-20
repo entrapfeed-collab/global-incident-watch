@@ -460,6 +460,37 @@
   "ingested": "2026-12-20T19:25:35Z"
  },
  {
+  "id": "x-bd0fc5b5b7b30f82",
+  "title": "Paderborn: Fahrerin nach Unfall auf Weltsöden eingeklemmt",
+  "summary": "Am 20.12.2026 wurde die Feuerwehr Paderborn gegen 13:43 Uhr alarmiert. Sie befreite die 25-Jährige nach rund 75 Minuten aus dem Ford Focus.",
+  "url": "https://newsflash24.de/blaulicht/nordrhein-westfalen/paderborn-fahrerin-nach-unfall-auf-weltsoeden-eingeklemmt/",
+  "date": "2026-12-20T10:12:00Z",
+  "first_seen": "2026-12-20T22:52:44Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "score": 11,
+  "sources": [
+   {
+    "title": "Paderborn: Fahrerin nach Unfall auf Weltsöden eingeklemmt",
+    "url": "https://newsflash24.de/blaulicht/nordrhein-westfalen/paderborn-fahrerin-nach-unfall-auf-weltsoeden-eingeklemmt/",
+    "outlet": "Newsflash24",
+    "lang": null,
+    "published": "2026-12-20T10:12:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T23:20:54Z"
+ },
+ {
   "id": "t-181",
   "title": "Accident with injuries on the Daalsetunnel in Utrecht",
   "title_original": "Ongeval met letsel op Daalsetunnel in Utrecht",
@@ -1141,6 +1172,35 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-20T10:14:41Z",
   "ingested": "2026-12-20T10:14:41Z"
+ },
+ {
+  "id": "x-d9684626f6b6f20b",
+  "title": "2 people rescued after getting trapped in a rollover crash in West Park",
+  "summary": "2 people rescued after getting trapped in a rollover crash in West Park Cleveland 19 News",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZUlxSFFlQzNNMzlYalRtNUFEMkVrdVJkeHZBNzRzNVFmcHA4THZnTlhlMUQ5bmRVN04wYmRjWTY1cTd6UFNRQXkySFYtdHRLeGtuN3l2ZGlIbmlSRUVLRFFaZVJnRVZnamdCSHBMTWUxeS14bHBQOVh6VFdWT2IyX0x5bXRvRmMtQmhTQjlrdHVxdVB4Mk1ucmVJdFY3dk5EeTZnWnZB0gG6AUFVX3lxTE9rUGtQRG1zbW94NDNnZExtZDRWYjVtMUtEXzQ5NTJnT2s3ZzZiT3pHUWZHTWZwTEdRQ21HbFRaT3c0X3FkMmR4NE9yNTFHLU1wRFFkeG1hZXJOV21UX2t1ZWR6aWk2T3J0WVpBNzFhTlItSnJqSzR2ekhqX1YtSUdhNEtrVFZua2tuN1ZFQ2xvY25SU2J4cFVIQlEwa2J2TVd3eEFGQ09HbC03SEVTNlQyUS1OckZBS1hhUQ?oc=5",
+  "date": "2026-12-20T00:11:30Z",
+  "first_seen": "2026-12-20T22:52:30Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "score": 6,
+  "sources": [
+   {
+    "title": "2 people rescued after getting trapped in a rollover crash in West Park",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZUlxSFFlQzNNMzlYalRtNUFEMkVrdVJkeHZBNzRzNVFmcHA4THZnTlhlMUQ5bmRVN04wYmRjWTY1cTd6UFNRQXkySFYtdHRLeGtuN3l2ZGlIbmlSRUVLRFFaZVJnRVZnamdCSHBMTWUxeS14bHBQOVh6VFdWT2IyX0x5bXRvRmMtQmhTQjlrdHVxdVB4Mk1ucmVJdFY3dk5EeTZnWnZB0gG6AUFVX3lxTE9rUGtQRG1zbW94NDNnZExtZDRWYjVtMUtEXzQ5NTJnT2s3ZzZiT3pHUWZHTWZwTEdRQ21HbFRaT3c0X3FkMmR4NE9yNTFHLU1wRFFkeG1hZXJOV21UX2t1ZWR6aWk2T3J0WVpBNzFhTlItSnJqSzR2ekhqX1YtSUdhNEtrVFZua2tuN1ZFQ2xvY25SU2J4cFVIQlEwa2J2TVd3eEFGQ09HbC03SEVTNlQyUS1OckZBS1hhUQ?oc=5",
+    "outlet": "Cleveland 19 News",
+    "lang": null,
+    "published": "2026-12-20T00:11:30Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T23:20:54Z"
  },
  {
   "id": "x-c835715048547ae2",
