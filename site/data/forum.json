@@ -5,6 +5,7 @@
    "id": 5,
    "name": "Vehicle Extrication",
    "slug": "vehicle-extrication",
+   "about_id": 7,
    "topics": [
     {
      "title": "About the Vehicle Extrication category",
@@ -22,6 +23,7 @@
    "id": 6,
    "name": "Tunnel Emergencies",
    "slug": "tunnel-emergencies",
+   "about_id": 8,
    "topics": [
     {
      "title": "About the Tunnel Emergencies category",
@@ -39,6 +41,7 @@
    "id": 7,
    "name": "EV & Lithium Ion",
    "slug": "ev-lithium-ion",
+   "about_id": 9,
    "topics": [
     {
      "title": "About the EV & Lithium Ion category",
@@ -56,6 +59,7 @@
    "id": 8,
    "name": "Training and Drills",
    "slug": "training-and-drills",
+   "about_id": 10,
    "topics": [
     {
      "title": "About the Training and Drills category",
