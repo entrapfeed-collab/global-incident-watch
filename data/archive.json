@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-7c138cf86b11d2c0",
+  "title": "Santa Ana: Officer Injured, Civilian Trapped Following Crash Involving Police Vehicle",
+  "summary": "Santa Ana: Officer Injured, Civilian Trapped Following Crash Involving Police Vehicle County News Service",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1hWNWxGWlNUNWRCQUlVTGFNbzdSdG1DZVdRajZRYjJsR2drbEk1bmc5YW5Md3RqeTZjZ2ZDV3FxbVA3YzZGTHN4UEtwb0hKUlFJRXkwakM1S0NXbGUyVXdNang2U25WaEI2Mjk3V0hCeGllQ01XeUVzTUV2RkpLRkJHRjhfV1pDV244RXpFN3U5ZTRLOWgzMEdBTm95WFJsREV0NXJ5OHJhUQ?oc=5",
+  "date": "2026-12-20T11:06:41Z",
+  "first_seen": "2026-12-20T11:39:20Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Santa Ana: Officer Injured, Civilian Trapped Following Crash Involving Police Vehicle",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1hWNWxGWlNUNWRCQUlVTGFNbzdSdG1DZVdRajZRYjJsR2drbEk1bmc5YW5Md3RqeTZjZ2ZDV3FxbVA3YzZGTHN4UEtwb0hKUlFJRXkwakM1S0NXbGUyVXdNang2U25WaEI2Mjk3V0hCeGllQ01XeUVzTUV2RkpLRkJHRjhfV1pDV244RXpFN3U5ZTRLOWgzMEdBTm95WFJsREV0NXJ5OHJhUQ?oc=5",
+    "outlet": "County News Service",
+    "lang": "en",
+    "published": "2026-12-20T11:06:41Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T12:12:53Z"
+ },
+ {
   "id": "x-5156ac4921aff571",
   "title": "The car ends up upside down in the ditch, trapping two occupants",
   "summary": "Car ends up upside down in the ditch, two occupants trapped StadIndex.nl",
@@ -261,6 +291,38 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-20T09:16:13Z"
+ },
+ {
+  "id": "x-3df4ab22332d9a34",
+  "title": "Use after a traffic accident in Waldneukirchen due to eCall alarm",
+  "summary": "After a traffic accident in Waldneukirchen, several fire departments responded to an eCall alarm. Everyone involved had already freed themselves from the vehicles on site.",
+  "url": "https://weltstimme.com/regionen/oberoesterreich/einsatz-nach-verkehrsunfall-in-waldneukirchen-wegen-ecall-alarm/",
+  "date": "2026-12-20T00:28:00Z",
+  "first_seen": "2026-12-20T11:39:35Z",
+  "country": "Austria",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "image": "https://media.weltstimme.com/media/2026/12/stepa-21090-0ea9fef12201-1024x576.webp",
+  "lang": "de",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Use after a traffic accident in Waldneukirchen due to eCall alarm",
+    "url": "https://weltstimme.com/regionen/oberoesterreich/einsatz-nach-verkehrsunfall-in-waldneukirchen-wegen-ecall-alarm/",
+    "outlet": "Welt Stimme",
+    "lang": "de",
+    "published": "2026-12-20T00:28:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T12:12:53Z"
  },
  {
   "id": "x-8c94c93bc6090c5b",
@@ -9142,6 +9204,37 @@
   "ingested": "2026-12-17T06:26:04Z"
  },
  {
+  "id": "x-442f19389bea5d71",
+  "title": "A driver is trapped after crashing into a truck in Oleiros",
+  "summary": "A driver had to be released this Wednesday after being trapped inside his vehicle after colliding sideways with a tub truck in […] ...",
+  "url": "https://www.diariodesantiago.es/sucesos/un-conductor-queda-atrapado-tras-chocar-contra-un-camion-en-oleiros/",
+  "date": "2026-12-16T07:59:00Z",
+  "first_seen": "2026-12-20T11:39:40Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad",
+   "excarcel"
+  ],
+  "lang": "es",
+  "score": 10,
+  "sources": [
+   {
+    "title": "A driver is trapped after crashing into a truck in Oleiros",
+    "url": "https://www.diariodesantiago.es/sucesos/un-conductor-queda-atrapado-tras-chocar-contra-un-camion-en-oleiros/",
+    "outlet": "diariodesantiago",
+    "lang": "es",
+    "published": "2026-12-16T07:59:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T12:12:53Z"
+ },
+ {
   "id": "x-931fd3de172a21b3",
   "title": "Los Angeles, CA – One Person Injured in 2-Vehicle Collision on North Laurel Canyon BoulevardThe incident took place around 2:15 p.m. on December 15,…",
   "summary": "Los Angeles, CA – One Person Injured in 2-Vehicle Collision on North Laurel Canyon BoulevardThe incident took place around 2:15 p.m. on December 15, 2026, in the 7300 block of North Laurel Canyon Boulevard near Valerio Street. Los Angeles, CA – A man was hospitalized after a two-vehicle collision that happened Tuesday afternoon in the Sun Valley neighborhood of Los Angeles, the Los Angeles Fire Department reported. The incident took place around 2:15 p.m. on December 15, 2026, in the 7300 block of North Laurel Canyon Boulevard near Valerio Street. Two vehicles were involved in the accident. A",
@@ -15783,6 +15876,36 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-16T12:14:30Z",
   "ingested": "2026-12-16T12:14:30Z"
+ },
+ {
+  "id": "x-5d6e88efd51feae0",
+  "title": "Serious traffic accident on the A40: Car collides with electrical service building, one person trapped",
+  "summary": "Serious traffic accident on the A40: Car collides with electrical company building, one person trapped myheimat.de",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTmJVTEhsMnc0ZFNseVlkSW5aRS1WaFNxSTIyNWNzUWhiN2FkVEw3S0FYYjQwRGkzc0xUWUpiZi1yS2xMU3gwMHJtV2ttVGR1M2pON3BGU0lWazc3Z1MxLU9hRGxLM3kxOWRuc0oxZ2VfTDJCLVA3SnI1T2RiTUxpQmN2M2xTVGl5TVlROFAzT0JnazYxRlUybGZVM1FweFhZNG1iNldYZThsSGhGdERPZEl2Y2FxUnYwbXFEYWFUa1RzR3h4VlJ2cG5oSEl4MDZsRzZvVjZ1LUlXUlAzQXg2NlBCX0gwTk5oTmw5QWxBc3FxQQ?oc=5",
+  "date": "2026-12-13T12:21:59Z",
+  "first_seen": "2026-12-20T11:39:33Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Serious traffic accident on the A40: Car collides with electrical service building, one person trapped",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTmJVTEhsMnc0ZFNseVlkSW5aRS1WaFNxSTIyNWNzUWhiN2FkVEw3S0FYYjQwRGkzc0xUWUpiZi1yS2xMU3gwMHJtV2ttVGR1M2pON3BGU0lWazc3Z1MxLU9hRGxLM3kxOWRuc0oxZ2VfTDJCLVA3SnI1T2RiTUxpQmN2M2xTVGl5TVlROFAzT0JnazYxRlUybGZVM1FweFhZNG1iNldYZThsSGhGdERPZEl2Y2FxUnYwbXFEYWFUa1RzR3h4VlJ2cG5oSEl4MDZsRzZvVjZ1LUlXUlAzQXg2NlBCX0gwTk5oTmw5QWxBc3FxQQ?oc=5",
+    "outlet": "myheimat.de",
+    "lang": "de",
+    "published": "2026-12-13T12:21:59Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T12:12:53Z"
  },
  {
   "id": "e-37",
