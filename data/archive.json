@@ -504,6 +504,37 @@
   "ingested": "2026-12-20T01:31:49Z"
  },
  {
+  "id": "x-584fd619af91917c",
+  "title": "Driver rescued after truck crashes into building in Brownsburg",
+  "summary": "BROWNSBURG, Ind. - Firefighters freed a driver who was trapped inside a truck after it ran into a building in Brownsburg. According to a Facebook post from the Brownsburg Fire Territory, crews were ...",
+  "url": "https://www.msn.com/en-us/news/other/driver-rescued-after-truck-crashes-into-building-in-brownsburg/ar-AA2jWH0L",
+  "date": "2026-12-19T10:10:52Z",
+  "first_seen": "2026-12-20T02:47:17Z",
+  "country": "Australia",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Driver rescued after truck crashes into building in Brownsburg",
+    "url": "https://www.msn.com/en-us/news/other/driver-rescued-after-truck-crashes-into-building-in-brownsburg/ar-AA2jWH0L",
+    "outlet": "WISH-TV on MSN",
+    "lang": "en",
+    "published": "2026-12-19T10:10:52Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T03:18:33Z"
+ },
+ {
   "id": "e-168",
   "title": "國道3號轉國道1號新竹系統交流道追撞車禍 電動車翻落邊坡冒煙、2男傷",
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xWWFPTkdpcFVMUklLM2NRVklaNGZYTjNhSmhGTTNyekd2Z2xTVTFXemNNSEZzRGlYYVRETE1uMkZKbFVJd2N3Qk1FZ29MaERPd05PZW12YmdXbm9BYnRGVlctYmZWNkdQUk9UU1NMWFU1Vng1eExiU2xOVHYyQ3M?oc=5",
