@@ -45,7 +45,7 @@
    "eingeklemmt"
   ],
   "lang": "de",
-  "score": 6,
+  "score": 9,
   "sources": [
    {
     "title": "FW Paderborn: Traffic accident with a trapped person",
@@ -273,6 +273,37 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-20T12:12:53Z"
+ },
+ {
+  "id": "x-7040f508725a1658",
+  "title": "Serious traffic accident near Paderborn",
+  "summary": "Paderborn () – A serious traffic accident on the Weltsöden road (L 752) near Paderborn on Sunday caused a ...",
+  "url": "https://www.nachrichten-heute.net/1813145-schwerer-verkehrsunfall-bei-paderborn-fahrerin-nach-75-minuten-befreit.html",
+  "date": "2026-12-20T09:00:00Z",
+  "first_seen": "2026-12-20T17:55:42Z",
+  "country": "Austria",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit"
+  ],
+  "image": "https://www.nachrichten-heute.net/wp-content/uploads/2026/12/Schwerer-Verkehrsunfall-bei-Paderborn-–-Fahrerin-nach-75-Minuten-befreit.jpg",
+  "lang": "de",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Serious traffic accident near Paderborn",
+    "url": "https://www.nachrichten-heute.net/1813145-schwerer-verkehrsunfall-bei-paderborn-fahrerin-nach-75-minuten-befreit.html",
+    "outlet": "nachrichten-heute.net",
+    "lang": "de",
+    "published": "2026-12-20T09:00:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T18:26:36Z"
  },
  {
   "id": "x-f289c87e005fb634",
@@ -542,6 +573,36 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-20T07:36:29Z",
   "ingested": "2026-12-20T07:36:29Z"
+ },
+ {
+  "id": "x-f9b56acfc901fc55",
+  "title": "Driver (25) trapped after collision with tree",
+  "summary": "(Paderborn, North Rhine-Westphalia). On Sunday, December 20, 2026, a 25-year-old driver drove her Ford Focus off the road on the Weltsöden road (L 752) and crashed into several ...",
+  "url": "https://polizei.news/2026/12/20/fahrerin-25-nach-baumkollision-eingeklemmt-rettung-dauert-75-minuten/",
+  "date": "2026-12-20T05:43:00Z",
+  "first_seen": "2026-12-20T17:55:40Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Driver (25) trapped after collision with tree",
+    "url": "https://polizei.news/2026/12/20/fahrerin-25-nach-baumkollision-eingeklemmt-rettung-dauert-75-minuten/",
+    "outlet": "polizei",
+    "lang": "de",
+    "published": "2026-12-20T05:43:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T18:26:36Z"
  },
  {
   "id": "t-179",
