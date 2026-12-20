@@ -200,6 +200,38 @@
   "ingested": "2026-12-20T07:36:29Z"
  },
  {
+  "id": "x-9510458dc1f4c40e",
+  "title": "Two seriously injured after accident on the B15",
+  "summary": "A car skids and a second car overturns. The fire department has to free two trapped people from the wreckage.",
+  "url": "https://www.welt.de/regionales/bayern/article6b2782f60cf392f75acb9e6b/zwei-schwerverletzte-nach-unfall-auf-der-b15.html",
+  "date": "2026-12-19T23:25:00Z",
+  "first_seen": "2026-12-20T07:54:30Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://images.welt.de/6b2782f60cf392f75acb9e6b/77fd5642c5e4ad34b88385f4b1ede9f9-master/ci16x9-w1200/symbolbild-polizei",
+  "lang": "de",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Two seriously injured after accident on the B15",
+    "url": "https://www.welt.de/regionales/bayern/article6b2782f60cf392f75acb9e6b/zwei-schwerverletzte-nach-unfall-auf-der-b15.html",
+    "outlet": "DIE WELT",
+    "lang": "de",
+    "published": "2026-12-19T23:25:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T08:25:24Z"
+ },
+ {
   "id": "x-00b0779412ba3305",
   "title": "Person gets trapped at PostNL parcel depot",
   "summary": "Person becomes trapped at PostNL Drimble parcel depot",
