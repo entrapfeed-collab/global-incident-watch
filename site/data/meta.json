@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T03:18:33Z",
- "added": 1,
+ "generated": "2026-12-20T04:22:37Z",
+ "added": 0,
  "updated": 1,
  "archive_total": 614,
  "sources": [
@@ -18,7 +18,7 @@
    "feed": "tunnel",
    "ok": true,
    "records": 164,
-   "scraper_generated": "2026-12-20T01:23:57Z",
+   "scraper_generated": "2026-12-20T04:03:04Z",
    "repo": "https://github.com/entrapfeed-collab/tunnel-incident-monitor",
    "from": "https://raw.githubusercontent.com/entrapfeed-collab/tunnel-incident-monitor/main/docs/incidents.json"
   },
