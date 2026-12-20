@@ -1,5 +1,96 @@
 [
  {
+  "id": "x-ebcfa1b24d19f033",
+  "title": "News, North Rhine-Westphalia, Regional: Serious traffic accident near Paderborn – driver freed after 75 minutes - tixio",
+  "summary": "News, North Rhine-Westphalia, Regional: Serious traffic accident near Paderborn – driver freed after 75 minutes tixio - News",
+  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB5ZUFOM2d5QlRXT0RFSWN2N2tDZDJsSzMtbUVrWjNqYU1Qckdwd2xWNW90UVE5b2wxSzFNem5IN1FkNnBlMWc?oc=5",
+  "date": "2026-12-20T16:58:58Z",
+  "first_seen": "2026-12-20T17:00:19Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit"
+  ],
+  "lang": "de",
+  "score": 6,
+  "sources": [
+   {
+    "title": "News, North Rhine-Westphalia, Regional: Serious traffic accident near Paderborn – driver freed after 75 minutes - tixio",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB5ZUFOM2d5QlRXT0RFSWN2N2tDZDJsSzMtbUVrWjNqYU1Qckdwd2xWNW90UVE5b2wxSzFNem5IN1FkNnBlMWc?oc=5",
+    "outlet": "tixio - Nachrichten",
+    "lang": "de",
+    "published": "2026-12-20T16:58:58Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T17:34:58Z"
+ },
+ {
+  "id": "x-72672cf8c2bd0cca",
+  "title": "FW Paderborn: Traffic accident with a trapped person",
+  "summary": "FW Paderborn: Traffic accident with a trapped person Press portal",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZX3VsWHVLRUwtT0hvT0YzX1dWWEVnaUZfSXpNZTlMTk1HTGQzRE1ycFk5NkZrQjUzYTZRN2RESHFRTDZKOEZJS09DNng3SEphcWIxQkF0T2JvYjZmUllLOWVvNG5hZw?oc=5",
+  "date": "2026-12-20T16:41:54Z",
+  "first_seen": "2026-12-20T17:00:19Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 6,
+  "sources": [
+   {
+    "title": "FW Paderborn: Traffic accident with a trapped person",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZX3VsWHVLRUwtT0hvT0YzX1dWWEVnaUZfSXpNZTlMTk1HTGQzRE1ycFk5NkZrQjUzYTZRN2RESHFRTDZKOEZJS09DNng3SEphcWIxQkF0T2JvYjZmUllLOWVvNG5hZw?oc=5",
+    "outlet": "Presseportal",
+    "lang": "de",
+    "published": "2026-12-20T16:41:54Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T17:34:58Z"
+ },
+ {
+  "id": "x-746140542b7ffdc2",
+  "title": "Paderborn fire brigade pulls car with trapped driver from tree using cable winch - Westfalen-Blatt",
+  "summary": "Paderborn fire brigade pulls a car with a trapped driver from the Westfalen-Blatt tree using a cable winch",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeVZsLTlYaHREQkZ0UTZhWHY3UUoxRDJZV1Znc3ZYVkItVjBWVG41MlNmeXE0RWEtRlJ3RzQ2TlVsQ2l2T1p6MnVLMmNObi1Gd3IwdUlJeGQ0OTB3TTJDX1JBU1lwd180S3dxZzZwaFFmTnFDR3p6SWdXek9SQnN0WF91TW9vS0tKcy14aUdIUWNmMXdqbXFzS1FKVExZX19kUXVyNWNiMmxZZ3BRTG5lLWVudklxWmJGVGY2el9RTVc?oc=5",
+  "date": "2026-12-20T16:14:00Z",
+  "first_seen": "2026-12-20T17:00:22Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Paderborn fire brigade pulls car with trapped driver from tree using cable winch - Westfalen-Blatt",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeVZsLTlYaHREQkZ0UTZhWHY3UUoxRDJZV1Znc3ZYVkItVjBWVG41MlNmeXE0RWEtRlJ3RzQ2TlVsQ2l2T1p6MnVLMmNObi1Gd3IwdUlJeGQ0OTB3TTJDX1JBU1lwd180S3dxZzZwaFFmTnFDR3p6SWdXek9SQnN0WF91TW9vS0tKcy14aUdIUWNmMXdqbXFzS1FKVExZX19kUXVyNWNiMmxZZ3BRTG5lLWVudklxWmJGVGY2el9RTVc?oc=5",
+    "outlet": "Westfalen-Blatt",
+    "lang": "de",
+    "published": "2026-12-20T16:14:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T17:34:58Z"
+ },
+ {
   "id": "x-ffdc7a670abee79c",
   "title": "Driver extricated after serious rollover crash on Route 8 in Shelton",
   "summary": "Driver extricated after serious rollover crash on Route 8 in Shelton New Haven Register",
@@ -93,6 +184,37 @@
   "ingested": "2026-12-20T16:35:32Z"
  },
  {
+  "id": "x-4b6c748c334c88f5",
+  "title": "Car crashes into tree in Zevenbergen, trapping driver",
+  "summary": "Car crashes into tree in Zevenbergen, driver trapped Omroep Brabant",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbUF4ZXFodzZIbGU2ODhzVFZDaUdLekk1OXpidnp0Smx6aHFzV1hycHQ3WHlHYjVqVmhxX2wzamJHbGtuQmpKOGVkMmdEZnBkR3RKWlRYeUw2ZHl4QTk0NzdwU2xvWE1aVy1jWEpSVjhaT3NtZ1Q2TWwtdDFfU2RSbFB2ejhoWFI2M1lYbWd6UUg0X1dDUl9TM0VwSE1uT216dHc?oc=5",
+  "date": "2026-12-20T15:13:39Z",
+  "first_seen": "2026-12-20T17:00:25Z",
+  "country": "Netherlands",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "lang": "nl",
+  "score": 10,
+  "sources": [
+   {
+    "title": "Car crashes into tree in Zevenbergen, trapping driver",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbUF4ZXFodzZIbGU2ODhzVFZDaUdLekk1OXpidnp0Smx6aHFzV1hycHQ3WHlHYjVqVmhxX2wzamJHbGtuQmpKOGVkMmdEZnBkR3RKWlRYeUw2ZHl4QTk0NzdwU2xvWE1aVy1jWEpSVjhaT3NtZ1Q2TWwtdDFfU2RSbFB2ejhoWFI2M1lYbWd6UUg0X1dDUl9TM0VwSE1uT216dHc?oc=5",
+    "outlet": "Omroep Brabant",
+    "lang": "nl",
+    "published": "2026-12-20T15:13:39Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T17:34:58Z"
+ },
+ {
   "id": "x-e53deda6d280513d",
   "title": "Arezzo, the car overturns and gets stuck in the passenger compartment: 42-year-old in hospital",
   "summary": "Arezzo, the car overturns and gets stuck in the passenger compartment: 42-year-old in hospital Il Tirreno",
@@ -151,6 +273,68 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-20T12:12:53Z"
+ },
+ {
+  "id": "x-f289c87e005fb634",
+  "title": "25-year-old driver massively trapped in a traffic accident in Wewer",
+  "summary": "A street tree limited the fire department's scope for rescue. The rescue helicopter “Christoph 13” was also in use at Weltsöden.",
+  "url": "https://www.nw.de/lokal/kreis_paderborn/paderborn/24489659_25-jaehrige-Autofahrerin-in-Wewer-bei-Verkehrsunfall-massiv-eingeklemmt.html",
+  "date": "2026-12-20T08:43:00Z",
+  "first_seen": "2026-12-20T17:00:20Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 9,
+  "sources": [
+   {
+    "title": "25-year-old driver massively trapped in a traffic accident in Wewer",
+    "url": "https://www.nw.de/lokal/kreis_paderborn/paderborn/24489659_25-jaehrige-Autofahrerin-in-Wewer-bei-Verkehrsunfall-massiv-eingeklemmt.html",
+    "outlet": "Neue Westfälische",
+    "lang": "de",
+    "published": "2026-12-20T08:43:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T17:34:58Z"
+ },
+ {
+  "id": "x-6d1e2f30c00929cf",
+  "title": "Person rescued after rollover crash on Route 8 in Shelton",
+  "summary": "Firefighters freed a person trapped in a vehicle after a rollover crash on Route 8 southbound near Exit 11 early Sunday, according to the Shelton Fire Department.",
+  "url": "https://www.msn.com/en-us/news/other/person-rescued-after-rollover-crash-on-route-8-in-shelton/ar-AA2jZjic",
+  "date": "2026-12-20T08:42:18Z",
+  "first_seen": "2026-12-20T17:00:14Z",
+  "country": "Australia",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "fire department",
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 11,
+  "sources": [
+   {
+    "title": "Person rescued after rollover crash on Route 8 in Shelton",
+    "url": "https://www.msn.com/en-us/news/other/person-rescued-after-rollover-crash-on-route-8-in-shelton/ar-AA2jZjic",
+    "outlet": "WFSB on MSN",
+    "lang": "en",
+    "published": "2026-12-20T08:42:18Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T17:34:58Z"
  },
  {
   "id": "x-7a8cd1110ca0d635",
