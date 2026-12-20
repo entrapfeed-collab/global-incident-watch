@@ -122,6 +122,37 @@
   "ingested": "2026-12-20T10:14:41Z"
  },
  {
+  "id": "x-291da5cf7739910f",
+  "title": "Accident with entrapment at Leeuweriklaan",
+  "summary": "'s-Gravenzande 20.12.2026 - The fire brigade and ambulance were responded to an accident on Leeuweriklaan in 's-Gravenzande on Sunday afternoon. The fire brigade...",
+  "url": "https://westlanders.nu/nieuws/ongeval-met-beknelling-aan-leeuweriklaan/",
+  "date": "2026-12-20T06:44:00Z",
+  "first_seen": "2026-12-20T14:54:16Z",
+  "country": "Netherlands",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "beknel",
+   "brandweer"
+  ],
+  "lang": "nl",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Accident with entrapment at Leeuweriklaan",
+    "url": "https://westlanders.nu/nieuws/ongeval-met-beknelling-aan-leeuweriklaan/",
+    "outlet": "Westlanders.nu",
+    "lang": "nl",
+    "published": "2026-12-20T06:44:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T15:22:06Z"
+ },
+ {
   "id": "e-188",
   "title": "Tesla-Woche 51/26: FSD für EU, Grünheide auf Kapazität, Cybercab-Crash, Aus für Wallbox",
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUk5QU3pwbkhOWEE1U3hHVEpSTDZDV2FoZlNCVVNaaGNSN2REak5MRkFiMmZlMV92X3FXNWRfZ2ZJUGlLczBlcFlrNnk1X1JFTWxVYmNBTGdTTktMYzBxWXI0S1JBZ0NiRE8tYlJYSHZWZkNVS0xyRHo0SDVUTWd3dmpjc1V0RDd6MEoxcElpby13UHM3dGdQeGtaMkhFREHSAaQBQVVfeXFMTUhXdnBIZk9JZ3hGdWw4UVRjanl2dlF5bURXVy1aSm03eHVJTjZ0T0pSbVVWeE44bVJyZ3o2ZlpNakVqcEhXNmF3XzZ2cHFtTHUtcHI1LXVGNFdIVUNIcm9sZUVUZ2V5RDhIZEtPTk90ZVAtdnB4RjBxNXdCVGFxRThkMnB3MDJ4N0Q2SjVtUnZMcXJkR0ZjMjM2QjdxVktxRjdRMmg?oc=5",
