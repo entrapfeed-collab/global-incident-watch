@@ -504,6 +504,36 @@
   "ingested": "2026-12-20T01:31:49Z"
  },
  {
+  "id": "x-f4cce67e503a7a1a",
+  "title": "Driver rescued after vehicle hits Brownsburg building",
+  "summary": "BROWNSBURG, Ind. — Firefighters freed a driver who was trapped inside a truck after it ran into a building in Brownsburg. According to a Facebook post from the Brownsburg Fire Territory, crews were ...",
+  "url": "https://www.msn.com/en-us/news/other/driver-rescued-after-vehicle-hits-brownsburg-building/ar-AA2jWQWW",
+  "date": "2026-12-19T10:13:00Z",
+  "first_seen": "2026-12-20T05:42:24Z",
+  "country": "Australia",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "score": 8,
+  "sources": [
+   {
+    "title": "Driver rescued after vehicle hits Brownsburg building",
+    "url": "https://www.msn.com/en-us/news/other/driver-rescued-after-vehicle-hits-brownsburg-building/ar-AA2jWQWW",
+    "outlet": "WRTV on MSN",
+    "lang": null,
+    "published": "2026-12-19T10:13:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T06:15:48Z"
+ },
+ {
   "id": "x-584fd619af91917c",
   "title": "Driver rescued after truck crashes into building in Brownsburg",
   "summary": "BROWNSBURG, Ind. - Firefighters freed a driver who was trapped inside a truck after it ran into a building in Brownsburg. According to a Facebook post from the Brownsburg Fire Territory, crews were ...",
