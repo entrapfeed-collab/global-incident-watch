@@ -72,6 +72,26 @@
      "pinned": true
     }
    ]
+  },
+  "articles": {
+   "id": 11,
+   "name": "Articles",
+   "slug": "articles",
+   "about_id": 16,
+   "topics": [
+    {
+     "id": 17,
+     "title": "Burning EV in a tunnel",
+     "url": "https://forum.globalincidentwatch.com/t/burning-ev-in-a-tunnel/17",
+     "created": "2026-12-20T19:44:16.385Z",
+     "last": "2026-12-20T19:44:16.467Z",
+     "replies": 0,
+     "views": 1,
+     "excerpt": "A method to remove a burning EV from a tunnel Vehicle fire in a Port Authority tunnel, tunnel wrecker on scene 1200\u00d71600 392 KB Tunnel wrecker on scene at a vehicle fire in the tube. I\u2019ve been a firefighter for over 30 years and have spent considerable time teaching Tunnel and Br\u2026",
+     "image": "https://forum.globalincidentwatch.com/uploads/db2225/optimized/1X/f34411548ae8e779e2f24cfa3d8942371dbab3f7_2_768x1024.jpeg",
+     "author": "Extrik8t"
+    }
+   ]
   }
  },
  "embed_ok": false,
@@ -85,6 +105,16 @@
    "category": "General",
    "excerpt": "We are so glad you joined us. Here are some things you can do to get started:  Introduce yourself by adding your picture and information about yourself and your interests to your p",
    "pinned": true
+  },
+  {
+   "title": "Burning EV in a tunnel",
+   "url": "https://forum.globalincidentwatch.com/t/burning-ev-in-a-tunnel/17",
+   "replies": 0,
+   "views": 1,
+   "last": "2026-12-20T19:44:16.467Z",
+   "category": "Articles",
+   "excerpt": "",
+   "pinned": false
   }
  ]
 }

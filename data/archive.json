@@ -339,6 +339,38 @@
   "ingested": "2026-12-20T19:25:35Z"
  },
  {
+  "id": "x-fcc8cd4922444dcf",
+  "title": "Driver extricated from overturned vehicle after early morning crash in Menifee",
+  "summary": "A driver was extricated from an overturned vehicle and hospitalized with injuries of unknown severity following a two-vehicle collision early Saturday morning. Cal Fire crews responded around 2 a.m.",
+  "url": "https://myvalleynews.com/blog/2026/12/20/driver-extricated-from-overturned-vehicle-after-early-morning-crash-in-menifee/",
+  "date": "2026-12-20T11:38:00Z",
+  "first_seen": "2026-12-20T19:44:10Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "extricated",
+   "fire crews"
+  ],
+  "lang": "en",
+  "score": 13,
+  "sources": [
+   {
+    "title": "Driver extricated from overturned vehicle after early morning crash in Menifee",
+    "url": "https://myvalleynews.com/blog/2026/12/20/driver-extricated-from-overturned-vehicle-after-early-morning-crash-in-menifee/",
+    "outlet": "Valley News",
+    "lang": "en",
+    "published": "2026-12-20T11:38:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T19:44:39Z"
+ },
+ {
   "id": "x-7c138cf86b11d2c0",
   "title": "Santa Ana: Officer Injured, Civilian Trapped Following Crash Involving Police Vehicle",
   "summary": "Santa Ana: Officer Injured, Civilian Trapped Following Crash Involving Police Vehicle County News Service",
