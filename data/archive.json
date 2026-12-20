@@ -1,5 +1,98 @@
 [
  {
+  "id": "x-ffdc7a670abee79c",
+  "title": "Driver extricated after serious rollover crash on Route 8 in Shelton",
+  "summary": "Driver extricated after serious rollover crash on Route 8 in Shelton New Haven Register",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2dmVUNZX0NrNFpsS2MzZGlvQTk5empzYUkycTRPSk1HQ0pMOVlCR3pDQno1eGh5UEhxblNQMnduLVk2TEFkbHFSZmNOQnBMOHd1V1Z4QTFtR0hNbm1QSHEzQU10UTg0TlVUT0p3anlQU1dtbXA4YmV4T0UzZTk5TlB4SzJuT3JRUzBkX3g2ZkVlVmJoZXZ5Vk02LWRtS2NLVEc2SlRqb0x4OF82aUE?oc=5",
+  "date": "2026-12-20T15:27:59Z",
+  "first_seen": "2026-12-20T15:43:40Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "lang": "en",
+  "score": 10,
+  "sources": [
+   {
+    "title": "Driver extricated after serious rollover crash on Route 8 in Shelton",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2dmVUNZX0NrNFpsS2MzZGlvQTk5empzYUkycTRPSk1HQ0pMOVlCR3pDQno1eGh5UEhxblNQMnduLVk2TEFkbHFSZmNOQnBMOHd1V1Z4QTFtR0hNbm1QSHEzQU10UTg0TlVUT0p3anlQU1dtbXA4YmV4T0UzZTk5TlB4SzJuT3JRUzBkX3g2ZkVlVmJoZXZ5Vk02LWRtS2NLVEc2SlRqb0x4OF82aUE?oc=5",
+    "outlet": "New Haven Register",
+    "lang": "en",
+    "published": "2026-12-20T15:27:59Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T16:35:32Z"
+ },
+ {
+  "id": "x-c3d867815e704fcd",
+  "title": "Single-vehicle accident Zevenbergseweg, woman trapped in car",
+  "summary": "Single-vehicle accident Zevenbergseweg, woman trapped in car Internet messenger",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRWRqX3FrOVYwdzFTeDdSMGl6SDFnTHdEZVNLRnNuaE8xRmxza3R6YzRESWV6VlJ0TzAyd1h2a1RYUkh3T2RoaW1EQ2JkNFVJTmVDdmJpbW55MHNfdnRDT2p3WWtRRTJPR3lRUjVzNEdMNExjS2txd3FYOGJyak5iM21YbTFPRlctMnlVZmZyOW0xdmpOb21zeDd2Vk9kMENYQi1RZg?oc=5",
+  "date": "2026-12-20T15:17:38Z",
+  "first_seen": "2026-12-20T15:43:59Z",
+  "country": "Netherlands",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "lang": "nl",
+  "score": 11,
+  "sources": [
+   {
+    "title": "Single-vehicle accident Zevenbergseweg, woman trapped in car",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRWRqX3FrOVYwdzFTeDdSMGl6SDFnTHdEZVNLRnNuaE8xRmxza3R6YzRESWV6VlJ0TzAyd1h2a1RYUkh3T2RoaW1EQ2JkNFVJTmVDdmJpbW55MHNfdnRDT2p3WWtRRTJPR3lRUjVzNEdMNExjS2txd3FYOGJyak5iM21YbTFPRlctMnlVZmZyOW0xdmpOb21zeDd2Vk9kMENYQi1RZg?oc=5",
+    "outlet": "Internetbode",
+    "lang": "nl",
+    "published": "2026-12-20T15:17:38Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T16:35:32Z"
+ },
+ {
+  "id": "x-9549d105d69f37dd",
+  "title": "Car crashes into tree in Zevenbergen, driver is trapped",
+  "summary": "Car crashes into tree in Zevenbergen, driver is trapped Omroep Brabant",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcVBRcjBycG5xell1MTJ3T29jV0dXbHU2ZWRNWVhpMS1VQkxiZkVnX1dJT3B3WEVhaUFMMUJaZE11V2hfendYR3R6VzREUkpZMzNlaWpNanJVdDh4LWlHLVBuNTByMHZDNURlOTcwOG8zNDVSTWxIWmh1ZXYydnAxUzRDNVB3RWNvWmNDZ1N1RERXemxjRTZEU2x6TFY3N1BOTHlOeW9qMA?oc=5",
+  "date": "2026-12-20T15:13:39Z",
+  "first_seen": "2026-12-20T15:43:59Z",
+  "country": "Netherlands",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "lang": "nl",
+  "score": 10,
+  "sources": [
+   {
+    "title": "Car crashes into tree in Zevenbergen, driver is trapped",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcVBRcjBycG5xell1MTJ3T29jV0dXbHU2ZWRNWVhpMS1VQkxiZkVnX1dJT3B3WEVhaUFMMUJaZE11V2hfendYR3R6VzREUkpZMzNlaWpNanJVdDh4LWlHLVBuNTByMHZDNURlOTcwOG8zNDVSTWxIWmh1ZXYydnAxUzRDNVB3RWNvWmNDZ1N1RERXemxjRTZEU2x6TFY3N1BOTHlOeW9qMA?oc=5",
+    "outlet": "Omroep Brabant",
+    "lang": "nl",
+    "published": "2026-12-20T15:13:39Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T16:35:32Z"
+ },
+ {
   "id": "x-e53deda6d280513d",
   "title": "Arezzo, the car overturns and gets stuck in the passenger compartment: 42-year-old in hospital",
   "summary": "Arezzo, the car overturns and gets stuck in the passenger compartment: 42-year-old in hospital Il Tirreno",
@@ -267,6 +360,34 @@
   "ingested": "2026-12-20T07:36:29Z"
  },
  {
+  "id": "t-179",
+  "title": "Accident at the SEKA Tunnel exit! Traffic jam on the D100",
+  "title_original": "SEKA Tüneli çıkışında kaza! D100'de trafik kilit",
+  "url": "https://www.kocaelidenge.com/haber/29367175/seka-tuneli-cikisinda-kaza-d100de-trafik-kilit",
+  "date": "2026-12-20T05:02:00Z",
+  "last_update": "2026-12-20T05:02:00Z",
+  "country": "Turkey",
+  "tunnel": "SEKA Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Accident at the SEKA Tunnel exit! Traffic jam on the D100",
+    "title_original": "SEKA Tüneli çıkışında kaza! D100'de trafik kilit",
+    "url": "https://www.kocaelidenge.com/haber/29367175/seka-tuneli-cikisinda-kaza-d100de-trafik-kilit",
+    "outlet": "Kocaeli Denge",
+    "lang": "tr",
+    "published": "2026-12-20T05:02:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-20T16:35:32Z",
+  "ingested": "2026-12-20T16:35:32Z"
+ },
+ {
   "id": "t-177",
   "title": "Construction of the Machi-ri Tunnel in Buk-myeon, Yeongwol-gun, suspended due to \"inconvenience to residents\"... Concerns about road safety during winter",
   "title_original": "영월군 북면 마치리 터널 공사 중단 \"주민 불편\"… 겨울철 도로 안전 우려",
@@ -411,6 +532,33 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-20T13:31:40Z"
+ },
+ {
+  "id": "t-180",
+  "title": "A major breakthrough in the case of the tunnel in Łódź. The company that will complete the works has been selected",
+  "title_original": "Wielki przełom w sprawie tunelu w Łodzi. Wybrano firmę, która dokończy prace",
+  "url": "https://tulodz.pl/wiadomosci-lodz/wielki-przelom-w-sprawie-tunelu-w-lodzi-wybrano-firme-ktora-dokonczy-prace/PsA8aGy9giFyt1X3ge47",
+  "date": "2026-12-20T03:07:00Z",
+  "last_update": "2026-12-20T03:07:00Z",
+  "country": "Poland",
+  "types": [
+   "crash"
+  ],
+  "lang": "pl",
+  "sources": [
+   {
+    "title": "A major breakthrough in the case of the tunnel in Łódź. The company that will complete the works has been selected",
+    "title_original": "Wielki przełom w sprawie tunelu w Łodzi. Wybrano firmę, która dokończy prace",
+    "url": "https://tulodz.pl/wiadomosci-lodz/wielki-przelom-w-sprawie-tunelu-w-lodzi-wybrano-firme-ktora-dokonczy-prace/PsA8aGy9giFyt1X3ge47",
+    "outlet": "TuLodz.pl",
+    "lang": "pl",
+    "published": "2026-12-20T03:07:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-20T16:35:32Z",
+  "ingested": "2026-12-20T16:35:32Z"
  },
  {
   "id": "x-ecf1bcb1734a2ce1",
