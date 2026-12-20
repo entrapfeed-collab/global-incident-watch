@@ -1,5 +1,41 @@
 [
  {
+  "id": "e-201",
+  "title": "Storm Diane waves smash through Gijon port sea wall and set off fire that destroys 255 new Chinese electric cars",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbE9acG1hd2tNNGtieVNQcG1rTFlsTUVVYXp0eHNuNzZJaEo0aXJhclhfWXpQeHRETklIeGlZUjRhUkRHMWNXanpqTnJQOHVRc3lFcW5Ud1FZWnpuV216bHVHWmN2RlhPaE83ZTBlVE5vRGhiazZiX0l3YWxPZTRjdVFhcEU?oc=5",
+  "date": "2026-12-20T17:45:00Z",
+  "last_update": "2026-12-20T18:48:49Z",
+  "country": "China",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Storm Diane waves smash through Gijon port sea wall and set off fire that destroys 255 new Chinese electric cars",
+    "title_original": "Storm Diane waves smash through Gijon port sea wall and set off fire that destroys 255 new Chinese electric cars",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbE9acG1hd2tNNGtieVNQcG1rTFlsTUVVYXp0eHNuNzZJaEo0aXJhclhfWXpQeHRETklIeGlZUjRhUkRHMWNXanpqTnJQOHVRc3lFcW5Ud1FZWnpuV216bHVHWmN2RlhPaE83ZTBlVE5vRGhiazZiX0l3YWxPZTRjdVFhcEU?oc=5",
+    "outlet": "Olive Press News Spain",
+    "lang": "en",
+    "published": "2026-12-20T17:45:00Z"
+   },
+   {
+    "title": "Why did electric cars catch fire at Gijón port in Storm Diane? Waves broke the sea wall, then 255 cars burned",
+    "title_original": "Why did electric cars catch fire at Gijón port in Storm Diane? Waves broke the sea wall, then 255 cars burned",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHU1QWo1RXF5OWwwT2E4eXZZNkNzVHJFMDZUQU03VjZiQjVxQ3dfZlRqVVVRT2FweWx3eUQzY0JyQm5pM3BBS3pGWkZTQl8zaHpYT2xXRy05YVoxcVJzZnJhVmhXdW9zZjh1YU1WRkNRazh4dmtMUFRIc3BQQnFmMUZRMERlSDR3bG9RMXFrdzBwY2h2Z1BvMHQ3QnN5c2lHWC10dw?oc=5",
+    "outlet": "Nacionale",
+    "lang": "en",
+    "published": "2026-12-20T18:48:49Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-20T19:25:35Z",
+  "ingested": "2026-12-20T19:25:35Z"
+ },
+ {
   "id": "x-ebcfa1b24d19f033",
   "title": "News, North Rhine-Westphalia, Regional: Serious traffic accident near Paderborn – driver freed after 75 minutes - tixio",
   "summary": "News, North Rhine-Westphalia, Regional: Serious traffic accident near Paderborn – driver freed after 75 minutes tixio - News",
@@ -215,6 +251,35 @@
   "ingested": "2026-12-20T17:34:58Z"
  },
  {
+  "id": "e-200",
+  "title": "BYD Shipment Hit by Storm and Fire at Spanish Port, Over 300 Cars Damaged",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTFBrTDRLMXJKNDV0WVA0OVRtN2x2Q2tBWFlQQllKVE9kNXBuNUc3Ymw4dlh2eXUxVVAzZzBuTnFLNDMySk1NTWpQX0FaUHZsSUJHR2c2U0xOOGk3UGtneF94UDJKZmpqWFFfWWZ0dUJxV05CdzFHUktDSUFTN3c5TkdabDdwVTl2YmhiSkZZaExrQUZQN1dzaFNxYlpTOEh2aFIzbTZkRmFWZw?oc=5",
+  "date": "2026-12-20T14:32:00Z",
+  "last_update": "2026-12-20T14:32:00Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "BYD Shipment Hit by Storm and Fire at Spanish Port, Over 300 Cars Damaged",
+    "title_original": "BYD Shipment Hit by Storm and Fire at Spanish Port, Over 300 Cars Damaged",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTFBrTDRLMXJKNDV0WVA0OVRtN2x2Q2tBWFlQQllKVE9kNXBuNUc3Ymw4dlh2eXUxVVAzZzBuTnFLNDMySk1NTWpQX0FaUHZsSUJHR2c2U0xOOGk3UGtneF94UDJKZmpqWFFfWWZ0dUJxV05CdzFHUktDSUFTN3c5TkdabDdwVTl2YmhiSkZZaExrQUZQN1dzaFNxYlpTOEh2aFIzbTZkRmFWZw?oc=5",
+    "outlet": "Electric Vehicles",
+    "lang": "en",
+    "published": "2026-12-20T14:32:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-20T19:25:35Z",
+  "ingested": "2026-12-20T19:25:35Z"
+ },
+ {
   "id": "x-e53deda6d280513d",
   "title": "Arezzo, the car overturns and gets stuck in the passenger compartment: 42-year-old in hospital",
   "summary": "Arezzo, the car overturns and gets stuck in the passenger compartment: 42-year-old in hospital Il Tirreno",
@@ -243,6 +308,35 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-20T13:31:40Z"
+ },
+ {
+  "id": "e-202",
+  "title": "Mercedes Owners Of 12,000 EQB Models Were Told To Park Outdoors Over Fire Risk From The Battery, And A Proposed Class Action Claims They Also Lost Roughly A Fifth Of Battery Range",
+  "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQYzhpMFItcGZLS3RRMU5lZTgwV0VzdlQ2dzhoQlRPY2gteV9WM3hXUDBqOE1HajdTNXYwWWJTZmM2YXB1Nk5uOU5JWktUNlNnUnROeFdWWU5CZFMzeUVjYjlrZlU1dlp6czViRXhxclloNlFCRnpYdWtlRlBneFg4Z2lHRmFQN29mZGZrQkdCdC05WjJSOVQ0TGQ1VmNOVFFyNTRSeTFhbGpvdl9ZRElxMFRIM0pIS0NNWmZzYUFVN0o4S3QwZlBLT3Y3TXRkaDZVUm5SV1NLRlV0eGFQeUhGei1GX191OFQyVjV4dG5WR3JIQkJUVHNvbEdPRWE1OGdKeWFaWWdmd1lEMmVOcGNaTmU2M3NVTnd5WkNZSTBiQmgwbDc5dW43cWs4VzBMc3cwUTJMQ2E5VUs4bUtUT0htS1l4YlBxYTlLcEU4OGRRd2FVSkg0WDFQdHVZRkZDU2Q4WFZTRw?oc=5",
+  "date": "2026-12-20T12:28:12Z",
+  "last_update": "2026-12-20T12:28:12Z",
+  "country": "New Zealand",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Mercedes-Benz EQB",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Mercedes Owners Of 12,000 EQB Models Were Told To Park Outdoors Over Fire Risk From The Battery, And A Proposed Class Action Claims They Also Lost Roughly A Fifth Of Battery Range",
+    "title_original": "Mercedes Owners Of 12,000 EQB Models Were Told To Park Outdoors Over Fire Risk From The Battery, And A Proposed Class Action Claims They Also Lost Roughly A Fifth Of Battery Range",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQYzhpMFItcGZLS3RRMU5lZTgwV0VzdlQ2dzhoQlRPY2gteV9WM3hXUDBqOE1HajdTNXYwWWJTZmM2YXB1Nk5uOU5JWktUNlNnUnROeFdWWU5CZFMzeUVjYjlrZlU1dlp6czViRXhxclloNlFCRnpYdWtlRlBneFg4Z2lHRmFQN29mZGZrQkdCdC05WjJSOVQ0TGQ1VmNOVFFyNTRSeTFhbGpvdl9ZRElxMFRIM0pIS0NNWmZzYUFVN0o4S3QwZlBLT3Y3TXRkaDZVUm5SV1NLRlV0eGFQeUhGei1GX191OFQyVjV4dG5WR3JIQkJUVHNvbEdPRWE1OGdKeWFaWWdmd1lEMmVOcGNaTmU2M3NVTnd5WkNZSTBiQmgwbDc5dW43cWs4VzBMc3cwUTJMQ2E5VUs4bUtUT0htS1l4YlBxYTlLcEU4OGRRd2FVSkg0WDFQdHVZRkZDU2Q4WFZTRw?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-20T12:28:12Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-20T19:25:35Z",
+  "ingested": "2026-12-20T19:25:35Z"
  },
  {
   "id": "x-7c138cf86b11d2c0",
@@ -275,6 +369,67 @@
   "ingested": "2026-12-20T12:12:53Z"
  },
  {
+  "id": "x-4f27d3d716efc995",
+  "title": "Two men seriously injured in a traffic accident between Holzhausen and Rothwesten",
+  "summary": "Three men are injured in a BMW accident between Holzhausen and Rothwesten, two of them seriously. The fire department frees a passenger.",
+  "url": "https://ms-aktuell.de/welt/unfall-holzhausen-20-12-2026/",
+  "date": "2026-12-20T10:15:00Z",
+  "first_seen": "2026-12-20T18:53:42Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "image": "https://ms-aktuell.de/wp-content/uploads/2023/07/technology-g04fd6cc6a_1280.jpg",
+  "lang": "de",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Two men seriously injured in a traffic accident between Holzhausen and Rothwesten",
+    "url": "https://ms-aktuell.de/welt/unfall-holzhausen-20-12-2026/",
+    "outlet": "Münster Aktuell",
+    "lang": "de",
+    "published": "2026-12-20T10:15:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T19:25:35Z"
+ },
+ {
+  "id": "t-181",
+  "title": "Accident with injuries on the Daalsetunnel in Utrecht",
+  "title_original": "Ongeval met letsel op Daalsetunnel in Utrecht",
+  "url": "https://alarmeringen.nl/utrecht/utrecht/56264875/p2000-politie-naar-daalsetunnel-in-utrecht-voor-ongeval-met-letsel.html",
+  "date": "2026-12-20T09:57:00Z",
+  "last_update": "2026-12-20T09:57:00Z",
+  "country": "Netherlands",
+  "tunnel": "Daalsetunnel",
+  "types": [
+   "crash",
+   "rail"
+  ],
+  "lang": "nl",
+  "sources": [
+   {
+    "title": "Accident with injuries on the Daalsetunnel in Utrecht",
+    "title_original": "Ongeval met letsel op Daalsetunnel in Utrecht",
+    "url": "https://alarmeringen.nl/utrecht/utrecht/56264875/p2000-politie-naar-daalsetunnel-in-utrecht-voor-ongeval-met-letsel.html",
+    "outlet": "Alarmeringen.nl",
+    "lang": "nl",
+    "published": "2026-12-20T09:57:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-20T19:25:35Z",
+  "ingested": "2026-12-20T19:25:35Z"
+ },
+ {
   "id": "x-7040f508725a1658",
   "title": "Serious traffic accident near Paderborn",
   "summary": "Paderborn () – A serious traffic accident on the Weltsöden road (L 752) near Paderborn on Sunday caused a ...",
@@ -291,7 +446,7 @@
   ],
   "image": "https://www.nachrichten-heute.net/wp-content/uploads/2026/12/Schwerer-Verkehrsunfall-bei-Paderborn-–-Fahrerin-nach-75-Minuten-befreit.jpg",
   "lang": "de",
-  "score": 6,
+  "score": 11,
   "sources": [
    {
     "title": "Serious traffic accident near Paderborn",
@@ -986,6 +1141,60 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-20T10:14:41Z",
   "ingested": "2026-12-20T10:14:41Z"
+ },
+ {
+  "id": "t-182",
+  "title": "A horrific accident at the tunnel exit in Araklı, Trabzon! A 19-year-old girl is in critical condition.",
+  "title_original": "Trabzon Araklı'da tünel çıkışında feci kaza! 19 yaşındaki genç kızın durumu ağır",
+  "url": "https://www.bursadabugun.com/haber/trabzon-arakli-da-tunel-cikisinda-feci-kaza-19-yasindaki-genc-kizin-durumu-agir-1972973.html",
+  "date": "2026-12-19T23:37:00Z",
+  "last_update": "2026-12-19T23:37:00Z",
+  "country": "Turkey",
+  "types": [
+   "crash"
+  ],
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "A horrific accident at the tunnel exit in Araklı, Trabzon! A 19-year-old girl is in critical condition.",
+    "title_original": "Trabzon Araklı'da tünel çıkışında feci kaza! 19 yaşındaki genç kızın durumu ağır",
+    "url": "https://www.bursadabugun.com/haber/trabzon-arakli-da-tunel-cikisinda-feci-kaza-19-yasindaki-genc-kizin-durumu-agir-1972973.html",
+    "outlet": "Bursada Bugün",
+    "lang": "tr",
+    "published": "2026-12-19T23:37:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-20T19:25:35Z",
+  "ingested": "2026-12-20T19:25:35Z"
+ },
+ {
+  "id": "t-183",
+  "title": "Two young people were injured in an accident at the tunnel exit in Araklı",
+  "title_original": "Araklı’da tünel çıkışındaki kazada iki genç yaralandı",
+  "url": "https://www.haberport.com/haber/araklida-tunel-cikisindaki-kazada-iki-genc-yaralandi/91716",
+  "date": "2026-12-19T23:33:00Z",
+  "last_update": "2026-12-19T23:33:00Z",
+  "country": "Turkey",
+  "types": [
+   "crash"
+  ],
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Two young people were injured in an accident at the tunnel exit in Araklı",
+    "title_original": "Araklı’da tünel çıkışındaki kazada iki genç yaralandı",
+    "url": "https://www.haberport.com/haber/araklida-tunel-cikisindaki-kazada-iki-genc-yaralandi/91716",
+    "outlet": "Haberport",
+    "lang": "tr",
+    "published": "2026-12-19T23:33:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-20T19:25:35Z",
+  "ingested": "2026-12-20T19:25:35Z"
  },
  {
   "id": "x-9510458dc1f4c40e",
@@ -1979,14 +2188,14 @@
   "title": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY1NESWxXRndkX3pUMWdwaGFIcHR5YmdlWmxoYndCdWMzZF80YnY4MVZOZGE3ek9wenU4WE1ZeEYtZXc5dmNnR2lmS3NvbWNwbkE4TGhzT0F3Sm1Xc1dWTnFZNDBJS2hCT0s5cnJyZFF4c1lMeEdWcmZLVV9yMXBMLUZ5Q0VrZndEWUxQMWV0WUY5TjNOdml0ZlJPNG9vVTZ1U0c5M0t5U0NRQQ?oc=5",
   "date": "2026-12-19T06:00:00Z",
-  "last_update": "2026-12-19T06:00:00Z",
+  "last_update": "2026-12-20T18:27:00Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
    "fire while charging"
   ],
   "primary_type": "fire while charging",
-  "vehicle": "Jaguar",
+  "vehicle": "Jaguar I-Pace",
   "lang": "en",
   "sources": [
    {
@@ -1996,6 +2205,22 @@
     "outlet": "The Telegraph",
     "lang": "en",
     "published": "2026-12-19T06:00:00Z"
+   },
+   {
+    "title": "Jaguar caps charging at 90% on 17,700 UK I-Pace EVs over battery fire risk",
+    "title_original": "Jaguar caps charging at 90% on 17,700 UK I-Pace EVs over battery fire risk",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYVZEeWpwR0s3bnhoZGJJcVpvdU1rREVfSlJVdF80dXdfS1R4SndUNDN6dUNaRFFKTVZ1UzFwTUd3cUpHdi1HR3VKUFhOYmxpRi1LRHpJdWk5VVgyRGRKY1h5em5ET3o2NkxWMDdZcHFIblpPNS1JMG5XLS0tNjJzcmJxamNaaDRMb2tiR2s2MlYtR2FUZm01emtHV0tBM0kyeUsxS0FPdFY?oc=5",
+    "outlet": "MLQ.ai",
+    "lang": "en",
+    "published": "2026-12-20T16:53:34Z"
+   },
+   {
+    "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+    "title_original": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcW9UcElfVktVTE9TT3FRU1loOHB4OHlNalhOdkFNSHFKU0szYkZwUmRJYkFIUXZpWlFZa1FpSUZVdS1BeC1wSmRtbU15MGdTdEtoM0Q3R2UyX21YaVJLak9tMjlOM2VvNmktWjdrYUJoS25xdUVpTXJmeFdBMUFWY3dsei1ISW5SUE9BdUVDLWFpUkxlMEZBX2UwT0I4N1JIeG5rOWJtekZnUzFXYkE?oc=5",
+    "outlet": "The Guardian",
+    "lang": "en",
+    "published": "2026-12-20T18:27:00Z"
    }
   ],
   "feed": "ev",
@@ -2908,7 +3133,7 @@
   "title": "Tesla driver blames driver-assist system for construction zone crash in Pinal County",
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWGlGMXlzUlZCbERLSnUxM0UxZklub0lxaHRHUkw4U2FHdVNvYmd0UXhUdTJNVjZKWjc2b3Nwb0RXNVpHMHEzanpuM2JoZzE0LXVrZW4zU2xZbHFtclU3Q05sQlNvRHRBWFZIRHhXOXJOYjNqQzkzVk5WU3JfT2Nyc0I5MDVsUTFPcWVnYTVzQVVpaDFKNXpEUVdMSFdQLUlSdVV1eG56UHltaUc5U3RVOWc1X2LSAcgBQVVfeXFMTmRrMllfbXNEVTZtSDF2eGRRQ3ctQlYyMklUV3l6dGtvTVRhU1ZFa3RTVENwT2tjTmZqNTg0MEdOUDVfZVNXNE93bkIyX3plTFlMSzVBSms1b3phWWp1VW5GWFJpaWJYcW1qVWNfcDFwOGFFczNKeUNPMmtLazlpcmE0bW9STzZIUF9OOUNIa3ZjMHB2MkhvOWZfY0w3UG8xRkFDd2ZySy1Wd281YUUxMnFwajBIY0MzOFRIbkdqTG1oVHFFdFU1U0w?oc=5",
   "date": "2026-12-18T18:51:00Z",
-  "last_update": "2026-12-18T18:51:00Z",
+  "last_update": "2026-12-18T23:48:00Z",
   "country": "India",
   "category": "passenger EV",
   "types": [
@@ -2925,6 +3150,14 @@
     "outlet": "AZ Family",
     "lang": "en",
     "published": "2026-12-18T18:51:00Z"
+   },
+   {
+    "title": "Tesla driver blames driver-assist system after crashing in Pinal County work zone",
+    "title_original": "Tesla driver blames driver-assist system after crashing in Pinal County work zone",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeUhFTkJEMTJUZW5zcHNjb0xnUUFDM0prSG95MXVfdGNmb3ltRDhqZTVaU05uZ3g1YVNtNExseFFZa183OW9MbloxeXphYlFCQ1ZNZlp2OUk1OVdmbWpiNzczR1dfY3BValZRUGRreWdseTkxVUNQMHJ0YnBIRklDV001akNnb3B0aXNwbFJvYnhDQ2QzRW90U0lmSjdXRUZPbDVzcENRNkpJaXRFRWQ0UW5jYU5PbTBtREZlaFAzZmJDR3NEVlJIS0FXdHRmZW4xV3FLOWZfbG1SZm1FNXc?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-18T23:48:00Z"
    }
   ],
   "feed": "ev",
@@ -3000,6 +3233,14 @@
     "outlet": "Hoodline",
     "lang": "en",
     "published": "2026-12-19T02:15:08Z"
+   },
+   {
+    "title": "Tesla Robotaxi app blocks rides in Round Rock and Pflugerville after Cybercab crash",
+    "title_original": "Tesla Robotaxi app blocks rides in Round Rock and Pflugerville after Cybercab crash",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdGEwQlFRV1JhbnEyNUkxZzQzUEptUXJ3el85NTJxSmFVdTltUF9UUEhQM3Z0ZkoyaUtpOHJhYllfcm9RaHlVQXFGT3AyLWNWQTlCbHpGTlRYNmFkUVd4anQzUTMxdW1DUFB6LXBEc3VBWDA5aTNEakJhR2c1T0ZzLUR1WFZ1YkJtX1FuQlJOUGduNWxrLVhNY1MxUHhMQUJyZU50cjljdWtUNlk2d3BuM290dHUzbFk?oc=5",
+    "outlet": "KEYE",
+    "lang": "en",
+    "published": "2026-12-19T03:47:47Z"
    },
    {
     "title": "Tesla Hentikan Robotaxi Round Rock Usai Cybercab Kecelakaan",
@@ -3516,7 +3757,7 @@
   "title": "比亞迪電動車在閃充過程中起火",
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wbjhJZFdmeE1SNHpVZGJ2aHkySUFWZnVHc0h3NjVMVlZGaVJSQThELXhxOFFjbFFnaUp3RTVhb0YxX01mQ0tqcVk1VjF3bUxVcnRwUjNKcXYxcmxRNzkycW1qZnhrdEk?oc=5",
   "date": "2026-12-18T11:12:15Z",
-  "last_update": "2026-12-18T11:12:15Z",
+  "last_update": "2026-12-20T16:37:47Z",
   "country": "Taiwan",
   "category": "passenger EV",
   "types": [
@@ -3533,6 +3774,14 @@
     "outlet": "Mobile01",
     "lang": "zh",
     "published": "2026-12-18T11:12:15Z"
+   },
+   {
+    "title": "西班牙港口遇強風暴 255輛比亞迪電動車起火（視頻）",
+    "title_original": "西班牙港口遇強風暴 255輛比亞迪電動車起火（視頻）",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BTHhwQzdhSS1CTWw2b05ISlIza3VaZHk1RHJQSEFnNWFhaF9kVXRMTUx5VDNISHRja3F2bnVjQUNyMmJ4R3pxbVMwQW1kV0JYUVJwdkpkdTFyM1FkWFNmVNIBZkFVX3lxTE95TmxsczFkOVU5MWFEM2xSVGRnV1BiZ0dtWnlETWdmR19VakZaSmtXMFdxaDhvZXJ4eXI1RUVrekV5YmpETDlDMjlIR0dXQXZOMlpvb1RfT0xCNnVBRlhEVEJPTExwZw?oc=5",
+    "outlet": "新唐人電視台",
+    "lang": "zh",
+    "published": "2026-12-20T16:37:47Z"
    }
   ],
   "feed": "ev",
@@ -3602,7 +3851,7 @@
   "title": "Şarjdayken patlayan elektrikli araç felaketi yaşattı: Otoparktaki 20 araç yandı",
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ1IwZ2FoczJiU2hpMjFEdTF4Z2pmREZDQldrZW1lOWtuUmc5VzdkM2Y4WHhfd1RMTEpHTFhHQzhsNGh0M25WMzFkS2MwbFRGRGFPOVotVEp1SG81N3hsanVUTGhnTDg1SWZOeFVERWJBcWNPTU1OSWp1djdOOTMxX3B5cnFLU1UtQkhMRDRSRmxrdG9oU256dm1lYmxHbVR4aHZCVzU1R041SGNQbjd5c1VPQkg?oc=5",
   "date": "2026-12-18T10:57:22Z",
-  "last_update": "2026-12-18T10:57:22Z",
+  "last_update": "2026-12-20T17:19:00Z",
   "country": "Turkey",
   "category": "passenger EV",
   "types": [
@@ -3618,6 +3867,14 @@
     "outlet": "12punto",
     "lang": "tr",
     "published": "2026-12-18T10:57:22Z"
+   },
+   {
+    "title": "Erzincan’da Elektrikli Araç Cayır Cayır Yandı!",
+    "title_original": "Erzincan’da Elektrikli Araç Cayır Cayır Yandı!",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9haEI4N2FOSDZCWVgzalVyN2dDcW1pNUxvZTF6ZWYwdy1PdDgyY0l0bHZLajBNZkxWaUJDcWpveGhhYnlwbVZiNEtJNmNPb0FOSHpvZ05ObWxyejFlc084b29obUdfc0oybHo2Ti0zQUJxbDQxX1FqTmVn?oc=5",
+    "outlet": "Erzincan Haberleri",
+    "lang": "tr",
+    "published": "2026-12-20T17:19:00Z"
    }
   ],
   "feed": "ev",
@@ -6078,14 +6335,14 @@
   "title": "รถยนต์ไฟฟ้า BYD เกิดไฟไหม้ขณะกำลังชาร์จไฟแบบเร็ว",
   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kQXNkNV95aHNKYkphUUtlZnpheGhyQXNjUkxJdzFNc0FjTTdZTTU0WVNoX1hsNlhseXBuVnY1T0xPOXhQTUppYWxfTDdaLWdCb1R5cDlBNGxQdGRUMjRGN0VxdWNEVUhNOFpFMjloMHZnVUhSX2FFUw?oc=5",
   "date": "2026-12-17T14:21:06Z",
-  "last_update": "2026-12-17T15:51:52Z",
+  "last_update": "2026-12-18T08:00:00Z",
   "country": "Thailand",
   "category": "passenger EV",
   "types": [
    "fire (unspecified)"
   ],
   "primary_type": "fire (unspecified)",
-  "vehicle": "BYD",
+  "vehicle": "BYD SEAL",
   "lang": "th",
   "sources": [
    {
@@ -6103,6 +6360,14 @@
     "outlet": "Vietnam.vn",
     "lang": "th",
     "published": "2026-12-17T15:51:52Z"
+   },
+   {
+    "title": "รถยนต์ไฟฟ้า BYD Seal 06 เกิดควันและลุกไหม้ขณะกำลังชาร์จไฟแบบเร็ว",
+    "title_original": "รถยนต์ไฟฟ้า BYD Seal 06 เกิดควันและลุกไหม้ขณะกำลังชาร์จไฟแบบเร็ว",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcWdmZHVBXzF6TlJWUTN4U3UxWERXN1RyTjVBRlNFSWtTSkpZNmtiWkREeHdtWmVNZDZoZ1FaOW1XdDJac2NON2lTdnlhZ1pkYWlGZmdWSWZ1WEtHSklLYUp3eFFVUTFJajEyNHVaU0stb3RNSDlOR0I3cVhIVmlTMnJnUUY1TEdrWDJlOG9EWm5DZW8?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "th",
+    "published": "2026-12-18T08:00:00Z"
    }
   ],
   "feed": "ev",
@@ -12581,7 +12846,7 @@
   "title": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xclZIa21kR3Fhd0laWHFsWVlITUdwa3pjM0d4cjNwSVVhYXAtNFgzM1BjRWdvNWRUYWN1dENMNUc1aVdYQl9MalYycHloYVp0aHgzenc3QVpoMTZ6a0d1SA?oc=5",
   "date": "2026-12-15T04:00:00Z",
-  "last_update": "2026-12-20T12:43:28Z",
+  "last_update": "2026-12-20T14:30:00Z",
   "country": "China",
   "category": "passenger EV",
   "types": [
@@ -13177,6 +13442,14 @@
     "published": "2026-12-18T06:55:00Z"
    },
    {
+    "title": "BYD Car Fire During Ultrafast Charging in China",
+    "title_original": "BYD Car Fire During Ultrafast Charging in China",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNWNaMHBnVjExdVQtSGFtdk5GWUFkNWFPek42bTJwX1FpTmxQQmk2NzhWRzZROHlrYkNFNl9CQkpxYmVPVUw0ellXV2VXYjExeG83NGplTk5VMzI2S1htWDVoMTRqMDYzaS13bjlZSG9RSVZfbnJBb0dESVRpcXZQN0dGZmVfcjUyZThEWVJXeVVFRlFWc180UlVRRlI5UXMyemp2VFpwRWYzSmlZRGo0M25jZUVCVk04WUo4M3RR?oc=5",
+    "outlet": "KarloBag.eu",
+    "lang": "en",
+    "published": "2026-12-18T07:16:58Z"
+   },
+   {
     "title": "BYD Seal 06 전기차가 급속 충전 중 연기가 나기 시작하더니 화재가 발생했습니다.",
     "title_original": "BYD Seal 06 전기차가 급속 충전 중 연기가 나기 시작하더니 화재가 발생했습니다.",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORUNYVU45OEdZZFdvaVJrcDRQQ0ZCcGlCalV1SkZHU3p0aEl6YzNwUi04MXRaTGFfbXZiRktyeDhuVFpjNXJzckJSMmlYb1JiMGIxV2gzMUpUelBkQ1NKM042dWstTkxoOTZaakpmb01xdXJOSWxjYUlYT1dvUzlMaVVlZU5kYmo5elJCdzA4dnAzd3M?oc=5",
@@ -13247,6 +13520,14 @@
     "outlet": "MUNDIARIO",
     "lang": "es",
     "published": "2026-12-20T12:43:28Z"
+   },
+   {
+    "title": "Fogo em carro da BYD na China testa promessa de recarga ultrarrápida",
+    "title_original": "Fogo em carro da BYD na China testa promessa de recarga ultrarrápida",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRVZoNEdkd0x4NW90dW4xblg5TzR5S0hlRVF0R2ZXNGZVMGl2WDVqbVFGdjM2a3JJMVlvSkptNWpKcTBQdXlMVnA4aDFQZ2JwMUxFNEFvcm9WV2hSRGxsWGJEVGxEeTNlSmtOMmExVl9yTmRZd3M4VHJ1WklBaGNaNWVYNHdQMTRQOVhSMV9RSU9GOXBjeHBzMG9fUThNd3o2QkR1dDQ0RnR5MW_SAbABQVVfeXFMTktlbzl4NjRRX2RuNzdzSTUxSVpqQjluV0xCWVl4WW1JN0hjVlhYc0ozX2Q1OEl2U2s1cy1zM1ZrSDByYW1VMzRBWDN3Qm1vMjhNZ1FtdElJQWJZRFBCYnF1WTVTZXVlTFNXZ19RZ08zUEZETVhKeGFyZHZReXZYcFM4OFVYdG9JdWVzdzQ1dzN4Z1hiQms1LVdKTEJMUUFqb2U0UjRxSnh6YlRtZThmN0k?oc=5",
+    "outlet": "O Cafezinho",
+    "lang": "pt",
+    "published": "2026-12-20T14:30:00Z"
    }
   ],
   "feed": "ev",
@@ -16018,6 +16299,14 @@
     "outlet": "BeritaJejaring.co.id",
     "lang": "en",
     "published": "2026-12-17T22:15:00Z"
+   },
+   {
+    "title": "Tesla Cybercab fährt in Miami Beach auf den Gehweg und wird von Radfahrern gestoppt, um einen Unfall zu vermeiden.",
+    "title_original": "Tesla Cybercab fährt in Miami Beach auf den Gehweg und wird von Radfahrern gestoppt, um einen Unfall zu vermeiden.",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0weTRSeU9uXzh0ZjhyRHJpVTl4VDNiQ1A1ZVh5TDg1cnFYMUN5eVhTdGxvZW43SnZkS1dwUUQ1bFRVLUJMckVicWgwOHppc19KNHZ2SkY3c2FtMEpfQXV6Tk9hTVN4YzUwTTFqRFR5dw?oc=5",
+    "outlet": "TechRitual",
+    "lang": "de",
+    "published": "2026-12-18T00:35:55Z"
    },
    {
     "title": "Deputies seek video after deadly Tesla, motorcycle crash in West Palm Beach",
