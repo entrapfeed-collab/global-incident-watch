@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-9d394f5fc3a256ff",
+  "title": "Three-vehicle accident leaves seven injured and driver trapped in wreckage on MG-050",
+  "summary": "Accident with three vehicles leaves seven injured and driver trapped in the wreckage on MG-050 News from São José do Rio Pardo",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb1RxUXFyNHExaGVrWTBQcnMyc0VyeHB4cGI5TVRBOFp2THRKellSSXZTVHdXQnNnMmJhTVE4SkVJckJockVxLTNBTGlsZkk1VjhQQS0zbW1oZ1NtVGxfV25sdVY4NzktcXVOSVVuVzN1NHdtMjVTdEQ1THJXZGc1MWNRT1VpMG1KNTAwemlTOEswOW9tTi1fSUtPblVkTzdlQ3g5NFZqYTJBNTJLbHQwYmI4aE14VjI3?oc=5",
+  "date": "2026-12-20T23:20:27Z",
+  "first_seen": "2026-12-20T23:46:22Z",
+  "country": "Brazil",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "preso às ferragens"
+  ],
+  "lang": "pt",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Three-vehicle accident leaves seven injured and driver trapped in wreckage on MG-050",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb1RxUXFyNHExaGVrWTBQcnMyc0VyeHB4cGI5TVRBOFp2THRKellSSXZTVHdXQnNnMmJhTVE4SkVJckJockVxLTNBTGlsZkk1VjhQQS0zbW1oZ1NtVGxfV25sdVY4NzktcXVOSVVuVzN1NHdtMjVTdEQ1THJXZGc1MWNRT1VpMG1KNTAwemlTOEswOW9tTi1fSUtPblVkTzdlQ3g5NFZqYTJBNTJLbHQwYmI4aE14VjI3?oc=5",
+    "outlet": "Notícias de São José do Rio Pardo",
+    "lang": "pt",
+    "published": "2026-12-20T23:20:27Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-21T00:18:53Z"
+ },
+ {
   "id": "e-201",
   "title": "Storm Diane waves smash through Gijon port sea wall and set off fire that destroys 255 new Chinese electric cars",
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbE9acG1hd2tNNGtieVNQcG1rTFlsTUVVYXp0eHNuNzZJaEo0aXJhclhfWXpQeHRETklIeGlZUjRhUkRHMWNXanpqTnJQOHVRc3lFcW5Ud1FZWnpuV216bHVHWmN2RlhPaE83ZTBlVE5vRGhiazZiX0l3YWxPZTRjdVFhcEU?oc=5",
@@ -34,6 +64,36 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-20T19:25:35Z",
   "ingested": "2026-12-20T19:25:35Z"
+ },
+ {
+  "id": "x-9fe30d67ae9b2aa4",
+  "title": "Serious traffic accident near Paderborn – driver freed after 75 minutes - nachrichten-heute.net",
+  "summary": "Serious traffic accident near Paderborn – driver freed after 75 minutes nachrichten-heute.net",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2RuNXlrV3RwXzJaZGV1a0Z5cXhQekZnQVlwbGhCaXhKU25xeFBTWnpYWTVvWFE4VGJsRkdTU1Z4NjdIUzdSVWZ6UDItOHo3eGJFb2xWX1UxRDk2dGhLNzdhR05uRXgxMFBuQ0U0UVduU0pXODVMUFdueGphTWdaQVNfMlBFNDFjTVpzVnhjRWZjeWMxQTJ2ay1rRzdNNlNKZUZWQXFCeTNPWU03ZkhTTTczZ1IzOTU2?oc=5",
+  "date": "2026-12-20T17:00:06Z",
+  "first_seen": "2026-12-20T23:46:13Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit"
+  ],
+  "lang": "de",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Serious traffic accident near Paderborn – driver freed after 75 minutes - nachrichten-heute.net",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2RuNXlrV3RwXzJaZGV1a0Z5cXhQekZnQVlwbGhCaXhKU25xeFBTWnpYWTVvWFE4VGJsRkdTU1Z4NjdIUzdSVWZ6UDItOHo3eGJFb2xWX1UxRDk2dGhLNzdhR05uRXgxMFBuQ0U0UVduU0pXODVMUFdueGphTWdaQVNfMlBFNDFjTVpzVnhjRWZjeWMxQTJ2ay1rRzdNNlNKZUZWQXFCeTNPWU03ZkhTTTczZ1IzOTU2?oc=5",
+    "outlet": "nachrichten-heute.net",
+    "lang": "de",
+    "published": "2026-12-20T17:00:06Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-21T00:18:53Z"
  },
  {
   "id": "x-ebcfa1b24d19f033",
@@ -461,8 +521,8 @@
  },
  {
   "id": "x-bd0fc5b5b7b30f82",
-  "title": "Paderborn: Fahrerin nach Unfall auf Weltsöden eingeklemmt",
-  "summary": "Am 20.12.2026 wurde die Feuerwehr Paderborn gegen 13:43 Uhr alarmiert. Sie befreite die 25-Jährige nach rund 75 Minuten aus dem Ford Focus.",
+  "title": "Paderborn: Driver trapped after accident on world deserts",
+  "summary": "On December 20, 2026, the Paderborn fire department was alerted at around 1:43 p.m. She freed the 25-year-old from the Ford Focus after around 75 minutes.",
   "url": "https://newsflash24.de/blaulicht/nordrhein-westfalen/paderborn-fahrerin-nach-unfall-auf-weltsoeden-eingeklemmt/",
   "date": "2026-12-20T10:12:00Z",
   "first_seen": "2026-12-20T22:52:44Z",
@@ -479,16 +539,17 @@
   "score": 11,
   "sources": [
    {
-    "title": "Paderborn: Fahrerin nach Unfall auf Weltsöden eingeklemmt",
+    "title": "Paderborn: Driver trapped after accident on world deserts",
     "url": "https://newsflash24.de/blaulicht/nordrhein-westfalen/paderborn-fahrerin-nach-unfall-auf-weltsoeden-eingeklemmt/",
     "outlet": "Newsflash24",
-    "lang": null,
+    "lang": "de",
     "published": "2026-12-20T10:12:00Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-20T23:20:54Z"
+  "ingested": "2026-12-20T23:20:54Z",
+  "lang": "de"
  },
  {
   "id": "t-181",
@@ -1194,13 +1255,14 @@
     "title": "2 people rescued after getting trapped in a rollover crash in West Park",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZUlxSFFlQzNNMzlYalRtNUFEMkVrdVJkeHZBNzRzNVFmcHA4THZnTlhlMUQ5bmRVN04wYmRjWTY1cTd6UFNRQXkySFYtdHRLeGtuN3l2ZGlIbmlSRUVLRFFaZVJnRVZnamdCSHBMTWUxeS14bHBQOVh6VFdWT2IyX0x5bXRvRmMtQmhTQjlrdHVxdVB4Mk1ucmVJdFY3dk5EeTZnWnZB0gG6AUFVX3lxTE9rUGtQRG1zbW94NDNnZExtZDRWYjVtMUtEXzQ5NTJnT2s3ZzZiT3pHUWZHTWZwTEdRQ21HbFRaT3c0X3FkMmR4NE9yNTFHLU1wRFFkeG1hZXJOV21UX2t1ZWR6aWk2T3J0WVpBNzFhTlItSnJqSzR2ekhqX1YtSUdhNEtrVFZua2tuN1ZFQ2xvY25SU2J4cFVIQlEwa2J2TVd3eEFGQ09HbC03SEVTNlQyUS1OckZBS1hhUQ?oc=5",
     "outlet": "Cleveland 19 News",
-    "lang": null,
+    "lang": "en",
     "published": "2026-12-20T00:11:30Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-20T23:20:54Z"
+  "ingested": "2026-12-20T23:20:54Z",
+  "lang": "en"
  },
  {
   "id": "x-c835715048547ae2",
