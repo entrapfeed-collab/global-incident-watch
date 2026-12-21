@@ -1,5 +1,174 @@
 [
  {
+  "id": "e-220",
+  "title": "Tin nóng quốc tế 21/12: Hơn 250 xe điện bốc cháy dữ dội tại cảng biển Tây Ban Nha",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlhmUHMwbzY4SlQ4YkFHeVRVeW1yOTVXaGxjUGpodGtfWTdBZ3JsUDh4Y25xbm9UbDJaV1ozTHN6a00xbzdWZTNGWWhZc0V0QkwtUEpINkVNa2hiMWQ0R1NaWUFzclA4YXdsNUVkWlpMOVpodFlnUEw5dWl3VkJJV1o2WnNZNWhoRGEzSzFESTlXU2RhN29od1JONHNjLV9rZk1xMWdPNHEyZW8zcUNHQlgzdXIyOGFCd2RyWVNpcHo2ZVk3amhRejFvQQ?oc=5",
+  "date": "2026-12-21T07:28:00Z",
+  "last_update": "2026-12-21T07:28:00Z",
+  "country": "Vietnam",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "vi",
+  "sources": [
+   {
+    "title": "Tin nóng quốc tế 21/12: Hơn 250 xe điện bốc cháy dữ dội tại cảng biển Tây Ban Nha",
+    "title_original": "Tin nóng quốc tế 21/12: Hơn 250 xe điện bốc cháy dữ dội tại cảng biển Tây Ban Nha",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlhmUHMwbzY4SlQ4YkFHeVRVeW1yOTVXaGxjUGpodGtfWTdBZ3JsUDh4Y25xbm9UbDJaV1ozTHN6a00xbzdWZTNGWWhZc0V0QkwtUEpINkVNa2hiMWQ0R1NaWUFzclA4YXdsNUVkWlpMOVpodFlnUEw5dWl3VkJJV1o2WnNZNWhoRGEzSzFESTlXU2RhN29od1JONHNjLV9rZk1xMWdPNHEyZW8zcUNHQlgzdXIyOGFCd2RyWVNpcHo2ZVk3amhRejFvQQ?oc=5",
+    "outlet": "Tin tức 24h",
+    "lang": "vi",
+    "published": "2026-12-21T07:28:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
+  "id": "e-219",
+  "title": "Hơn 250 xe điện mới bốc cháy tại cảng biển trong mưa bão",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSk40UExla3gtWmFOcGp0dlUzclI2NXJ5Z1V3eXlIM2lGNGN2QmV5MWJuVXZvUU85N19ZM01YU1k1NkVJc1FEbXdFUHNoMFR0LVFwUENJUzBXTVVUbG5oSHJaZkdlT0hXSmg1WlMtYkNSQldEa05NYjYtQjVIdHJiRTFRRlo2a2NBLTVnY3luZmxJZnB0LVE?oc=5",
+  "date": "2026-12-21T07:13:01Z",
+  "last_update": "2026-12-21T07:13:01Z",
+  "country": "Vietnam",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "vi",
+  "sources": [
+   {
+    "title": "Hơn 250 xe điện mới bốc cháy tại cảng biển trong mưa bão",
+    "title_original": "Hơn 250 xe điện mới bốc cháy tại cảng biển trong mưa bão",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSk40UExla3gtWmFOcGp0dlUzclI2NXJ5Z1V3eXlIM2lGNGN2QmV5MWJuVXZvUU85N19ZM01YU1k1NkVJc1FEbXdFUHNoMFR0LVFwUENJUzBXTVVUbG5oSHJaZkdlT0hXSmg1WlMtYkNSQldEa05NYjYtQjVIdHJiRTFRRlo2a2NBLTVnY3luZmxJZnB0LVE?oc=5",
+    "outlet": "VnExpress",
+    "lang": "vi",
+    "published": "2026-12-21T07:13:01Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
+  "id": "e-211",
+  "title": "充電別超過8小時！電動車鋰電池自燃頻傳 專家揭「這動作」最危險",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DdGFvRHVOUkYyQVFlWlVIZEYyZTJrVnd0dF95STh5enB1VjQxUkc2U0Q2N3E5QkljOG0xR3lFVURrc0RYcExwdThqZ3hXZTA?oc=5",
+  "date": "2026-12-21T05:24:00Z",
+  "last_update": "2026-12-21T05:24:00Z",
+  "country": "Taiwan",
+  "category": "micromobility",
+  "types": [
+   "fire while charging",
+   "spontaneous ignition"
+  ],
+  "primary_type": "fire while charging",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "充電別超過8小時！電動車鋰電池自燃頻傳 專家揭「這動作」最危險",
+    "title_original": "充電別超過8小時！電動車鋰電池自燃頻傳 專家揭「這動作」最危險",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DdGFvRHVOUkYyQVFlWlVIZEYyZTJrVnd0dF95STh5enB1VjQxUkc2U0Q2N3E5QkljOG0xR3lFVURrc0RYcExwdThqZ3hXZTA?oc=5",
+    "outlet": "TVBS新聞",
+    "lang": "zh",
+    "published": "2026-12-21T05:24:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
+  "id": "e-217",
+  "title": "Ratusan Mobil Listrik Terbakar di Spanyol",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HQVBGbjdUTWlqaGJzV1dPVTk2aVRxelplUzNDN05rWVRuOGl2bFZYYTYyY19mN3lXTWNLd29JdTZwQU1KeTNrWXNmYW9SandqMW9NaWNiWndGLWd0cy13SjlnUVVCa3hiUVd1b2JCQUNjU01RVUJR?oc=5",
+  "date": "2026-12-21T05:20:00Z",
+  "last_update": "2026-12-21T05:20:00Z",
+  "country": "Indonesia",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "id",
+  "sources": [
+   {
+    "title": "Ratusan Mobil Listrik Terbakar di Spanyol",
+    "title_original": "Ratusan Mobil Listrik Terbakar di Spanyol",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HQVBGbjdUTWlqaGJzV1dPVTk2aVRxelplUzNDN05rWVRuOGl2bFZYYTYyY19mN3lXTWNLd29JdTZwQU1KeTNrWXNmYW9SandqMW9NaWNiWndGLWd0cy13SjlnUVVCa3hiUVd1b2JCQUNjU01RVUJR?oc=5",
+    "outlet": "SinPo.id",
+    "lang": "id",
+    "published": "2026-12-21T05:20:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
+  "id": "e-215",
+  "title": "[포토] 전기차 화재 대응 훈련하는 소방대원",
+  "url": "https://news.google.com/rss/articles/CBMiwAVBVV95cUxOeE5ZSDBPUVNsZkFNRE5hSnNjQUpmY2F4a25yeUpKYzNTUmhGOTBFOHJqVE9QdkhkdUd3ZExIRHcwajJOZ2tkR3JqY3B2R2RFQXFyTl9rVWVXTFpRLXV4Z2xpeGR5aW1rS0w0MWhGT0RmQlQ4YkZKV2VyYnBVZnY1X29pTFEyWTByRHJYaDU3Tks1UXhtSUF3U0dsbEZtVzR6WFRjREotX1ZDcHVxRnpYZ1lMQ2lFWWUzYUY1c0VQY0lMRDZNNlJFNGNsamtrVV9vTVlIX1lLVjhjd0treWwxM1YtUFBPR3piZDYyY3dIN0R4VlBZQ19HaXh5NG9zdHdtRmpKZDNYS0lKZWppYzV4cDJ6TFBJRDM0ajI5RTM0TGMyYkoyTUVDQ1NQX3JybThVdEZsdEpFdVI1cmR4ME1LV1NyVEVXTHc5OVUxbUhEUUxpRnhSSl9yOXNlXzBKN2tJRUVhVm11RzVOZzBCdTBYV2ZvZ0xBUDNsY1NMLUY5MGI0N1pMa1NEd3YxbkpEdjdZS2FUQ1YtRklGNS1pX1UxZGo0M2lIUFZBYmZ2ZjlhVjJUQ3J4aXJ4cWFWRlkwVHlDeXZ1R3JiZVo3Y05PMkliQm5tR3dtMklVb2liV3hmX1hEQkxNSl9FYWJ1VElkak0wdTNRQjN3c0g3OXlDTVc1bHlsc1hnY09RMnRLYjlHZ0FHVnZWblQyeWw1MlpJaXVRRTFnSThueUxZZS1URTM3anBhNWstZS1EWng2ZkVYQWxOSUhJNmtRdHlHeVowN25MVm5QbmszSFJiS0NrX1lvWTRuM2JnSGJwUHJNVGFtUEJLVGFQWjI3Q2NydXZYSVA3bm9YQTkxaEZ0TWE4al8tWERMMnJoQmVtQ3Mxb0xhLVE2ZUtfSkJVcUlPSDNBQXVWYVJYbDBIc2RkM2otN0dCVw?oc=5",
+  "date": "2026-12-21T05:13:17Z",
+  "last_update": "2026-12-21T05:13:17Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "[포토] 전기차 화재 대응 훈련하는 소방대원",
+    "title_original": "[포토] 전기차 화재 대응 훈련하는 소방대원",
+    "url": "https://news.google.com/rss/articles/CBMiwAVBVV95cUxOeE5ZSDBPUVNsZkFNRE5hSnNjQUpmY2F4a25yeUpKYzNTUmhGOTBFOHJqVE9QdkhkdUd3ZExIRHcwajJOZ2tkR3JqY3B2R2RFQXFyTl9rVWVXTFpRLXV4Z2xpeGR5aW1rS0w0MWhGT0RmQlQ4YkZKV2VyYnBVZnY1X29pTFEyWTByRHJYaDU3Tks1UXhtSUF3U0dsbEZtVzR6WFRjREotX1ZDcHVxRnpYZ1lMQ2lFWWUzYUY1c0VQY0lMRDZNNlJFNGNsamtrVV9vTVlIX1lLVjhjd0treWwxM1YtUFBPR3piZDYyY3dIN0R4VlBZQ19HaXh5NG9zdHdtRmpKZDNYS0lKZWppYzV4cDJ6TFBJRDM0ajI5RTM0TGMyYkoyTUVDQ1NQX3JybThVdEZsdEpFdVI1cmR4ME1LV1NyVEVXTHc5OVUxbUhEUUxpRnhSSl9yOXNlXzBKN2tJRUVhVm11RzVOZzBCdTBYV2ZvZ0xBUDNsY1NMLUY5MGI0N1pMa1NEd3YxbkpEdjdZS2FUQ1YtRklGNS1pX1UxZGo0M2lIUFZBYmZ2ZjlhVjJUQ3J4aXJ4cWFWRlkwVHlDeXZ1R3JiZVo3Y05PMkliQm5tR3dtMklVb2liV3hmX1hEQkxNSl9FYWJ1VElkak0wdTNRQjN3c0g3OXlDTVc1bHlsc1hnY09RMnRLYjlHZ0FHVnZWblQyeWw1MlpJaXVRRTFnSThueUxZZS1URTM3anBhNWstZS1EWng2ZkVYQWxOSUhJNmtRdHlHeVowN25MVm5QbmszSFJiS0NrX1lvWTRuM2JnSGJwUHJNVGFtUEJLVGFQWjI3Q2NydXZYSVA3bm9YQTkxaEZ0TWE4al8tWERMMnJoQmVtQ3Mxb0xhLVE2ZUtfSkJVcUlPSDNBQXVWYVJYbDBIc2RkM2otN0dCVw?oc=5",
+    "outlet": "전자신문",
+    "lang": "ko",
+    "published": "2026-12-21T05:13:17Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
+  "id": "e-210",
+  "title": "「電動車起火」地下室竄煙凌晨公寓火警住戶驚醒逃- 社會",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56YkJsTTh0WGNkd3k0VlZnX29ZOTJ6djlUM3Q1clktaDcwNENOazN6cW1UTmxvM1hNbVI2ZG9SSjU2S20xeVl2eFMtUTlJZ3piWHRsSk8tWnVXeFdna0Fwdml4WmZHaVFfOU84dWVzaG8?oc=5",
+  "date": "2026-12-21T04:30:00Z",
+  "last_update": "2026-12-21T04:30:00Z",
+  "country": "Taiwan",
+  "category": "micromobility",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "「電動車起火」地下室竄煙凌晨公寓火警住戶驚醒逃- 社會",
+    "title_original": "「電動車起火」地下室竄煙凌晨公寓火警住戶驚醒逃- 社會",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56YkJsTTh0WGNkd3k0VlZnX29ZOTJ6djlUM3Q1clktaDcwNENOazN6cW1UTmxvM1hNbVI2ZG9SSjU2S20xeVl2eFMtUTlJZ3piWHRsSk8tWnVXeFdna0Fwdml4WmZHaVFfOU84dWVzaG8?oc=5",
+    "outlet": "華視新聞網",
+    "lang": "zh",
+    "published": "2026-12-21T04:30:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
   "id": "x-effc535d4908a9b2",
   "title": "Two Transported to Trauma Center After Rollover Collision Leaves Both Trapped in Charlotte Hall",
   "summary": "Two Transported to Trauma Center After Rollover Collision Leaves Both Trapped in Charlotte Hall Southern Maryland News Net",
@@ -28,6 +197,210 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-21T05:42:43Z"
+ },
+ {
+  "id": "e-214",
+  "title": "風暴強襲西班牙掀19米巨浪！ 逾300輛中國電動車燒毀",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzQTZJRm56UWctZkJEUFgycW9peFkzQnhnOEhOQjlaY0VtT1psOVVyU1lvZlJFOUNTcUF6Uk1kTGttQ0hzeXpsa2JaeG9aN2pQdEFPR2RLVmY?oc=5",
+  "date": "2026-12-21T04:07:00Z",
+  "last_update": "2026-12-21T04:07:00Z",
+  "country": "Taiwan",
+  "category": "micromobility",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "風暴強襲西班牙掀19米巨浪！ 逾300輛中國電動車燒毀",
+    "title_original": "風暴強襲西班牙掀19米巨浪！ 逾300輛中國電動車燒毀",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzQTZJRm56UWctZkJEUFgycW9peFkzQnhnOEhOQjlaY0VtT1psOVVyU1lvZlJFOUNTcUF6Uk1kTGttQ0hzeXpsa2JaeG9aN2pQdEFPR2RLVmY?oc=5",
+    "outlet": "鏡新聞",
+    "lang": "zh",
+    "published": "2026-12-21T04:07:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
+  "id": "e-209",
+  "title": "Tesla Door Lawsuit: 2 Dead in Georgia Crash",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZFhyck01dm9iQ2lpYTNxZnI5MDZ2NjYxbjhkUERBZzBLWDdqOGxSdG93SWZpeW5xM295aHI2YXpCRTA3VFNkUUdqajhxOXJ3XzJWSFRDWFJsSmRpM0Jzb0J5NVRaRmpWUHdoT2tyM1N3V3IwRUM2azBObXBJMWJQaHIxV01wcm16Vk5aekxUazBwZUtiWFE?oc=5",
+  "date": "2026-12-21T03:18:21Z",
+  "last_update": "2026-12-21T03:18:21Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)",
+   "follow-up: lawsuit/legal"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Tesla Door Lawsuit: 2 Dead in Georgia Crash",
+    "title_original": "Tesla Door Lawsuit: 2 Dead in Georgia Crash",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZFhyck01dm9iQ2lpYTNxZnI5MDZ2NjYxbjhkUERBZzBLWDdqOGxSdG93SWZpeW5xM295aHI2YXpCRTA3VFNkUUdqajhxOXJ3XzJWSFRDWFJsSmRpM0Jzb0J5NVRaRmpWUHdoT2tyM1N3V3IwRUM2azBObXBJMWJQaHIxV01wcm16Vk5aekxUazBwZUtiWFE?oc=5",
+    "outlet": "shattered.io",
+    "lang": "en",
+    "published": "2026-12-21T03:18:21Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
+  "id": "e-218",
+  "title": "Data Menunjukkan Mobil Listrik Lebih Jarang Terbakar Daripada Mobil Bensin",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3BPbzhPcG5zMzBoNzFIdGJHTHJXQ0R6bUgxcnkxaHlsc0xOREZEUW1kWEJQaW55Z250bVZVb1FXYWRWcUdOZkRkdnplSWJXTDladS1wVWx5MnRoQkFka2NtSG5QeTJtNnlZajRCcG1ycGhXMlZLVlZBcnRCc3NtRXZ5dUdZNG5kMGh1empHcTR1eWRzdWRmRVln?oc=5",
+  "date": "2026-12-21T02:44:40Z",
+  "last_update": "2026-12-21T02:44:40Z",
+  "country": "Indonesia",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "id",
+  "sources": [
+   {
+    "title": "Data Menunjukkan Mobil Listrik Lebih Jarang Terbakar Daripada Mobil Bensin",
+    "title_original": "Data Menunjukkan Mobil Listrik Lebih Jarang Terbakar Daripada Mobil Bensin",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3BPbzhPcG5zMzBoNzFIdGJHTHJXQ0R6bUgxcnkxaHlsc0xOREZEUW1kWEJQaW55Z250bVZVb1FXYWRWcUdOZkRkdnplSWJXTDladS1wVWx5MnRoQkFka2NtSG5QeTJtNnlZajRCcG1ycGhXMlZLVlZBcnRCc3NtRXZ5dUdZNG5kMGh1empHcTR1eWRzdWRmRVln?oc=5",
+    "outlet": "gadget.qoo10.co.id",
+    "lang": "id",
+    "published": "2026-12-21T02:44:40Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
+  "id": "e-212",
+  "title": "北市公寓凌晨大火！電動車地下室起火 濃煙灌滿樓梯間11人緊急救出",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2blJFbVo5bm1aQUhUTnEzNXdNcFpuVDZhdzV6blo1d1lkamJtelN3WTdXVGNIQXlwVnppNkEzamR4akVFa3J6dE1KVll2UkxHTzFn?oc=5",
+  "date": "2026-12-21T02:38:00Z",
+  "last_update": "2026-12-21T02:38:00Z",
+  "country": "Taiwan",
+  "category": "micromobility",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "北市公寓凌晨大火！電動車地下室起火 濃煙灌滿樓梯間11人緊急救出",
+    "title_original": "北市公寓凌晨大火！電動車地下室起火 濃煙灌滿樓梯間11人緊急救出",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2blJFbVo5bm1aQUhUTnEzNXdNcFpuVDZhdzV6blo1d1lkamJtelN3WTdXVGNIQXlwVnppNkEzamR4akVFa3J6dE1KVll2UkxHTzFn?oc=5",
+    "outlet": "鏡報",
+    "lang": "zh",
+    "published": "2026-12-21T02:38:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
+  "id": "e-221",
+  "title": "Limanda 255 elektrikli otomobil yandı",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53eXJpQUZTRnNLZm0ySkFsZFFjdVNEN3J1RzhLbVVJME9LWkZ0dl9SNTlRTnJpNUtBOUNrNTl4aTRpdmxtYkZyZHRjU3BmcmdWbmdQMlhUdFBuRUlHM3M5a3pqWmFMMmZSRk1UZWttUGRBZm43VUR4a0N0ZUlwSHfSAYQBQVVfeXFMTnRQWWRzOVhlcXoxVEpOWF9ucXYzMFk4ODM1OEY0dVdHcktpX3ZzWDJzVWdUWFJ3cG1HWmVzTV95X0dfWV9jYmhnRGF1cUltU3hQcXZsZTgyN2pDN3R6eHlubHFEZ1lZcjY5b1o2VUJDRHI0ZnpVeldoZ29zTTVYZXFSdl9U?oc=5",
+  "date": "2026-12-21T01:54:53Z",
+  "last_update": "2026-12-21T07:25:49Z",
+  "country": "Turkey",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Limanda 255 elektrikli otomobil yandı",
+    "title_original": "Limanda 255 elektrikli otomobil yandı",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53eXJpQUZTRnNLZm0ySkFsZFFjdVNEN3J1RzhLbVVJME9LWkZ0dl9SNTlRTnJpNUtBOUNrNTl4aTRpdmxtYkZyZHRjU3BmcmdWbmdQMlhUdFBuRUlHM3M5a3pqWmFMMmZSRk1UZWttUGRBZm43VUR4a0N0ZUlwSHfSAYQBQVVfeXFMTnRQWWRzOVhlcXoxVEpOWF9ucXYzMFk4ODM1OEY0dVdHcktpX3ZzWDJzVWdUWFJ3cG1HWmVzTV95X0dfWV9jYmhnRGF1cUltU3hQcXZsZTgyN2pDN3R6eHlubHFEZ1lZcjY5b1o2VUJDRHI0ZnpVeldoZ29zTTVYZXFSdl9U?oc=5",
+    "outlet": "NTV Haber",
+    "lang": "tr",
+    "published": "2026-12-21T01:54:53Z"
+   },
+   {
+    "title": "İspanya'da BYD felaketi: 255 elektrikli araç yandı",
+    "title_original": "İspanya'da BYD felaketi: 255 elektrikli araç yandı",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb3Z4NUdJWWNmLTR6QWlIekZjV3lwNGFuTmd4MS11QTVSYnBxMjFOYUNNMWhwTkdvWVV3eTdyYWRGMFNQWEgxODQwRlI4cjRDVFA0QVQ1MUlSVEwxUDB5dTFpTGxISmVSaXAwUkU2LWxQWDBHbUFQd3dFUm5TOXA0NUVvT1FxN0FzZ09ucktkR09HcmRiaW81N0ZqSVA?oc=5",
+    "outlet": "Bold Medya",
+    "lang": "tr",
+    "published": "2026-12-21T05:17:44Z"
+   },
+   {
+    "title": "İspanya’da fırtına limanı vurdu: 255 elektrikli araç yandı",
+    "title_original": "İspanya’da fırtına limanı vurdu: 255 elektrikli araç yandı",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVExKWjJ4SDRtZGZQMWhSeWhGVEFSZjFLS1M5VnBoVEJ1dWhyX21xbnNhaHdWTFl5V3h6NUlfOW05ZFUzbERrMF9ETkZDMVY4MkowWmU0aGRtYUNtOWRIZ1JqZTBQOWlGM3hPOHlPS2p5NkxjMjl4WU9CS0lVWmUwSkFHeEZoTWhPSUo1ZjRkVy1aMjE1Ujc0?oc=5",
+    "outlet": "Ensonhaber",
+    "lang": "tr",
+    "published": "2026-12-21T05:59:19Z"
+   },
+   {
+    "title": "İspanya’da fırtına: Gijon Limanı’nda 255 elektrikli araç yandı",
+    "title_original": "İspanya’da fırtına: Gijon Limanı’nda 255 elektrikli araç yandı",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa3RFbFBGdEkzbGUybE5VaG4zQXRJSk1UTU8wbzRUNWtqVkkwQ0wxXzVueDFPaHVRWVBEUnRWZkc5UFNQWDQ1QmJxWTVKWlI4T1NjMkl4cTYzNnY0U0JzLWdHcWhNSnlqcnNvcUhJN21KT1IybHRxNnk4Qk9TWXpobWNCRUNzcEUxZmIxZW5XUFE0Q2F1N1RtcmtyanlQZw?oc=5",
+    "outlet": "Haber Gündemim",
+    "lang": "tr",
+    "published": "2026-12-21T06:07:29Z"
+   },
+   {
+    "title": "İspanya'daki Gijon Limanı'nı fırtına vurdu: 255 elektrikli araç yandı",
+    "title_original": "İspanya'daki Gijon Limanı'nı fırtına vurdu: 255 elektrikli araç yandı",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRm1PMi1JZE13dEl4Y1V4TTlxNnEtUndnVHN5OVdsaExnd29QN3RSaHZ2dWJlSEs5Y01YTmJMSEV2OVAxM2dnUXlPLUV5LXJPVFBFOURPZUhqM1BYaGxXMHFfUUtESnpnWndWX3A5TnJEbzlKaENNRjk4Q29ZcXVUYXN6ckN4MTFmd3REajlPOFdpMHk1RC1DelA0dVRVc3M3YkZscTZ0a1BJakU?oc=5",
+    "outlet": "Dosya Haber",
+    "lang": "tr",
+    "published": "2026-12-21T07:25:49Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
+  "id": "e-216",
+  "title": "테슬라 사이버캡, 美오스틴 교외 충돌 사고...경찰, 회피 기동 경위 조사",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mbDdTMFdVNzdWaXZ3N3VuRFFlUlRpdWhsRTZabVhmVXdYSW5pLUZCS1hra3Uxak9NMUE3LVZnSnA1ODR5MGJmb3o2OW1VNkVTaVpfT3hVQV9FcFg2RXV4VVFPMA?oc=5",
+  "date": "2026-12-21T01:44:42Z",
+  "last_update": "2026-12-21T01:44:42Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "테슬라 사이버캡, 美오스틴 교외 충돌 사고...경찰, 회피 기동 경위 조사",
+    "title_original": "테슬라 사이버캡, 美오스틴 교외 충돌 사고...경찰, 회피 기동 경위 조사",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mbDdTMFdVNzdWaXZ3N3VuRFFlUlRpdWhsRTZabVhmVXdYSW5pLUZCS1hra3Uxak9NMUE3LVZnSnA1ODR5MGJmb3o2OW1VNkVTaVpfT3hVQV9FcFg2RXV4VVFPMA?oc=5",
+    "outlet": "더구루",
+    "lang": "ko",
+    "published": "2026-12-21T01:44:42Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
  },
  {
   "id": "e-204",
@@ -89,6 +462,34 @@
   "ingested": "2026-12-21T00:18:53Z"
  },
  {
+  "id": "t-188",
+  "title": "Unfall auf schneeglatter A10 bei Zederhaus: Drei Fahrzeuge kollidieren nach Tauerntunnel",
+  "url": "https://www.salzburg24.at/news/salzburg/lungau/unfall-auf-schneeglatter-a10-bei-zederhaus-drei-fahrzeuge-kollidieren-nach-tauerntunnel-art-348562",
+  "date": "2026-12-20T22:58:00Z",
+  "last_update": "2026-12-20T22:58:00Z",
+  "country": "Austria",
+  "tunnel": "Tauern Tunnel",
+  "types": [
+   "fire",
+   "crash"
+  ],
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Unfall auf schneeglatter A10 bei Zederhaus: Drei Fahrzeuge kollidieren nach Tauerntunnel",
+    "title_original": "Unfall auf schneeglatter A10 bei Zederhaus: Drei Fahrzeuge kollidieren nach Tauerntunnel",
+    "url": "https://www.salzburg24.at/news/salzburg/lungau/unfall-auf-schneeglatter-a10-bei-zederhaus-drei-fahrzeuge-kollidieren-nach-tauerntunnel-art-348562",
+    "outlet": "SALZBURG24",
+    "lang": "de",
+    "published": "2026-12-20T22:58:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
   "id": "e-208",
   "title": "Haberi Yapay Zeka ile Özetinden Okuyun - Erzincan'da Elektrikli Araç Alev Alev Yandı",
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY1EzQmh5ankwbm5yWlhUY1NEMUMyOHBTMDBPMlNOMmF3anVZQ3NGYmpWTHktYzF5RG1OQTZIcDkyRmFld2l3YVBtQi1MYlBKY2Nzal9PVHNqenlmUUlUeEVUMHhadlFDMW1SMHBvM1RxRHVFOXJNUXRVc3hKU3dBaWsyS25Kb0Y0dHRr?oc=5",
@@ -117,11 +518,37 @@
   "ingested": "2026-12-21T02:03:14Z"
  },
  {
+  "id": "t-201",
+  "title": "国道トンネルで車両火災 39人搬送",
+  "url": "https://news.yahoo.co.jp/pickup/6607061",
+  "date": "2026-12-20T22:02:00Z",
+  "last_update": "2026-12-20T22:02:00Z",
+  "country": "Japan",
+  "types": [
+   "fire"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "国道トンネルで車両火災 39人搬送",
+    "title_original": "国道トンネルで車両火災 39人搬送",
+    "url": "https://news.yahoo.co.jp/pickup/6607061",
+    "outlet": "Yahoo!ニュース",
+    "lang": "ja",
+    "published": "2026-12-20T22:02:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
   "id": "e-205",
   "title": "İspanya'da şiddetli fırtına. Limanda bekletilen yüzlerce elektrikli araç yandı",
   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUmxRVXozOTBjSmJuQ0ZrS1NlOHpQVlFZY0g2ZDlLNGFhbUdpZ0tTTFZwZkNySFRGcG0xSUgxNC1uaXVDWllrem1TdVVYdDJKQjhEVjRMMVNPcXBkcmJBNVRCUTFMU2tOOWlqNzlNZW9TQ0ZNOG1tOXc3dVlja19seDVoTG1uaEMtbmJZUEpvVWdJaWNWR1NCN3dMZHpZcVA1NFJxZy04QUdORHZr?oc=5",
   "date": "2026-12-20T21:59:48Z",
-  "last_update": "2026-12-20T21:59:48Z",
+  "last_update": "2026-12-21T07:28:00Z",
   "country": "Turkey",
   "category": "passenger EV",
   "types": [
@@ -137,6 +564,22 @@
     "outlet": "Nefes Gazetesi",
     "lang": "tr",
     "published": "2026-12-20T21:59:48Z"
+   },
+   {
+    "title": "» İspanya’da 4 bin 400 elektrikli araç yandı, hasar çok büyük",
+    "title_original": "» İspanya’da 4 bin 400 elektrikli araç yandı, hasar çok büyük",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNODRnMXNhNEF4S3ZNNmFBRnVhUU9ldzR4NzJ2MGszT0RBZFJFOTlzTUphUTduUnZlaU9ZYndNMTdrWXZSa3BiV2RUZkRiMGk1ZFNlM0lQdkVrVUFsUTFSRmhUT2QwTlk5NURKdmt5aHFwVlpjdWhWM0J0b0hYZ2Q4bGZGMS1HU0ViMEJwUENvcUFHWTM0OC1mRw?oc=5",
+    "outlet": "10Haber.net",
+    "lang": "tr",
+    "published": "2026-12-21T04:34:13Z"
+   },
+   {
+    "title": "Fırtına limanı vurdu! Yüzlerce elektrikli araç yandı",
+    "title_original": "Fırtına limanı vurdu! Yüzlerce elektrikli araç yandı",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd3ZfUkFIR2daT2s2b3ZFaUZOTVFldlhYVDgtNGlEY0NCdjN5NkhlTEQ5bk14aTVhdHdBeXJNVjdPcDVHOTQxYmV3VHBqWGVFak9RazhpUVFzV05td1BKNVR5ZmE0bkZyeU1FYXVZMWRJVmhzdzdRVUZXS3hZcGQ4S3RVRTFKcHNqWkE?oc=5",
+    "outlet": "Manşet Haber",
+    "lang": "tr",
+    "published": "2026-12-21T07:28:00Z"
    }
   ],
   "feed": "ev",
@@ -145,11 +588,37 @@
   "ingested": "2026-12-21T02:03:14Z"
  },
  {
+  "id": "t-200",
+  "title": "トンネルで車両火災 20-30人搬送",
+  "url": "https://news.yahoo.co.jp/pickup/6607060",
+  "date": "2026-12-20T21:26:00Z",
+  "last_update": "2026-12-20T21:26:00Z",
+  "country": "Japan",
+  "types": [
+   "fire"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "トンネルで車両火災 20-30人搬送",
+    "title_original": "トンネルで車両火災 20-30人搬送",
+    "url": "https://news.yahoo.co.jp/pickup/6607060",
+    "outlet": "Yahoo!ニュース",
+    "lang": "ja",
+    "published": "2026-12-20T21:26:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
   "id": "e-207",
   "title": "Alamayan ayrı pişman, alan başka pişman! Elektrikli otomobil cayır cayır yandı",
   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPczAtTS1ZWHJFSkdFOWsxWFlyTWp1REloOTd2MlFyazhGS1djNGhYSlRaSkxDN1hBQnNkamJHcGFzVWlvOEdhRDM0V0J6cVBDcTZ2ZUZ0RWk4c2k2ZGg5X3hQM3loY0QxaGpPeDBRRDg3SFJyY2FyM0QwV2Zkd2QxMWVnTjdDYTI0VWQ5d09aQlBXc01BLWNTeGY4akpPMXVlVjFtcW1oMUJWdHBtNEFKbEdQdzJnaE9GcTdNTjVmaG7SAcMBQVVfeXFMTjloQjhIb3hpN1ZkRi1Dck5qZTU3Zjg5NjY4d2ZkYk4yV1NQaEtrd2JmZzVqU2JMQlA1ZV95anhCcV9Cb1hBb1RQOUhCeFdhZFVxM05QcnJ1SmVkU29ma2VpTjF6Z3NRNWVqd0Y2eEZreXE2VmtNeEZwTkJFQWloRExadlVEenhKc2dGTzVJby1BR3NfMk03dWhJbkE2NGNMVmx1djFPTFRLLU12cHJIRF9mMTVkdTJGaldKa28xd2twREJj?oc=5",
   "date": "2026-12-20T19:58:13Z",
-  "last_update": "2026-12-20T19:58:13Z",
+  "last_update": "2026-12-20T23:35:15Z",
   "country": "Turkey",
   "category": "passenger EV",
   "types": [
@@ -165,6 +634,14 @@
     "outlet": "Yeni Akit Gazetesi",
     "lang": "tr",
     "published": "2026-12-20T19:58:13Z"
+   },
+   {
+    "title": "Alamayan ayrı pişman, alan başka pişman! Elektrikli otomobil cayır cayır yandı - Fotoğraf 3",
+    "title_original": "Alamayan ayrı pişman, alan başka pişman! Elektrikli otomobil cayır cayır yandı - Fotoğraf 3",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeG9yYUo1LTZKdDlhQ3RRMi11TnRiMHN2NDdpVlhBcVYyNy1GLTR1M1Izc3BOdEtvWHBKdmd1NF83NWUwRTJ5amQzUjkyVWpQRVQzdE96WHlWWjRiU2J5dWlJX2E3T1ZWQUotVUFFMU9EM2oxaUJ0YUYxa2NQQ0t5ZEtQaWo4OTljV3Y4OWYySEFfa1JwYmJOajY4MjFvTWYzM016bHZXN3o3MUhadm9KeGh1aXRPZXg4X3BOUVlEcEE?oc=5",
+    "outlet": "Yeni Akit Gazetesi",
+    "lang": "tr",
+    "published": "2026-12-20T23:35:15Z"
    }
   ],
   "feed": "ev",
@@ -210,11 +687,45 @@
   "ingested": "2026-12-21T02:03:14Z"
  },
  {
+  "id": "t-199",
+  "title": "トンネルで車両火災、34人搬送",
+  "url": "https://www.sanyonews.jp/article/2041900",
+  "date": "2026-12-20T17:56:00Z",
+  "last_update": "2026-12-20T21:00:00Z",
+  "country": "Japan",
+  "types": [
+   "fire"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "トンネルで車両火災、34人搬送 山口・防府の国道2号",
+    "title_original": "トンネルで車両火災、34人搬送 山口・防府の国道2号",
+    "url": "https://www.sanyonews.jp/article/2041900",
+    "outlet": "山陽新聞デジタル",
+    "lang": "ja",
+    "published": "2026-12-20T17:56:00Z"
+   },
+   {
+    "title": "トンネルで車両火災、34人搬送",
+    "title_original": "トンネルで車両火災、34人搬送",
+    "url": "https://www.hokkoku.co.jp/articles/-/2328066",
+    "outlet": "北國新聞",
+    "lang": "ja",
+    "published": "2026-12-20T21:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
   "id": "t-185",
   "title": "【交通情報】トンネル火災で山口・防府市の国道2号が通行止め",
   "url": "https://news.yahoo.co.jp/articles/af17f72ec6f7ad308b437a859868167d8de8b7f7",
   "date": "2026-12-20T17:47:00Z",
-  "last_update": "2026-12-20T17:47:00Z",
+  "last_update": "2026-12-20T21:23:00Z",
   "country": "Japan",
   "types": [
    "fire"
@@ -228,12 +739,46 @@
     "outlet": "Yahoo!ニュース",
     "lang": "ja",
     "published": "2026-12-20T17:47:00Z"
+   },
+   {
+    "title": "【交通情報】トンネル火災で山口・防府市の国道2号が通行止め ...",
+    "title_original": "【交通情報】トンネル火災で山口・防府市の国道2号が通行止め ...",
+    "url": "https://news.ntv.co.jp/n/kry/category/society/krbabbf11e909143eba1f8a329f1542cb2",
+    "outlet": "日テレNEWS",
+    "lang": "ja",
+    "published": "2026-12-20T21:23:00Z"
    }
   ],
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-21T02:03:14Z",
   "ingested": "2026-12-21T02:03:14Z"
+ },
+ {
+  "id": "t-198",
+  "title": "황령터널 전포방향, 28일부터 내년 2월까지 야간 부분 통제",
+  "url": "https://www.hcnnews.co.kr/news/articleView.html?idxno=60681",
+  "date": "2026-12-20T17:47:00Z",
+  "last_update": "2026-12-20T17:47:00Z",
+  "country": "South Korea",
+  "types": [
+   "fire"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "황령터널 전포방향, 28일부터 내년 2월까지 야간 부분 통제",
+    "title_original": "황령터널 전포방향, 28일부터 내년 2월까지 야간 부분 통제",
+    "url": "https://www.hcnnews.co.kr/news/articleView.html?idxno=60681",
+    "outlet": "hcnnews.co.kr",
+    "lang": "ko",
+    "published": "2026-12-20T17:47:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
  },
  {
   "id": "e-201",
@@ -272,6 +817,32 @@
   "ingested": "2026-12-20T19:25:35Z"
  },
  {
+  "id": "t-197",
+  "title": "山口・防府の国道でトンネル火災、60人体調不良",
+  "url": "https://www.nikkei.com/article/DGXZQOUF215DC0R21C26A2000000/",
+  "date": "2026-12-20T17:21:00Z",
+  "last_update": "2026-12-20T17:21:00Z",
+  "country": "Japan",
+  "types": [
+   "fire"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "山口・防府の国道でトンネル火災、60人体調不良",
+    "title_original": "山口・防府の国道でトンネル火災、60人体調不良",
+    "url": "https://www.nikkei.com/article/DGXZQOUF215DC0R21C26A2000000/",
+    "outlet": "日本経済新聞",
+    "lang": "ja",
+    "published": "2026-12-20T17:21:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
   "id": "x-d6d926f13fe388f5",
   "title": "MCFRS: 1 driver trapped among 5 injured in crash",
   "summary": "Five people were injured in a multi-vehicle crash in Montgomery County Sunday evening.",
@@ -300,6 +871,58 @@
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-21T03:35:49Z",
   "lang": "en"
+ },
+ {
+  "id": "t-196",
+  "title": "トンネル車両火災で34人搬送、山口",
+  "url": "https://www.nnn.co.jp/articles/-/849075",
+  "date": "2026-12-20T17:10:00Z",
+  "last_update": "2026-12-20T17:10:00Z",
+  "country": "Japan",
+  "types": [
+   "fire"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "トンネル車両火災で34人搬送、山口",
+    "title_original": "トンネル車両火災で34人搬送、山口",
+    "url": "https://www.nnn.co.jp/articles/-/849075",
+    "outlet": "日本海新聞 NetNihonkai",
+    "lang": "ja",
+    "published": "2026-12-20T17:10:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
+  "id": "t-195",
+  "title": "トンネル火災60人体調不良 「トラック走行中に火が出た」と通報 ...",
+  "url": "https://www.sankei.com/article/20261221-25X62AQ5BVLW5JN5BY6KBENTMA/",
+  "date": "2026-12-20T17:04:00Z",
+  "last_update": "2026-12-20T17:04:00Z",
+  "country": "Japan",
+  "types": [
+   "fire"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "トンネル火災60人体調不良 「トラック走行中に火が出た」と通報 ...",
+    "title_original": "トンネル火災60人体調不良 「トラック走行中に火が出た」と通報 ...",
+    "url": "https://www.sankei.com/article/20261221-25X62AQ5BVLW5JN5BY6KBENTMA/",
+    "outlet": "産経ニュース",
+    "lang": "ja",
+    "published": "2026-12-20T17:04:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
  },
  {
   "id": "x-9fe30d67ae9b2aa4",
@@ -332,6 +955,32 @@
   "ingested": "2026-12-21T00:18:53Z"
  },
  {
+  "id": "t-194",
+  "title": "防府 国道2号のトンネルで車両火災 数十人が体調不良訴え",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261221de95080",
+  "date": "2026-12-20T16:59:00Z",
+  "last_update": "2026-12-20T16:59:00Z",
+  "country": "Japan",
+  "types": [
+   "fire"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "防府 国道2号のトンネルで車両火災 数十人が体調不良訴え",
+    "title_original": "防府 国道2号のトンネルで車両火災 数十人が体調不良訴え",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261221de95080",
+    "outlet": "news.web",
+    "lang": "ja",
+    "published": "2026-12-20T16:59:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
   "id": "x-ebcfa1b24d19f033",
   "title": "News, North Rhine-Westphalia, Regional: Serious traffic accident near Paderborn – driver freed after 75 minutes - tixio",
   "summary": "News, North Rhine-Westphalia, Regional: Serious traffic accident near Paderborn – driver freed after 75 minutes tixio - News",
@@ -360,6 +1009,32 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-20T17:34:58Z"
+ },
+ {
+  "id": "t-193",
+  "title": "山口の国道トンネル火災で34人搬送と消防",
+  "url": "https://www.nnn.co.jp/articles/-/849062",
+  "date": "2026-12-20T16:53:00Z",
+  "last_update": "2026-12-20T16:53:00Z",
+  "country": "Japan",
+  "types": [
+   "fire"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "山口の国道トンネル火災で34人搬送と消防",
+    "title_original": "山口の国道トンネル火災で34人搬送と消防",
+    "url": "https://www.nnn.co.jp/articles/-/849062",
+    "outlet": "日本海新聞 NetNihonkai",
+    "lang": "ja",
+    "published": "2026-12-20T16:53:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
  },
  {
   "id": "x-72672cf8c2bd0cca",
@@ -392,6 +1067,33 @@
   "ingested": "2026-12-20T17:34:58Z"
  },
  {
+  "id": "t-189",
+  "title": "山口の国道トンネルで火災、60人体調不良",
+  "url": "https://www.excite.co.jp/news/article/Kyodo_1507619231349686616/",
+  "date": "2026-12-20T16:40:00Z",
+  "last_update": "2026-12-20T16:40:00Z",
+  "country": "Japan",
+  "types": [
+   "fire",
+   "crash"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "山口の国道トンネルで火災、60人体調不良",
+    "title_original": "山口の国道トンネルで火災、60人体調不良",
+    "url": "https://www.excite.co.jp/news/article/Kyodo_1507619231349686616/",
+    "outlet": "エキサイト",
+    "lang": "ja",
+    "published": "2026-12-20T16:40:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
   "id": "x-746140542b7ffdc2",
   "title": "Paderborn fire brigade pulls car with trapped driver from tree using cable winch - Westfalen-Blatt",
   "summary": "Paderborn fire brigade pulls a car with a trapped driver from the Westfalen-Blatt tree using a cable winch",
@@ -421,6 +1123,32 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-20T17:34:58Z"
+ },
+ {
+  "id": "t-192",
+  "title": "山口 防府 国道2号のトンネルで車両火災 約60人体調不良",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261221de95050",
+  "date": "2026-12-20T16:02:00Z",
+  "last_update": "2026-12-20T16:02:00Z",
+  "country": "Japan",
+  "types": [
+   "fire"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "山口 防府 国道2号のトンネルで車両火災 約60人体調不良",
+    "title_original": "山口 防府 国道2号のトンネルで車両火災 約60人体調不良",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261221de95050",
+    "outlet": "news.web",
+    "lang": "ja",
+    "published": "2026-12-20T16:02:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
  },
  {
   "id": "t-187",
@@ -456,6 +1184,59 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-21T04:42:59Z",
   "ingested": "2026-12-21T04:42:59Z"
+ },
+ {
+  "id": "t-190",
+  "title": "トンネルでトラック火災 約60人搬送 体調不良訴える 山口・防府市",
+  "url": "https://www.fnn.jp/articles/-/1175619",
+  "date": "2026-12-20T16:00:00Z",
+  "last_update": "2026-12-20T16:00:00Z",
+  "country": "Japan",
+  "types": [
+   "fire"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "トンネルでトラック火災 約60人搬送 体調不良訴える 山口・防府市",
+    "title_original": "トンネルでトラック火災 約60人搬送 体調不良訴える 山口・防府市",
+    "url": "https://www.fnn.jp/articles/-/1175619",
+    "outlet": "FNNプライムオンライン",
+    "lang": "ja",
+    "published": "2026-12-20T16:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
+  "id": "t-191",
+  "title": "【事故】防府の国道2号トンネルでトラックから火 60人が体調不良 ...",
+  "url": "https://www.chugoku-np.co.jp/articles/-/943024",
+  "date": "2026-12-20T16:00:00Z",
+  "last_update": "2026-12-20T16:00:00Z",
+  "country": "Japan",
+  "types": [
+   "fire",
+   "crash"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "【事故】防府の国道2号トンネルでトラックから火 60人が体調不良 ...",
+    "title_original": "【事故】防府の国道2号トンネルでトラックから火 60人が体調不良 ...",
+    "url": "https://www.chugoku-np.co.jp/articles/-/943024",
+    "outlet": "中国新聞デジタル",
+    "lang": "ja",
+    "published": "2026-12-20T16:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
  },
  {
   "id": "x-ffdc7a670abee79c",
@@ -1208,6 +1989,42 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-20T16:35:32Z",
   "ingested": "2026-12-20T16:35:32Z"
+ },
+ {
+  "id": "e-213",
+  "title": "北市民宅暗夜火警！警消疏散救出24人 疑梯間電動車起火",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uQ3lqMnl3N21DMDlxYVQ0aWxNMDQwb3VBazU1NC1IOHp6S25QME9MS2dPWWlGcC13ejJEZGtBYnY5ZVo4Uk83U01fcWw4YzkybU1yNWEwUDU?oc=5",
+  "date": "2026-12-20T04:38:45Z",
+  "last_update": "2026-12-21T04:25:11Z",
+  "country": "Taiwan",
+  "category": "micromobility",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "北市民宅暗夜火警！警消疏散救出24人疑梯間電動車起火- 股市爆料同學會",
+    "title_original": "北市民宅暗夜火警！警消疏散救出24人疑梯間電動車起火- 股市爆料同學會",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uQ3lqMnl3N21DMDlxYVQ0aWxNMDQwb3VBazU1NC1IOHp6S25QME9MS2dPWWlGcC13ejJEZGtBYnY5ZVo4Uk83U01fcWw4YzkybU1yNWEwUDU?oc=5",
+    "outlet": "CMoney",
+    "lang": "zh",
+    "published": "2026-12-20T04:38:45Z"
+   },
+   {
+    "title": "北市民宅暗夜火警！警消疏散救出24人 疑梯間電動車起火",
+    "title_original": "北市民宅暗夜火警！警消疏散救出24人 疑梯間電動車起火",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY0Z3Umt6Sm9BcEE0ZE9IYVRUOXBNV3c5MGxHOFcxRF9BLWVNeVY5R1ZkcjR3bUxLVzQ4WFpQQXVMQUptZTZVc2NyeVNQclB5MkVUOUlKYXp2TlZYeXhodEhJMFFmSU53SFBsbWxEemVNUmZ0aFhjZklWMmRsdDdKeNIBVkFVX3lxTE01NGhLUEZSVGQ5NkJxcXBKc28xS3h4UGtCZGRLRkFiV3Vqam84V2o3SEpMQnFLRVRjbG5kT2lDb1dUQUw1eExRcW16ZTduUmNfUWJwOG9n?oc=5",
+    "outlet": "UDN",
+    "lang": "zh",
+    "published": "2026-12-21T04:25:11Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-21T08:03:49Z",
+  "ingested": "2026-12-21T08:03:49Z"
  },
  {
   "id": "t-177",
@@ -2719,6 +3536,14 @@
     "outlet": "This is Money",
     "lang": "en",
     "published": "2026-12-21T00:32:00Z"
+   },
+   {
+    "title": "Thousands of Jaguar EV owners are facing charging limit over battery fire fears",
+    "title_original": "Thousands of Jaguar EV owners are facing charging limit over battery fire fears",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQkpyX3g5el8tSTZ1OEVqbmd4czVWc3pyczVsd2xGek9raGgxeFoyQkVNLUJtWkpmUTUzdkVYX0hDRUNHSURZczlFWlo4TnFyWFQ0bHliNlFjQmQxSzlHeUF1M3ZrQ2o2YTNHb2hjT01WTFo5Tm1VZG5yUUgzUU5zQV96NXVLd1ZMSjZKUk43RHl1N2cxcklTaF9jZlRjVldlSzVRQW9FRUtNTjdoU2kxX1dYLTl1Tjh3aEhkZko2ZjNJOUk?oc=5",
+    "outlet": "This is Money",
+    "lang": "en",
+    "published": "2026-12-21T00:32:00Z"
    }
   ],
   "feed": "ev",
@@ -3831,7 +4656,7 @@
   "title": "Otoparkta elektrikli araç patladı: 7 araç tamamen yandı",
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM2VXVmM3QXROeERGNWpWQzNzOEROQnJnUVNkTkhNRmVUQjU0SXFPVXFza2p4TEQ1SC1TM2FqOUZUVmVOOWdScjJXRkZQME96bEZOLUExdFJscVI4WEpVRG5JWmQyMTBGb3NvUTN5YlotZVhJcXFDMEFxa3NsaDFPM0lWbkFaQmQzbjZ5akZ1NVl4WWc1clFiTV9TaEk?oc=5",
   "date": "2026-12-18T14:37:20Z",
-  "last_update": "2026-12-20T22:11:00Z",
+  "last_update": "2026-12-21T07:29:00Z",
   "country": "Turkey",
   "category": "passenger EV",
   "types": [
@@ -3879,6 +4704,14 @@
     "outlet": "Habererk.com",
     "lang": "tr",
     "published": "2026-12-20T22:11:00Z"
+   },
+   {
+    "title": "Erzincan'da park halindeki elektrikli araç alev alev yandı: İtfaiye köpüklü sistemle söndürdü",
+    "title_original": "Erzincan'da park halindeki elektrikli araç alev alev yandı: İtfaiye köpüklü sistemle söndürdü",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOX3F5VzR3R3ZZM0pHNDJXR3hKTkV4cVRaTlZGb1dpUTRGZVd5d19vV28tRGhuTW1McGt3Y0xGMzd3TlQzNUxOZ3dPanFYUkUzSjBFUEo1TGFZWGxlaTRqNkxuUGJ4Qm1tMEU5ZlU5NlN1U2RsS295eHFPMEhFMmlvQzV0NHkwbzRwYThRNE0zajEwWURXUUZrZ2s5N090NElGcXB0UG4tNlRsSUNvQnc3NFNQZ1J5QV9xYzZVZ3BFb0MxQ1M2OV9MNExoYzY2VFNHVzJrYjVxMTR6cHFzQjJRaw?oc=5",
+    "outlet": "Haber3",
+    "lang": "tr",
+    "published": "2026-12-21T07:29:00Z"
    }
   ],
   "feed": "ev",
@@ -4315,7 +5148,7 @@
   "title": "比亞迪電動車在閃充過程中起火",
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wbjhJZFdmeE1SNHpVZGJ2aHkySUFWZnVHc0h3NjVMVlZGaVJSQThELXhxOFFjbFFnaUp3RTVhb0YxX01mQ0tqcVk1VjF3bUxVcnRwUjNKcXYxcmxRNzkycW1qZnhrdEk?oc=5",
   "date": "2026-12-18T11:12:15Z",
-  "last_update": "2026-12-20T16:37:47Z",
+  "last_update": "2026-12-21T07:26:31Z",
   "country": "Taiwan",
   "category": "passenger EV",
   "types": [
@@ -4340,6 +5173,14 @@
     "outlet": "新唐人電視台",
     "lang": "zh",
     "published": "2026-12-20T16:37:47Z"
+   },
+   {
+    "title": "250輛比亞迪電動車火燒",
+    "title_original": "250輛比亞迪電動車火燒",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmNVdHLU1XZ1psOFhOSGROLXhIRGlrcGxiVjZjbE93d2NmeFVZVWIxRC0tcjd5cHZkY3NsT2UtRnNKNVZKQVd0Qkl4SXJsWUpGNThsMTU4Zjlfc2dlejZUdVJfbUtxZ0k?oc=5",
+    "outlet": "Mobile01",
+    "lang": "zh",
+    "published": "2026-12-21T07:26:31Z"
    }
   ],
   "feed": "ev",
@@ -10626,7 +11467,7 @@
   "title_original": "Incendio en túnel deja 26 muertos; pasajeros de autobús quedaron atrapados",
   "url": "https://www.sohu.com/a/1115971983_121106902",
   "date": "2026-12-16T09:20:00Z",
-  "last_update": "2026-12-17T15:12:00Z",
+  "last_update": "2026-12-20T10:58:00Z",
   "country": "China",
   "tunnel": "Jikeng Tunnel",
   "types": [
@@ -10667,6 +11508,14 @@
     "outlet": "xeva Noticias",
     "lang": "es",
     "published": "2026-12-17T15:12:00Z"
+   },
+   {
+    "title": "一场事故之后，45座隧道同时\"体检\"：清单化台账查得出设施，查得出 ...",
+    "title_original": "一场事故之后，45座隧道同时\"体检\"：清单化台账查得出设施，查得出 ...",
+    "url": "https://www.sohu.com/a/1117581666_122938057",
+    "outlet": "搜狐",
+    "lang": "zh",
+    "published": "2026-12-20T10:58:00Z"
    }
   ],
   "feed": "tunnel",
@@ -14756,7 +15605,7 @@
   "title": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPUlM1NlhtSFB2VHhudjhESDZlMVVabkRpZ0lwbWFfc0RxRXZ6V1ZlRHZSTXM2d3ZsSzBUN0pGVWFKYzJBX3E5ZWJscWRoMHl5RnAwRkUwMlpMWklWR1pVSGJnTWFyXy02ejJ4dUotY0F5ZHBqeFBNYmZzRmoyWGxZWjdFbGtMMG1ic2FHOW1yY3lLUHk3cjdVYjR2Y0JjbDVfWGNVd1JDbEsxYzZwd0RzMnpxODhuSHV5bzNobDM5MWJ6QllOb0NxaGN3RHk1TGNyOEU1NTljUUdWRDJhRktnT2NJWHpwYTN2TmRJZnFhNTVWcEFCU0l4enFfcDV2UVRYcDhNZGtabWRHNEdNWnpiUGp6QQ?oc=5",
   "date": "2026-12-14T17:05:00Z",
-  "last_update": "2026-12-18T18:00:00Z",
+  "last_update": "2026-12-21T02:56:01Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -14824,6 +15673,14 @@
     "outlet": "Autoblog",
     "lang": "en",
     "published": "2026-12-18T18:00:00Z"
+   },
+   {
+    "title": "Dad and 14-Year-Old Son Died in Fiery Crash After Tesla Doors Wouldn’t Open, Lawsuit Alleges",
+    "title_original": "Dad and 14-Year-Old Son Died in Fiery Crash After Tesla Doors Wouldn’t Open, Lawsuit Alleges",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTng1MFZXSGJHN0ZVWnIzcnV1NEY2VGF3cnVuNVpEXzhpT2s0RVNmUWMtMlRhLUthWnc2bDY1czU4NVJkNzd4dkJlQkQ1dkpPOGFOLUxDenRuVFBUMkVzVmZ0dndmSnQ2LUV5R2NrX2lmcGw1QmNENTJhZHdmRVlpb1pGVWJYc3BiX3VpVmpJdmRIUHZPUUR3aVhNcGc5X2pwb0NHTktTUlZ6LWFndmtZVjcxOWVPaGlWZjdOemRfR21ZMlg0QWpZ?oc=5",
+    "outlet": "People.com",
+    "lang": "en",
+    "published": "2026-12-21T02:56:01Z"
    }
   ],
   "feed": "ev",
