@@ -427,6 +427,38 @@
   "ingested": "2026-12-21T13:45:00Z"
  },
  {
+  "id": "x-becd8b0604754dd0",
+  "title": "Driver trapped after crashing head-on into embankment on A-31 in Villena",
+  "summary": "Firefighters had to cut the man free after his car and trailer veered off the dual carriageway, leaving him with multiple fractures ...",
+  "url": "https://www.todoalicante.es/english/driver-trapped-after-crashing-20261221071214-nt.html",
+  "date": "2026-12-21T11:41:00Z",
+  "first_seen": "2026-12-21T20:49:08Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "image": "https://s3.ppllstatics.com/todoalicante/www/multimedia/sucesos/2026/12/21/bomberos-k0WH--1200x840@TodoAlicante-TodoAlicante.jpg",
+  "lang": "en",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Driver trapped after crashing head-on into embankment on A-31 in Villena",
+    "url": "https://www.todoalicante.es/english/driver-trapped-after-crashing-20261221071214-nt.html",
+    "outlet": "TodoAlicante",
+    "lang": "en",
+    "published": "2026-12-21T11:41:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-21T21:21:20Z"
+ },
+ {
   "id": "x-5b0e74e84e04fd8c",
   "title": "A driver is trapped after crashing head-on into a slope on the A-31 in Villena",
   "summary": "The firefighters have had to free the man, who has suffered multiple fractures after leaving the highway with a car with a trailer...",
@@ -2188,6 +2220,37 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-21T17:24:19Z"
+ },
+ {
+  "id": "x-f2f8eff3531eb405",
+  "title": "Doors removed with rescue equipment: Fire brigade frees injured person from accident vehicle",
+  "summary": "(Coppenbrügge, Lower Saxony). On Monday afternoon, the fire departments of Bäntorf, Bessingen, Bisperode, Coppenbrügge, Herkensen, Hohnsen and the management group of the municipal fire department were given the keyword...",
+  "url": "https://polizei.news/2026/12/21/tueren-mit-rettungsgeraet-entfernt-feuerwehr-befreit-verletzte-person-aus-unfallwagen/",
+  "date": "2026-12-20T23:12:00Z",
+  "first_seen": "2026-12-21T20:49:11Z",
+  "country": "Austria",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Doors removed with rescue equipment: Fire brigade frees injured person from accident vehicle",
+    "url": "https://polizei.news/2026/12/21/tueren-mit-rettungsgeraet-entfernt-feuerwehr-befreit-verletzte-person-aus-unfallwagen/",
+    "outlet": "polizei",
+    "lang": "de",
+    "published": "2026-12-20T23:12:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-21T21:21:20Z"
  },
  {
   "id": "t-219",
