@@ -18079,6 +18079,39 @@
   "ingested": "2026-12-16T12:14:30Z"
  },
  {
+  "id": "x-5bed19a09ad9e6e8",
+  "title": "Serious accident in Dresden: Fire brigade frees trapped driver from wreckage",
+  "summary": "Due to a badly damaged street lamp, the city lighting had to be switched on after the accident in Dresden. All information about use.",
+  "url": "https://www.diesachsen.de/dresden-news/schwerer-unfall-in-dresden-feuerwehr-befreit-eingeklemmten-fahrer-aus-wrack-3212318",
+  "date": "2026-12-14T23:31:00Z",
+  "first_seen": "2026-12-15T08:02:12Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://cdn.pblzr.de/e08acf9f-4dbb-4687-ab91-95afdc6aa0ce/2026/12/verkehrsunfall-stuebelallee-dresden-feuerwehr-rettung-skoda-mazda-seevorstadt-1_W.jpg",
+  "lang": "de",
+  "score": 11,
+  "sources": [
+   {
+    "title": "Serious accident in Dresden: Fire brigade frees trapped driver from wreckage",
+    "url": "https://www.diesachsen.de/dresden-news/schwerer-unfall-in-dresden-feuerwehr-befreit-eingeklemmten-fahrer-aus-wrack-3212318",
+    "outlet": "Die Sachsen News",
+    "lang": "de",
+    "published": "2026-12-14T23:31:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-16T12:14:30Z"
+ },
+ {
   "id": "x-f814489cb048447c",
   "title": "Saxony fire brigade frees trapped driver",
   "summary": "Two cars collide and a man is seriously injured. What special equipment the fire department could use to help the man.",
@@ -18535,39 +18568,6 @@
     "outlet": "1470 & 100.3 WMBD",
     "lang": "en",
     "published": "2026-12-14T16:36:11Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-16T12:14:30Z"
- },
- {
-  "id": "x-5bed19a09ad9e6e8",
-  "title": "Serious accident in Dresden: Fire brigade frees trapped driver from wreckage",
-  "summary": "Due to a badly damaged street lamp, the city lighting had to be switched on after the accident in Dresden. All information about use.",
-  "url": "https://www.diesachsen.de/dresden-news/schwerer-unfall-in-dresden-feuerwehr-befreit-eingeklemmten-fahrer-aus-wrack-3212318",
-  "date": "2026-12-14T16:00:00Z",
-  "first_seen": "2026-12-15T08:02:12Z",
-  "country": "Germany",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "befreit",
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "image": "https://cdn.pblzr.de/e08acf9f-4dbb-4687-ab91-95afdc6aa0ce/2026/12/verkehrsunfall-stuebelallee-dresden-feuerwehr-rettung-skoda-mazda-seevorstadt-1_W.jpg",
-  "lang": "de",
-  "score": 11,
-  "sources": [
-   {
-    "title": "Serious accident in Dresden: Fire brigade frees trapped driver from wreckage",
-    "url": "https://www.diesachsen.de/dresden-news/schwerer-unfall-in-dresden-feuerwehr-befreit-eingeklemmten-fahrer-aus-wrack-3212318",
-    "outlet": "Die Sachsen News",
-    "lang": "de",
-    "published": "2026-12-14T16:00:00Z"
    }
   ],
   "feed": "extrication",
