@@ -48,15 +48,16 @@
     gtag('consent', 'default', { analytics_storage: 'denied', region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH'] });
     if (choice) gtag('consent', 'update', { analytics_storage: choice === 'yes' ? 'granted' : 'denied' });
     const sc = document.createElement('script'); sc.async = true; sc.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id); document.head.appendChild(sc);
-    gtag('js', new Date()); gtag('config', id, { send_page_view: false, anonymize_ip: true });
+    gtag('js', new Date());
     if (!choice) {
       const b = document.createElement('div'); b.className = 'consent'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', 'Cookie notice');
       b.innerHTML = '<p>We use Google Analytics cookies to count visits and see which regions use the site. No ads, no selling data.</p><div><button class="btn gold" data-c="yes">Accept</button> <button class="btn ghost" data-c="no">Decline</button></div>';
       b.addEventListener('click', (e) => { const c = e.target.dataset && e.target.dataset.c; if (!c) return; try { localStorage.setItem('giw-consent', c); } catch (er) { /* ignore */ } gtag('consent', 'update', { analytics_storage: c === 'yes' ? 'granted' : 'denied' }); b.remove(); });
       document.body.appendChild(b);
     }
+    // Google's script sends the landing page view itself (even with send_page_view: false), so only later pages send their own.
     let last = '';
-    return { page() { const path = location.pathname + location.hash; if (path === last) return; last = path; gtag('event', 'page_view', { page_location: location.href, page_path: path, page_title: document.title }); } };
+    return { page() { const path = location.pathname + location.hash; if (path === last) return; const first = !last; last = path; if (first) { gtag('config', id, { anonymize_ip: true }); return; } gtag('event', 'page_view', { page_location: location.href, page_path: path, page_title: document.title }); } };
   })();
   const forumUrl = (CFG.forum && /^https:\/\//.test(CFG.forum.url || '')) ? CFG.forum.url.replace(/\/+$/, '') : null;
 
