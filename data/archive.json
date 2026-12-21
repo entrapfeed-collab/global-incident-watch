@@ -528,6 +528,70 @@
   "ingested": "2026-12-21T13:45:00Z"
  },
  {
+  "id": "x-14a5fc77e53dc7fc",
+  "title": "In Camblain-Châtelain, a 57-year-old motorist extricated after a traffic accident",
+  "summary": "It was shortly before 2 p.m. this Monday, December 21, when the firefighters were alerted to a traffic accident that occurred on rue Anatole-France, in Camblain-Châtelain. For some reason...",
+  "url": "https://www.lavoixdunord.fr/1765813/article/2026-12-21/camblain-chatelain-une-automobiliste-de-57-ans-desincarceree-apres-un-accident",
+  "date": "2026-12-21T05:50:00Z",
+  "first_seen": "2026-12-21T14:10:48Z",
+  "country": "France",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "désincarcér",
+   "incarcéré",
+   "pompiers"
+  ],
+  "lang": "fr",
+  "score": 15,
+  "sources": [
+   {
+    "title": "In Camblain-Châtelain, a 57-year-old motorist extricated after a traffic accident",
+    "url": "https://www.lavoixdunord.fr/1765813/article/2026-12-21/camblain-chatelain-une-automobiliste-de-57-ans-desincarceree-apres-un-accident",
+    "outlet": "La Voix du Nord",
+    "lang": "fr",
+    "published": "2026-12-21T05:50:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-21T14:34:00Z"
+ },
+ {
+  "id": "x-15aa033093930604",
+  "title": "A truck overturns on the El Portal road in Jerez: firefighters help the driver get out of the vehicle",
+  "summary": "The accident occurred at kilometer 10 of the highway and required the intervention of health services, without the need to release the truck driver...",
+  "url": "https://www.lavozdelsur.es/ediciones/jerez/vuelca-un-camion-en-la-carretera-de-el-portal-en-jerez-los-bomberos-ayudan-al-conductor-a-salir-del-vehiculo.html",
+  "date": "2026-12-21T05:46:00Z",
+  "first_seen": "2026-12-21T14:10:50Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "bomberos",
+   "excarcel"
+  ],
+  "image": "https://d2mqpxndxh0mbq.cloudfront.net/articulos/articulos-213574.jpg",
+  "lang": "es",
+  "score": 9,
+  "sources": [
+   {
+    "title": "A truck overturns on the El Portal road in Jerez: firefighters help the driver get out of the vehicle",
+    "url": "https://www.lavozdelsur.es/ediciones/jerez/vuelca-un-camion-en-la-carretera-de-el-portal-en-jerez-los-bomberos-ayudan-al-conductor-a-salir-del-vehiculo.html",
+    "outlet": "lavozdelsur.es",
+    "lang": "es",
+    "published": "2026-12-21T05:46:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-21T14:34:00Z"
+ },
+ {
   "id": "e-211",
   "title": "充電別超過8小時！電動車鋰電池自燃頻傳 專家揭「這動作」最危險",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DdGFvRHVOUkYyQVFlWlVIZEYyZTJrVnd0dF95STh5enB1VjQxUkc2U0Q2N3E5QkljOG0xR3lFVURrc0RYcExwdThqZ3hXZTA?oc=5",
