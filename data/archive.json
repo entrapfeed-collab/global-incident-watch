@@ -1,5 +1,34 @@
 [
  {
+  "id": "e-204",
+  "title": "スペイン北部ヒホン港でBYDの電気自動車など約320台が損傷 低気圧Dianeの高波の夜に火災、255台が被害 原因は調査中",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeDZPRHBJTHpxdi1Kcm4yMElSdk93cExzSXNEWWFFYWxacVIxamhxbXRncFpTZUZaY2FORjBxc1QzTkc3RHRqTHh1T1cxeXNaRlJ6Tmx0OGVUQjR5ZHlXMmt2b1h6QmhIY3VNZ1Z5NUNsR3RWU2MwNnNkZXFKM21lZ2hFbkRIOGxZazZnMXhNS2tqOU9j?oc=5",
+  "date": "2026-12-20T23:49:41Z",
+  "last_update": "2026-12-20T23:49:41Z",
+  "country": "Japan",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "スペイン北部ヒホン港でBYDの電気自動車など約320台が損傷 低気圧Dianeの高波の夜に火災、255台が被害 原因は調査中",
+    "title_original": "スペイン北部ヒホン港でBYDの電気自動車など約320台が損傷 低気圧Dianeの高波の夜に火災、255台が被害 原因は調査中",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeDZPRHBJTHpxdi1Kcm4yMElSdk93cExzSXNEWWFFYWxacVIxamhxbXRncFpTZUZaY2FORjBxc1QzTkc3RHRqTHh1T1cxeXNaRlJ6Tmx0OGVUQjR5ZHlXMmt2b1h6QmhIY3VNZ1Z5NUNsR3RWU2MwNnNkZXFKM21lZ2hFbkRIOGxZazZnMXhNS2tqOU9j?oc=5",
+    "outlet": "スペインプレス",
+    "lang": "ja",
+    "published": "2026-12-20T23:49:41Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-21T02:03:14Z",
+  "ingested": "2026-12-21T02:03:14Z"
+ },
+ {
   "id": "x-9d394f5fc3a256ff",
   "title": "Three-vehicle accident leaves seven injured and driver trapped in wreckage on MG-050",
   "summary": "Accident with three vehicles leaves seven injured and driver trapped in the wreckage on MG-050 News from São José do Rio Pardo",
@@ -28,6 +57,153 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-21T00:18:53Z"
+ },
+ {
+  "id": "e-208",
+  "title": "Haberi Yapay Zeka ile Özetinden Okuyun - Erzincan'da Elektrikli Araç Alev Alev Yandı",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY1EzQmh5ankwbm5yWlhUY1NEMUMyOHBTMDBPMlNOMmF3anVZQ3NGYmpWTHktYzF5RG1OQTZIcDkyRmFld2l3YVBtQi1MYlBKY2Nzal9PVHNqenlmUUlUeEVUMHhadlFDMW1SMHBvM1RxRHVFOXJNUXRVc3hKU3dBaWsyS25Kb0Y0dHRr?oc=5",
+  "date": "2026-12-20T22:12:58Z",
+  "last_update": "2026-12-20T22:12:58Z",
+  "country": "Turkey",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Haberi Yapay Zeka ile Özetinden Okuyun - Erzincan'da Elektrikli Araç Alev Alev Yandı",
+    "title_original": "Haberi Yapay Zeka ile Özetinden Okuyun - Erzincan'da Elektrikli Araç Alev Alev Yandı",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY1EzQmh5ankwbm5yWlhUY1NEMUMyOHBTMDBPMlNOMmF3anVZQ3NGYmpWTHktYzF5RG1OQTZIcDkyRmFld2l3YVBtQi1MYlBKY2Nzal9PVHNqenlmUUlUeEVUMHhadlFDMW1SMHBvM1RxRHVFOXJNUXRVc3hKU3dBaWsyS25Kb0Y0dHRr?oc=5",
+    "outlet": "Habokado",
+    "lang": "tr",
+    "published": "2026-12-20T22:12:58Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-21T02:03:14Z",
+  "ingested": "2026-12-21T02:03:14Z"
+ },
+ {
+  "id": "e-205",
+  "title": "İspanya'da şiddetli fırtına. Limanda bekletilen yüzlerce elektrikli araç yandı",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUmxRVXozOTBjSmJuQ0ZrS1NlOHpQVlFZY0g2ZDlLNGFhbUdpZ0tTTFZwZkNySFRGcG0xSUgxNC1uaXVDWllrem1TdVVYdDJKQjhEVjRMMVNPcXBkcmJBNVRCUTFMU2tOOWlqNzlNZW9TQ0ZNOG1tOXc3dVlja19seDVoTG1uaEMtbmJZUEpvVWdJaWNWR1NCN3dMZHpZcVA1NFJxZy04QUdORHZr?oc=5",
+  "date": "2026-12-20T21:59:48Z",
+  "last_update": "2026-12-20T21:59:48Z",
+  "country": "Turkey",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "İspanya'da şiddetli fırtına. Limanda bekletilen yüzlerce elektrikli araç yandı",
+    "title_original": "İspanya'da şiddetli fırtına. Limanda bekletilen yüzlerce elektrikli araç yandı",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUmxRVXozOTBjSmJuQ0ZrS1NlOHpQVlFZY0g2ZDlLNGFhbUdpZ0tTTFZwZkNySFRGcG0xSUgxNC1uaXVDWllrem1TdVVYdDJKQjhEVjRMMVNPcXBkcmJBNVRCUTFMU2tOOWlqNzlNZW9TQ0ZNOG1tOXc3dVlja19seDVoTG1uaEMtbmJZUEpvVWdJaWNWR1NCN3dMZHpZcVA1NFJxZy04QUdORHZr?oc=5",
+    "outlet": "Nefes Gazetesi",
+    "lang": "tr",
+    "published": "2026-12-20T21:59:48Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-21T02:03:14Z",
+  "ingested": "2026-12-21T02:03:14Z"
+ },
+ {
+  "id": "e-207",
+  "title": "Alamayan ayrı pişman, alan başka pişman! Elektrikli otomobil cayır cayır yandı",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPczAtTS1ZWHJFSkdFOWsxWFlyTWp1REloOTd2MlFyazhGS1djNGhYSlRaSkxDN1hBQnNkamJHcGFzVWlvOEdhRDM0V0J6cVBDcTZ2ZUZ0RWk4c2k2ZGg5X3hQM3loY0QxaGpPeDBRRDg3SFJyY2FyM0QwV2Zkd2QxMWVnTjdDYTI0VWQ5d09aQlBXc01BLWNTeGY4akpPMXVlVjFtcW1oMUJWdHBtNEFKbEdQdzJnaE9GcTdNTjVmaG7SAcMBQVVfeXFMTjloQjhIb3hpN1ZkRi1Dck5qZTU3Zjg5NjY4d2ZkYk4yV1NQaEtrd2JmZzVqU2JMQlA1ZV95anhCcV9Cb1hBb1RQOUhCeFdhZFVxM05QcnJ1SmVkU29ma2VpTjF6Z3NRNWVqd0Y2eEZreXE2VmtNeEZwTkJFQWloRExadlVEenhKc2dGTzVJby1BR3NfMk03dWhJbkE2NGNMVmx1djFPTFRLLU12cHJIRF9mMTVkdTJGaldKa28xd2twREJj?oc=5",
+  "date": "2026-12-20T19:58:13Z",
+  "last_update": "2026-12-20T19:58:13Z",
+  "country": "Turkey",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Alamayan ayrı pişman, alan başka pişman! Elektrikli otomobil cayır cayır yandı",
+    "title_original": "Alamayan ayrı pişman, alan başka pişman! Elektrikli otomobil cayır cayır yandı",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPczAtTS1ZWHJFSkdFOWsxWFlyTWp1REloOTd2MlFyazhGS1djNGhYSlRaSkxDN1hBQnNkamJHcGFzVWlvOEdhRDM0V0J6cVBDcTZ2ZUZ0RWk4c2k2ZGg5X3hQM3loY0QxaGpPeDBRRDg3SFJyY2FyM0QwV2Zkd2QxMWVnTjdDYTI0VWQ5d09aQlBXc01BLWNTeGY4akpPMXVlVjFtcW1oMUJWdHBtNEFKbEdQdzJnaE9GcTdNTjVmaG7SAcMBQVVfeXFMTjloQjhIb3hpN1ZkRi1Dck5qZTU3Zjg5NjY4d2ZkYk4yV1NQaEtrd2JmZzVqU2JMQlA1ZV95anhCcV9Cb1hBb1RQOUhCeFdhZFVxM05QcnJ1SmVkU29ma2VpTjF6Z3NRNWVqd0Y2eEZreXE2VmtNeEZwTkJFQWloRExadlVEenhKc2dGTzVJby1BR3NfMk03dWhJbkE2NGNMVmx1djFPTFRLLU12cHJIRF9mMTVkdTJGaldKa28xd2twREJj?oc=5",
+    "outlet": "Yeni Akit Gazetesi",
+    "lang": "tr",
+    "published": "2026-12-20T19:58:13Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-21T02:03:14Z",
+  "ingested": "2026-12-21T02:03:14Z"
+ },
+ {
+  "id": "e-206",
+  "title": "Erzincan’da TOGG Yangını: Ekipler Seferber Oldu",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY3VMZVRFXzhWdjBSSEVEM0ItS3dWczJkLUU2dXNkU29sOHdTWkJydEtjWFZtc3Z2NlR3cVJWMTA2QzNRWnhPQVBLSV81d0djME0yU0MtMS1tM1JxeVo0ck1ZMzlkcjRGSEZaYnNhZE84VkdkMXprVFctSlJWcWZ4ag?oc=5",
+  "date": "2026-12-20T19:35:00Z",
+  "last_update": "2026-12-20T20:06:47Z",
+  "country": "Turkey",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Togg",
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Erzincan’da TOGG Yangını: Ekipler Seferber Oldu",
+    "title_original": "Erzincan’da TOGG Yangını: Ekipler Seferber Oldu",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY3VMZVRFXzhWdjBSSEVEM0ItS3dWczJkLUU2dXNkU29sOHdTWkJydEtjWFZtc3Z2NlR3cVJWMTA2QzNRWnhPQVBLSV81d0djME0yU0MtMS1tM1JxeVo0ck1ZMzlkcjRGSEZaYnNhZE84VkdkMXprVFctSlJWcWZ4ag?oc=5",
+    "outlet": "Ajans Erzincan",
+    "lang": "tr",
+    "published": "2026-12-20T19:35:00Z"
+   },
+   {
+    "title": "Erzincan'da Togg Yangını: Araç Alevlere Teslim Oldu",
+    "title_original": "Erzincan'da Togg Yangını: Araç Alevlere Teslim Oldu",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMTNlMjFhS3FFRWJlNjNaV1drMkt5ZmNXelNsYU54bEc4SjhuMlprSlhyU2UwcWZhX0I5eF9EeldVX3lkQ3Y2azJ0bHhtN00tWmVKVXRWeENFbTlYVW9wcG5qcV8tWjJjZEJYQzlSa05KR0RjSHMyNFpndUNneWlhbnRkRW1paWRfR0JKUVBMeFVMajQ?oc=5",
+    "outlet": "kelkitvadisi.com.tr",
+    "lang": "tr",
+    "published": "2026-12-20T20:06:47Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-21T02:03:14Z",
+  "ingested": "2026-12-21T02:03:14Z"
+ },
+ {
+  "id": "t-185",
+  "title": "【交通情報】トンネル火災で山口・防府市の国道2号が通行止め",
+  "url": "https://news.yahoo.co.jp/articles/af17f72ec6f7ad308b437a859868167d8de8b7f7",
+  "date": "2026-12-20T17:47:00Z",
+  "last_update": "2026-12-20T17:47:00Z",
+  "country": "Japan",
+  "types": [
+   "fire"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "【交通情報】トンネル火災で山口・防府市の国道2号が通行止め",
+    "title_original": "【交通情報】トンネル火災で山口・防府市の国道2号が通行止め",
+    "url": "https://news.yahoo.co.jp/articles/af17f72ec6f7ad308b437a859868167d8de8b7f7",
+    "outlet": "Yahoo!ニュース",
+    "lang": "ja",
+    "published": "2026-12-20T17:47:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T02:03:14Z",
+  "ingested": "2026-12-21T02:03:14Z"
  },
  {
   "id": "e-201",
@@ -1959,6 +2135,35 @@
   "ingested": "2026-12-20T01:31:49Z"
  },
  {
+  "id": "e-203",
+  "title": "DUI crash involving Tesla and Honda in Long Beach, Long Beach CA",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVnZuZUF4ZGFkbVNSZTM1bF9VUTNMWEJTelJmZ3I3bjNnaGpJSHlET0dUaVY4RXN3eFNHMUNlWjZudGFVLWRsYlJIRF9nVXlCeEFHV083ejF2MXUxNmpmN2hzU1M0d0owcUJjT2Myd3h5MXJENzZDVWhkRUZZMUNKd0FNazlqMG1VamVaaUxrdjFUMXJIemFZZE05ckFLXzA0UGNlNjVQaGpxMGNPQmFOLTFFWmtTMmtOUUNMdHczUQ?oc=5",
+  "date": "2026-12-19T10:30:57Z",
+  "last_update": "2026-12-19T10:30:57Z",
+  "country": "Canada",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "DUI crash involving Tesla and Honda in Long Beach, Long Beach CA",
+    "title_original": "DUI crash involving Tesla and Honda in Long Beach, Long Beach CA",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVnZuZUF4ZGFkbVNSZTM1bF9VUTNMWEJTelJmZ3I3bjNnaGpJSHlET0dUaVY4RXN3eFNHMUNlWjZudGFVLWRsYlJIRF9nVXlCeEFHV083ejF2MXUxNmpmN2hzU1M0d0owcUJjT2Myd3h5MXJENzZDVWhkRUZZMUNKd0FNazlqMG1VamVaaUxrdjFUMXJIemFZZE05ckFLXzA0UGNlNjVQaGpxMGNPQmFOLTFFWmtTMmtOUUNMdHczUQ?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-19T10:30:57Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-21T02:03:14Z",
+  "ingested": "2026-12-21T02:03:14Z"
+ },
+ {
   "id": "x-f4cce67e503a7a1a",
   "title": "Driver rescued after vehicle hits Brownsburg building",
   "summary": "BROWNSBURG, Ind. — Firefighters freed a driver who was trapped inside a truck after it ran into a building in Brownsburg. According to a Facebook post from the Brownsburg Fire Territory, crews were ...",
@@ -2378,7 +2583,7 @@
   "title": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY1NESWxXRndkX3pUMWdwaGFIcHR5YmdlWmxoYndCdWMzZF80YnY4MVZOZGE3ek9wenU4WE1ZeEYtZXc5dmNnR2lmS3NvbWNwbkE4TGhzT0F3Sm1Xc1dWTnFZNDBJS2hCT0s5cnJyZFF4c1lMeEdWcmZLVV9yMXBMLUZ5Q0VrZndEWUxQMWV0WUY5TjNOdml0ZlJPNG9vVTZ1U0c5M0t5U0NRQQ?oc=5",
   "date": "2026-12-19T06:00:00Z",
-  "last_update": "2026-12-20T18:27:00Z",
+  "last_update": "2026-12-21T00:32:00Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -2411,6 +2616,14 @@
     "outlet": "The Guardian",
     "lang": "en",
     "published": "2026-12-20T18:27:00Z"
+   },
+   {
+    "title": "1,000s of Jaguar EV owners face charging limit over battery fire fears",
+    "title_original": "1,000s of Jaguar EV owners face charging limit over battery fire fears",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQkpyX3g5el8tSTZ1OEVqbmd4czVWc3pyczVsd2xGek9raGgxeFoyQkVNLUJtWkpmUTUzdkVYX0hDRUNHSURZczlFWlo4TnFyWFQ0bHliNlFjQmQxSzlHeUF1M3ZrQ2o2YTNHb2hjT01WTFo5Tm1VZG5yUUgzUU5zQV96NXVLd1ZMSjZKUk43RHl1N2cxcklTaF9jZlRjVldlSzVRQW9FRUtNTjdoU2kxX1dYLTl1Tjh3aEhkZko2ZjNJOUk?oc=5",
+    "outlet": "This is Money",
+    "lang": "en",
+    "published": "2026-12-21T00:32:00Z"
    }
   ],
   "feed": "ev",
@@ -3495,7 +3708,7 @@
   "title": "Otoparkta elektrikli araç patladı: 7 araç tamamen yandı",
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM2VXVmM3QXROeERGNWpWQzNzOEROQnJnUVNkTkhNRmVUQjU0SXFPVXFza2p4TEQ1SC1TM2FqOUZUVmVOOWdScjJXRkZQME96bEZOLUExdFJscVI4WEpVRG5JWmQyMTBGb3NvUTN5YlotZVhJcXFDMEFxa3NsaDFPM0lWbkFaQmQzbjZ5akZ1NVl4WWc1clFiTV9TaEk?oc=5",
   "date": "2026-12-18T14:37:20Z",
-  "last_update": "2026-12-18T15:14:00Z",
+  "last_update": "2026-12-20T22:11:00Z",
   "country": "Turkey",
   "category": "passenger EV",
   "types": [
@@ -3519,6 +3732,30 @@
     "outlet": "Mersin Haber",
     "lang": "tr",
     "published": "2026-12-18T15:14:00Z"
+   },
+   {
+    "title": "Erzincan'da park halindeki elektrikli araç alev alev yandı",
+    "title_original": "Erzincan'da park halindeki elektrikli araç alev alev yandı",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObk44a0JocEZfbFpySmp2aUcwRDZoc29MQURmNWQ3UkFzZ3psOWc1WXpWQXYyM0p0eGxsY1hBX2lTUjVYY01WYzNQVzFmZGdXNXNHTzZiZnhobkp2OEV6d1BLa0xWRDdmV2JqTF9DOWx3dVJGVmpYVzU3T2EyZ1VOYU93Q2xKSzJXRi1uaUgteUh6OWc2cGdjdg?oc=5",
+    "outlet": "Ensonhaber",
+    "lang": "tr",
+    "published": "2026-12-20T19:50:20Z"
+   },
+   {
+    "title": "Park halindeki elektrikli araç yandı",
+    "title_original": "Park halindeki elektrikli araç yandı",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UVUFGMnFkdDRSSlQ4bUYtMWtBY2k1d09vUmpSMmNzY0lTWjk5TzhwUktsV0xCOWhELUdOeXh0Q1lQQ0xoVDFqaEQ5dlRnRmdzOGxjWXpHUUtqR1E4d2JjclV5cFROX0ZSQ3BYYjBMUUVaRE0?oc=5",
+    "outlet": "Çukurova Gazetesi",
+    "lang": "tr",
+    "published": "2026-12-20T22:05:00Z"
+   },
+   {
+    "title": "Erzincan'da park halindeki elektrikli araç yandı",
+    "title_original": "Erzincan'da park halindeki elektrikli araç yandı",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLTRXYWNBYUVFVDJOZFlBeFdmUVZLMVFZbHA2MklqdjRjMVRmVjBuMzctRlRoRHhsR3dMM3NUTTFCVVFmNEFrenBTMENHcWppeHkzSE5yQUtSRDFBejBkbkFUWC1nZUZxSURHUzAzMVFGZG1ScGEtMmVDMVAxR2swLW9xLU1PYWd3aGtmZnVTWQ?oc=5",
+    "outlet": "Habererk.com",
+    "lang": "tr",
+    "published": "2026-12-20T22:11:00Z"
    }
   ],
   "feed": "ev",
@@ -4232,10 +4469,10 @@
  },
  {
   "id": "e-143",
-  "title": "Aksaray'da şarjdaki elektrikli araç patladı; 7 araç yandı",
+  "title": "Aksaray'da Kapalı Otoparkta Elektrikli Araç Patladı, 7 Araç Yandı",
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR3MzdlFoc3N3cVA2cU1hNmRaZTZDT1M0bVh1YTEwRHh4VUlIQ2dLbFA5cjVBbzdwb3o4RW9ObjlyWEZQcWxndzFZS3otaG1RSG9UQTJ0Q2g5OFhKZ1JWOGdqLUJ5LTIyWUctSEZ2Mkt6NGtEM1R4aExnbTAyWVI1OVhzVDhlVUdaMUxOVzVHakE2OTdRT2MtemdtVVp4VDllVTBQSFM2MNIBV0FVX3lxTE1uSjFCRUZXcGg2c1B4NS13Q2EwSFp0cGVYMkUyQ05mQUUxaUxjbUVOYjRITkNqdU5pUGhodExWc2t2Mk5QT3pKaTVsM2V1RkFsZWwwSnhXOA?oc=5",
   "date": "2026-12-18T09:05:00Z",
-  "last_update": "2026-12-18T18:18:56Z",
+  "last_update": "2026-12-20T20:52:30Z",
   "country": "Turkey",
   "category": "passenger EV",
   "types": [
@@ -4285,6 +4522,14 @@
     "published": "2026-12-18T10:50:00Z"
    },
    {
+    "title": "Şarjdayken patlayan elektrikli araç felaketi yaşattı: Otoparktaki 20 araç yandı",
+    "title_original": "Şarjdayken patlayan elektrikli araç felaketi yaşattı: Otoparktaki 20 araç yandı",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ1IwZ2FoczJiU2hpMjFEdTF4Z2pmREZDQldrZW1lOWtuUmc5VzdkM2Y4WHhfd1RMTEpHTFhHQzhsNGh0M25WMzFkS2MwbFRGRGFPOVotVEp1SG81N3hsanVUTGhnTDg1SWZOeFVERWJBcWNPTU1OSWp1djdOOTMxX3B5cnFLU1UtQkhMRDRSRmxrdG9oU256dm1lYmxHbVR4aHZCVzU1R041SGNQbjd5c1VPQkg?oc=5",
+    "outlet": "12punto",
+    "lang": "tr",
+    "published": "2026-12-18T10:57:22Z"
+   },
+   {
     "title": "Aksaray'da kapalı otoparkta felaket: Elektrikli otomobil patladı, 20 araç yandı",
     "title_original": "Aksaray'da kapalı otoparkta felaket: Elektrikli otomobil patladı, 20 araç yandı",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaDBrTDJRS0dHQ05kSmlTWkN1RXMwVzFVTFktbm9PWmFGeWlzOGFETXQ1cGZ2a294ZVRnWXpTamZ4UHZzajdTWHN2blJUR3BPdURjaW5ENGZSWFpmMlBJeVFTN0FOSVZOdUR0ZzMzLUY4bW1CMEhOY09GaWt5WUlUZ0lMalhjVldKcUxnWHNsN2VWSWdHdjk0Zktqamk5Q2xtdkVaMVJYOEhHSE4zblNaZjZ3?oc=5",
@@ -4331,6 +4576,38 @@
     "outlet": "EHA Medya",
     "lang": "tr",
     "published": "2026-12-18T18:18:56Z"
+   },
+   {
+    "title": "Erzincan’da Elektrikli Araç Cayır Cayır Yandı!",
+    "title_original": "Erzincan’da Elektrikli Araç Cayır Cayır Yandı!",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9haEI4N2FOSDZCWVgzalVyN2dDcW1pNUxvZTF6ZWYwdy1PdDgyY0l0bHZLajBNZkxWaUJDcWpveGhhYnlwbVZiNEtJNmNPb0FOSHpvZ05ObWxyejFlc084b29obUdfc0oybHo2Ti0zQUJxbDQxX1FqTmVn?oc=5",
+    "outlet": "Erzincan Haberleri",
+    "lang": "tr",
+    "published": "2026-12-20T17:19:00Z"
+   },
+   {
+    "title": "Elektrikli araç alev alev yandı - Mynet Yaşam",
+    "title_original": "Elektrikli araç alev alev yandı - Mynet Yaşam",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqZ2tNNWhiTHpCNExLalpLcmhNZ2pTZ0JaWU9FUlg5SUx0ZFNvbF9lYW5ZYlVyOU1yN3BVU2VfbHZpN3BoSGMtaWhkZ0c3WlQ2Z0hSR3JnZWljN0s2NEx5eWp5T2hzRlNMeXJ5UVhocHJHRHI1T2Z2Z2lfRnLSAYIBQVVfeXFMT25lWm9EMVVrdXRsZ1JVSGtQUC1KWUJnWEZNbExaMnR3T1VpcjBObkJpTDJFdmpQcGlGbGQwSUd1bk9tQkxueUhqdDFFWC1lanUzSEljRHhwcTR5SEdJa1hPTFMzT2xkYUdiZUlKN1RZMURiT19CcFJ4ZXdvam94Vm45QQ?oc=5",
+    "outlet": "Mynet",
+    "lang": "tr",
+    "published": "2026-12-20T20:10:38Z"
+   },
+   {
+    "title": "Erzincan'da elektrikli araç alev alev yandı",
+    "title_original": "Erzincan'da elektrikli araç alev alev yandı",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMTJycHdJQndjOUR3aHZTLVp4TXlxRHoyTmI4Nm1JT1k2ZlZZZkR5X3lwTWdHOVU3aTBJcUhaNHNvdXA4T3ZUZGcwazh6a1R2MjQyRWxKNW9RcmJCLVhVdTlYYkZ1UGl3Q1E2S003VDRDRHBVTFA5U01CNndsZHNYMW9n?oc=5",
+    "outlet": "Sözcü Gazetesi",
+    "lang": "tr",
+    "published": "2026-12-20T20:36:23Z"
+   },
+   {
+    "title": "Elektrikli araç alev alev yandı",
+    "title_original": "Elektrikli araç alev alev yandı",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rN3hjX3l0LVhGa2loWHNaekZnZW5hNVlhYVFRMktaQXE4aTVkLTlSV0tXWEdZeWxrNW82YmdmZF84SW5WNUdmWTJ3T2hyQ2NGZ0ZiQ0dsc3cxaTlBLVNzeWFEUQ?oc=5",
+    "outlet": "Haberton",
+    "lang": "tr",
+    "published": "2026-12-20T20:52:30Z"
    }
   ],
   "feed": "ev",
@@ -7731,7 +8008,7 @@
   "title": "Iglesias, a collision in the tunnel causes traffic to stall on the 130.",
   "url": "https://www.msn.com/en-in/news/other/tunnel-experts-warn-of-2nd-blast-at-asansol-mine-cite-damaged-ventilation-system-fire-hazard/ar-AA2jMyIw",
   "date": "2026-12-17T07:05:25Z",
-  "last_update": "2026-12-19T10:28:00Z",
+  "last_update": "2026-12-20T11:25:00Z",
   "country": "United States",
   "types": [
    "fire",
@@ -7780,6 +8057,14 @@
     "outlet": "Drimble",
     "lang": "nl",
     "published": "2026-12-19T10:28:00Z"
+   },
+   {
+    "title": "[속보] 경주 명계터널 사고로 정체",
+    "title_original": "[속보] 경주 명계터널 사고로 정체",
+    "url": "https://www.etoday.co.kr/news/view/2663257?trc=right_categori_news_estudio",
+    "outlet": "이투데이",
+    "lang": "ko",
+    "published": "2026-12-20T11:25:00Z"
    }
   ],
   "feed": "tunnel",
@@ -9595,6 +9880,36 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-18T14:29:04Z"
+ },
+ {
+  "id": "x-8b79af8d3806aa18",
+  "title": "Crash with people trapped and car on fire, Marlboro Township NJ",
+  "summary": "Crash with people trapped and car on fire, Marlboro Township NJ NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYkNKeXl5VHN2dGwyUXFkWkQwTDVneXFTSjljbkVEWGhrMlc3OThLcDhYQzVpYnB0cnp2WjEzX2dCeHdfbTJoV1pta2ZhbUh3MmktTWlDanhOanVyX1pYRU16NkR4WXlscm1SQ0pZTWhIcTNvTzd2NXd3eVQtSmdJanlyTU9IeFYzSEZBVTRlTjJyaEZrc0ZGemNxV0xTZ3F3eV8yOS1QYjJpRVloU0Q2OEZuWHNrcDZfVG5QWVZNS3k4MlE?oc=5",
+  "date": "2026-12-16T14:32:20Z",
+  "first_seen": "2026-12-21T01:34:13Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Crash with people trapped and car on fire, Marlboro Township NJ",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYkNKeXl5VHN2dGwyUXFkWkQwTDVneXFTSjljbkVEWGhrMlc3OThLcDhYQzVpYnB0cnp2WjEzX2dCeHdfbTJoV1pta2ZhbUh3MmktTWlDanhOanVyX1pYRU16NkR4WXlscm1SQ0pZTWhIcTNvTzd2NXd3eVQtSmdJanlyTU9IeFYzSEZBVTRlTjJyaEZrc0ZGemNxV0xTZ3F3eV8yOS1QYjJpRVloU0Q2OEZuWHNrcDZfVG5QWVZNS3k4MlE?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-16T14:32:20Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-21T02:03:14Z"
  },
  {
   "id": "x-8925be0ebfffe8e6",
@@ -14605,7 +14920,7 @@
   "title_original": "【平安黔西南】望谟县开展隧道突发事故应急演练",
   "url": "https://www.sohu.com/a/1114989283_122475294",
   "date": "2026-12-14T13:15:00Z",
-  "last_update": "2026-12-19T12:59:00Z",
+  "last_update": "2026-12-20T16:09:00Z",
   "country": "Taiwan",
   "tunnel": "Fenghuangling Tunnel",
   "types": [
@@ -14703,6 +15018,14 @@
     "outlet": "网易",
     "lang": "zh",
     "published": "2026-12-19T12:59:00Z"
+   },
+   {
+    "title": "隧道内一辆运载稻谷的柴油货车起火，消防救援力量联动各单位紧急 ...",
+    "title_original": "隧道内一辆运载稻谷的柴油货车起火，消防救援力量联动各单位紧急 ...",
+    "url": "https://www.163.com/v/video/VODMU4G97.html",
+    "outlet": "网易",
+    "lang": "zh",
+    "published": "2026-12-20T16:09:00Z"
    }
   ],
   "feed": "tunnel",
@@ -15443,6 +15766,37 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-16T12:14:30Z",
   "ingested": "2026-12-16T12:14:30Z"
+ },
+ {
+  "id": "x-0ce4422951dc7c4d",
+  "title": "Firefighters rescue an octogenarian trapped in an overturned car in Mogán",
+  "summary": "Firefighters rescue an octogenarian trapped in an overturned car in Mogán Maspalomas 24h",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTzRqVmE0eV9nbXdpM3dtOEpwSGdJejVJUy11em5WVTdjek1DRFd4R3czTk5xRzFlR2x6Qlh4S1MyaHZIMllZTlNkRUYzWmd0NEVTZFdVMFBkYWEtV3lXRWE3UnhYdVZxZTRxT1hqS2FJN1p6V1pfM1p2TTFGS3dlYnpjX25JcVpvX2hRanpsNmx0VlMxWFBvVElPN2lqSW1z?oc=5",
+  "date": "2026-12-14T05:46:28Z",
+  "first_seen": "2026-12-21T01:34:11Z",
+  "country": "United Kingdom",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Firefighters rescue an octogenarian trapped in an overturned car in Mogán",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTzRqVmE0eV9nbXdpM3dtOEpwSGdJejVJUy11em5WVTdjek1DRFd4R3czTk5xRzFlR2x6Qlh4S1MyaHZIMllZTlNkRUYzWmd0NEVTZFdVMFBkYWEtV3lXRWE3UnhYdVZxZTRxT1hqS2FJN1p6V1pfM1p2TTFGS3dlYnpjX25JcVpvX2hRanpsNmx0VlMxWFBvVElPN2lqSW1z?oc=5",
+    "outlet": "Maspalomas 24h",
+    "lang": "en",
+    "published": "2026-12-14T05:46:28Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-21T02:03:14Z"
  },
  {
   "id": "t-34",

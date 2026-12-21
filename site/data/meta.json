@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-21T00:18:53Z",
- "added": 2,
- "updated": 3,
- "archive_total": 673,
+ "generated": "2026-12-21T02:03:14Z",
+ "added": 9,
+ "updated": 6,
+ "archive_total": 682,
  "sources": [
   {
    "name": "GVEI - Global MVC Entrapment Feed",
@@ -17,8 +17,8 @@
    "name": "Tunnel Incident Monitor",
    "feed": "tunnel",
    "ok": true,
-   "records": 175,
-   "scraper_generated": "2026-12-20T22:10:01Z",
+   "records": 176,
+   "scraper_generated": "2026-12-21T01:53:21Z",
    "repo": "https://github.com/entrapfeed-collab/tunnel-incident-monitor",
    "from": "https://raw.githubusercontent.com/entrapfeed-collab/tunnel-incident-monitor/main/docs/incidents.json"
   },
@@ -26,8 +26,8 @@
    "name": "EV Incident Monitor",
    "feed": "ev",
    "ok": true,
-   "records": 132,
-   "scraper_generated": "2026-12-20T19:05:19Z",
+   "records": 137,
+   "scraper_generated": "2026-12-21T01:47:53Z",
    "repo": "https://github.com/entrapfeed-collab/ev-incident-monitor",
    "from": "https://raw.githubusercontent.com/entrapfeed-collab/ev-incident-monitor/main/docs/incidents.json"
   }
