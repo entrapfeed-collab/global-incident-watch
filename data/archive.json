@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-8978e206aff6b13f",
+  "title": "Serious accident in Bottrop - trapped driver dies in ambulance",
+  "summary": "Serious accident in Bottrop - trapped driver dies in WAZ ambulance",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaUcxVkdLYWNPOVB2eWJIRTd5bE1CSFE1RHQ0VUhEZFhaS0ZtUlEwTnJCOW90Tlp0cHY1ZW1CV3RXLUVoalJvb1M5OXh5Y2NpWk56dzdwWEQ1MDVrSDhXNHozZmxla1lmSFhwSnJfVHRPMVhIcVZTS3UzRXlKQl9aWnE5bFpEY09uRW1uNUcxaW1yV1dMLWVDNktkU29QOWpWSEt3TGZVSWxnWHJLbE84NUZoZEdZcmZvMFN4UFE1SjJvdnpYclk3cUxWa1Q?oc=5",
+  "date": "2026-12-21T21:04:00Z",
+  "first_seen": "2026-12-21T21:47:47Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Serious accident in Bottrop - trapped driver dies in ambulance",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaUcxVkdLYWNPOVB2eWJIRTd5bE1CSFE1RHQ0VUhEZFhaS0ZtUlEwTnJCOW90Tlp0cHY1ZW1CV3RXLUVoalJvb1M5OXh5Y2NpWk56dzdwWEQ1MDVrSDhXNHozZmxla1lmSFhwSnJfVHRPMVhIcVZTS3UzRXlKQl9aWnE5bFpEY09uRW1uNUcxaW1yV1dMLWVDNktkU29QOWpWSEt3TGZVSWxnWHJLbE84NUZoZEdZcmZvMFN4UFE1SjJvdnpYclk3cUxWa1Q?oc=5",
+    "outlet": "WAZ",
+    "lang": "de",
+    "published": "2026-12-21T21:04:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-21T22:21:50Z"
+ },
+ {
   "id": "x-6e27f0e0396f0ac6",
   "title": "Driver is trapped in wreckage after accident between car and truck",
   "summary": "Driver is trapped in wreckage after accident between car and truck Mídia Sudoeste",
@@ -354,6 +384,37 @@
   "ingested": "2026-12-21T19:28:57Z"
  },
  {
+  "id": "x-a4a82fe2844c6744",
+  "title": "Driver dies after serious accident despite technical rescue",
+  "summary": "(Bottrop, North Rhine-Westphalia). An approximately 70-year-old driver died on Monday, December 21, 2026, after a serious traffic accident on Oberhausener Strasse. The fire department rescued him...",
+  "url": "https://polizei.news/2026/12/21/autofahrer-stirbt-nach-schwerem-unfall-trotz-technischer-rettung/",
+  "date": "2026-12-21T13:12:00Z",
+  "first_seen": "2026-12-21T21:47:45Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Driver dies after serious accident despite technical rescue",
+    "url": "https://polizei.news/2026/12/21/autofahrer-stirbt-nach-schwerem-unfall-trotz-technischer-rettung/",
+    "outlet": "polizei",
+    "lang": "de",
+    "published": "2026-12-21T13:12:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-21T22:21:50Z"
+ },
+ {
   "id": "e-230",
   "title": "Sturm und Feuer zerstören Hunderte BYD-Neuwagen in Spanien",
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdzBFZnUzd1BCb2xydWpzLXdSa1ZNMjNXZ3drRHF6b194UzdBdDZOSVFERjhGSXNUZDg2ZFZLdWhqWW0tRkZzbGppcjRFdzd3eGRtVkxob0lwcTJtMUg3bk9UdnJaWmVUQ2FVRk5TWGxJZWxVS3gzN1RZak82UXN4S01MSjBaMUF1aExZeVowOURtbWQ2WnFjTFU1RXJNMHFpZXhXbkdETQ?oc=5",
@@ -425,6 +486,34 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-21T13:45:00Z",
   "ingested": "2026-12-21T13:45:00Z"
+ },
+ {
+  "id": "t-229",
+  "title": "Rear-end collision in the Risorgimento tunnel,",
+  "title_original": "Tamponamento nella galleria del Risorgimento,",
+  "url": "https://www.cronacheancona.it/2026/12/21/incidente-galleria-risorgimento-ancona/644178/",
+  "date": "2026-12-21T12:00:00Z",
+  "last_update": "2026-12-21T12:00:00Z",
+  "country": "Italy",
+  "tunnel": "Galleria Risorgimento",
+  "types": [
+   "crash"
+  ],
+  "lang": "it",
+  "sources": [
+   {
+    "title": "Rear-end collision in the Risorgimento tunnel,",
+    "title_original": "Tamponamento nella galleria del Risorgimento,",
+    "url": "https://www.cronacheancona.it/2026/12/21/incidente-galleria-risorgimento-ancona/644178/",
+    "outlet": "cronacheancona",
+    "lang": "it",
+    "published": "2026-12-21T12:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T22:21:50Z",
+  "ingested": "2026-12-21T22:21:50Z"
  },
  {
   "id": "x-becd8b0604754dd0",
@@ -3141,14 +3230,15 @@
  },
  {
   "id": "t-187",
-  "title": "【Breaking News】 60 people fall ill due to fire in national highway tunnel in Hofu City",
-  "title_original": "【速報】防府市の国道トンネル火災で60人体調不良",
+  "title": "Tunnel fire, 60 people feeling unwell on National Route in Hofu, Yamaguchi",
+  "title_original": "トンネル火災、60人体調不良 山口・防府の国道",
   "url": "https://newsdig.tbs.co.jp/articles/gallery/3170977",
   "date": "2026-12-20T16:00:00Z",
-  "last_update": "2026-12-21T01:02:00Z",
+  "last_update": "2026-12-21T06:00:00Z",
   "country": "Japan",
   "types": [
-   "fire"
+   "fire",
+   "crash"
   ],
   "lang": "ja",
   "sources": [
@@ -3199,6 +3289,14 @@
     "outlet": "毎日新聞デジタル",
     "lang": "ja",
     "published": "2026-12-21T01:02:00Z"
+   },
+   {
+    "title": "Tunnel fire, 60 people feeling unwell on National Route in Hofu, Yamaguchi",
+    "title_original": "トンネル火災、60人体調不良 山口・防府の国道",
+    "url": "https://www.sanin-chuo.co.jp/articles/-/1139145",
+    "outlet": "山陰中央新報デジタル",
+    "lang": "ja",
+    "published": "2026-12-21T06:00:00Z"
    }
   ],
   "feed": "tunnel",
@@ -6130,7 +6228,7 @@
   "title_original": "Mann fährt mit Auto durch Stadtbahntunnel – Video geht viral",
   "url": "https://www.t-online.de/nachrichten/panorama/ungluecke/id_101585440/stuttgart-irrfahrt-von-auto-in-stadtbahntunnel-geht-viral.html",
   "date": "2026-12-19T04:12:00Z",
-  "last_update": "2026-12-20T11:45:00Z",
+  "last_update": "2026-12-21T12:45:00Z",
   "country": "Germany",
   "tunnel": "Stadtbahntunnel",
   "types": [
@@ -6170,6 +6268,14 @@
     "outlet": "RND",
     "lang": "de",
     "published": "2026-12-20T11:45:00Z"
+   },
+   {
+    "title": "Stuttgart light rail operator: Wrong-way drivers in the tunnel are not typical",
+    "title_original": "Stuttgarter Stadtbahnbetreiber: Falschfahrer im Tunnel nicht typisch",
+    "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/stuttgart/falschfahrer-stadtbahn-ssb-sicherheit-100.html",
+    "outlet": "Südwestrundfunk",
+    "lang": "de",
+    "published": "2026-12-21T12:45:00Z"
    }
   ],
   "feed": "tunnel",
