@@ -26,7 +26,7 @@ window.GIW_CONFIG = {
     username: "extrik8t"
   },
   // Google Analytics 4 measurement ID (starts with G-). Leave empty to turn analytics off.
-  ga4Id: "G-DD75BETSP5",
+  ga4Id: "G-4PG86TKM4G",
   // Links shown on the extrication (GVEI) section.
   gvei: {
     facebookGroup: "",   // e.g. https://www.facebook.com/groups/...
