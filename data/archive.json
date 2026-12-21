@@ -4485,6 +4485,33 @@
   "ingested": "2026-12-19T09:17:04Z"
  },
  {
+  "id": "x-sub11",
+  "feed": "extrication",
+  "title": "2 Entrapped - Marlboro NJ",
+  "summary": "Heavy Entrapment, over 1 1/2 hours to remove both victims",
+  "url": "https://www.app.com/story/news/local/2026/12/19/two-trapped-in-wreckage-when-car-strikes-tree-on-route-18-in-marlboro/93310910007/?gnt-cfr=1&gca-cat=p&gca-uir=false&gca-epti=z114420p118550l000850c118550e1135xxv114420&gca-ft=51&gca-ds=sophi",
+  "date": "2026-12-19T00:00:00Z",
+  "country": "United States",
+  "location": "Route 18, Marlboro, New Jersey",
+  "dead": 0,
+  "injured": 2,
+  "types": [
+   "community report"
+  ],
+  "issue": "https://github.com/entrapfeed-collab/global-incident-watch/issues/11",
+  "sources": [
+   {
+    "title": "2 Entrapped - Marlboro NJ",
+    "url": "https://www.app.com/story/news/local/2026/12/19/two-trapped-in-wreckage-when-car-strikes-tree-on-route-18-in-marlboro/93310910007/?gnt-cfr=1&gca-cat=p&gca-uir=false&gca-epti=z114420p118550l000850c118550e1135xxv114420&gca-ft=51&gca-ds=sophi",
+    "outlet": "app.com"
+   }
+  ],
+  "source_name": "Community submission",
+  "submitted": true,
+  "first_seen": "2026-12-21T12:45:02Z",
+  "ingested": "2026-12-21T12:45:02Z"
+ },
+ {
   "id": "e-163",
   "title": "5 Berita Terpopuler Sabtu 19 Desember 2026: Gemini Titanium hingga BYD Terbakar",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ0NTRXAzTXVjTEZVU0x5OWpmbEpSNUpTV05RbkVuX2twb2J1Z01iT25rQUlnNVlFQkZkMUxZX1dSMjVBams2NlpUZlI0TmdTQlFwSzIwdl9iVjRHNkYweEZybnMxNkR4MHVpbllUOTNGdGd0VW44enk3MklOd1pqYnZpWXJpVURVYnlnVFJNSGdOdENTTlItdFViLWRtdGJZZUd2VVQzY3I3Qnlkb3o1MjJacVFURi1oSWlj?oc=5",

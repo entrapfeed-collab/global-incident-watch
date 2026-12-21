@@ -1,5 +1,29 @@
 [
  {
+  "id": "x-sub11",
+  "feed": "extrication",
+  "title": "2 Entrapped - Marlboro NJ",
+  "summary": "Heavy Entrapment, over 1 1/2 hours to remove both victims",
+  "url": "https://www.app.com/story/news/local/2026/12/19/two-trapped-in-wreckage-when-car-strikes-tree-on-route-18-in-marlboro/93310910007/?gnt-cfr=1&gca-cat=p&gca-uir=false&gca-epti=z114420p118550l000850c118550e1135xxv114420&gca-ft=51&gca-ds=sophi",
+  "date": "2026-12-19T00:00:00Z",
+  "country": "USA",
+  "tunnel": null,
+  "location": "Route 18, Marlboro, New Jersey",
+  "dead": 0,
+  "injured": 2,
+  "types": [
+   "community report"
+  ],
+  "issue": "https://github.com/entrapfeed-collab/global-incident-watch/issues/11",
+  "sources": [
+   {
+    "title": "2 Entrapped - Marlboro NJ",
+    "url": "https://www.app.com/story/news/local/2026/12/19/two-trapped-in-wreckage-when-car-strikes-tree-on-route-18-in-marlboro/93310910007/?gnt-cfr=1&gca-cat=p&gca-uir=false&gca-epti=z114420p118550l000850c118550e1135xxv114420&gca-ft=51&gca-ds=sophi",
+    "outlet": "app.com"
+   }
+  ]
+ },
+ {
   "id": "x-sub9",
   "feed": "extrication",
   "title": "Box Truck vs Passenger Vehicle",
