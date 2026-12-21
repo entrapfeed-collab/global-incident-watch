@@ -1215,6 +1215,38 @@
   "ingested": "2026-12-21T13:45:00Z"
  },
  {
+  "id": "x-de620041499aea9e",
+  "title": "Fire brigade and rescue workers in large-scale operation - expert comes on site on behalf of the police",
+  "summary": "During tree felling work, a large tree suddenly falls uncontrollably onto the county road and buries a passing Mercedes - both occupants in the car (65 + 63) are trapped and seriously injured...",
+  "url": "https://www.nonstopnews.de/meldung/50457",
+  "date": "2026-12-21T00:30:00Z",
+  "first_seen": "2026-12-21T14:58:49Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://www.nonstopnews.de/bilder/2026-12-21%20ER24_Baum_auf_Auto_Bettelhofen-b1a45b279a2a63d6/005_Foto_21.12.26_10_08_10.jpg",
+  "lang": "de",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Fire brigade and rescue workers in large-scale operation - expert comes on site on behalf of the police",
+    "url": "https://www.nonstopnews.de/meldung/50457",
+    "outlet": "NonstopNews",
+    "lang": "de",
+    "published": "2026-12-21T00:30:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-21T15:28:51Z"
+ },
+ {
   "id": "e-204",
   "title": "スペイン北部ヒホン港でBYDの電気自動車など約320台が損傷 低気圧Dianeの高波の夜に火災、255台が被害 原因は調査中",
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeDZPRHBJTHpxdi1Kcm4yMElSdk93cExzSXNEWWFFYWxacVIxamhxbXRncFpTZUZaY2FORjBxc1QzTkc3RHRqTHh1T1cxeXNaRlJ6Tmx0OGVUQjR5ZHlXMmt2b1h6QmhIY3VNZ1Z5NUNsR3RWU2MwNnNkZXFKM21lZ2hFbkRIOGxZazZnMXhNS2tqOU9j?oc=5",
