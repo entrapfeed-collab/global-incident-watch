@@ -2,6 +2,7 @@ name: Report an incident
 description: Tell Global Incident Watch about a tunnel, EV or extrication incident the scrapers missed.
 title: "[Incident] "
 labels: ["submission"]
+assignees: ["entrapfeed-collab"]
 body:
   - type: markdown
     attributes:
