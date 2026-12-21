@@ -262,13 +262,14 @@
     "title": "MCFRS: 1 driver trapped among 5 injured in crash",
     "url": "https://www.msn.com/en-us/news/news/mcfrs-1-driver-trapped-among-5-injured-in-crash/ar-AA2k0L92",
     "outlet": "DC News Now on MSN",
-    "lang": null,
+    "lang": "en",
     "published": "2026-12-20T17:15:45Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-21T03:35:49Z"
+  "ingested": "2026-12-21T03:35:49Z",
+  "lang": "en"
  },
  {
   "id": "x-9fe30d67ae9b2aa4",
@@ -390,6 +391,41 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-20T17:34:58Z"
+ },
+ {
+  "id": "t-187",
+  "title": "Vehicle fire in a tunnel on National Route 2, from the intersection after Tomi-Umi Community Center to the Tsukahara intersection...",
+  "title_original": "トンネル内で車両火災 国道2号 富海公民館先交差点～塚原交差点が ...",
+  "url": "https://newsdig.tbs.co.jp/articles/gallery/3170977",
+  "date": "2026-12-20T16:00:00Z",
+  "last_update": "2026-12-20T20:12:00Z",
+  "country": "Japan",
+  "types": [
+   "fire"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "Vehicle fire in a tunnel on National Route 2, from the intersection after Tomi-Umi Community Center to the Tsukahara intersection...",
+    "title_original": "トンネル内で車両火災 国道2号 富海公民館先交差点～塚原交差点が ...",
+    "url": "https://newsdig.tbs.co.jp/articles/gallery/3170977",
+    "outlet": "TBS NEWS DIG",
+    "lang": "ja",
+    "published": "2026-12-20T16:00:00Z"
+   },
+   {
+    "title": "Vehicle fire in a tunnel on National Route 2, from the intersection past Tomi-Umi Community Center to the Tsukahara intersection...",
+    "title_original": "トンネル内で車両火災 国道2号 富海公民館先交差点〜塚原交差点が ...",
+    "url": "https://news.yahoo.co.jp/articles/3a4592841dfb4a06e75a19dd85fa5e453ab673bb",
+    "outlet": "Yahoo!ニュース",
+    "lang": "ja",
+    "published": "2026-12-20T20:12:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T04:42:59Z",
+  "ingested": "2026-12-21T04:42:59Z"
  },
  {
   "id": "x-ffdc7a670abee79c",
@@ -3082,6 +3118,34 @@
   "ingested": "2026-12-19T10:14:11Z"
  },
  {
+  "id": "t-186",
+  "title": "Frightening moments in the Northern Marmara Highway Tunnel: An evacuation announcement was made, and citizens abandoned their vehicles!",
+  "title_original": "Kuzey Marmara Otoyolu Tüneli'nde korkutan anlar: Tahliye anonsu verildi, vatandaşlar aracını terk etti!",
+  "url": "https://video.haber7.com/video-galeri/387802-kuzey-marmara-otoyolu-tunelinde-korkutan-anlar-tahliye-anonsu-verildi-vatandaslar-aracini-terk-etti",
+  "date": "2026-12-19T01:18:00Z",
+  "last_update": "2026-12-19T01:18:00Z",
+  "country": "Turkey",
+  "tunnel": "Northern Marmara Highway Tunnel",
+  "types": [
+   "fire"
+  ],
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Frightening moments in the Northern Marmara Highway Tunnel: An evacuation announcement was made, and citizens abandoned their vehicles!",
+    "title_original": "Kuzey Marmara Otoyolu Tüneli'nde korkutan anlar: Tahliye anonsu verildi, vatandaşlar aracını terk etti!",
+    "url": "https://video.haber7.com/video-galeri/387802-kuzey-marmara-otoyolu-tunelinde-korkutan-anlar-tahliye-anonsu-verildi-vatandaslar-aracini-terk-etti",
+    "outlet": "Haber 7 TV",
+    "lang": "tr",
+    "published": "2026-12-19T01:18:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T04:42:59Z",
+  "ingested": "2026-12-21T04:42:59Z"
+ },
+ {
   "id": "t-167",
   "title": "Oil tanker hit by mine in Strait of Hormuz",
   "title_original": "होर्मुज जलडमरूमध्य में बारूदी सुरंग से टकराया तेल टैंकर",
@@ -4947,8 +5011,8 @@
  },
  {
   "id": "x-77d92a054cdb1659",
-  "title": "Auto raakt van de weg en belandt op zijkant tegen bomen in Tegelen: bestuurder bekneld",
-  "summary": "Auto raakt van de weg en belandt op zijkant tegen bomen in Tegelen: bestuurder bekneld De Limburger",
+  "title": "Car goes off the road and lands on the side against trees in Tegelen: driver trapped",
+  "summary": "Car goes off the road and lands on the side against trees in Tegelen: driver trapped De Limburger",
   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcTEyYUptbmd5VWllU2JlVlE1X3o1bkdyeE05NTRiczYyWnZrZFpIekxVMTZndTVPbXFWWDF2UGhKMlZZa2J5Z2c0b1FWc3N4MWtORDVLa1dJQjUtN1Q3S1d0TjRQTEdfc3R0M3N1aUlDT2k0UkE0VjhiZzdUMnRSOEFkS2pFeEZhSklReGRfeWRzQ29tOUFhQTROd0JyT2tTMERYR0tma2M4bG9hV2FXQ2EtTFAxNzBDTVBNVXhuUmNkMy1MMFBpMkMzT2JZRkpHUW8xRGN0UFh0ZkQ3WXc?oc=5",
   "date": "2026-12-18T06:35:23Z",
   "first_seen": "2026-12-21T02:58:03Z",
@@ -4964,16 +5028,17 @@
   "score": 11,
   "sources": [
    {
-    "title": "Auto raakt van de weg en belandt op zijkant tegen bomen in Tegelen: bestuurder bekneld",
+    "title": "Car goes off the road and lands on the side against trees in Tegelen: driver trapped",
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcTEyYUptbmd5VWllU2JlVlE1X3o1bkdyeE05NTRiczYyWnZrZFpIekxVMTZndTVPbXFWWDF2UGhKMlZZa2J5Z2c0b1FWc3N4MWtORDVLa1dJQjUtN1Q3S1d0TjRQTEdfc3R0M3N1aUlDT2k0UkE0VjhiZzdUMnRSOEFkS2pFeEZhSklReGRfeWRzQ29tOUFhQTROd0JyT2tTMERYR0tma2M4bG9hV2FXQ2EtTFAxNzBDTVBNVXhuUmNkMy1MMFBpMkMzT2JZRkpHUW8xRGN0UFh0ZkQ3WXc?oc=5",
     "outlet": "De Limburger",
-    "lang": null,
+    "lang": "nl",
     "published": "2026-12-18T06:35:23Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-21T03:35:49Z"
+  "ingested": "2026-12-21T03:35:49Z",
+  "lang": "nl"
  },
  {
   "id": "e-137",
@@ -8607,13 +8672,14 @@
     "title": "Crash with possible entrapment at Cleveland & Dublin Granville, Columbus OH",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTnFNZ0VkN1NWVk15Rm4xd1p5Y1lXVnc1Y2QzOVBLQ2NmZTRmQ1J2TmpOckwzem96bWtvak9XQ0hMbVRQdTdSNHpFa2JPcDZqZy1NeHhOcWFHM0xDR3prRmNqb3J4WnZWakNTX0V5cTBjMUIyZkJiZ2FaM05vZ184c2c3VC1ORXZPZkE4V3RydUtLYW42czZSdWIzWVFyZEhxQmd0ZXI2TXVFbWVXSDV4Uzc2YnMzU0RIMXJvYWI2bFpCRVk?oc=5",
     "outlet": "NewsBreak: Local News & Alerts",
-    "lang": null,
+    "lang": "en",
     "published": "2026-12-17T00:47:16Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-21T03:35:49Z"
+  "ingested": "2026-12-21T03:35:49Z",
+  "lang": "en"
  },
  {
   "id": "t-149",
