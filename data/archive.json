@@ -363,6 +363,34 @@
   "ingested": "2026-12-21T13:45:00Z"
  },
  {
+  "id": "t-217",
+  "title": "Messina ring road: crash into guardrail before the San Giovanni tunnel – no injuries but traffic in chaos",
+  "title_original": "Tangenziale di Messina, schianto contro il guardrail prima della galleria San Giovanni: nessun ferito ma traffico in tilt",
+  "url": "https://messina.gazzettadelsud.it/articoli/cronaca/2026/12/21/tangenziale-di-messina-schianto-contro-il-guardrail-prima-della-galleria-san-giovanni-nessun-ferito-ma-traffico-in-tilt-efe7190f-f6c6-436c-8b9f-60e8332da450/",
+  "date": "2026-12-21T07:51:00Z",
+  "last_update": "2026-12-21T07:51:00Z",
+  "country": "Italy",
+  "tunnel": "Galleria San Giovanni",
+  "types": [
+   "crash"
+  ],
+  "lang": "it",
+  "sources": [
+   {
+    "title": "Messina ring road: crash into guardrail before the San Giovanni tunnel – no injuries but traffic in chaos",
+    "title_original": "Tangenziale di Messina, schianto contro il guardrail prima della galleria San Giovanni: nessun ferito ma traffico in tilt",
+    "url": "https://messina.gazzettadelsud.it/articoli/cronaca/2026/12/21/tangenziale-di-messina-schianto-contro-il-guardrail-prima-della-galleria-san-giovanni-nessun-ferito-ma-traffico-in-tilt-efe7190f-f6c6-436c-8b9f-60e8332da450/",
+    "outlet": "Gazzetta del Sud - Messina",
+    "lang": "it",
+    "published": "2026-12-21T07:51:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T16:27:58Z",
+  "ingested": "2026-12-21T16:27:58Z"
+ },
+ {
   "id": "e-236",
   "title": "車修理場のEVが炎上、8台巻き込む",
   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZRlVpNXNzMnFrelJrc1VIdWpsQnRrNlpDZzB1YkJyd3ZkQndDOU5nNzNzX1VQVjZjaklwajFndmhsR25Fb1ZBdjdQMUZLM1d3RHdzOG1OQTdRalhmNEV5RzB3?oc=5",
@@ -528,6 +556,38 @@
   "ingested": "2026-12-21T13:45:00Z"
  },
  {
+  "id": "x-292748dc3b4b9ce0",
+  "title": "First Responders Extricate Driver After Pickup Crashes Into Tree on Route 392",
+  "summary": "First responders from several area agencies worked together Saturday morning to rescue a driver trapped inside a pickup truck that crashed into a tree along Route 392.",
+  "url": "https://www.wxhc.com/first-responders-extricate-driver-after-pickup-crashes-into-tree-on-route-392/",
+  "date": "2026-12-21T06:15:00Z",
+  "first_seen": "2026-12-21T15:54:41Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "trapped"
+  ],
+  "image": "https://www.wxhc.com/wp-content/uploads/2026/12/News-Ft-Images-1640x924-53.png",
+  "lang": "en",
+  "score": 10,
+  "sources": [
+   {
+    "title": "First Responders Extricate Driver After Pickup Crashes Into Tree on Route 392",
+    "url": "https://www.wxhc.com/first-responders-extricate-driver-after-pickup-crashes-into-tree-on-route-392/",
+    "outlet": "X101 Always Classic - WXHC.com",
+    "lang": "en",
+    "published": "2026-12-21T06:15:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-21T16:27:58Z"
+ },
+ {
   "id": "x-14a5fc77e53dc7fc",
   "title": "In Camblain-Châtelain, a 57-year-old motorist extricated after a traffic accident",
   "summary": "It was shortly before 2 p.m. this Monday, December 21, when the firefighters were alerted to a traffic accident that occurred on rue Anatole-France, in Camblain-Châtelain. For some reason...",
@@ -655,6 +715,33 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-21T08:03:49Z",
   "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
+  "id": "t-224",
+  "title": "39 people transported due to tunnel fire, screams heard",
+  "title_original": "トンネル火災で39人搬送 叫び声も",
+  "url": "https://news.yahoo.co.jp/pickup/6607109",
+  "date": "2026-12-21T05:05:00Z",
+  "last_update": "2026-12-21T05:05:00Z",
+  "country": "Japan",
+  "types": [
+   "fire"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "39 people transported due to tunnel fire, screams heard",
+    "title_original": "トンネル火災で39人搬送 叫び声も",
+    "url": "https://news.yahoo.co.jp/pickup/6607109",
+    "outlet": "Yahoo!ニュース",
+    "lang": "ja",
+    "published": "2026-12-21T05:05:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T16:27:58Z",
+  "ingested": "2026-12-21T16:27:58Z"
  },
  {
   "id": "e-210",
@@ -859,6 +946,33 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-21T08:03:49Z",
   "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
+  "id": "t-223",
+  "title": "【Breaking News】 A total of 39 people transported and firefighters at the scene of the tunnel fire in Yamaguchi",
+  "title_original": "【速報】山口のトンネル火災で搬送は計39人と消防",
+  "url": "https://www.47news.jp/15413073.html",
+  "date": "2026-12-21T02:42:00Z",
+  "last_update": "2026-12-21T02:42:00Z",
+  "country": "Japan",
+  "types": [
+   "fire"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "【Breaking News】 A total of 39 people transported and firefighters at the scene of the tunnel fire in Yamaguchi",
+    "title_original": "【速報】山口のトンネル火災で搬送は計39人と消防",
+    "url": "https://www.47news.jp/15413073.html",
+    "outlet": "47NEWS",
+    "lang": "ja",
+    "published": "2026-12-21T02:42:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T16:27:58Z",
+  "ingested": "2026-12-21T16:27:58Z"
  },
  {
   "id": "t-213",
@@ -1317,7 +1431,7 @@
    "preso às ferragens"
   ],
   "lang": "pt",
-  "score": 6,
+  "score": 7,
   "sources": [
    {
     "title": "Three-vehicle accident leaves seven injured and driver trapped in wreckage on MG-050",
@@ -1330,6 +1444,60 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-21T00:18:53Z"
+ },
+ {
+  "id": "t-219",
+  "title": "A vehicle fire occurred in the \"Hofu No. 3 Tunnel\" = 3:41 p.m. on the 21st, Yamaguchi Prefecture...",
+  "title_original": "車両火災があった「防府第3トンネル」＝21日午後3時41分、山口県 ...",
+  "url": "https://www.nishinippon.co.jp/image/1115342/",
+  "date": "2026-12-20T23:02:00Z",
+  "last_update": "2026-12-20T23:02:00Z",
+  "country": "Japan",
+  "types": [
+   "fire"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "A vehicle fire occurred in the \"Hofu No. 3 Tunnel\" = 3:41 p.m. on the 21st, Yamaguchi Prefecture...",
+    "title_original": "車両火災があった「防府第3トンネル」＝21日午後3時41分、山口県 ...",
+    "url": "https://www.nishinippon.co.jp/image/1115342/",
+    "outlet": "西日本新聞",
+    "lang": "ja",
+    "published": "2026-12-20T23:02:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T16:27:58Z",
+  "ingested": "2026-12-21T16:27:58Z"
+ },
+ {
+  "id": "t-222",
+  "title": "Under the Dome - Season 2, Episode 6: The Tunnel",
+  "title_original": "Under the Dome - Saison 2Épisode 6 : Le tunnel",
+  "url": "https://tvmag.lefigaro.fr/programme-tv/programme/under-the-dome-f936325800",
+  "date": "2026-12-20T23:00:00Z",
+  "last_update": "2026-12-20T23:00:00Z",
+  "country": "France",
+  "types": [
+   "flood"
+  ],
+  "lang": "fr",
+  "sources": [
+   {
+    "title": "Under the Dome - Season 2, Episode 6: The Tunnel",
+    "title_original": "Under the Dome - Saison 2Épisode 6 : Le tunnel",
+    "url": "https://tvmag.lefigaro.fr/programme-tv/programme/under-the-dome-f936325800",
+    "outlet": "Le Figaro",
+    "lang": "fr",
+    "published": "2026-12-20T23:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T16:27:58Z",
+  "ingested": "2026-12-21T16:27:58Z"
  },
  {
   "id": "t-188",
@@ -1358,6 +1526,35 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-21T08:03:49Z",
   "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
+  "id": "t-216",
+  "title": "Tunnel collapses at Sudan's Al-Wahsh gold mine, killing 43 workers; 47 injured",
+  "title_original": "सूडान की अल-वहश सोना खदान में सुरंग ढही, 43 मजदूरों की मौत; 47 घायल",
+  "url": "https://peoplesupdate.com/sudan-gold-mine-accident-202136",
+  "date": "2026-12-20T22:33:00Z",
+  "last_update": "2026-12-20T22:33:00Z",
+  "country": "India",
+  "types": [
+   "collapse"
+  ],
+  "dead": 43,
+  "injured": 47,
+  "lang": "hi",
+  "sources": [
+   {
+    "title": "Tunnel collapses at Sudan's Al-Wahsh gold mine, killing 43 workers; 47 injured",
+    "title_original": "सूडान की अल-वहश सोना खदान में सुरंग ढही, 43 मजदूरों की मौत; 47 घायल",
+    "url": "https://peoplesupdate.com/sudan-gold-mine-accident-202136",
+    "outlet": "पीपुल्स अपडेट",
+    "lang": "hi",
+    "published": "2026-12-20T22:33:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T16:27:58Z",
+  "ingested": "2026-12-21T16:27:58Z"
  },
  {
   "id": "e-208",
@@ -1788,7 +1985,7 @@
   "tags": [
    "trapped"
   ],
-  "score": 6,
+  "score": 8,
   "sources": [
    {
     "title": "MCFRS: 1 driver trapped among 5 injured in crash",
@@ -2260,7 +2457,7 @@
   "title": "34 people sent to hospital due to tunnel fire in western Japan",
   "url": "https://mainichi.jp/english/articles/20261221/p2a/00m/0na/011000c",
   "date": "2026-12-20T16:00:00Z",
-  "last_update": "2026-12-20T16:00:00Z",
+  "last_update": "2026-12-20T23:15:00Z",
   "country": "Japan",
   "types": [
    "fire"
@@ -2274,12 +2471,52 @@
     "outlet": "The Mainichi",
     "lang": "en",
     "published": "2026-12-20T16:00:00Z"
+   },
+   {
+    "title": "34 people sent to hospital due to a tunnel fire in western Japan",
+    "title_original": "34 people sent to hospital due to a tunnel fire in western Japan",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/21/34-people-sent-to-hospital-due-to-a-tunnel-fire-in-western-japan",
+    "outlet": "The Star",
+    "lang": "en",
+    "published": "2026-12-20T23:15:00Z"
    }
   ],
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-21T10:33:57Z",
   "ingested": "2026-12-21T10:33:57Z"
+ },
+ {
+  "id": "x-33ce33f58928d031",
+  "title": "The Volkswagen hit a tree and fell into a ditch. Firefighters freed the stuck driver",
+  "summary": "On Sunday, December 20, at 12:31, a serious road accident occurred in Nowe Trzepowo in the Stara Biała commune (Płock poviat). The passenger car hit a tree and then went off the road.",
+  "url": "https://informacje.wp.pl/wiadomosci/volkswagen-uderzyl-w-drzewo-i-wpadl-do-rowu-zakleszczonego-kierowce-uwalniali-strazacy-7363805459536288a",
+  "date": "2026-12-20T15:55:00Z",
+  "first_seen": "2026-12-21T15:54:56Z",
+  "country": "Poland",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "strażacy",
+   "zakleszcz"
+  ],
+  "image": "https://v.wpimg.pl/Y2RmZTM3dlMzDyxnYkh7RnBXeD0kEXUQJ09gdmICaQBmFW1idRw_Wz4IKDE9XHdVIBgqNTpDd0I-QjskJBwvA30JMyc9XzhLfQg3NihXdgEwXmxidQBhH2dUbG1gBzpTYUBjYy8BdAdqWDkwK1ZqBTRfYnYw",
+  "lang": "pl",
+  "score": 7,
+  "sources": [
+   {
+    "title": "The Volkswagen hit a tree and fell into a ditch. Firefighters freed the stuck driver",
+    "url": "https://informacje.wp.pl/wiadomosci/volkswagen-uderzyl-w-drzewo-i-wpadl-do-rowu-zakleszczonego-kierowce-uwalniali-strazacy-7363805459536288a",
+    "outlet": "WP Info",
+    "lang": "pl",
+    "published": "2026-12-20T15:55:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-21T16:27:58Z"
  },
  {
   "id": "x-ffdc7a670abee79c",
@@ -3134,6 +3371,36 @@
   "ingested": "2026-12-21T08:03:49Z"
  },
  {
+  "id": "t-218",
+  "title": "Smoke Incursion: A Race Against Time | Multiple Departments in the Industrial Park Conduct a Realistic Emergency Drill for a Fire in the Dushu Lake Tunnel",
+  "title_original": "浓烟来袭 生死时速 | 园区多部门开展独墅湖隧道火灾实战化应急演练",
+  "url": "https://www.sohu.com/a/1117405078_121106832",
+  "date": "2026-12-20T04:09:00Z",
+  "last_update": "2026-12-20T04:09:00Z",
+  "country": "Hong Kong",
+  "tunnel": "Dushu Lake Tunnel",
+  "types": [
+   "fire",
+   "crash",
+   "drill"
+  ],
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "Smoke Incursion: A Race Against Time | Multiple Departments in the Industrial Park Conduct a Realistic Emergency Drill for a Fire in the Dushu Lake Tunnel",
+    "title_original": "浓烟来袭 生死时速 | 园区多部门开展独墅湖隧道火灾实战化应急演练",
+    "url": "https://www.sohu.com/a/1117405078_121106832",
+    "outlet": "搜狐",
+    "lang": "zh",
+    "published": "2026-12-20T04:09:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T16:27:58Z",
+  "ingested": "2026-12-21T16:27:58Z"
+ },
+ {
   "id": "t-177",
   "title": "Construction of the Machi-ri Tunnel in Buk-myeon, Yeongwol-gun, suspended due to \"inconvenience to residents\"... Concerns about road safety during winter",
   "title_original": "영월군 북면 마치리 터널 공사 중단 \"주민 불편\"… 겨울철 도로 안전 우려",
@@ -3305,6 +3572,65 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-20T16:35:32Z",
   "ingested": "2026-12-20T16:35:32Z"
+ },
+ {
+  "id": "x-0cd610f6df8d75a5",
+  "title": "Firefighters extricate four victims of accident on SC-283",
+  "summary": "A traffic accident recorded this Sunday morning (20) mobilized rescue teams on SC-283, in Caibi, in the west of Santa Catarina. The incident drew attention due to the need for a...",
+  "url": "https://rco.com.br/noticias/transito/bombeiros-desencarceram-quatro-vitimas-de-acidente-na-sc-283",
+  "date": "2026-12-20T01:35:00Z",
+  "first_seen": "2026-12-21T15:54:55Z",
+  "country": "Brazil",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "bombeiros",
+   "desencarcer"
+  ],
+  "image": "https://portal-rco-api.rco.com.br/public/share-image/uploads/img/0b87251ccf445fe1d05ad7c17c302c500e06a020.jpg",
+  "lang": "pt",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Firefighters extricate four victims of accident on SC-283",
+    "url": "https://rco.com.br/noticias/transito/bombeiros-desencarceram-quatro-vitimas-de-acidente-na-sc-283",
+    "outlet": "RCO 100.9 FM",
+    "lang": "pt",
+    "published": "2026-12-20T01:35:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-21T16:27:58Z"
+ },
+ {
+  "id": "t-221",
+  "title": "No: New HLFA 3 with tunnel equipment for the Pöchlarn fire department",
+  "title_original": "Nö: Neues HLFA 3 mit Tunnelausrüstung für die Feuerwehr Pöchlarn",
+  "url": "https://www.fireworld.at/2026/12/20/noe-neues-hlfa-3-mit-tunnelausruestung-fuer-die-feuerwehr-poechlarn/",
+  "date": "2026-12-20T01:33:00Z",
+  "last_update": "2026-12-20T01:33:00Z",
+  "country": "Austria",
+  "types": [
+   "fire"
+  ],
+  "lang": "de",
+  "sources": [
+   {
+    "title": "No: New HLFA 3 with tunnel equipment for the Pöchlarn fire department",
+    "title_original": "Nö: Neues HLFA 3 mit Tunnelausrüstung für die Feuerwehr Pöchlarn",
+    "url": "https://www.fireworld.at/2026/12/20/noe-neues-hlfa-3-mit-tunnelausruestung-fuer-die-feuerwehr-poechlarn/",
+    "outlet": "Fireworld.at",
+    "lang": "de",
+    "published": "2026-12-20T01:33:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T16:27:58Z",
+  "ingested": "2026-12-21T16:27:58Z"
  },
  {
   "id": "x-ecf1bcb1734a2ce1",
@@ -5168,6 +5494,33 @@
   "ingested": "2026-12-19T02:23:36Z"
  },
  {
+  "id": "t-220",
+  "title": "80-year-old Carinthian turns around on the South Freeway and drives into a tunnel",
+  "title_original": "80-jähriger Kärntner dreht auf Südautobahn um und fährt in Tunnel",
+  "url": "https://www.diepresse.com/41564752/80-jaehriger-kaerntner-dreht-auf-suedautobahn-um-und-faehrt-in-tunnel",
+  "date": "2026-12-19T01:31:00Z",
+  "last_update": "2026-12-19T01:31:00Z",
+  "country": "Germany",
+  "types": [
+   "other"
+  ],
+  "lang": "de",
+  "sources": [
+   {
+    "title": "80-year-old Carinthian turns around on the South Freeway and drives into a tunnel",
+    "title_original": "80-jähriger Kärntner dreht auf Südautobahn um und fährt in Tunnel",
+    "url": "https://www.diepresse.com/41564752/80-jaehriger-kaerntner-dreht-auf-suedautobahn-um-und-faehrt-in-tunnel",
+    "outlet": "Die Presse",
+    "lang": "de",
+    "published": "2026-12-19T01:31:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T16:27:58Z",
+  "ingested": "2026-12-21T16:27:58Z"
+ },
+ {
   "id": "x-9e2b52020e594470",
   "title": "Fatal accident in Isla Mayor: a driver dies after overturning on the Rincón curve",
   "summary": "The car left the road and was left in a mess, with the driver trapped inside. The Civil Traffic Guard investigates the fatal accident on Isla Mayor...",
@@ -5883,10 +6236,11 @@
   "url": "https://www.laregione.ch/tio/ticino/1969558/servizi",
   "date": "2026-12-18T16:00:00Z",
   "last_update": "2026-12-19T01:24:00Z",
-  "country": "Italy",
+  "country": "Austria",
   "tunnel": "Galleria Piumogna",
   "types": [
-   "crash"
+   "crash",
+   "other"
   ],
   "lang": "de",
   "sources": [
@@ -5897,6 +6251,14 @@
     "outlet": "laRegione",
     "lang": "it",
     "published": "2026-12-18T16:00:00Z"
+   },
+   {
+    "title": "Carinthian turned around on the A2 and drove into a tunnel",
+    "title_original": "Kärntner drehte auf A2 um und fuhr in Tunnel",
+    "url": "https://www.msn.com/de-at/autos/allgemein/k%C3%A4rntner-drehte-auf-a2-um-und-fuhr-in-tunnel/ar-AA2jUwFT",
+    "outlet": "Microsoft via MSN",
+    "lang": "de",
+    "published": "2026-12-19T00:20:31Z"
    },
    {
     "title": "80-year-old Carinthian made a U-turn on the A2 and drove into a tunnel",
@@ -12728,12 +13090,13 @@
   "title_original": "Incendio en túnel deja 26 muertos; pasajeros de autobús quedaron atrapados",
   "url": "https://www.sohu.com/a/1115971983_121106902",
   "date": "2026-12-16T09:20:00Z",
-  "last_update": "2026-12-20T10:58:00Z",
+  "last_update": "2026-12-21T00:25:00Z",
   "country": "China",
   "tunnel": "Jikeng Tunnel",
   "types": [
    "fire",
-   "crash"
+   "crash",
+   "drill"
   ],
   "dead": 26,
   "lang": "es",
@@ -12777,6 +13140,14 @@
     "outlet": "搜狐",
     "lang": "zh",
     "published": "2026-12-20T10:58:00Z"
+   },
+   {
+    "title": "Liangshan Prefecture Conducts Comprehensive Emergency Drill for Highway Tunnels",
+    "title_original": "凉山州开展公路隧道综合应急演练",
+    "url": "https://www.sohu.com/a/1117928287_121106884",
+    "outlet": "搜狐",
+    "lang": "zh",
+    "published": "2026-12-21T00:25:00Z"
    }
   ],
   "feed": "tunnel",
@@ -14148,6 +14519,37 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-16T12:14:30Z",
   "ingested": "2026-12-16T12:14:30Z"
+ },
+ {
+  "id": "x-724f0d5cb3a2d880",
+  "title": "Fire stations broken into: why thieves target extrication pliers",
+  "summary": "Fire stations burglarized: why thieves target extrication pliers France 3 Regions",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMjlsNzVIZ095SGVvS294RlVIeXdkRGhDUmk0S1dsTm1PLVM1bmdDa1lsNjh0Z3F6UW1IQ2JyWlJ0S2FrTmt5UUp3SWNGNldfdXpJWHJ6Q21FSmVJVFduVnlITVFyUVlLT2lxU2pSRmRTUVlncVo0dEpjTDViRFJKemtmUXZIVko5ajR1dTRTMUxHTUVqdHVobTlGYmlsUXV3NjVlVks0RzZFbTk5alJONW1ZRFhNa0dad1JHcm1WYmllSUtleVBONWs3MlkxQ01rdkphUkFzekZheW5ubm1VX0oxdHZCR1VQUmQ2bUlCdS1uNkplYWg3OWhB?oc=5",
+  "date": "2026-12-15T17:26:33Z",
+  "first_seen": "2026-12-21T15:54:49Z",
+  "country": "France",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "désincarcér",
+   "pompiers"
+  ],
+  "lang": "fr",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Fire stations broken into: why thieves target extrication pliers",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMjlsNzVIZ095SGVvS294RlVIeXdkRGhDUmk0S1dsTm1PLVM1bmdDa1lsNjh0Z3F6UW1IQ2JyWlJ0S2FrTmt5UUp3SWNGNldfdXpJWHJ6Q21FSmVJVFduVnlITVFyUVlLT2lxU2pSRmRTUVlncVo0dEpjTDViRFJKemtmUXZIVko5ajR1dTRTMUxHTUVqdHVobTlGYmlsUXV3NjVlVks0RzZFbTk5alJONW1ZRFhNa0dad1JHcm1WYmllSUtleVBONWs3MlkxQ01rdkphUkFzekZheW5ubm1VX0oxdHZCR1VQUmQ2bUlCdS1uNkplYWg3OWhB?oc=5",
+    "outlet": "France 3 Régions",
+    "lang": "fr",
+    "published": "2026-12-15T17:26:33Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-21T16:27:58Z"
  },
  {
   "id": "x-4ef9f6656e5cc2e0",
