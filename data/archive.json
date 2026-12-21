@@ -1,5 +1,66 @@
 [
  {
+  "id": "x-6e27f0e0396f0ac6",
+  "title": "Driver is trapped in wreckage after accident between car and truck",
+  "summary": "Driver is trapped in wreckage after accident between car and truck Mídia Sudoeste",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZkxkQmlickg0SG56NUVDOXFSaFlUcFJ3LVlCQUVqckhLYWVvRkZYMklGazlJUDhMSWh2U09nR1pVZm1PTGhSM3BkRUVJdjdpbTVJc0FBYXdPR0FHR1kyRGpTaTlSbmxUaHFnb0VwbElPNXQzVUpvMjNlY1d2TVVMZGRpOHJqRXE2U05CMURPOXR0WUwwWkN2ZHQ2em11cTRwTUZ0LUkzRW9fT3gwLWc?oc=5",
+  "date": "2026-12-21T19:47:49Z",
+  "first_seen": "2026-12-21T19:50:38Z",
+  "country": "Brazil",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "preso às ferragens"
+  ],
+  "lang": "pt",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Driver is trapped in wreckage after accident between car and truck",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZkxkQmlickg0SG56NUVDOXFSaFlUcFJ3LVlCQUVqckhLYWVvRkZYMklGazlJUDhMSWh2U09nR1pVZm1PTGhSM3BkRUVJdjdpbTVJc0FBYXdPR0FHR1kyRGpTaTlSbmxUaHFnb0VwbElPNXQzVUpvMjNlY1d2TVVMZGRpOHJqRXE2U05CMURPOXR0WUwwWkN2ZHQ2em11cTRwTUZ0LUkzRW9fT3gwLWc?oc=5",
+    "outlet": "Mídia Sudoeste",
+    "lang": "pt",
+    "published": "2026-12-21T19:47:49Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-21T20:20:28Z"
+ },
+ {
+  "id": "x-770c2f37bf651a9a",
+  "title": "Hemet, CA – Adam Brown, 49, Killed in Motorcycle Crash on Sage RoadThe collision occurred at approximately 5:08 p.m. on Sage Road near Riverside…",
+  "summary": "Hemet, CA – Adam Brown, 49, Killed in Motorcycle Crash on Sage RoadThe collision occurred at approximately 5:08 p.m. on Sage Road near Riverside County Fire Department Station 28. Hemet, CA – Authorities have identified the motorcyclist who died following a collision involving a car on Sage Road in Hemet Sunday afternoon. The Riverside County Sheriff’s Office Coroner’s Bureau identified the victim as Adam Brown, 49, of Aguanga, California. Brown died at the scene on December 20, 2026, at approximately 5:22 p.m., after being injured in the crash. The collision occurred at approximately 5:08 p.m",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdFlWS3JwckhMcjFSanMzUHJqbGFJVkJtckY1T0xxeTk3RlQxNjNaNU5qdUE4bWpiM2hjX3drMEFrTGExZTRYOVdtdHVaeVJvNUhQMWM1M3BOTnhaUTUyNDIzcW50LTY0RS1IUDVJYWs3NnExT0VjZlBzdmpOZTNOMEpWMk02QlBnc1FjYmVUZzdabzFiTmxjc3kwY2tnWmZ1czBPcWI3NDU3dkh0ZHBkdVUwdU5HZ2pVYjJxME9UUVJJZ2N0Qm4tWWkybk9CZEFRWE1FS1hvR3BQcEdJd3F3?oc=5",
+  "date": "2026-12-21T19:31:02Z",
+  "first_seen": "2026-12-21T19:50:15Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "fire department",
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Hemet, CA – Adam Brown, 49, Killed in Motorcycle Crash on Sage RoadThe collision occurred at approximately 5:08 p.m. on Sage Road near Riverside…",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdFlWS3JwckhMcjFSanMzUHJqbGFJVkJtckY1T0xxeTk3RlQxNjNaNU5qdUE4bWpiM2hjX3drMEFrTGExZTRYOVdtdHVaeVJvNUhQMWM1M3BOTnhaUTUyNDIzcW50LTY0RS1IUDVJYWs3NnExT0VjZlBzdmpOZTNOMEpWMk02QlBnc1FjYmVUZzdabzFiTmxjc3kwY2tnWmZ1czBPcWI3NDU3dkh0ZHBkdVUwdU5HZ2pVYjJxME9UUVJJZ2N0Qm4tWWkybk9CZEFRWE1FS1hvR3BQcEdJd3F3?oc=5",
+    "outlet": "Facebook",
+    "lang": "en",
+    "published": "2026-12-21T19:31:02Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-21T20:20:28Z"
+ },
+ {
   "id": "e-247",
   "title": "El Tesla Cybercab no aparca, da vueltas sin parar hasta que lo llamas, y ahí traslada el problema a la calle",
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRHlvLWk1SGdqWUFZWmVSZ3hjdjZCMVE4ZlRJcXIyaGw4bXdzUnFlcXJtdnhNaFUxRW1nUVAydHRhQVNTeW4yTFp4bzc4Rm1GNl9lX0VWZ2VXdUhPblUzblkzRmViemllRXZUVkpKMjdLR0FNd0RtX3FjcEVGeHpqNVpQVUtmWXprZEl2RnZvYlFqMEdfVnc?oc=5",
@@ -364,6 +425,39 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-21T13:45:00Z",
   "ingested": "2026-12-21T13:45:00Z"
+ },
+ {
+  "id": "x-5b0e74e84e04fd8c",
+  "title": "A driver is trapped after crashing head-on into a slope on the A-31 in Villena",
+  "summary": "The firefighters have had to free the man, who has suffered multiple fractures after leaving the highway with a car with a trailer...",
+  "url": "https://www.todoalicante.es/sucesos/conductor-atrapado-chocar-talud-20261221203121-nt.html",
+  "date": "2026-12-21T11:34:00Z",
+  "first_seen": "2026-12-21T19:50:36Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad",
+   "bomberos",
+   "excarcel"
+  ],
+  "image": "https://s1.ppllstatics.com/todoalicante/www/multimedia/sucesos/2026/12/21/bomberos-k0WH-U40998224785lHI-1200x840@TodoAlicante-TodoAlicante.jpg",
+  "lang": "es",
+  "score": 13,
+  "sources": [
+   {
+    "title": "A driver is trapped after crashing head-on into a slope on the A-31 in Villena",
+    "url": "https://www.todoalicante.es/sucesos/conductor-atrapado-chocar-talud-20261221203121-nt.html",
+    "outlet": "TodoAlicante",
+    "lang": "es",
+    "published": "2026-12-21T11:34:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-21T20:20:28Z"
  },
  {
   "id": "e-238",
