@@ -9,7 +9,7 @@ export async function onRequestGet({ params, request, env }) {
   const origin = new URL(request.url).origin;
   const res = await env.ASSETS.fetch(new URL('/data/incidents.json', request.url));
   const data = res.ok ? await res.json() : { incidents: [] };
-  const r = (data.incidents || []).find((x) => x.id === id);
+  const r = (data.incidents || []).find((x) => x.id === id || (x.merged || []).includes(id));
   const app = `${origin}/#/incident/${encodeURIComponent(id)}`;
   // Unknown id: plain 404 so the forum never creates a topic for the wrong page
   if (!r) return new Response('<!DOCTYPE html><title>Incident not found</title><meta name="robots" content="noindex"><p>Incident not found. <a href="/">Global Incident Watch</a></p>', { status: 404, headers: { 'Content-Type': 'text/html; charset=utf-8' } });

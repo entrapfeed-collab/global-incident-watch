@@ -30,6 +30,7 @@ ev-monitor       ──► docs/incidents   ┘        + approved            sit
 
 - `aggregator/sources.json` lists every scraper. **Anything listed there is pulled in automatically.** To add a new scraper, add one entry; the `generic` adapter reads any JSON list of objects with a title/headline and URL (date, country, types, dead, injured optional).
 - `data/archive.json` keeps every incident forever, even after a scraper's rolling window drops it.
+- Duplicates: list them in `data/merges.json` (`duplicate` id, `keep` id). The news links move to the entry you keep; delete the line to undo.
 - Community reports: people fill in the GitHub issue form; when a moderator adds the **approved** label, the next run adds it to the site (marked "Community report").
 - The workflow `.github/workflows/aggregate.yml` runs hourly, on demand (Actions → Run workflow), when an issue is labeled, and when site files change.
 

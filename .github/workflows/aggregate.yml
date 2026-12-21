@@ -10,7 +10,7 @@ on:
     types: [labeled, unlabeled, edited]
   push:
     branches: [main]
-    paths: ["site/**", "aggregator/**", "functions/**", "data/manual.json"]
+    paths: ["site/**", "aggregator/**", "functions/**", "data/manual.json", "data/merges.json"]
 
 permissions:
   contents: write
@@ -18,17 +18,22 @@ permissions:
   id-token: write
   issues: read
 
-concurrency:
-  group: aggregate
-  cancel-in-progress: false
-
 jobs:
   build:
+    # A new report does nothing until it is approved; approving it, or editing it once approved, updates the site.
+    if: >-
+      github.event_name != 'issues' || github.event.label.name == 'approved' ||
+      (github.event.action == 'edited' && contains(github.event.issue.labels.*.name, 'approved'))
+    # Set on the job, not the workflow, so a skipped run never pushes a waiting one out of the queue.
+    concurrency:
+      group: aggregate               # shared with the daily digest
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     env:
       CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
     steps:
       - uses: actions/checkout@v4
+        with: {ref: main}              # a run that waited in the queue starts from the latest data
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - name: Collect approved community submissions
@@ -49,9 +54,9 @@ jobs:
           git config user.email "giw-bot@users.noreply.github.com"
           git add data site/data
           git diff --cached --quiet || git commit -m "Data update $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push || (git pull --rebase && git push)
+          git push || (git pull --rebase -X theirs && git push)   # on a clash, the data just built wins
       - name: Stamp asset versions so browsers load the newest CSS and JS
-        run: sed -i -E "s/\?v=[A-Za-z0-9]+\"/?v=${GITHUB_SHA::8}\"/g" site/index.html
+        run: V=$(git rev-parse --short=8 HEAD) && sed -i -E "s/\?v=[A-Za-z0-9]+\"/?v=$V\"/g" site/index.html
       - name: Deploy to Cloudflare Pages
         if: env.CF_TOKEN != ''
         continue-on-error: true          # GitHub Pages below stays as the backup until the switch is final
@@ -67,6 +72,9 @@ jobs:
 
   deploy:
     needs: build
+    concurrency:
+      group: pages-backup
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     environment:
       name: github-pages

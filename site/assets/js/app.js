@@ -1067,7 +1067,7 @@
   Promise.all([getJSON('data/incidents.json'), getJSON('data/stats.json').catch(() => null), getJSON('data/meta.json').catch(() => null), getJSON('data/reference/tunnel-history.json').catch(() => [])])
     .then(([inc, stats, meta, hist]) => {
       D.incidents = (inc.incidents || []).sort((a, b) => (dateOf(b) || '').localeCompare(dateOf(a) || ''));
-      D.incidents.forEach((r) => D.byId.set(r.id, r));
+      D.incidents.forEach((r) => { D.byId.set(r.id, r); (r.merged || []).forEach((id) => D.byId.set(id, r)); });
       D.stats = stats; D.meta = meta; D.history = hist;
       $('#built').textContent = `Data updated ${ago(inc.generated)} · ${fmtN(D.incidents.length)} incidents · ${CFG.domain || ''}`;
       window.addEventListener('hashchange', route);

@@ -22,6 +22,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE_DATA = os.path.join(ROOT, "site", "data")
 ARCHIVE = os.path.join(ROOT, "data", "archive.json")
 MANUAL = os.path.join(ROOT, "data", "manual.json")
+MERGES = os.path.join(ROOT, "data", "merges.json")
 UA = "GlobalIncidentWatch/1.0 (+https://globalincidentwatch.com)"
 FEEDS = ["extrication", "tunnel", "ev"]
 
@@ -273,6 +274,24 @@ def merge(archive, incoming, stamp):
     return list(by_id.values()), added, updated
 
 
+def fold_duplicates(rows, merges):
+    """Fold hand-listed duplicates (data/merges.json) into the entry being kept:
+    its news links move over and the duplicate leaves the site. The archive keeps
+    both, so deleting a line from merges.json undoes the merge."""
+    by_id = {r["id"]: r for r in rows}
+    kept, drop = {}, set()
+    for m in merges:
+        dup, keep = by_id.get(m.get("duplicate")), by_id.get(m.get("keep"))
+        if not dup or not keep or dup is keep:
+            continue
+        k = kept.setdefault(keep["id"], dict(keep, sources=list(keep.get("sources") or []), merged=[]))
+        have = {s.get("url") for s in k["sources"] if s.get("url")}
+        k["sources"] += [s for s in dup.get("sources") or [] if s.get("url") not in have]
+        k["merged"].append(dup["id"])
+        drop.add(dup["id"])
+    return [kept.get(r["id"], r) for r in rows if r["id"] not in drop]
+
+
 def stats(rows, stamp):
     now = dt.datetime.fromisoformat(stamp.replace("Z", "+00:00"))
     def age_days(r):
@@ -353,6 +372,7 @@ def main():
     rows, added, updated = merge(archive, incoming, stamp)
     rows.sort(key=lambda r: r.get("date") or r.get("first_seen") or "", reverse=True)
     write_json(ARCHIVE, rows, compact=False)
+    rows = fold_duplicates(rows, load_json(MERGES, []))
 
     site_rows = rows[: a.max_site_items]
     write_json(os.path.join(SITE_DATA, "incidents.json"), {"generated": stamp, "count": len(site_rows), "incidents": site_rows})
