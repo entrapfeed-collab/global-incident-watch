@@ -404,6 +404,36 @@
   "ingested": "2026-12-21T08:03:49Z"
  },
  {
+  "id": "x-1ef216a2786f76c8",
+  "title": "Two people trapped in vehicle after crash on Hamlin Ln, Waldorf MD",
+  "summary": "Two people trapped in vehicle after crash on Hamlin Ln, Waldorf MD NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVZsblRLcTVKaHdDcnd4RGtfZG1XX21aR2drMnlvU3Q2V3l6RG55TTlnTTJVci1CNHlremdXU3hJcVlEdEthRFpSY281blhKMEwxUjd3Rmo4M1o5clREZ1d6XzNHWTRfaHNIa2JYSVU0UWhOYVc2V2xJTU9nRWpUM0ZLdXYwRTZHSVV6MW05TkJldTF2STByOHh3dkNBNWMwZmhIVnJONUhIN09uMVlkV2h5SFZqZlg0UXVXeUNsZGQ?oc=5",
+  "date": "2026-12-21T01:51:23Z",
+  "first_seen": "2026-12-21T10:04:51Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Two people trapped in vehicle after crash on Hamlin Ln, Waldorf MD",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVZsblRLcTVKaHdDcnd4RGtfZG1XX21aR2drMnlvU3Q2V3l6RG55TTlnTTJVci1CNHlremdXU3hJcVlEdEthRFpSY281blhKMEwxUjd3Rmo4M1o5clREZ1d6XzNHWTRfaHNIa2JYSVU0UWhOYVc2V2xJTU9nRWpUM0ZLdXYwRTZHSVV6MW05TkJldTF2STByOHh3dkNBNWMwZmhIVnJONUhIN09uMVlkV2h5SFZqZlg0UXVXeUNsZGQ?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-21T01:51:23Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-21T10:33:57Z"
+ },
+ {
   "id": "e-216",
   "title": "테슬라 사이버캡, 美오스틴 교외 충돌 사고...경찰, 회피 기동 경위 조사",
   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mbDdTMFdVNzdWaXZ3N3VuRFFlUlRpdWhsRTZabVhmVXdYSW5pLUZCS1hra3Uxak9NMUE3LVZnSnA1ODR5MGJmb3o2OW1VNkVTaVpfT3hVQV9FcFg2RXV4VVFPMA?oc=5",
@@ -431,6 +461,33 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-21T08:03:49Z",
   "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
+  "id": "t-206",
+  "title": "\"A fire broke out while driving.\" A truck caught fire in a tunnel, filling it with smoke for about...",
+  "title_original": "「走行中に火が出た」トンネル内でトラック燃える 充満した煙で約 ...",
+  "url": "https://www.fnn.jp/articles/-/1175736",
+  "date": "2026-12-21T01:09:00Z",
+  "last_update": "2026-12-21T01:09:00Z",
+  "country": "Japan",
+  "types": [
+   "fire"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "\"A fire broke out while driving.\" A truck caught fire in a tunnel, filling it with smoke for about...",
+    "title_original": "「走行中に火が出た」トンネル内でトラック燃える 充満した煙で約 ...",
+    "url": "https://www.fnn.jp/articles/-/1175736",
+    "outlet": "FNNプライムオンライン",
+    "lang": "ja",
+    "published": "2026-12-21T01:09:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T10:33:57Z",
+  "ingested": "2026-12-21T10:33:57Z"
  },
  {
   "id": "e-204",
@@ -903,6 +960,33 @@
   "lang": "en"
  },
  {
+  "id": "t-203",
+  "title": "Japan: 34 people hospitalized after a fire in a tunnel in the west of the country",
+  "title_original": "Japon : 34 personnes hospitalisées après un incendie dans un tunnel dans l'ouest du pays",
+  "url": "https://french.news.cn/20261221/c13f1e1da20a4713b24ab660125a0d3d/c.html",
+  "date": "2026-12-20T17:14:00Z",
+  "last_update": "2026-12-20T17:14:00Z",
+  "country": "Japan",
+  "types": [
+   "fire"
+  ],
+  "lang": "fr",
+  "sources": [
+   {
+    "title": "Japan: 34 people hospitalized after a fire in a tunnel in the west of the country",
+    "title_original": "Japon : 34 personnes hospitalisées après un incendie dans un tunnel dans l'ouest du pays",
+    "url": "https://french.news.cn/20261221/c13f1e1da20a4713b24ab660125a0d3d/c.html",
+    "outlet": "Xinhua - french.news.cn",
+    "lang": "fr",
+    "published": "2026-12-20T17:14:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T10:33:57Z",
+  "ingested": "2026-12-21T10:33:57Z"
+ },
+ {
   "id": "t-196",
   "title": "トンネル車両火災で34人搬送、山口",
   "url": "https://www.nnn.co.jp/articles/-/849075",
@@ -1124,6 +1208,33 @@
   "ingested": "2026-12-21T08:03:49Z"
  },
  {
+  "id": "t-205",
+  "title": "Truck catches fire in tunnel, people inhale smoke... Approximately 40 people transported to hospital, Yamaguchi...",
+  "title_original": "トンネル内でトラック炎上 煙吸うなど…およそ40人を搬送 山口 ...",
+  "url": "https://news.ntv.co.jp/category/society/671329073d114a368319b9e5fc5371ba",
+  "date": "2026-12-20T16:31:00Z",
+  "last_update": "2026-12-20T16:31:00Z",
+  "country": "Japan",
+  "types": [
+   "fire"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "Truck catches fire in tunnel, people inhale smoke... Approximately 40 people transported to hospital, Yamaguchi...",
+    "title_original": "トンネル内でトラック炎上 煙吸うなど…およそ40人を搬送 山口 ...",
+    "url": "https://news.ntv.co.jp/category/society/671329073d114a368319b9e5fc5371ba",
+    "outlet": "日テレNEWS NNN",
+    "lang": "ja",
+    "published": "2026-12-20T16:31:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T10:33:57Z",
+  "ingested": "2026-12-21T10:33:57Z"
+ },
+ {
   "id": "x-746140542b7ffdc2",
   "title": "Paderborn fire brigade pulls car with trapped driver from tree using cable winch - Westfalen-Blatt",
   "summary": "Paderborn fire brigade pulls a car with a trapped driver from the Westfalen-Blatt tree using a cable winch",
@@ -1182,11 +1293,11 @@
  },
  {
   "id": "t-187",
-  "title": "Vehicle fire in a tunnel on National Route 2, from the intersection after Tomi-Umi Community Center to the Tsukahara intersection...",
-  "title_original": "トンネル内で車両火災 国道2号 富海公民館先交差点～塚原交差点が ...",
+  "title": "【Breaking News】 60 people fall ill due to fire in national highway tunnel in Hofu City",
+  "title_original": "【速報】防府市の国道トンネル火災で60人体調不良",
   "url": "https://newsdig.tbs.co.jp/articles/gallery/3170977",
   "date": "2026-12-20T16:00:00Z",
-  "last_update": "2026-12-20T20:12:00Z",
+  "last_update": "2026-12-21T01:02:00Z",
   "country": "Japan",
   "types": [
    "fire"
@@ -1202,12 +1313,44 @@
     "published": "2026-12-20T16:00:00Z"
    },
    {
+    "title": "Red light on a police vehicle - Vehicle fire in a tunnel, 34 people transported to hospital in Hofu, Yamaguchi...",
+    "title_original": "警察車両の赤色灯 - トンネルで車両火災、34人搬送 山口・防府の ...",
+    "url": "https://www.nishinippon.co.jp/image/1115377/",
+    "outlet": "西日本新聞",
+    "lang": "ja",
+    "published": "2026-12-20T19:14:00Z"
+   },
+   {
+    "title": "Approximately 60 people fall ill due to a vehicle fire in a tunnel on National Route 2 in Hofu",
+    "title_original": "防府 国道2号のトンネルで車両火災 約60人が体調不良",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261221de95233",
+    "outlet": "news.web",
+    "lang": "ja",
+    "published": "2026-12-20T20:03:00Z"
+   },
+   {
     "title": "Vehicle fire in a tunnel on National Route 2, from the intersection past Tomi-Umi Community Center to the Tsukahara intersection...",
     "title_original": "トンネル内で車両火災 国道2号 富海公民館先交差点〜塚原交差点が ...",
     "url": "https://news.yahoo.co.jp/articles/3a4592841dfb4a06e75a19dd85fa5e453ab673bb",
     "outlet": "Yahoo!ニュース",
     "lang": "ja",
     "published": "2026-12-20T20:12:00Z"
+   },
+   {
+    "title": "【Breaking News】 60 people fall ill due to fire in national highway tunnel in Hofu City",
+    "title_original": "【速報】防府市の国道トンネル火災で60人体調不良",
+    "url": "https://yama.minato-yamaguchi.co.jp/e-yama/articles/114706",
+    "outlet": "山口新聞 電子版",
+    "lang": "ja",
+    "published": "2026-12-20T22:30:00Z"
+   },
+   {
+    "title": "Vehicle fire in Yamaguchi tunnel, 34 people taken to hospital, Hofu, National Route 2",
+    "title_original": "山口のトンネルで車両火災、34人が病院に搬送 防府・国道2号",
+    "url": "https://mainichi.jp/articles/20261221/kyd/00m/040/019000c",
+    "outlet": "毎日新聞デジタル",
+    "lang": "ja",
+    "published": "2026-12-21T01:02:00Z"
    }
   ],
   "feed": "tunnel",
@@ -1267,6 +1410,32 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-21T08:03:49Z",
   "ingested": "2026-12-21T08:03:49Z"
+ },
+ {
+  "id": "t-204",
+  "title": "34 people sent to hospital due to tunnel fire in western Japan",
+  "url": "https://mainichi.jp/english/articles/20261221/p2a/00m/0na/011000c",
+  "date": "2026-12-20T16:00:00Z",
+  "last_update": "2026-12-20T16:00:00Z",
+  "country": "Japan",
+  "types": [
+   "fire"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "34 people sent to hospital due to tunnel fire in western Japan",
+    "title_original": "34 people sent to hospital due to tunnel fire in western Japan",
+    "url": "https://mainichi.jp/english/articles/20261221/p2a/00m/0na/011000c",
+    "outlet": "The Mainichi",
+    "lang": "en",
+    "published": "2026-12-20T16:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T10:33:57Z",
+  "ingested": "2026-12-21T10:33:57Z"
  },
  {
   "id": "x-ffdc7a670abee79c",
@@ -1422,6 +1591,39 @@
   "ingested": "2026-12-20T19:25:35Z"
  },
  {
+  "id": "x-eca05138c4538c84",
+  "title": "One injured after a van crashes into a truck on the AP-7 in El Campello",
+  "summary": "The driver was trapped in the vehicle and the firefighters had to free him before the SAMU paramedics took him to the hospital...",
+  "url": "https://diariodealicante.net/accidente-ap7-el-campello-furgoneta-camion/",
+  "date": "2026-12-20T13:09:00Z",
+  "first_seen": "2026-12-21T10:05:09Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad",
+   "bomberos",
+   "excarcel"
+  ],
+  "image": "https://diariodealicante.net/wp-content/uploads/2026/12/accidente-bomberos-1.webp",
+  "lang": "es",
+  "score": 12,
+  "sources": [
+   {
+    "title": "One injured after a van crashes into a truck on the AP-7 in El Campello",
+    "url": "https://diariodealicante.net/accidente-ap7-el-campello-furgoneta-camion/",
+    "outlet": "Diario de Alicante",
+    "lang": "es",
+    "published": "2026-12-20T13:09:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-21T10:33:57Z"
+ },
+ {
   "id": "x-e53deda6d280513d",
   "title": "Arezzo, the car overturns and gets stuck in the passenger compartment: 42-year-old in hospital",
   "summary": "Arezzo, the car overturns and gets stuck in the passenger compartment: 42-year-old in hospital Il Tirreno",
@@ -1479,6 +1681,37 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-20T19:25:35Z",
   "ingested": "2026-12-20T19:25:35Z"
+ },
+ {
+  "id": "x-17e1112f665dccfd",
+  "title": "A driver is trapped in his van after colliding with a truck on the AP-7 in El Campello",
+  "summary": "The driver of a van has been rescued by firefighters and evacuated to the hospital after being trapped in an accident with a truck on the AP-7, near El Campello. The collision was...",
+  "url": "https://www.elperiodic.com/elcampello/conductor-queda-atrapado-furgoneta-tras-chocar-contra-camion-campello_1108258",
+  "date": "2026-12-20T12:28:00Z",
+  "first_seen": "2026-12-21T10:05:09Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad",
+   "bomberos"
+  ],
+  "lang": "es",
+  "score": 9,
+  "sources": [
+   {
+    "title": "A driver is trapped in his van after colliding with a truck on the AP-7 in El Campello",
+    "url": "https://www.elperiodic.com/elcampello/conductor-queda-atrapado-furgoneta-tras-chocar-contra-camion-campello_1108258",
+    "outlet": "El Periódico de Alicante",
+    "lang": "es",
+    "published": "2026-12-20T12:28:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-21T10:33:57Z"
  },
  {
   "id": "t-184",
@@ -3293,6 +3526,33 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-19T19:20:43Z"
+ },
+ {
+  "id": "t-202",
+  "title": "Accident with injuries at Maastunnelplein in Rotterdam",
+  "title_original": "Ongeval met letsel op Maastunnelplein in Rotterdam",
+  "url": "https://alarmeringen.nl/zuid-holland/rotterdam-rijnmond/rotterdam/56260236/p2000-politie-naar-maastunnelplein-in-rotterdam-voor-ongeval-met-letsel.html",
+  "date": "2026-12-19T08:45:00Z",
+  "last_update": "2026-12-19T08:45:00Z",
+  "country": "Netherlands",
+  "types": [
+   "crash"
+  ],
+  "lang": "nl",
+  "sources": [
+   {
+    "title": "Accident with injuries at Maastunnelplein in Rotterdam",
+    "title_original": "Ongeval met letsel op Maastunnelplein in Rotterdam",
+    "url": "https://alarmeringen.nl/zuid-holland/rotterdam-rijnmond/rotterdam/56260236/p2000-politie-naar-maastunnelplein-in-rotterdam-voor-ongeval-met-letsel.html",
+    "outlet": "Alarmeringen.nl",
+    "lang": "nl",
+    "published": "2026-12-19T08:45:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-21T10:33:57Z",
+  "ingested": "2026-12-21T10:33:57Z"
  },
  {
   "id": "x-746f973c92f285aa",
