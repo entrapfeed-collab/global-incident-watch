@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-b9e88c7fe9cb6452",
+  "title": "Traffic crash with person trapped in vehicle, Concord NC",
+  "summary": "Traffic crash with person trapped in vehicle, Concord NC NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMXF3S0JkQTV0VTE4d281OThvVzlCYV9wcm96dmNCbFMwZURjN2I3S3RNd0h6RlNVSkRac1E4SlVVY1RnQlY3T0F4N2lPbU5VRDdCc3E1bmhudEZWZjJGSnI1alNfZmt3a1VZczZoZVRpLVpsbUtUVUM0V3J2eGlNNl9mOFUwR3B3WDltcWhwY3ctSWt4UWNneVJzUFlwVXhuX1ZLU2Q5S294V0JuaG1rbzJRSmVDampr?oc=5",
+  "date": "2026-12-22T00:24:15Z",
+  "first_seen": "2026-12-22T03:56:04Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Traffic crash with person trapped in vehicle, Concord NC",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMXF3S0JkQTV0VTE4d281OThvVzlCYV9wcm96dmNCbFMwZURjN2I3S3RNd0h6RlNVSkRac1E4SlVVY1RnQlY3T0F4N2lPbU5VRDdCc3E1bmhudEZWZjJGSnI1alNfZmt3a1VZczZoZVRpLVpsbUtUVUM0V3J2eGlNNl9mOFUwR3B3WDltcWhwY3ctSWt4UWNneVJzUFlwVXhuX1ZLU2Q5S294V0JuaG1rbzJRSmVDampr?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-22T00:24:15Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T04:32:37Z"
+ },
+ {
   "id": "e-257",
   "title": "Tesla Autopilot: Neue Klage nach tödlichem Unfall",
   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVDlvNWEyVWp0YzZINVhLbnVVMlhRQnFqcG5sNlJNQnBpcFhHVDNFNVN1YUZoMF9pb2FKVFJkeTJycFhpdG1XUXZzMzhDanBmTThENlpzbVg2dk4xbzRzOUlWamtianlUU3UzWWNDWFN4QklvY1hPRWNrZ2R1VURnalRFcHZVTU9DdklXdkpIVkRvZHpRdTlPT1NocmxBSHlhRUZvUWpySzdmdkh2enpBT0pTY1ROOVNWMlE?oc=5",
@@ -144,6 +174,61 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-22T01:47:58Z",
   "ingested": "2026-12-22T01:47:58Z"
+ },
+ {
+  "id": "t-232",
+  "title": "National Highway Tunnel: \"Fire while driving\" Visibility impaired by smoke. Screams of \"Help!\" 39 people...",
+  "title_original": "国道トンネル「走行中に火」煙で視界悪化 「助けて」悲鳴も 39人が ...",
+  "url": "https://news.yahoo.co.jp/articles/120b12d10d753c572f9611518c3bfae93ef7bf64",
+  "date": "2026-12-21T20:05:00Z",
+  "last_update": "2026-12-21T20:05:00Z",
+  "country": "Japan",
+  "tunnel": "National Highway Tunnel",
+  "types": [
+   "fire"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "National Highway Tunnel: \"Fire while driving\" Visibility impaired by smoke. Screams of \"Help!\" 39 people...",
+    "title_original": "国道トンネル「走行中に火」煙で視界悪化 「助けて」悲鳴も 39人が ...",
+    "url": "https://news.yahoo.co.jp/articles/120b12d10d753c572f9611518c3bfae93ef7bf64",
+    "outlet": "Yahoo!ニュース",
+    "lang": "ja",
+    "published": "2026-12-21T20:05:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-22T04:32:37Z",
+  "ingested": "2026-12-22T04:32:37Z"
+ },
+ {
+  "id": "t-234",
+  "title": "62 people fall ill... Large truck catches fire in national highway tunnel. The fire started in the cargo area...",
+  "title_original": "62人体調不良…国道トンネルで大型トラック火事 火が出たのは荷台 ...",
+  "url": "https://news.yahoo.co.jp/articles/f7ae7f07e44ae7d3be3cc5a554ac33faea464706",
+  "date": "2026-12-21T20:05:00Z",
+  "last_update": "2026-12-21T20:05:00Z",
+  "country": "Japan",
+  "types": [
+   "fire"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "62 people fall ill... Large truck catches fire in national highway tunnel. The fire started in the cargo area...",
+    "title_original": "62人体調不良…国道トンネルで大型トラック火事 火が出たのは荷台 ...",
+    "url": "https://news.yahoo.co.jp/articles/f7ae7f07e44ae7d3be3cc5a554ac33faea464706",
+    "outlet": "Yahoo!ニュース",
+    "lang": "ja",
+    "published": "2026-12-21T20:05:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-22T04:32:37Z",
+  "ingested": "2026-12-22T04:32:37Z"
  },
  {
   "id": "e-259",
@@ -469,6 +554,33 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-21T18:18:28Z"
+ },
+ {
+  "id": "t-233",
+  "title": "Tunnel fire in Hofu City, doctors at the hospital where the injured were taken are struggling to cope... \"It was scary...\"",
+  "title_original": "防府市のトンネル火災、搬送先の医師ら対応に追われる…「怖かっ ...",
+  "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261222-GYS1T00076/",
+  "date": "2026-12-21T14:20:00Z",
+  "last_update": "2026-12-21T14:20:00Z",
+  "country": "Japan",
+  "types": [
+   "fire"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "Tunnel fire in Hofu City, doctors at the hospital where the injured were taken are struggling to cope... \"It was scary...\"",
+    "title_original": "防府市のトンネル火災、搬送先の医師ら対応に追われる…「怖かっ ...",
+    "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261222-GYS1T00076/",
+    "outlet": "読売新聞オンライン",
+    "lang": "ja",
+    "published": "2026-12-21T14:20:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-22T04:32:37Z",
+  "ingested": "2026-12-22T04:32:37Z"
  },
  {
   "id": "e-244",
@@ -3236,16 +3348,16 @@
  },
  {
   "id": "t-203",
-  "title": "Japan: 34 people hospitalized after a fire in a tunnel in the west of the country",
+  "title": "In Japan, 39 people hospitalized after a truck caught fire in a tunnel",
   "title_original": "Japon : 34 personnes hospitalisées après un incendie dans un tunnel dans l'ouest du pays",
   "url": "https://french.news.cn/20261221/c13f1e1da20a4713b24ab660125a0d3d/c.html",
   "date": "2026-12-20T17:14:00Z",
-  "last_update": "2026-12-20T17:14:00Z",
+  "last_update": "2026-12-21T03:45:00Z",
   "country": "Japan",
   "types": [
    "fire"
   ],
-  "lang": "fr",
+  "lang": "en",
   "sources": [
    {
     "title": "Japan: 34 people hospitalized after a fire in a tunnel in the west of the country",
@@ -3254,6 +3366,14 @@
     "outlet": "Xinhua - french.news.cn",
     "lang": "fr",
     "published": "2026-12-20T17:14:00Z"
+   },
+   {
+    "title": "In Japan, 39 people hospitalized after a truck caught fire in a tunnel",
+    "title_original": "In Japan, 39 people hospitalized after a truck caught fire in a tunnel",
+    "url": "https://1news.az/en/news/20261221154505679-In-Japan-39-people-hospitalized-after-a-truck-caught-fire-in-a-tunnel",
+    "outlet": "1news.az",
+    "lang": "en",
+    "published": "2026-12-21T03:45:00Z"
    }
   ],
   "feed": "tunnel",
@@ -12117,10 +12237,10 @@
  },
  {
   "id": "t-126",
-  "title": "Iglesias, a collision in the tunnel causes traffic to stall on the 130.",
+  "title": "Man Charged After I-80 Tunnel Crash Deaths Enters Not Guilty Pleas",
   "url": "https://www.msn.com/en-in/news/other/tunnel-experts-warn-of-2nd-blast-at-asansol-mine-cite-damaged-ventilation-system-fire-hazard/ar-AA2jMyIw",
   "date": "2026-12-17T07:05:25Z",
-  "last_update": "2026-12-20T11:25:00Z",
+  "last_update": "2026-12-21T16:00:00Z",
   "country": "United States",
   "types": [
    "fire",
@@ -12177,12 +12297,21 @@
     "outlet": "이투데이",
     "lang": "ko",
     "published": "2026-12-20T11:25:00Z"
+   },
+   {
+    "title": "Man Charged After I-80 Tunnel Crash Deaths Enters Not Guilty Pleas",
+    "title_original": "Man Charged After I-80 Tunnel Crash Deaths Enters Not Guilty Pleas",
+    "url": "https://www.sweetwaternow.com/man-charged-after-i-80-tunnel-crash-deaths-enters-not-guilty-pleas/",
+    "outlet": "SweetwaterNOW",
+    "lang": "en",
+    "published": "2026-12-21T16:00:00Z"
    }
   ],
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-17T19:27:42Z",
-  "ingested": "2026-12-17T19:27:42Z"
+  "ingested": "2026-12-17T19:27:42Z",
+  "tunnel": "Man Charged After I-80 Tunnel"
  },
  {
   "id": "e-128",
