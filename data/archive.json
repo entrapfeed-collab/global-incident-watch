@@ -1,5 +1,96 @@
 [
  {
+  "id": "e-297",
+  "title": "Driver 62 killed as electric car plunges 10 METRES from car park and bursts into flames",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPajRaaC10amU2R1g2al9zb1hZQUxieDRPTThvVzJyY0FKOUpHYUh6SlVjRF9qdFY5djUyVGx4RUUxdHJ3UXZCWTFLZXBCY2w4emJIZERUcW5rN1F0aFhtOEt0UFlrX1VKX0J4VkpLYVpGZlVwU041NklQbmZDMjN2S0Z0aGZ2ZFR5bWpEZnZUdVk?oc=5",
+  "date": "2026-12-22T18:24:32Z",
+  "last_update": "2026-12-22T18:24:32Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire in structure/garage"
+  ],
+  "primary_type": "fire in structure/garage",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Driver 62 killed as electric car plunges 10 METRES from car park and bursts into flames",
+    "title_original": "Driver 62 killed as electric car plunges 10 METRES from car park and bursts into flames",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPajRaaC10amU2R1g2al9zb1hZQUxieDRPTThvVzJyY0FKOUpHYUh6SlVjRF9qdFY5djUyVGx4RUUxdHJ3UXZCWTFLZXBCY2w4emJIZERUcW5rN1F0aFhtOEt0UFlrX1VKX0J4VkpLYVpGZlVwU041NklQbmZDMjN2S0Z0aGZ2ZFR5bWpEZnZUdVk?oc=5",
+    "outlet": "NeedToKnow.co.uk",
+    "lang": "en",
+    "published": "2026-12-22T18:24:32Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T19:33:29Z",
+  "ingested": "2026-12-22T19:33:29Z"
+ },
+ {
+  "id": "x-9222459cef68dead",
+  "title": "Scooter rider trapped under car after serious accident in The Hague",
+  "summary": "A scooter rider was seriously injured on Tuesday in a collision with a passenger car at the intersection of the Rijswijkse Waterweg and the Van Essendijk in The Hague. The impact caused the woman to fall under the car and become trapped.",
+  "url": "https://www.ad.nl/112-nieuws-den-haag/scooterrijdster-bekneld-onder-auto-na-ernstig-ongeval-in-den-haag-met-spoed-naar-ziekenhuis~a5853147/",
+  "date": "2026-12-22T18:17:05Z",
+  "first_seen": "2026-12-22T18:57:59Z",
+  "country": "Netherlands",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "image": "https://images.ad.nl/MjY3MzZhMDFlZGJkNDVkOGIxNmYvZGlvLzI4MTU3MTYxMC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-scooter-onder-de-auto",
+  "lang": "nl",
+  "score": 11,
+  "sources": [
+   {
+    "title": "Scooter rider trapped under car after serious accident in The Hague",
+    "url": "https://www.ad.nl/112-nieuws-den-haag/scooterrijdster-bekneld-onder-auto-na-ernstig-ongeval-in-den-haag-met-spoed-naar-ziekenhuis~a5853147/",
+    "outlet": "AD.nl",
+    "lang": "nl",
+    "published": "2026-12-22T18:17:05Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T19:33:29Z"
+ },
+ {
+  "id": "x-887d11c11eb06bef",
+  "title": "Scooter rider trapped under car in Rijswijkse Waterweg accident",
+  "summary": "Scooter rider trapped under car in Rijswijkse Waterweg Regio15 accident",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNEowZE1xYXBpMjZLM1hwaDJVYmlDRXBpVlRTZ0FsbXFBNFZ0YW45b0MyWFRVTGd4clVkcXdYZGhXdjk0RGtDdnJwVGpneVRmZmdBaktoQmN3NDNVeGY1aTBibTJBczJLSk5POEwtazFzcm9hY1l5NWlaTmhMZl83bWpTUGVBQnJzTlY5dldXUVBUN242NGJQaWhZd0M4OGp1SVNsTTVzN280aWs?oc=5",
+  "date": "2026-12-22T18:04:34Z",
+  "first_seen": "2026-12-22T18:57:59Z",
+  "country": "Netherlands",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "lang": "nl",
+  "score": 11,
+  "sources": [
+   {
+    "title": "Scooter rider trapped under car in Rijswijkse Waterweg accident",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNEowZE1xYXBpMjZLM1hwaDJVYmlDRXBpVlRTZ0FsbXFBNFZ0YW45b0MyWFRVTGd4clVkcXdYZGhXdjk0RGtDdnJwVGpneVRmZmdBaktoQmN3NDNVeGY1aTBibTJBczJLSk5POEwtazFzcm9hY1l5NWlaTmhMZl83bWpTUGVBQnJzTlY5dldXUVBUN242NGJQaWhZd0M4OGp1SVNsTTVzN280aWs?oc=5",
+    "outlet": "Regio15",
+    "lang": "nl",
+    "published": "2026-12-22T18:04:34Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T19:33:29Z"
+ },
+ {
   "id": "x-b2cd3f85958691bc",
   "title": "Scooter rider trapped under car after collision with Rijswijkse Waterweg The Hague",
   "summary": "Scooter rider trapped under car after collision with Rijswijkse Waterweg The Hague District8.net",
@@ -29,6 +120,37 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-22T18:21:55Z"
+ },
+ {
+  "id": "x-ec6ca9d7d8e8e754",
+  "title": "Car leaves the road and crashes into a tree. The injured man had to be extricated",
+  "summary": "Car leaves the road and crashes into a tree. The injured person had to be extricated contato.lu",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTjdZSnhUZlJzREFQTUlrS2RQWXBlSGhHb3VKWkh0bnp6U2U4UFYxR2hVVEVMOVhaeWQzS1RoTGpVVFdUZVExYWQ3OHBGaFpuUlBZWmFhUzZGSkRCLVJ0QUk4R3JyV2R2QmNuTkc4WlR3ZWNYaC0zN3p5Q29GaWdoeENFNFM3NVBFVUF2ZmM1XzZqTk5TT0VEVXVlQnFnR3VDdDViVm5peG1Jai1vZ1ZtVkdHa21KOTNhNURTR3l2cldEU00?oc=5",
+  "date": "2026-12-22T16:31:52Z",
+  "first_seen": "2026-12-22T18:58:03Z",
+  "country": "Brazil",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "desencarcer",
+   "encarcerad"
+  ],
+  "lang": "pt",
+  "score": 10,
+  "sources": [
+   {
+    "title": "Car leaves the road and crashes into a tree. The injured man had to be extricated",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTjdZSnhUZlJzREFQTUlrS2RQWXBlSGhHb3VKWkh0bnp6U2U4UFYxR2hVVEVMOVhaeWQzS1RoTGpVVFdUZVExYWQ3OHBGaFpuUlBZWmFhUzZGSkRCLVJ0QUk4R3JyV2R2QmNuTkc4WlR3ZWNYaC0zN3p5Q29GaWdoeENFNFM3NVBFVUF2ZmM1XzZqTk5TT0VEVXVlQnFnR3VDdDViVm5peG1Jai1vZ1ZtVkdHa21KOTNhNURTR3l2cldEU00?oc=5",
+    "outlet": "contacto.lu",
+    "lang": "pt",
+    "published": "2026-12-22T16:31:52Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T19:33:29Z"
  },
  {
   "id": "x-154935f4d9188b57",
@@ -122,6 +244,34 @@
   "ingested": "2026-12-22T16:30:24Z"
  },
  {
+  "id": "e-301",
+  "title": "港離奇車禍！電動車撞破停車場圍牆「從天而降」",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5S1NBQzdaREZXTWl1cURaZjA5d0R3NWZkUU5iOWM1YnQ1dUdNczBtTU1DMVJodThkTVplM0ZOcERBelU2WWNBa0Z5WVh1WnNrZVdF?oc=5",
+  "date": "2026-12-22T15:07:00Z",
+  "last_update": "2026-12-22T15:07:00Z",
+  "country": "Taiwan",
+  "category": "micromobility",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "港離奇車禍！電動車撞破停車場圍牆「從天而降」",
+    "title_original": "港離奇車禍！電動車撞破停車場圍牆「從天而降」",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5S1NBQzdaREZXTWl1cURaZjA5d0R3NWZkUU5iOWM1YnQ1dUdNczBtTU1DMVJodThkTVplM0ZOcERBelU2WWNBa0Z5WVh1WnNrZVdF?oc=5",
+    "outlet": "東森新聞",
+    "lang": "zh",
+    "published": "2026-12-22T15:07:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T19:33:29Z",
+  "ingested": "2026-12-22T19:33:29Z"
+ },
+ {
   "id": "x-f7e891478275bc03",
   "title": "Serious accident of an MZK bus in Opole. The driver was trapped in the vehicle, five people were injured",
   "summary": "Serious accident of an MZK bus in Opole. Driver trapped in the vehicle, five people injured. Tygodnik Ziemi Opolskiej",
@@ -150,6 +300,43 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-22T14:31:46Z"
+ },
+ {
+  "id": "e-300",
+  "title": "BYD Flash Charging: video toont brandende elektrische auto",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNFFUYndDLXMtX1RBNmY1VHU0UUtwQ0pheFAxYkxtM0RfRU1oNW9sVVBhNTUzSDRacnkxX195MnJwZVpZUE1GakZ6NXpNQW4zNnlEeS00U3JtWEw3MzhBNk1Hb1dsYVVuaXF3N01JaDdjVFpkb3hyMnVsWnFDbEtJVVJ0N2taZXNLWWRORFZWQTd1aFZXVlE?oc=5",
+  "date": "2026-12-22T13:11:00Z",
+  "last_update": "2026-12-22T13:11:00Z",
+  "country": "Netherlands",
+  "category": "passenger EV",
+  "types": [
+   "fire while charging"
+  ],
+  "primary_type": "fire while charging",
+  "vehicle": "BYD",
+  "lang": "nl",
+  "sources": [
+   {
+    "title": "BYD Flash Charging: video toont brandende elektrische auto",
+    "title_original": "BYD Flash Charging: video toont brandende elektrische auto",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNFFUYndDLXMtX1RBNmY1VHU0UUtwQ0pheFAxYkxtM0RfRU1oNW9sVVBhNTUzSDRacnkxX195MnJwZVpZUE1GakZ6NXpNQW4zNnlEeS00U3JtWEw3MzhBNk1Hb1dsYVVuaXF3N01JaDdjVFpkb3hyMnVsWnFDbEtJVVJ0N2taZXNLWWRORFZWQTd1aFZXVlE?oc=5",
+    "outlet": "www.evactueel.nl",
+    "lang": "nl",
+    "published": "2026-12-22T13:11:00Z"
+   },
+   {
+    "title": "BYD Flash Charging: un vídeo muestra un coche eléctrico en llamas",
+    "title_original": "BYD Flash Charging: un vídeo muestra un coche eléctrico en llamas",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlQ3cHU5MkpyV3Ita0hVaElMMl9GaW5yWkZjMGFoMVJGSjdJYnI4X2pLaHloUFlLTzlvdDlkb1VPUERaQWNNSG1XY3RISGFMT0RicTR6dUoyUWxrS3A4aW52V0FyazNxeGhuMWttaVlDRW1kOGtVVzJIQkVvUl9hamhDajdPWFRDYXdnUEZZaVRpUHI5SHY1dTd3OG9hZ3laUTd1cHVfM2ZUTjg?oc=5",
+    "outlet": "www.movilidadelectrica.es",
+    "lang": "es",
+    "published": "2026-12-22T13:11:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T19:33:29Z",
+  "ingested": "2026-12-22T19:33:29Z"
  },
  {
   "id": "x-fe7a68874f9d1e30",
@@ -771,6 +958,34 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-22T13:44:23Z",
   "ingested": "2026-12-22T13:44:23Z"
+ },
+ {
+  "id": "t-246",
+  "title": "Fatbiker in IJtunnel, bus driver and police car intervene",
+  "title_original": "Fatbiker in IJtunnel, buschauffeur en politieauto grijpen in",
+  "url": "https://www.nhnieuws.nl/nieuws/366798/fatbiker-in-ijtunnel-buschauffeur-en-politieauto-grijpen-in",
+  "date": "2026-12-22T08:20:00Z",
+  "last_update": "2026-12-22T08:20:00Z",
+  "country": "Netherlands",
+  "tunnel": "IJ Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "nl",
+  "sources": [
+   {
+    "title": "Fatbiker in IJtunnel, bus driver and police car intervene",
+    "title_original": "Fatbiker in IJtunnel, buschauffeur en politieauto grijpen in",
+    "url": "https://www.nhnieuws.nl/nieuws/366798/fatbiker-in-ijtunnel-buschauffeur-en-politieauto-grijpen-in",
+    "outlet": "NH Nieuws",
+    "lang": "nl",
+    "published": "2026-12-22T08:20:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-22T19:33:29Z",
+  "ingested": "2026-12-22T19:33:29Z"
  },
  {
   "id": "e-294",
@@ -1420,6 +1635,35 @@
   "ingested": "2026-12-22T13:44:23Z"
  },
  {
+  "id": "e-302",
+  "title": "Lebih dari 300 Mobil BYD Terbakar dan Hancur di Pelabuhan Spanyol",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ0JqUnk1MzhicUFCS0ViNUZBNVFibzRhZmdvMHNxNmxZdzd4UEFmcGhWWnM3RVlRZVM3SjJnbzdDeGRYVjhfMHdCenFkX2FSUGQ0Y3VMVVdKSXdvdWRTbnJQcnRGeHRjVm11YmRWUmNHSUMzNG5nTUdLNUlzSXpPSktPUjRIa1dzU0wwUXhnRUN5dFBFdjJOSTFGZFlWNGN4V28zNEJsWnNfQWFH?oc=5",
+  "date": "2026-12-22T03:11:01Z",
+  "last_update": "2026-12-22T03:11:01Z",
+  "country": "Indonesia",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "id",
+  "sources": [
+   {
+    "title": "Lebih dari 300 Mobil BYD Terbakar dan Hancur di Pelabuhan Spanyol",
+    "title_original": "Lebih dari 300 Mobil BYD Terbakar dan Hancur di Pelabuhan Spanyol",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ0JqUnk1MzhicUFCS0ViNUZBNVFibzRhZmdvMHNxNmxZdzd4UEFmcGhWWnM3RVlRZVM3SjJnbzdDeGRYVjhfMHdCenFkX2FSUGQ0Y3VMVVdKSXdvdWRTbnJQcnRGeHRjVm11YmRWUmNHSUMzNG5nTUdLNUlzSXpPSktPUjRIa1dzU0wwUXhnRUN5dFBFdjJOSTFGZFlWNGN4V28zNEJsWnNfQWFH?oc=5",
+    "outlet": "OWRITE",
+    "lang": "id",
+    "published": "2026-12-22T03:11:01Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T19:33:29Z",
+  "ingested": "2026-12-22T19:33:29Z"
+ },
+ {
   "id": "x-ed6a331b04a25cb4",
   "title": "Crash leaves driver pinned underneath vehicle, pronounced dead at the scene",
   "summary": "Crash leaves driver pinned underneath vehicle, pronounced dead at the scene WKOW",
@@ -1625,6 +1869,33 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-22T10:29:34Z",
   "ingested": "2026-12-22T10:29:34Z"
+ },
+ {
+  "id": "t-245",
+  "title": "Heavy snowfall blocks Leh highway, stranded passengers demand evacuation through under-construction Zojila tunnel",
+  "url": "https://www.socialnews.xyz/2026/12/22/heavy-snowfall-blocks-leh-highway-stranded-passengers-demand-evacuation-through-under-construction-zojila-tunnel/",
+  "date": "2026-12-22T01:48:00Z",
+  "last_update": "2026-12-22T01:48:00Z",
+  "country": "India",
+  "tunnel": "Zojila Tunnel",
+  "types": [
+   "other"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Heavy snowfall blocks Leh highway, stranded passengers demand evacuation through under-construction Zojila tunnel",
+    "title_original": "Heavy snowfall blocks Leh highway, stranded passengers demand evacuation through under-construction Zojila tunnel",
+    "url": "https://www.socialnews.xyz/2026/12/22/heavy-snowfall-blocks-leh-highway-stranded-passengers-demand-evacuation-through-under-construction-zojila-tunnel/",
+    "outlet": "Social News XYZ",
+    "lang": "en",
+    "published": "2026-12-22T01:48:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-22T19:33:29Z",
+  "ingested": "2026-12-22T19:33:29Z"
  },
  {
   "id": "x-d8b6af80e274529a",
@@ -1893,6 +2164,14 @@
     "outlet": "Radio K.W.",
     "lang": "de",
     "published": "2026-12-22T07:06:00Z"
+   },
+   {
+    "title": "Polizei sucht Tesla-Fahrerin nach Unfall in Dinslaken",
+    "title_original": "Polizei sucht Tesla-Fahrerin nach Unfall in Dinslaken",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQmNvOUNONHB3Z2tMbGxxeXZNbk5HSGc0U2FzSEc1ekJHTWIzVnNuYnc3WlYwWTFFcExBV002RWl1cFl3MlVtMHVrQW1Qanp2VElWdnl2N01mN096eVhPUWU0VDhfSDZqaEp0dXAtTEhWQ3N5ZGF2Z2c1ZmpxZnZzVmU2YUxNZTd2dWRyN1NRbFlHUU1FYTF3eF96b3E2RFM4N0oxMWVzSlNydTA?oc=5",
+    "outlet": "Newsflash24",
+    "lang": "de",
+    "published": "2026-12-22T07:42:00Z"
    },
    {
     "title": "Dinslaken: Polizei sucht Fahrerin eines roten Tesla nach einem Unfall",
@@ -2904,6 +3183,35 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-22T00:16:19Z"
+ },
+ {
+  "id": "e-299",
+  "title": "MG ZS EV catches fire during charging; incident kept secret for a week after vehicle was destroyed",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVVZZWXpCZUx3bWJRUFMxWXNsMjBxUm1lS09oV19WaDFpQVdnRHZvZ0hNa0JLVDZBOFpRdHdQOWxhcExSVDFCTE1YMVV4NWY3VkMwVDZfYnhpNHJ5VzlWSzI1MmFsU2VWazlZam9VZlZ5YzdhZmNHNDhkRG5QNmVITEFqWlU0c2hWRjRHdG5IeTlOVlJCS0ZB?oc=5",
+  "date": "2026-12-21T13:35:33Z",
+  "last_update": "2026-12-21T13:35:33Z",
+  "country": "Singapore",
+  "category": "passenger EV",
+  "types": [
+   "fire while charging"
+  ],
+  "primary_type": "fire while charging",
+  "vehicle": "MG Zs Ev",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "MG ZS EV catches fire during charging; incident kept secret for a week after vehicle was destroyed",
+    "title_original": "MG ZS EV catches fire during charging; incident kept secret for a week after vehicle was destroyed",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVVZZWXpCZUx3bWJRUFMxWXNsMjBxUm1lS09oV19WaDFpQVdnRHZvZ0hNa0JLVDZBOFpRdHdQOWxhcExSVDFCTE1YMVV4NWY3VkMwVDZfYnhpNHJ5VzlWSzI1MmFsU2VWazlZam9VZlZ5YzdhZmNHNDhkRG5QNmVITEFqWlU0c2hWRjRHdG5IeTlOVlJCS0ZB?oc=5",
+    "outlet": "TechPana",
+    "lang": "en",
+    "published": "2026-12-21T13:35:33Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T19:33:29Z",
+  "ingested": "2026-12-22T19:33:29Z"
  },
  {
   "id": "x-a4a82fe2844c6744",
@@ -4305,6 +4613,14 @@
     "outlet": "華視新聞網",
     "lang": "zh",
     "published": "2026-12-21T04:30:00Z"
+   },
+   {
+    "title": "「電動車起火」地下室竄煙 凌晨公寓火警住戶驚醒逃 | 華視新聞",
+    "title_original": "「電動車起火」地下室竄煙 凌晨公寓火警住戶驚醒逃 | 華視新聞",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xcDVKYl85WExPVEpNVHYyRlZadGswNllMYWRDTElnNDhYNVRPM0RNZjFaajZRNUk1QmRKa25zWEFZclhwYWNUdHNVWTFQaGtvdWt0ZTFn?oc=5",
+    "outlet": "LINE TODAY",
+    "lang": "zh",
+    "published": "2026-12-21T04:51:50Z"
    },
    {
     "title": "「電動車起火」地下室竄煙 凌晨公寓火警住戶驚醒逃",
@@ -6997,7 +7313,7 @@
   "title": "Mais de 300 carros elétricos da BYD danificados por tempestade e incêndio num porto espanhol",
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYjE0djN1NWVuOVVMOVZHdFppR3FUTVNhOFJHZDMyNGJYT3FKTV90aWdjaFh1TmZFQ3ktNkdxUU5BdXc5OXAxQjM1YmwxanJBYUJ2VmF6cUt6MnB6T21ILTZXTmZKcVNZZURZZkRJMTlfSHY5VFNEdTg4STNqbm50c0QxcG9INFRGSHlSbmk1ekJtY19jN1F5Z1J2U1hYQjJlUG9PWnE5dV9Fd1hndDNaTmtxQzg?oc=5",
   "date": "2026-12-20T08:00:00Z",
-  "last_update": "2026-12-20T08:00:00Z",
+  "last_update": "2026-12-22T13:00:00Z",
   "country": "Brazil",
   "category": "passenger EV",
   "types": [
@@ -7014,6 +7330,14 @@
     "outlet": "Tá Bonito",
     "lang": "pt",
     "published": "2026-12-20T08:00:00Z"
+   },
+   {
+    "title": "Tempestade provoca incêndio e destrói 320 carros da BYD em porto da Espanha",
+    "title_original": "Tempestade provoca incêndio e destrói 320 carros da BYD em porto da Espanha",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb1pKYnJEdG5rbmt6WkRBdGFwQ3FuNHp3amdtb0tXRnRIbTZUb05EQzdHbmhUTnJycWhpSDc0ZjBaY2FSVS0zLVU5OWNnSXVVaTAwZ19USmJLUml3amU2emtqay1NWEk5Z3h6YTNxdjNsQUMxVTVpU1d1TDZxY1N1Yw?oc=5",
+    "outlet": "AutoPapo",
+    "lang": "pt",
+    "published": "2026-12-22T13:00:00Z"
    }
   ],
   "feed": "ev",
@@ -14859,12 +15183,13 @@
   "title": "Man Charged After I-80 Tunnel Crash Deaths Enters Not Guilty Pleas",
   "url": "https://www.msn.com/en-in/news/other/tunnel-experts-warn-of-2nd-blast-at-asansol-mine-cite-damaged-ventilation-system-fire-hazard/ar-AA2jMyIw",
   "date": "2026-12-17T07:05:25Z",
-  "last_update": "2026-12-22T06:59:00Z",
+  "last_update": "2026-12-22T08:17:29Z",
   "country": "United States",
   "types": [
    "fire",
    "explosion",
    "crash",
+   "flood",
    "other"
   ],
   "dead": 36,
@@ -14941,6 +15266,14 @@
     "outlet": "Bring Me The News",
     "lang": "en",
     "published": "2026-12-22T06:59:00Z"
+   },
+   {
+    "title": "Baby fish in a hidden tunnel sewer",
+    "title_original": "Baby fish in a hidden tunnel sewer",
+    "url": "https://www.msn.com/en-au/news/other/baby-fish-in-a-hidden-tunnel-sewer/vi-AA2k8BID",
+    "outlet": "Bass Fishing Productions on MSN",
+    "lang": "en",
+    "published": "2026-12-22T08:17:29Z"
    }
   ],
   "feed": "tunnel",
@@ -20439,7 +20772,7 @@
   "title": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xclZIa21kR3Fhd0laWHFsWVlITUdwa3pjM0d4cjNwSVVhYXAtNFgzM1BjRWdvNWRUYWN1dENMNUc1aVdYQl9MalYycHloYVp0aHgzenc3QVpoMTZ6a0d1SA?oc=5",
   "date": "2026-12-15T04:00:00Z",
-  "last_update": "2026-12-22T06:11:12Z",
+  "last_update": "2026-12-22T14:29:21Z",
   "country": "China",
   "category": "passenger EV",
   "types": [
@@ -21243,6 +21576,14 @@
     "published": "2026-12-21T17:00:00Z"
    },
    {
+    "title": "Incendio de coches eléctricos BYD en El Musel: 320 afectados",
+    "title_original": "Incendio de coches eléctricos BYD en El Musel: 320 afectados",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRGpFZFAtYVAxZS1aTjRmaFdRcUJuYnREeWRNa0ZqbXRxRWxkVGRqVkJJNUgzTW5uLWMzVWZXcjlFcmI4Q05zY01CNEp0YnJ5a2ZpYjlGMUd0UWpYbTkzX3djWTFRMXRHenQ4WFFCV1l4T2RpbkV6cFBrdmMzQlhzeFluV20weEhTUmItbkF3QmljTUFSdW5xU1E3b3AzcXFnZkhGd2xVTDkzOC1Ic21Ic0JYSUphLTY0THI4TDhYdDloVXdLaWpmb1JGSGFXa3V3SHdET1h0ZWZZbVkzN05RZ0Z6RQ?oc=5",
+    "outlet": "Renovables Verdes",
+    "lang": "es",
+    "published": "2026-12-21T20:02:35Z"
+   },
+   {
     "title": "[POPULER OTOMOTIF] Keluhan Baterai EV China, Ratusan BYD Terbakar",
     "title_original": "[POPULER OTOMOTIF] Keluhan Baterai EV China, Ratusan BYD Terbakar",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUkFDNFlsbU1XeGRjaUw2UGV5OWdaMkUtc1prN0VabHYwdmFBSGpMTHRfWnhYM2tRamNVZktpeGZKTWtYVGl0ZU1iSmhFWlIzYXBaQUNtVjlBYk1MSmN6LXRfRTVndnFjeEdhdnN4STIxbWxHRHN4N0VDdHEtSWxZRnRqTHFXTnJic2JsRDNKR2FXdm1tc0VsRGJXQXV4NWNzbnZ2ekwtQzNoY1hiVVFvLVpub0lFeGdYQ3VRTGJqSzdaVmVmS2FCdTY1aEpSTHho?oc=5",
@@ -21257,6 +21598,14 @@
     "outlet": "CNN Indonesia",
     "lang": "id",
     "published": "2026-12-22T06:11:12Z"
+   },
+   {
+    "title": "Actualizado: BYD confirma que en total 320 coches híbridos enchufables han quedado afectados por el temporal, no solo por el incendio",
+    "title_original": "Actualizado: BYD confirma que en total 320 coches híbridos enchufables han quedado afectados por el temporal, no solo por el incendio",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYzJBRlNUZGlrbkk0SDY1aDBZWEx3UHVTUllWajB6N0Y5Qk43WUFGczNibWlCaHJrdUs4T3ZSTDRpYXpja29FbGdIS3hEWkM1b1cwYmppNDI4SmFSRzRFVW9YTkhGQV9kTHpXczlxSElXcDdzalBmbjJyMk5WNUtqMGoxX2Z2WUFhbUhhT1pqeERLRzdURjdhbHJFbmRYTmZuTFJickhoV1o2WlY4VEttOUIwUUtoUkxIaFBhLS1wX1RtdDZRZF9jNnZaVk9qUjFsdjZFNUlyUEJjSjg?oc=5",
+    "outlet": "Autobild",
+    "lang": "es",
+    "published": "2026-12-22T14:29:21Z"
    }
   ],
   "feed": "ev",
@@ -21727,7 +22076,7 @@
   "title": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPUlM1NlhtSFB2VHhudjhESDZlMVVabkRpZ0lwbWFfc0RxRXZ6V1ZlRHZSTXM2d3ZsSzBUN0pGVWFKYzJBX3E5ZWJscWRoMHl5RnAwRkUwMlpMWklWR1pVSGJnTWFyXy02ejJ4dUotY0F5ZHBqeFBNYmZzRmoyWGxZWjdFbGtMMG1ic2FHOW1yY3lLUHk3cjdVYjR2Y0JjbDVfWGNVd1JDbEsxYzZwd0RzMnpxODhuSHV5bzNobDM5MWJ6QllOb0NxaGN3RHk1TGNyOEU1NTljUUdWRDJhRktnT2NJWHpwYTN2TmRJZnFhNTVWcEFCU0l4enFfcDV2UVRYcDhNZGtabWRHNEdNWnpiUGp6QQ?oc=5",
   "date": "2026-12-14T17:05:00Z",
-  "last_update": "2026-12-21T23:24:56Z",
+  "last_update": "2026-12-22T16:44:52Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -21835,6 +22184,14 @@
     "outlet": "KarloBag.eu",
     "lang": "fr",
     "published": "2026-12-21T23:24:56Z"
+   },
+   {
+    "title": "Tesla Driver Killed in Horrific Autopilot Crash With Semi-Truck, Widow Demands Answers",
+    "title_original": "Tesla Driver Killed in Horrific Autopilot Crash With Semi-Truck, Widow Demands Answers",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbjdEeEZnMk9QbHhPM2xNbktJcWdjMUlNUjJGSlIwVThvanJYdzVleXI5aXR0LTI4QlNzTmpXNGxvaXA1d1BjZzVEc1VCOHZhSFZJbHMxa2NlbFptWnR3M2VJZ3JPeVI0eEdhVTBacFh6UEl3SnNLczUwa0c3WWprMFNZTWN1V2dORDVuYUFvRFJhX0l1aE5Gb2R0R21kbGQ1d0UxV2VteW82eDdOTm9BYWdIdWo?oc=5",
+    "outlet": "Gadget Review",
+    "lang": "en",
+    "published": "2026-12-22T16:44:52Z"
    }
   ],
   "feed": "ev",
