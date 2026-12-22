@@ -1,5 +1,65 @@
 [
  {
+  "id": "x-f7e891478275bc03",
+  "title": "Serious accident of an MZK bus in Opole. The driver was trapped in the vehicle, five people were injured",
+  "summary": "Serious accident of an MZK bus in Opole. Driver trapped in the vehicle, five people injured. Tygodnik Ziemi Opolskiej",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcHVkZG81ZVpOV2lmSWNwS1FieUNMakJmLXhRMjNacnFCcW5LOVhWSm1RN2ZCMVNhUzllR0xfX19EbEpYNVUwOG14MGpnNkNCaDdhMkpNdWpqZzEzRjdLNHBIRzZJZXNjTGhaSDBvVkhoZE51ak9NVy04SEFTUlpHMlc4Q3Rrb0s0eWlQT3pISF9sRUtFTWlzU3JXTHk2cUlsUWwzcWk1dlJyOEp1d0JMZDJBajV6dDh3Y1ZQc0lGbHFEVXpyRlYyOW1aRmN0UXpFMFJPMURCRHI4NjBWaWFHVg?oc=5",
+  "date": "2026-12-22T13:15:00Z",
+  "first_seen": "2026-12-22T14:08:08Z",
+  "country": "Poland",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "zakleszcz"
+  ],
+  "lang": "pl",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Serious accident of an MZK bus in Opole. The driver was trapped in the vehicle, five people were injured",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcHVkZG81ZVpOV2lmSWNwS1FieUNMakJmLXhRMjNacnFCcW5LOVhWSm1RN2ZCMVNhUzllR0xfX19EbEpYNVUwOG14MGpnNkNCaDdhMkpNdWpqZzEzRjdLNHBIRzZJZXNjTGhaSDBvVkhoZE51ak9NVy04SEFTUlpHMlc4Q3Rrb0s0eWlQT3pISF9sRUtFTWlzU3JXTHk2cUlsUWwzcWk1dlJyOEp1d0JMZDJBajV6dDh3Y1ZQc0lGbHFEVXpyRlYyOW1aRmN0UXpFMFJPMURCRHI4NjBWaWFHVg?oc=5",
+    "outlet": "Tygodnik Ziemi Opolskiej",
+    "lang": "pl",
+    "published": "2026-12-22T13:15:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T14:31:46Z"
+ },
+ {
+  "id": "x-fe7a68874f9d1e30",
+  "title": "Car comes off the road in Cottbus-Döbbrick, driver freed",
+  "summary": "Car comes off the road in Cottbus-Döbbrick, driver frees NIEDERLAUSITZ currently",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU1JPcjZ3ODNkaHR2eklaM2hIWUI4ZENMdm14WEZ3Q3lpQXdKenpyV19lNzB3NmVCVzJWU0FBQWQ4RHYwckdEQVNHanpYbjBzQ2NsR0NObkVrQWFILWVaSGtWN25YSGZnNm1kOWJwRzJ5S1VweklvcGhOb1AyU09YZTZDdmdYZjc3ZDZ1Vy1rVjB6TTZWcFpjMGYwb0tTdEJWOWxrWnlBVDhkQjNnUlZfOFpvZzhXRGFUQWNfdl9TYVBSVGxjcmRMQjBLZEdJblZXaWM4Vw?oc=5",
+  "date": "2026-12-22T13:00:00Z",
+  "first_seen": "2026-12-22T14:07:59Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit"
+  ],
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Car comes off the road in Cottbus-Döbbrick, driver freed",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU1JPcjZ3ODNkaHR2eklaM2hIWUI4ZENMdm14WEZ3Q3lpQXdKenpyV19lNzB3NmVCVzJWU0FBQWQ4RHYwckdEQVNHanpYbjBzQ2NsR0NObkVrQWFILWVaSGtWN25YSGZnNm1kOWJwRzJ5S1VweklvcGhOb1AyU09YZTZDdmdYZjc3ZDZ1Vy1rVjB6TTZWcFpjMGYwb0tTdEJWOWxrWnlBVDhkQjNnUlZfOFpvZzhXRGFUQWNfdl9TYVBSVGxjcmRMQjBLZEdJblZXaWM4Vw?oc=5",
+    "outlet": "NIEDERLAUSITZ aktuell",
+    "lang": "de",
+    "published": "2026-12-22T13:00:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T14:31:46Z"
+ },
+ {
   "id": "e-288",
   "title": "香港驚悚車禍！電動車「撞破圍牆」重砸車道 男駕駛慘死",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SUVhjdjN5U09RZ0ZyYWNmYzc2RU1WVHlLVVI3YVJOWDdGQmtYbDJuSmktS2NzcDVuNm5WWElmNUVLRVhnb1R5RElKLWJJX1E?oc=5",
@@ -17526,6 +17586,38 @@
   "ingested": "2026-12-16T12:14:30Z"
  },
  {
+  "id": "x-2b900dcae98239f8",
+  "title": "Bamberg district: Accident on A70",
+  "summary": "A driver loses control of her car on the A70 in the Bamberg district and causes an accident. She and her passenger had to be cut out of the vehicle by the fire department.",
+  "url": "https://www.infranken.de/lk/bamberg/blaulicht/kreis-bamberg-unfall-auf-a70-schwerverletzte-bmw-fahrerin-eingeklemmt-video-art-6418863",
+  "date": "2026-12-16T03:08:00Z",
+  "first_seen": "2026-12-16T08:02:32Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://www.infranken.de/storage/image/1/4/1/7/4627141_27-jaehrige-schleudert-bei-unfall-im-kreis-bamberg-mit-auto-ueber-a70_ogimage_1H8A65_9mm1pR.png",
+  "lang": "de",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Bamberg district: Accident on A70",
+    "url": "https://www.infranken.de/lk/bamberg/blaulicht/kreis-bamberg-unfall-auf-a70-schwerverletzte-bmw-fahrerin-eingeklemmt-video-art-6418863",
+    "outlet": "inFranken.de",
+    "lang": "de",
+    "published": "2026-12-16T03:08:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-16T12:14:30Z"
+ },
+ {
   "id": "e-66",
   "title": "Bad Rappenau: Zwei Jahre Bewährung für Tesla-Brandstifter",
   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUlNtYndmdzlhSWxvOV9CbHFkYmFmbE80TlQwMlBLcUxDM1o4RU02a1d6N0JSZUFYa0N6T3plcW4yTmRjUG5tcG12a3JvbGU0TVAwdW5xSFNpcFZyajlVSGx5WGs0TVVwYmJXQ0ZhdzZYTFFSOENHbnROcS1zQkMyZ0VReE9KZE44UjU1N0g0TUxySFlCTHhRc0FucTZuQzFab3B2WVNLdUI4bFF4TlVzMU9VOElFWWdnLV9ienp3THZQblVPVGJ3djJ2TQ?oc=5",
@@ -18252,38 +18344,6 @@
     "outlet": "Official Press",
     "lang": "es",
     "published": "2026-12-15T16:23:33Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-16T12:14:30Z"
- },
- {
-  "id": "x-2b900dcae98239f8",
-  "title": "Bamberg district: Accident on A70",
-  "summary": "A driver loses control of her car on the A70 in the Bamberg district and causes an accident. She and her passenger had to be cut out of the vehicle by the fire department.",
-  "url": "https://www.infranken.de/lk/bamberg/blaulicht/kreis-bamberg-unfall-auf-a70-schwerverletzte-und-beifahrer-eingeklemmt-art-6418863",
-  "date": "2026-12-15T16:00:00Z",
-  "first_seen": "2026-12-16T08:02:32Z",
-  "country": "Germany",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "image": "https://www.infranken.de/storage/image/1/4/1/7/4627141_27-jaehrige-schleudert-bei-unfall-im-kreis-bamberg-mit-auto-ueber-a70_ogimage_1H8A65_9mm1pR.png",
-  "lang": "de",
-  "score": 9,
-  "sources": [
-   {
-    "title": "Bamberg district: Accident on A70",
-    "url": "https://www.infranken.de/lk/bamberg/blaulicht/kreis-bamberg-unfall-auf-a70-schwerverletzte-und-beifahrer-eingeklemmt-art-6418863",
-    "outlet": "inFranken.de",
-    "lang": "de",
-    "published": "2026-12-15T16:00:00Z"
    }
   ],
   "feed": "extrication",
