@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-381293aa3d7a8ba4",
+  "title": "Collision on the Firenze Mare motorway, truck driver remains stuck in the passenger compartment. Traffic at a standstill",
+  "summary": "Collision on the Firenze Mare motorway, truck driver remains stuck in the passenger compartment. Traffic in haywire The Nation",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpYlVaR1AwZEV1LVZFbG1NMDNjVkFWcWhfS2QwS2x6UGdjV3NfNkEtbDRsY195cDVURVlwUlZwZVFjN3FjODM0Snh1Um1aMklWWmpSYmZHalhOLTAxOVRkZGJFTnhWbnBrSy1MLVlLNmFVUldOWmxMbkxzdlM?oc=5",
+  "date": "2026-12-22T20:41:58Z",
+  "first_seen": "2026-12-22T20:51:52Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat"
+  ],
+  "lang": "it",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Collision on the Firenze Mare motorway, truck driver remains stuck in the passenger compartment. Traffic at a standstill",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpYlVaR1AwZEV1LVZFbG1NMDNjVkFWcWhfS2QwS2x6UGdjV3NfNkEtbDRsY195cDVURVlwUlZwZVFjN3FjODM0Snh1Um1aMklWWmpSYmZHalhOLTAxOVRkZGJFTnhWbnBrSy1MLVlLNmFVUldOWmxMbkxzdlM?oc=5",
+    "outlet": "La Nazione",
+    "lang": "it",
+    "published": "2026-12-22T20:41:58Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T21:18:21Z"
+ },
+ {
   "id": "x-2c73526a7cd15dc7",
   "title": "Scooter rider trapped under car after serious collision in The Hague",
   "summary": "A serious traffic accident occurred between a passenger car and a scooter on Tuesday evening, December 22, at the intersection of the Rijswijkse Waterweg and the Van Essendijk.",
@@ -2098,6 +2128,36 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-22T07:49:59Z",
   "ingested": "2026-12-22T07:49:59Z"
+ },
+ {
+  "id": "x-a01a6257d0987304",
+  "title": "Driver found dead, pinned underneath vehicle following crash in Richland County",
+  "summary": "Driver found dead, pinned underneath vehicle following crash in Richland County WMTV 15 NEWS",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMFk0Z2J1WkF4a0ZwOVVteHBnSE5FMFRic1hrT216a0F4bVNIZE9QaWFHOUFyUDVIalZnTlN5V19uV1JKVGptTWhsNlRnSHpPMUFMRThPX1VUNmFMakNfNW9OS054Q3VRdHMtdDk1U3BkaUJTMWlJTFVXSkUwOGJZaVJYYUlsU3RNaTdsaWJKZTdnM08yZl9pMFJxME9vNWg5Q2l1cVZMQ2M5UGJEemtF0gHDAUFVX3lxTE82b2ltZFB6Q0tTUERad0dpUGJjdl9pUUhtakJxdDA3N1VqeU5LZGphQWlvRFV4NDVSZjFDOGdQSEpFMGVzdms3NzhGVHhycjNtOVFESmg4SG1JNGZZdGtRa3N5S0dhZmd6djQzWG83Mk1vT2tJdXRlVzIta216M2FWZFA1Z3JpV1lYSE5PM01WeXk5Z28zYjhva2lnMG05ZThqZ2NqNVg5XzRiSTBJemR2SkE2RkkzWXdSdHNya2JkSjdWdw?oc=5",
+  "date": "2026-12-22T00:09:00Z",
+  "first_seen": "2026-12-22T20:51:32Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "pinned"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Driver found dead, pinned underneath vehicle following crash in Richland County",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMFk0Z2J1WkF4a0ZwOVVteHBnSE5FMFRic1hrT216a0F4bVNIZE9QaWFHOUFyUDVIalZnTlN5V19uV1JKVGptTWhsNlRnSHpPMUFMRThPX1VUNmFMakNfNW9OS054Q3VRdHMtdDk1U3BkaUJTMWlJTFVXSkUwOGJZaVJYYUlsU3RNaTdsaWJKZTdnM08yZl9pMFJxME9vNWg5Q2l1cVZMQ2M5UGJEemtF0gHDAUFVX3lxTE82b2ltZFB6Q0tTUERad0dpUGJjdl9pUUhtakJxdDA3N1VqeU5LZGphQWlvRFV4NDVSZjFDOGdQSEpFMGVzdms3NzhGVHhycjNtOVFESmg4SG1JNGZZdGtRa3N5S0dhZmd6djQzWG83Mk1vT2tJdXRlVzIta216M2FWZFA1Z3JpV1lYSE5PM01WeXk5Z28zYjhva2lnMG05ZThqZ2NqNVg5XzRiSTBJemR2SkE2RkkzWXdSdHNya2JkSjdWdw?oc=5",
+    "outlet": "WMTV 15 NEWS",
+    "lang": "en",
+    "published": "2026-12-22T00:09:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T21:18:21Z"
  },
  {
   "id": "e-263",
@@ -5910,6 +5970,36 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-21T02:03:14Z",
   "ingested": "2026-12-21T02:03:14Z"
+ },
+ {
+  "id": "x-caf9e884316b6a87",
+  "title": "Single-car crash with person trapped in vehicle, Columbus OH",
+  "summary": "Single-car crash with person trapped in vehicle, Columbus OH NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUnZpUnlDbDBiMTB4LTc2WnE4eU40OVRGVk9xWTRSeGhpbkpBX0xPTWhXZkVhYWxRREVzWGp0cmdIckpSMms1MHAyY2dnUVVPMHVpRnUwdF8tTVotQkozSWg2S0pwUDRYRlUtY1dYaE9WMjJXejRkV2NuVmpXbkU5WmZVU2I1SUh4bmJxaHAzMUxIQmpsc05Tc3dzcjQyRDM5U1dQRDlMbHlCaXZDVHhrdjQzNjZ6WmFZWWFCalFwVQ?oc=5",
+  "date": "2026-12-20T19:00:40Z",
+  "first_seen": "2026-12-22T20:51:42Z",
+  "country": "Ireland",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Single-car crash with person trapped in vehicle, Columbus OH",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUnZpUnlDbDBiMTB4LTc2WnE4eU40OVRGVk9xWTRSeGhpbkpBX0xPTWhXZkVhYWxRREVzWGp0cmdIckpSMms1MHAyY2dnUVVPMHVpRnUwdF8tTVotQkozSWg2S0pwUDRYRlUtY1dYaE9WMjJXejRkV2NuVmpXbkU5WmZVU2I1SUh4bmJxaHAzMUxIQmpsc05Tc3dzcjQyRDM5U1dQRDlMbHlCaXZDVHhrdjQzNjZ6WmFZWWFCalFwVQ?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-20T19:00:40Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T21:18:21Z"
  },
  {
   "id": "t-199",
