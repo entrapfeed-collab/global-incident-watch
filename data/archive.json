@@ -1,5 +1,36 @@
 [
  {
+  "id": "x-65c4d3b153c15b01",
+  "title": "A driver was rescued after being trapped in his vehicle in an accident on the A-31 as it passed through Villena",
+  "summary": "The man suffered various fractures and multiple trauma after the car he was driving, equipped with a trailer, left the road and crashed into a sand slope.",
+  "url": "https://www.intercomarcal.com/villena/rescatado-un-conductor-tras-quedar-atrapado-en-su-vehiculo-en-un-accidente-en-la-a-31-a-su-paso-por-villena/",
+  "date": "2026-12-22T08:49:55Z",
+  "first_seen": "2026-12-22T09:00:20Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad"
+  ],
+  "image": "https://www.intercomarcal.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-20.25.35.jpeg",
+  "lang": "es",
+  "score": 7,
+  "sources": [
+   {
+    "title": "A driver was rescued after being trapped in his vehicle in an accident on the A-31 as it passed through Villena",
+    "url": "https://www.intercomarcal.com/villena/rescatado-un-conductor-tras-quedar-atrapado-en-su-vehiculo-en-un-accidente-en-la-a-31-a-su-paso-por-villena/",
+    "outlet": "Actualitat de l´Alt Vinalopó, el Vinalopó Mitjà, l´Alcoià, El Comtat i l´Alacantí",
+    "lang": "es",
+    "published": "2026-12-22T08:49:55Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T09:31:42Z"
+ },
+ {
   "id": "e-262",
   "title": "Firefighters forced back by sudden explosion while tackling burning electric car on Robinson Road",
   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSnNOelV1ZTFWMEF4Mi04SVN0V0l3V2lmQWYxLUh3YnI2eEY5WnpHXzZFTGpCdDdSMWswV0RKUkZ1eEZxRkVwYl84Y2xwNVdnYXhoY3lDQnBGb2stOWdBV09UaXZjTFIzcTliWW1DRUNXY3BwUWtsM1BlSXl5RUlEeEU2YlFQSDdzMUxBVVpiVFZFTzlxelhBWWlhNUhrOV9VYWdaT0ZLcllPWTkzeXpqVHZ4dmlMbTM0VTh0andBUDJtamM?oc=5",
@@ -345,6 +376,36 @@
   "ingested": "2026-12-22T07:49:59Z"
  },
  {
+  "id": "x-ed6a331b04a25cb4",
+  "title": "Crash leaves driver pinned underneath vehicle, pronounced dead at the scene",
+  "summary": "Crash leaves driver pinned underneath vehicle, pronounced dead at the scene WKOW",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd3B4Z1lFOWNxb2FCeC1hc3RocHJEaHI2eDlOVlItY3FpY3FRVmxrNmVKUHEwUHRrYTVmdUpWMHFkRVNlbnhabXptUDBDeDB5eG1XcXNSUmZVMWVhOXB5N3c0RjVzcENJZ2kwZzNYSmdIQUl2RkJ4bFMyTHVkc3JIXzVaaWI0YjJOblc3bGNjOUpJTmRyOVVPR1N3M05rVjRrWjZlRk1XMVZBby1PMHE5Nm9OTlJIRDFRcFdnWV95X0RIX2dMdkVvSlRtU2RmOHd3SVNZWmJIUWpvb1loeGc?oc=5",
+  "date": "2026-12-22T03:09:00Z",
+  "first_seen": "2026-12-22T08:16:01Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "pinned"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Crash leaves driver pinned underneath vehicle, pronounced dead at the scene",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd3B4Z1lFOWNxb2FCeC1hc3RocHJEaHI2eDlOVlItY3FpY3FRVmxrNmVKUHEwUHRrYTVmdUpWMHFkRVNlbnhabXptUDBDeDB5eG1XcXNSUmZVMWVhOXB5N3c0RjVzcENJZ2kwZzNYSmdIQUl2RkJ4bFMyTHVkc3JIXzVaaWI0YjJOblc3bGNjOUpJTmRyOVVPR1N3M05rVjRrWjZlRk1XMVZBby1PMHE5Nm9OTlJIRDFRcFdnWV95X0RIX2dMdkVvSlRtU2RmOHd3SVNZWmJIUWpvb1loeGc?oc=5",
+    "outlet": "WKOW",
+    "lang": "en",
+    "published": "2026-12-22T03:09:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T09:31:42Z"
+ },
+ {
   "id": "e-271",
   "title": "羅便臣道車禍｜電動車變爛鐵 消防撬門移遺體 紅布遮掩暫放帳篷",
   "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQMEd3Nk5jNmROc3pYZzJQdld2b05VeTVrenBqTFpxdUw3OVZobnVOX3llU1RkUEczQ2Q2djU0ODljVmtseldodk9pbERQak41SlhGYmVKamhFZVA2MVVmU205bTVjRTV2Q1BrSzJFWWdSeW5TaGVkYXpnWU5qZVJ2NUUyNklHLVNPRzE2bXh2M3hNcmVIQWtfSS1YdW5nWVhqNHI3WUZIUGdhcXN4SkJucVlQY3Z2VHhYTXNMWFp1Q1JpeEdQZTlPSmpDX0lSQ0thNDFSREpYYy01NjNUN3QzOVQ3M0JScmRQc0tuSWxiQ21TMnRnUml4dlY0TmJrR3lpMVpXRnlWaXFlNGl4dTNZTHBqTWU0S2J0SjhDYWtwRmtQUlpmb043OEQ2SlJjbHdmR0ZnajMxY0RNYkFkRjIxbXdPcnl1U2I0TlVyY1BrSU9hM2xNX0xzc18zb0YwbkIwazFCd0ZJTmNpOGNtbzFaTVNRYVdjM3R5UFI3cDY4d3RhUVJsZnI4RThoMzlHOTFaU2FUS1pTUjlHbkZiVWZ5a2VQMFF0QQ?oc=5",
@@ -573,6 +634,66 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-22T01:47:58Z",
   "ingested": "2026-12-22T01:47:58Z"
+ },
+ {
+  "id": "x-a7e7d42281a954d0",
+  "title": "Accident: trapped between car and house wall",
+  "summary": "Here you will find information on the subject of “accidents”. Now read “Pinched between car and house wall – young woman injured”.",
+  "url": "https://www.zeit.de/news/2026-12/22/zwischen-auto-und-hauswand-eingeklemmt-junge-frau-verletzt",
+  "date": "2026-12-21T23:24:00Z",
+  "first_seen": "2026-12-22T08:16:11Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Accident: trapped between car and house wall",
+    "url": "https://www.zeit.de/news/2026-12/22/zwischen-auto-und-hauswand-eingeklemmt-junge-frau-verletzt",
+    "outlet": "ZEIT ONLINE",
+    "lang": "de",
+    "published": "2026-12-21T23:24:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T09:31:42Z"
+ },
+ {
+  "id": "x-758d529798a25c90",
+  "title": "Accident in Teltow: Woman trapped between car and house wall",
+  "summary": "A young woman was injured in an accident on Monday evening (December 21st) in Teltow. She was trapped between a car and a house wall on private property, police said.",
+  "url": "https://www.msn.com/de-de/nachrichten/other/unfall-in-teltow-frau-zwischen-auto-und-hauswand-eingeklemmt/ar-AA2k6tmN",
+  "date": "2026-12-21T22:36:08Z",
+  "first_seen": "2026-12-22T08:16:11Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Accident in Teltow: Woman trapped between car and house wall",
+    "url": "https://www.msn.com/de-de/nachrichten/other/unfall-in-teltow-frau-zwischen-auto-und-hauswand-eingeklemmt/ar-AA2k6tmN",
+    "outlet": "Märkische Onlinezeitung on MSN",
+    "lang": "de",
+    "published": "2026-12-21T22:36:08Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T09:31:42Z"
  },
  {
   "id": "x-b3b2b3fd1fd30597",
@@ -18076,6 +18197,36 @@
   "ingested": "2026-12-16T13:23:36Z"
  },
  {
+  "id": "x-f241c9f02d18595f",
+  "title": "Serious traffic accident between Burtenbach and Jettingen: 29-year-old trapped",
+  "summary": "Serious traffic accident between Burtenbach and Jettingen: 29-year-old trapped Augsburger Allgemeine",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWTQzNUkwdnRBejY5LU5mVWZSTUVNdUxfZGoteUUtd0wwVmxDWDdNZzBjNmtaUDM2N1RxZktua0g5NWVkejA5N25rT3Z0Uk9JWWpkTUpWSzJhc0EtLTJJSGFZeDZzZllqUmFxWFFza2k4a0Z3bnI5TGYyNG5uNjNvMGpVaW1zWWc4VjhLWlRwUGQyN0d6aXlfUkpOTHI0elRHR3BRTTlEQWJsZ1ZxMnZVUHFyc2pGZV83ZVBZaTcwYTh6QnZUZXF2czVvODVvQm15dVZWSg?oc=5",
+  "date": "2026-12-15T08:46:56Z",
+  "first_seen": "2026-12-15T10:07:15Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Serious traffic accident between Burtenbach and Jettingen: 29-year-old trapped",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWTQzNUkwdnRBejY5LU5mVWZSTUVNdUxfZGoteUUtd0wwVmxDWDdNZzBjNmtaUDM2N1RxZktua0g5NWVkejA5N25rT3Z0Uk9JWWpkTUpWSzJhc0EtLTJJSGFZeDZzZllqUmFxWFFza2k4a0Z3bnI5TGYyNG5uNjNvMGpVaW1zWWc4VjhLWlRwUGQyN0d6aXlfUkpOTHI0elRHR3BRTTlEQWJsZ1ZxMnZVUHFyc2pGZV83ZVBZaTcwYTh6QnZUZXF2czVvODVvQm15dVZWSg?oc=5",
+    "outlet": "Augsburger Allgemeine",
+    "lang": "de",
+    "published": "2026-12-15T08:46:56Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-16T12:14:30Z"
+ },
+ {
   "id": "t-100",
   "title": "Collision between cars in the San'in Expressway tunnel in Takicho, Izumo City. A male high school student from Hamada...",
   "title_original": "出雲市多伎町の山陰道トンネルで車同士の衝突事故 浜田の男性高校 ...",
@@ -19544,36 +19695,6 @@
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-16T12:14:30Z",
-  "ingested": "2026-12-16T12:14:30Z"
- },
- {
-  "id": "x-f241c9f02d18595f",
-  "title": "Serious traffic accident between Burtenbach and Jettingen: 29-year-old trapped",
-  "summary": "There was a serious collision on the road near the Eberstall junction. A witness is urgently sought. This is what the police know about the accident.",
-  "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-verkehrsunfall-zwischen-burtenbach-und-jettingen-29-j%C3%A4hriger-eingeklemmt/ar-AA2jx3vD",
-  "date": "2026-12-15T00:47:33Z",
-  "first_seen": "2026-12-15T10:07:15Z",
-  "country": "Germany",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "eingeklemmt"
-  ],
-  "lang": "de",
-  "score": 6,
-  "sources": [
-   {
-    "title": "Serious traffic accident between Burtenbach and Jettingen: 29-year-old trapped",
-    "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-verkehrsunfall-zwischen-burtenbach-und-jettingen-29-j%C3%A4hriger-eingeklemmt/ar-AA2jx3vD",
-    "outlet": "Augsburger Allgemeine on MSN",
-    "lang": "de",
-    "published": "2026-12-15T00:47:33Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-16T12:14:30Z"
  },
  {
