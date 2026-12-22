@@ -1,5 +1,66 @@
 [
  {
+  "id": "x-154935f4d9188b57",
+  "title": "Driver extricated after vehicle crashes into Brownsburg building",
+  "summary": "Driver extricated after vehicle crashes into Brownsburg building Current Publishing",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSTZubXdvS0JKSGtJXzllMkRSTUE5THVGNVdVV0U3TjNRdGg2X0lEc01Lei1vTVZUS3lsLWF6MXc0OWFxQTdYTl9saGpYMnhmSDFsRE1MUDBFOWYzSUk0QkJSYW8zandWMGFKenRMNGQ0WjVleXctVzFPMnJTY0xWdGwwNmUwUDBSeGUxYVhHczVmLWFqVjNWX01PTlNhbkFkZW5NLQ?oc=5",
+  "date": "2026-12-22T15:53:49Z",
+  "first_seen": "2026-12-22T16:56:20Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "lang": "en",
+  "score": 10,
+  "sources": [
+   {
+    "title": "Driver extricated after vehicle crashes into Brownsburg building",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSTZubXdvS0JKSGtJXzllMkRSTUE5THVGNVdVV0U3TjNRdGg2X0lEc01Lei1vTVZUS3lsLWF6MXc0OWFxQTdYTl9saGpYMnhmSDFsRE1MUDBFOWYzSUk0QkJSYW8zandWMGFKenRMNGQ0WjVleXctVzFPMnJTY0xWdGwwNmUwUDBSeGUxYVhHczVmLWFqVjNWX01PTlNhbkFkZW5NLQ?oc=5",
+    "outlet": "Current Publishing",
+    "lang": "en",
+    "published": "2026-12-22T15:53:49Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T17:27:32Z"
+ },
+ {
+  "id": "x-41e4dcdf359cac91",
+  "title": "Penghu County car crash leaves driver trapped inside wrecked vehicle",
+  "summary": "Penghu County car crash leaves driver trapped inside wrecked vehicle The Taiwan Times",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc09lTmFOOG5ZMDYyNnFJZzNQb2pRUUZlY19kWElLdk5ZSGRsVVpVei03Wk00VWsxLXJvaWh4NzIxYXRlQTh0RHlGNnJoNzV4VFIyOFZ2d0dZbEdzNXMtbEp6Q2tpcFZWcWJfdS1UYUpuTkZ5Yi1mRXRqTkh1SHVoV1R3OHVSdmY0NFpmWE9tRENEcV9Ec3VQeGJOeG9ub0phNDZ2V3RJOFY?oc=5",
+  "date": "2026-12-22T15:52:08Z",
+  "first_seen": "2026-12-22T16:56:10Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Penghu County car crash leaves driver trapped inside wrecked vehicle",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc09lTmFOOG5ZMDYyNnFJZzNQb2pRUUZlY19kWElLdk5ZSGRsVVpVei03Wk00VWsxLXJvaWh4NzIxYXRlQTh0RHlGNnJoNzV4VFIyOFZ2d0dZbEdzNXMtbEp6Q2tpcFZWcWJfdS1UYUpuTkZ5Yi1mRXRqTkh1SHVoV1R3OHVSdmY0NFpmWE9tRENEcV9Ec3VQeGJOeG9ub0phNDZ2V3RJOFY?oc=5",
+    "outlet": "The Taiwan Times",
+    "lang": "en",
+    "published": "2026-12-22T15:52:08Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T17:27:32Z"
+ },
+ {
   "id": "x-f5310a72987e4037",
   "title": "Serious accident of an MZK bus in Opole. Driver stuck in vehicle (VIDEO)",
   "summary": "Serious accident of an MZK bus in Opole. Driver stuck in vehicle (VIDEO) Straight from Opole Province",
@@ -590,6 +651,37 @@
   "ingested": "2026-12-22T09:31:42Z"
  },
  {
+  "id": "x-fcfa3991dee685a5",
+  "title": "The Valencia Provincial Firefighters Consortium invests 1.1 million euros in extrication tools for traffic accidents",
+  "summary": "The Provincial Firefighters Consortium of Valencia, an organization dependent on the Provincial Council of Valencia, continues to strengthen its material resources with an investment of 1,120,715 euros destined to the acquisition ...",
+  "url": "https://www.elperiodic.com/pvalencia/consorcio-provincial-bomberos-valencia-invierte-millones-euros-herramientas-excarcelacion-para-accidentes-trafico_1108643",
+  "date": "2026-12-22T08:41:00Z",
+  "first_seen": "2026-12-22T16:56:31Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "bomberos",
+   "excarcel"
+  ],
+  "lang": "es",
+  "score": 9,
+  "sources": [
+   {
+    "title": "The Valencia Provincial Firefighters Consortium invests 1.1 million euros in extrication tools for traffic accidents",
+    "url": "https://www.elperiodic.com/pvalencia/consorcio-provincial-bomberos-valencia-invierte-millones-euros-herramientas-excarcelacion-para-accidentes-trafico_1108643",
+    "outlet": "El Periódico de Alicante",
+    "lang": "es",
+    "published": "2026-12-22T08:41:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T17:27:32Z"
+ },
+ {
   "id": "e-290",
   "title": "羅便臣道車禍｜電動車撞穿牆墮樓起火司機亡 一文看事發救援經過",
   "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNNnhVSUFDTkRGS3FiaE9mSGZjeDY4MjZhYVM2Nlp0dU5mSW00Vy1qNWJkQjUtRnZvSzN4aVB2WHZaMDZPR0NOM25va2ZuSUZxMlY3Nnc3b0FKN1l4YUZsQ3JVSUxHSjFoa1d5U0JNeHJZZjRPX3M5Q0gzLWMwVDVORVkwUUJ5b1pTTjB1djVIS1VHS3U2V1dKSXg5LWRsR24xZXdKV05kWFVmLU9iaTQzTGNJaDYzczhkbFotbEs5UGh4RmhCQkwxQnNkSjB3akt4OVNEN0JJRmxCSy0wNHZ2Y1lsZFl6bjBoOXJTZk1JNkVvcGZDY3BaVS1sY3FXMm1hRXpHQm9CTjlsVGxLRzJtRnFTZ3UtX3Nud1BiRmRHdTRJbnowdGNiLVlBUlNUUG1uRzJxOFR1UjRudlZHSU5xV0dLdXlwbmhvTTRKMFN4T3BUbWtvLXA3T0YycFZ0RzlFUFR6ZWxyaDAtRzBpQnlPUEZ3V2s1SzhFR2ZTV0Uxa2NVcFZTOWE2cVliUGJZSEluc0RaSFZZbFhZWENfeGdSbXBhcGlzRHN2STFfbWc2ZHo?oc=5",
@@ -704,6 +796,38 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-22T07:49:59Z",
   "ingested": "2026-12-22T07:49:59Z"
+ },
+ {
+  "id": "x-910b2d0c6b1b0122",
+  "title": "Ferrol Firefighters free a person trapped in their vehicle",
+  "summary": "The Ferrol Firefighters released an injured person after his car overturned at kilometer 2 of the FE-15.",
+  "url": "https://ferrol360.es/los-bomberos-de-ferrol-liberan-a-una-persona-atrapada-en-su-vehiculo/",
+  "date": "2026-12-22T07:05:26Z",
+  "first_seen": "2026-12-22T16:56:31Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad",
+   "bomberos"
+  ],
+  "image": "https://ferrol360.es/wp-content/uploads/2020/06/bomberos-ferrol-camion.jpg",
+  "lang": "es",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Ferrol Firefighters free a person trapped in their vehicle",
+    "url": "https://ferrol360.es/los-bomberos-de-ferrol-liberan-a-una-persona-atrapada-en-su-vehiculo/",
+    "outlet": "Ferrol 360",
+    "lang": "es",
+    "published": "2026-12-22T07:05:26Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T17:27:32Z"
  },
  {
   "id": "t-244",
