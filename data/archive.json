@@ -4409,6 +4409,37 @@
   "ingested": "2026-12-20T13:31:40Z"
  },
  {
+  "id": "x-2b8517d2acb7ae42",
+  "title": "Crash in Aradas causes one minor injury",
+  "summary": "A 26-year-old man was injured following a car crash that occurred late yesterday afternoon, in the parish of Aradas, in Aveiro, next to the Mercadona supermarket. The victim was trapped...",
+  "url": "https://www.diarioaveiro.pt/2026/12/20/despiste-em-aradas-provoca-um-ferido-ligeiro/",
+  "date": "2026-12-20T07:22:00Z",
+  "first_seen": "2026-12-22T02:57:48Z",
+  "country": "Portugal",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "encarcerad"
+  ],
+  "image": "https://www.diarioaveiro.pt/wp-content/uploads/sites/6/2026/12/Despiste-bombeiros-velhos.webp",
+  "lang": "pt",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Crash in Aradas causes one minor injury",
+    "url": "https://www.diarioaveiro.pt/2026/12/20/despiste-em-aradas-provoca-um-ferido-ligeiro/",
+    "outlet": "Diário de Aveiro: O seu jornal de notícias de Aveiro",
+    "lang": "pt",
+    "published": "2026-12-20T07:22:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T03:30:30Z"
+ },
+ {
   "id": "x-5156ac4921aff571",
   "title": "The car ends up upside down in the ditch, trapping two occupants",
   "summary": "Car ends up upside down in the ditch, two occupants trapped StadIndex.nl",
@@ -17422,6 +17453,39 @@
   "ingested": "2026-12-16T12:14:30Z"
  },
  {
+  "id": "x-ec99a22a769561b5",
+  "title": "Fire brigade frees trapped driver",
+  "summary": "Fire brigade frees trapped driver The Sachsen News",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQckVJcjNxc2hkYUlvcExWelpKNTRLbS0xM2ttNUZCbkR5T1QtNUVaVUVzdGROeTFKSTZqcW1peDdoX21TLWJLakZkMjlpeVJUbkk0VHFNLXdZUFF6OWVwQjY0Y3V1S3g3dDc0TTRMMEw0VDE0OVB6dzVVeDJyU2pCM241eFFOWlpNcmN2ZVp6eDlhVVdLX054VXcyVQ?oc=5",
+  "date": "2026-12-15T06:20:00Z",
+  "first_seen": "2026-12-15T08:02:12Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://images.welt.de/6b20dc3af68742fe093ef955/e4db795da4479cc1c430cf885bbfe3c7-master/ci16x9-w1200/feuerwehr-befreit-eingeklemmten-autofahrer",
+  "lang": "de",
+  "score": 12,
+  "sources": [
+   {
+    "title": "Fire brigade frees trapped driver",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQckVJcjNxc2hkYUlvcExWelpKNTRLbS0xM2ttNUZCbkR5T1QtNUVaVUVzdGROeTFKSTZqcW1peDdoX21TLWJLakZkMjlpeVJUbkk0VHFNLXdZUFF6OWVwQjY0Y3V1S3g3dDc0TTRMMEw0VDE0OVB6dzVVeDJyU2pCM241eFFOWlpNcmN2ZVp6eDlhVVdLX054VXcyVQ?oc=5",
+    "outlet": "Die Sachsen News",
+    "lang": "de",
+    "published": "2026-12-15T06:20:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-16T12:14:30Z"
+ },
+ {
   "id": "e-44",
   "title": "Deretan Hoaks Seputar Mobil Listrik, Bikin Gudang Terbakar hingga Urusan Pajak",
   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUVFzTFBoMWtGcjdqTkJnamhUZGJod1B1UFlMd0swbWNtcFhvS2V6QTNBTEJHQm9YclFyeTltRVhYbC1BcWhpcG5MYW1XLTRjOXhFLUlxdTNOTDNhTjVCcV9GbDVVN1ExcEhhNUExNDE1d0hOOWlnN3dNY1RHWUZlYXYxUXcxd3NDOUIxSXluQ0JKWGZfZzRKSFc3Q0VOaFU5SzZ5bnFvbkpwVE5DV25ka3FFRWhzd1Zrc3Zvc0ZJR0dTblnSAbQBQVVfeXFMT25KdW8tU0FiMEJTVmcyVkc3bDRVYzZJMHlFUVRxb2ZIc0tZRWE0bjNZNFlGRmdZV3NWSWx0WjREMXNjeGZ1MGF6dFhzLUFZNkZpZ1Z5OXJrUzVIbWhod1JJSVZoVHdjbGNrOXB4bnFqSFFGbEZqcEstNmNnbzFpLUpPU2F2LXpBQ2tYOGpUM1JReThXSE5XVC1lQ3g3RlU5WkZBUjkwNG81RjVveE94VFp3RUhm?oc=5",
@@ -18799,39 +18863,6 @@
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-16T12:14:30Z",
-  "ingested": "2026-12-16T12:14:30Z"
- },
- {
-  "id": "x-ec99a22a769561b5",
-  "title": "Fire brigade frees trapped driver",
-  "summary": "Two cars collide and a man is seriously injured. What special equipment the fire department could use to help the man.",
-  "url": "https://www.welt.de/regionales/sachsen/article6b20dc3af68742fe093ef955/feuerwehr-befreit-eingeklemmten-autofahrer.html",
-  "date": "2026-12-14T22:20:00Z",
-  "first_seen": "2026-12-15T08:02:12Z",
-  "country": "Germany",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "befreit",
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "image": "https://images.welt.de/6b20dc3af68742fe093ef955/e4db795da4479cc1c430cf885bbfe3c7-master/ci16x9-w1200/feuerwehr-befreit-eingeklemmten-autofahrer",
-  "lang": "de",
-  "score": 12,
-  "sources": [
-   {
-    "title": "Fire brigade frees trapped driver",
-    "url": "https://www.welt.de/regionales/sachsen/article6b20dc3af68742fe093ef955/feuerwehr-befreit-eingeklemmten-autofahrer.html",
-    "outlet": "DIE WELT",
-    "lang": "de",
-    "published": "2026-12-14T22:20:00Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-16T12:14:30Z"
  },
  {
