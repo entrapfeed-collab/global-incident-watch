@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-4987ea354f927d26",
+  "title": "Autostrada A11: incidente con un tir fra Prato est e ovest. Autista incastrato. Traffico in tilt",
+  "summary": "I vigili del Fuoco del Comando di Prato sono intervenuti nella serata di oggi, 22 dicembre 2026, sull’autostrada A11 Firenze Mare, nel tratto che va da Prato Ovest a Prato Est",
+  "url": "https://www.firenzepost.it/2026/12/22/autostrada-a11-incidente-con-un-tir-fra-prato-est-e-ovest-autista-incastrato-traffico-in-tilt/",
+  "date": "2026-12-22T21:17:05Z",
+  "first_seen": "2026-12-22T21:44:35Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat"
+  ],
+  "image": "https://www.firenzepost.it/wp-content/uploads/2026/12/IMG-20261222-WA0011.jpg",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Autostrada A11: incidente con un tir fra Prato est e ovest. Autista incastrato. Traffico in tilt",
+    "url": "https://www.firenzepost.it/2026/12/22/autostrada-a11-incidente-con-un-tir-fra-prato-est-e-ovest-autista-incastrato-traffico-in-tilt/",
+    "outlet": "Firenze Post",
+    "lang": null,
+    "published": "2026-12-22T21:17:05Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T22:22:14Z"
+ },
+ {
   "id": "x-381293aa3d7a8ba4",
   "title": "Collision on the Firenze Mare motorway, truck driver remains stuck in the passenger compartment. Traffic at a standstill",
   "summary": "Collision on the Firenze Mare motorway, truck driver remains stuck in the passenger compartment. Traffic in haywire The Nation",
@@ -15331,6 +15361,37 @@
   "vehicle": "BYD"
  },
  {
+  "id": "x-70722ddee5865b01",
+  "title": "Violent accident à Quévy ce jeudi matin : les pompiers ont dû désincarcérer le conducteur",
+  "summary": "Un violent accident de la circulation s’est produit ce jeudi matin sur la route de Mons-Maubeuge, à Quévy, non loin de l’entreprise Vanheede. Une seule voiture est en cause. Le conducteur a dû être dé ...",
+  "url": "https://www.sudinfo.be/id1242105/article/2026-12-17/violent-accident-quevy-ce-jeudi-matin-les-pompiers-ont-du-desincarcerer-le",
+  "date": "2026-12-17T07:07:00Z",
+  "first_seen": "2026-12-17T14:54:29Z",
+  "country": "Belgium",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "désincarcér",
+   "pompiers"
+  ],
+  "lang": "fr",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Violent accident à Quévy ce jeudi matin : les pompiers ont dû désincarcérer le conducteur",
+    "url": "https://www.sudinfo.be/id1242105/article/2026-12-17/violent-accident-quevy-ce-jeudi-matin-les-pompiers-ont-du-desincarcerer-le",
+    "outlet": "Sudinfo.be",
+    "lang": null,
+    "published": "2026-12-17T07:07:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-17T15:24:48Z"
+ },
+ {
   "id": "t-126",
   "title": "Man Charged After I-80 Tunnel Crash Deaths Enters Not Guilty Pleas",
   "url": "https://www.msn.com/en-in/news/other/tunnel-experts-warn-of-2nd-blast-at-asansol-mine-cite-damaged-ventilation-system-fire-hazard/ar-AA2jMyIw",
@@ -16910,37 +16971,6 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-17T02:26:29Z"
- },
- {
-  "id": "x-70722ddee5865b01",
-  "title": "Violent accident in Quévy this Thursday morning: firefighters had to extricate the driver",
-  "summary": "A violent traffic accident occurred this Thursday morning on the Mons-Maubeuge road, in Quévy, not far from the Vanheede company. Only one car is involved. The driver had to be...",
-  "url": "https://www.sudinfo.be/id1242105/article/2026-12-17/violent-accident-quevy-ce-jeudi-matin-les-pompiers-ont-du-desincarcerer-le",
-  "date": "2026-12-16T17:08:00Z",
-  "first_seen": "2026-12-17T14:54:29Z",
-  "country": "Belgium",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "désincarcér",
-   "pompiers"
-  ],
-  "lang": "fr",
-  "score": 9,
-  "sources": [
-   {
-    "title": "Violent accident in Quévy this Thursday morning: firefighters had to extricate the driver",
-    "url": "https://www.sudinfo.be/id1242105/article/2026-12-17/violent-accident-quevy-ce-jeudi-matin-les-pompiers-ont-du-desincarcerer-le",
-    "outlet": "Sudinfo.be",
-    "lang": "fr",
-    "published": "2026-12-16T17:08:00Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-17T15:24:48Z"
  },
  {
   "id": "e-89",
