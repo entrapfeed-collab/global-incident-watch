@@ -1,5 +1,36 @@
 [
  {
+  "id": "x-39d8e51e9d458847",
+  "title": "Firefighters rescue trapped driver after two-car crash north of New Church",
+  "summary": "Firefighters rescue trapped driver after two-car crash north of New Church Shore Daily News",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX3Y4VkJ2cXNvY2xSeG4wYkwxUkVzOGNJQVRhYWpwSHhTYmJPYmRmUVBMV0ljY0Rtc0cwM2dJcDNSaXR1M0Zra05KSnVYMmJFMnRDYUpxODVmLWpRdUZjMklNVW9LV2xUOXdlUW1SWmJmN0p4T0dFV0RCXzNwUzUyQXU1aGFCUktncmc1MFdIQVJ5djJsWTBKNjFpd3FYWDBidW1GUFU4a1NtLVZ4eElQOGtJY3k3dFFHNlhtSXRMaHB6UUc0ZjFqcXlaeGltbDFWU0JzYWN4NXR4cFk?oc=5",
+  "date": "2026-12-22T10:36:14Z",
+  "first_seen": "2026-12-22T10:52:42Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Firefighters rescue trapped driver after two-car crash north of New Church",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX3Y4VkJ2cXNvY2xSeG4wYkwxUkVzOGNJQVRhYWpwSHhTYmJPYmRmUVBMV0ljY0Rtc0cwM2dJcDNSaXR1M0Zra05KSnVYMmJFMnRDYUpxODVmLWpRdUZjMklNVW9LV2xUOXdlUW1SWmJmN0p4T0dFV0RCXzNwUzUyQXU1aGFCUktncmc1MFdIQVJ5djJsWTBKNjFpd3FYWDBidW1GUFU4a1NtLVZ4eElQOGtJY3k3dFFHNlhtSXRMaHB6UUc0ZjFqcXlaeGltbDFWU0JzYWN4NXR4cFk?oc=5",
+    "outlet": "Shore Daily News",
+    "lang": "en",
+    "published": "2026-12-22T10:36:14Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T11:24:33Z"
+ },
+ {
   "id": "x-e9243cb05f392750",
   "title": "Violent accident near Grimma: BMW crashes into a tree, driver trapped in the car - was alcohol involved?",
   "summary": "Violent accident near Grimma: BMW crashes into a tree, driver trapped in the car - was alcohol involved? DAY24",
@@ -462,6 +493,36 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-22T07:49:59Z",
   "ingested": "2026-12-22T07:49:59Z"
+ },
+ {
+  "id": "x-830d35a539aafe44",
+  "title": "Serious accident in Teltow: 20-year-old trapped in car against house wall",
+  "summary": "On Monday evening, a young woman was trapped between a VW and a house wall on private property in Teltow. She suffered life-threatening injuries and was airlifted to...",
+  "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-in-teltow-20-j%C3%A4hrige-von-auto-an-hauswand-eingeklemmt/ar-AA2k4yaG",
+  "date": "2026-12-22T02:34:14Z",
+  "first_seen": "2026-12-22T10:52:56Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Serious accident in Teltow: 20-year-old trapped in car against house wall",
+    "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-in-teltow-20-j%C3%A4hrige-von-auto-an-hauswand-eingeklemmt/ar-AA2k4yaG",
+    "outlet": "Märkische Allgemeine Zeitung on MSN",
+    "lang": "de",
+    "published": "2026-12-22T02:34:14Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T11:24:33Z"
  },
  {
   "id": "e-265",
