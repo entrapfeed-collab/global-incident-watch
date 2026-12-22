@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-e9243cb05f392750",
+  "title": "Violent accident near Grimma: BMW crashes into a tree, driver trapped in the car - was alcohol involved?",
+  "summary": "Violent accident near Grimma: BMW crashes into a tree, driver trapped in the car - was alcohol involved? DAY24",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSUFpUWhiYUNTYWVnY2N5T2FJWmtmUHRpMEEyQkpacHhvU0Utb2VCdm1nalo5N3JsS2Vwb0JHanNjbkJJQ2tubElrWVdaeTluNkU5LU1uZTFTNnk1UGNfWWZjcXI4SzdubmhKcE9tbmkwb2F4UnNSMEFRYmNXcXlOaTRVT2N1Wm1WMXlBckNfLVVtcGdjYTRreUdWMTY5ckxNSHZWY2JxWWZKRERCUDlqQWl4M2QySm9KSmt2QXlR?oc=5",
+  "date": "2026-12-22T09:45:05Z",
+  "first_seen": "2026-12-22T09:55:03Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Violent accident near Grimma: BMW crashes into a tree, driver trapped in the car - was alcohol involved?",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSUFpUWhiYUNTYWVnY2N5T2FJWmtmUHRpMEEyQkpacHhvU0Utb2VCdm1nalo5N3JsS2Vwb0JHanNjbkJJQ2tubElrWVdaeTluNkU5LU1uZTFTNnk1UGNfWWZjcXI4SzdubmhKcE9tbmkwb2F4UnNSMEFRYmNXcXlOaTRVT2N1Wm1WMXlBckNfLVVtcGdjYTRreUdWMTY5ckxNSHZWY2JxWWZKRERCUDlqQWl4M2QySm9KSmt2QXlR?oc=5",
+    "outlet": "TAG24",
+    "lang": "de",
+    "published": "2026-12-22T09:45:05Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T10:29:34Z"
+ },
+ {
   "id": "x-65c4d3b153c15b01",
   "title": "A driver was rescued after being trapped in his vehicle in an accident on the A-31 as it passed through Villena",
   "summary": "The man suffered various fractures and multiple trauma after the car he was driving, equipped with a trailer, left the road and crashed into a sand slope.",
@@ -460,6 +490,64 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-22T07:49:59Z",
   "ingested": "2026-12-22T07:49:59Z"
+ },
+ {
+  "id": "t-237",
+  "title": "Two accidents in a matter of minutes and traffic gridlock on the Variante: major pile-up in the tunnel",
+  "title_original": "Due incidenti in pochi minuti e traffico in tilt sulla Variante: maxi tamponamento in galleria",
+  "url": "https://www.casertanews.it/cronaca/incidente-stradale/tamponamenti-variante-zona-industriale-galleria-reggia-caserta-traffico.html",
+  "date": "2026-12-22T01:48:00Z",
+  "last_update": "2026-12-22T01:48:00Z",
+  "country": "Italy",
+  "tunnel": "Galleria Reggia",
+  "types": [
+   "crash"
+  ],
+  "lang": "it",
+  "sources": [
+   {
+    "title": "Two accidents in a matter of minutes and traffic gridlock on the Variante: major pile-up in the tunnel",
+    "title_original": "Due incidenti in pochi minuti e traffico in tilt sulla Variante: maxi tamponamento in galleria",
+    "url": "https://www.casertanews.it/cronaca/incidente-stradale/tamponamenti-variante-zona-industriale-galleria-reggia-caserta-traffico.html",
+    "outlet": "CasertaNews",
+    "lang": "it",
+    "published": "2026-12-22T01:48:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-22T10:29:34Z",
+  "ingested": "2026-12-22T10:29:34Z"
+ },
+ {
+  "id": "x-d8b6af80e274529a",
+  "title": "Serious accident in Teltow: Woman trapped by car against house wall",
+  "summary": "On Monday evening, a young woman was trapped between a VW and a house wall on private property in Teltow. She suffered life-threatening injuries and was airlifted to...",
+  "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-in-teltow-frau-von-auto-an-hauswand-eingeklemmt/ar-AA2k4yaG",
+  "date": "2026-12-22T01:37:25Z",
+  "first_seen": "2026-12-22T09:55:03Z",
+  "country": "Switzerland",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Serious accident in Teltow: Woman trapped by car against house wall",
+    "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-in-teltow-frau-von-auto-an-hauswand-eingeklemmt/ar-AA2k4yaG",
+    "outlet": "Märkische Allgemeine Zeitung on MSN",
+    "lang": "de",
+    "published": "2026-12-22T01:37:25Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T10:29:34Z"
  },
  {
   "id": "e-278",
@@ -1020,11 +1108,11 @@
  },
  {
   "id": "t-236",
-  "title": "Vehicle fire in Changwon Tunnel… Full closure in the direction of Changwon",
-  "title_original": "창원터널서 차량 화재…창원 방향 전면 통제",
+  "title": "Car fire inside Changwon Tunnel… Residents evacuated",
+  "title_original": "창원터널 내부 승용차 화재…시민 대피",
   "url": "https://www.etoday.co.kr/news/view/2664128",
   "date": "2026-12-21T17:52:00Z",
-  "last_update": "2026-12-21T20:03:00Z",
+  "last_update": "2026-12-22T00:09:28Z",
   "country": "South Korea",
   "tunnel": "Changwon Tunnel",
   "types": [
@@ -1066,12 +1154,76 @@
     "published": "2026-12-21T18:12:00Z"
    },
    {
+    "title": "Changwon Tunnel Fire December 22, 2026",
+    "title_original": "창원터널 화재 2026년 12월 22일",
+    "url": "https://knnews.co.kr/news/articleView.php?idxno=1558141",
+    "outlet": "경남신문",
+    "lang": "ko",
+    "published": "2026-12-21T18:30:00Z"
+   },
+   {
+    "title": "Vehicle fire extinguished in Changwon Tunnel… Traffic from Gimhae to Changwon is being controlled",
+    "title_original": "창원터널 차량 화재 진화…김해서 창원 방향 통제",
+    "url": "https://news.jkn.co.kr/post/1186477",
+    "outlet": "재경일보",
+    "lang": "ko",
+    "published": "2026-12-21T18:35:00Z"
+   },
+   {
+    "title": "Car fire inside Changwon Tunnel… Residents evacuated",
+    "title_original": "창원터널 내부 승용차 화재…시민 대피",
+    "url": "https://www.yna.co.kr/view/PYH20261222212800052?section=photo%2Findex",
+    "outlet": "연합뉴스",
+    "lang": "ko",
+    "published": "2026-12-21T19:07:00Z"
+   },
+   {
+    "title": "Fire breaks out in a vehicle traveling through the Changwon Tunnel… No casualties reported.",
+    "title_original": "창원터널 운행하던 차량서 불…인명피해 없어",
+    "url": "https://news.lghellovision.net/news/articleView.html?idxno=567075",
+    "outlet": "헬로tv뉴스",
+    "lang": "ko",
+    "published": "2026-12-21T19:13:00Z"
+   },
+   {
+    "title": "Fire in a car traveling inside the Changwon Tunnel… Caused traffic congestion for a while",
+    "title_original": "창원터널 내부 달리던 승용차 불…한 때 교통 정체",
+    "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?key=20261222.99099007466",
+    "outlet": "국제신문",
+    "lang": "ko",
+    "published": "2026-12-21T19:15:00Z"
+   },
+   {
     "title": "Vehicle fire in Changwon Tunnel… Full closure in the direction of Changwon",
     "title_original": "창원터널서 차량 화재…창원 방향 전면 통제",
     "url": "https://www.news1.kr/local/busan-gyeongnam/6395400",
     "outlet": "뉴스1",
     "lang": "ko",
     "published": "2026-12-21T20:03:00Z"
+   },
+   {
+    "title": "Changwon Tunnel (from Gimhae to Changwon), Seongsan-gu, Changwon-si, Gyeongsangnam-do, is currently fully closed due to a vehicle fire.",
+    "title_original": "경상남도 창원시 성산구 창원터널(김해에서 창원방향) 차량화재로 전면통제 중",
+    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=501313",
+    "outlet": "스페셜타임스",
+    "lang": "ko",
+    "published": "2026-12-21T20:40:00Z"
+   },
+   {
+    "title": "Fire in a passenger car traveling in the Changwon direction of the Changwon Tunnel… No casualties",
+    "title_original": "창원터널 창원방향 주행 승용차서 화재…인명피해 없어",
+    "url": "https://www.newspim.com/news/view/20261222001084",
+    "outlet": "뉴스핌",
+    "lang": "ko",
+    "published": "2026-12-21T22:37:00Z"
+   },
+   {
+    "title": "Fire breaks out in a car traveling through Changwon Tunnel in Gyeongsangnam-do… No casualties reported",
+    "title_original": "경남 창원터널 달리던 승용차서 불…인명피해 없어",
+    "url": "https://www.msn.com/ko-kr/news/other/%EA%B2%BD%EB%82%A8-%EC%B0%BD%EC%9B%90%ED%84%B0%EB%84%90-%EB%8B%AC%EB%A6%AC%EB%8D%98-%EC%8A%B9%EC%9A%A9%EC%B0%A8%EC%84%9C-%EB%B6%88-%EC%9D%B8%EB%AA%85%ED%94%BC%ED%95%B4-%EC%97%86%EC%96%B4/ar-AA2k6DAJ",
+    "outlet": "연합뉴스TV on MSN",
+    "lang": "ko",
+    "published": "2026-12-22T00:09:28Z"
    }
   ],
   "feed": "tunnel",
@@ -1480,6 +1632,33 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-21T22:21:50Z"
+ },
+ {
+  "id": "t-238",
+  "title": "DOUBLE ACCIDENT ON THE BYPASS. Major rear-end collision under the tunnel; ambulances on the scene",
+  "title_original": "DOPPIO INCIDENTE SULLA VARIANTE. Maxi tamponamento sotto la galleria, sul posto le ambulanze",
+  "url": "https://casertace.net/doppio-incidente-sulla-variante-maxi-tamponamento-sotto-la-galleria-sul-posto-le-ambulanze/",
+  "date": "2026-12-21T12:33:00Z",
+  "last_update": "2026-12-21T12:33:00Z",
+  "country": "Italy",
+  "types": [
+   "crash"
+  ],
+  "lang": "it",
+  "sources": [
+   {
+    "title": "DOUBLE ACCIDENT ON THE BYPASS. Major rear-end collision under the tunnel; ambulances on the scene",
+    "title_original": "DOPPIO INCIDENTE SULLA VARIANTE. Maxi tamponamento sotto la galleria, sul posto le ambulanze",
+    "url": "https://casertace.net/doppio-incidente-sulla-variante-maxi-tamponamento-sotto-la-galleria-sul-posto-le-ambulanze/",
+    "outlet": "CasertaCE",
+    "lang": "it",
+    "published": "2026-12-21T12:33:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-22T10:29:34Z",
+  "ingested": "2026-12-22T10:29:34Z"
  },
  {
   "id": "e-230",
@@ -17816,6 +17995,39 @@
   "ingested": "2026-12-16T12:14:30Z"
  },
  {
+  "id": "x-b0ca9c594075f78b",
+  "title": "FW Dresden: Traffic accident with two injured, fire brigade frees trapped driver",
+  "summary": "For unknown reasons, a Mazda car and a Skoda car collided with each other. The driver of the Skoda was seriously injured and trapped in his vehicle. The passenger of the Mazda...",
+  "url": "https://www.ad-hoc-news.de/polizeimeldungen/fw-dresden-verkehrsunfall-mit-zwei-verletzten-feuerwehr-befreit-eingeklemmten-fahrer/70673416",
+  "date": "2026-12-15T12:14:00Z",
+  "first_seen": "2026-12-15T05:52:44Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 13,
+  "sources": [
+   {
+    "title": "FW Dresden: Traffic accident with two injured, fire brigade frees trapped driver",
+    "url": "https://www.ad-hoc-news.de/polizeimeldungen/fw-dresden-verkehrsunfall-mit-zwei-verletzten-feuerwehr-befreit-eingeklemmten-fahrer/70673416",
+    "outlet": "FW Dresden: Verkehrsunfall mit zwei Verletzten, Feuerwehr befreit eingeklemmten Fahrer",
+    "lang": "de",
+    "published": "2026-12-15T12:14:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-16T12:14:30Z",
+  "image": "https://mdb.ad-hoc-news.de/bild/bild-2933991_1200_675.webp"
+ },
+ {
   "id": "x-07186cf5a3cc2d50",
   "title": "Rollover crash with children trapped in vehicle, Ypsilanti MI",
   "summary": "Rollover crash with children trapped in vehicle, Ypsilanti MI NewsBreak: Local News & Alerts",
@@ -18737,38 +18949,6 @@
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-16T12:14:30Z",
-  "ingested": "2026-12-16T12:14:30Z"
- },
- {
-  "id": "x-b0ca9c594075f78b",
-  "title": "FW Dresden: Traffic accident with two injured, fire brigade frees trapped driver",
-  "summary": "FW Dresden: Traffic accident with two injured, fire brigade frees trapped driver Press portal",
-  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oQzBpX1pKRndSMWt0RTU5YVN6WXVVS1FTVW9NVkFBRi00SUFkWlZScVFqNkQyN2wzTEVOc1ZKeDNFZlIyU0oxUU9aUV9zcXJlbUQ4em5jb1ExbWhLdl9kZTY2U0UzUQ?oc=5",
-  "date": "2026-12-15T05:25:59Z",
-  "first_seen": "2026-12-15T05:52:44Z",
-  "country": "Germany",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "befreit",
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "lang": "de",
-  "score": 13,
-  "sources": [
-   {
-    "title": "FW Dresden: Traffic accident with two injured, fire brigade frees trapped driver",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oQzBpX1pKRndSMWt0RTU5YVN6WXVVS1FTVW9NVkFBRi00SUFkWlZScVFqNkQyN2wzTEVOc1ZKeDNFZlIyU0oxUU9aUV9zcXJlbUQ4em5jb1ExbWhLdl9kZTY2U0UzUQ?oc=5",
-    "outlet": "Presseportal",
-    "lang": "de",
-    "published": "2026-12-15T05:25:59Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-16T12:14:30Z"
  },
  {
