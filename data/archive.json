@@ -1,5 +1,181 @@
 [
  {
+  "id": "e-288",
+  "title": "香港驚悚車禍！電動車「撞破圍牆」重砸車道 男駕駛慘死",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SUVhjdjN5U09RZ0ZyYWNmYzc2RU1WVHlLVVI3YVJOWDdGQmtYbDJuSmktS2NzcDVuNm5WWElmNUVLRVhnb1R5RElKLWJJX1E?oc=5",
+  "date": "2026-12-22T12:47:00Z",
+  "last_update": "2026-12-22T12:47:00Z",
+  "country": "Hong Kong",
+  "category": "micromobility",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "香港驚悚車禍！電動車「撞破圍牆」重砸車道 男駕駛慘死",
+    "title_original": "香港驚悚車禍！電動車「撞破圍牆」重砸車道 男駕駛慘死",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SUVhjdjN5U09RZ0ZyYWNmYzc2RU1WVHlLVVI3YVJOWDdGQmtYbDJuSmktS2NzcDVuNm5WWElmNUVLRVhnb1R5RElKLWJJX1E?oc=5",
+    "outlet": "TVBS新聞",
+    "lang": "zh",
+    "published": "2026-12-22T12:47:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T13:44:23Z",
+  "ingested": "2026-12-22T13:44:23Z"
+ },
+ {
+  "id": "x-b10c11774642150b",
+  "title": "Serious accident of an MZK bus in Opole. Driver stuck in the vehicle",
+  "summary": "Serious accident of an MZK bus in Opole. Driver stuck in the vehicle Straight from Opolskie",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3J0OS1qS3hrZW5VSjMxUGIwcnlHc1BBbmRHQmF0WnpSOUduVHRlS1c0ZG5DT0doNTh6OUhHNkVsZWFFX09kRFhPYVNjV1lySkx0VEcyekZCZkt3RFk0aElHYm5CQ0IzWl9pMGxtT21jSElrZW9PRWtnc1R1TGN2a29VdHVFZjNvZGZqZG9MeGRudG9ZVGJ4U1NRSnVyY3JXeVVIeGJR?oc=5",
+  "date": "2026-12-22T12:26:57Z",
+  "first_seen": "2026-12-22T13:02:11Z",
+  "country": "Poland",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "zakleszcz"
+  ],
+  "lang": "pl",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Serious accident of an MZK bus in Opole. Driver stuck in the vehicle",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3J0OS1qS3hrZW5VSjMxUGIwcnlHc1BBbmRHQmF0WnpSOUduVHRlS1c0ZG5DT0doNTh6OUhHNkVsZWFFX09kRFhPYVNjV1lySkx0VEcyekZCZkt3RFk0aElHYm5CQ0IzWl9pMGxtT21jSElrZW9PRWtnc1R1TGN2a29VdHVFZjNvZGZqZG9MeGRudG9ZVGJ4U1NRSnVyY3JXeVVIeGJR?oc=5",
+    "outlet": "Prosto z Opolskiego",
+    "lang": "pl",
+    "published": "2026-12-22T12:26:57Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T13:44:23Z"
+ },
+ {
+  "id": "e-282",
+  "title": "Driver Claims Tesla Was Self-Driving In Fatal CHP Crash",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY2tNQVdUVThkNnNRSHlsWEgtM0NTLWZSSU5Ja1VtVWZtMW1KQ2hiYkI3MzNOem9aR283T2RvTXptZU54cUY1azJaMkJfVlNoSEJKeW9SRmtkYWVkb0hTVVBjVno2WVUzYXVBOG14cVVvbno3dndnUTVJd2xyVTFtVjRtMU84ODFPdkxoNnFFTmFJRWczM0lVcEVJc0lNMHfSAacBQVVfeXFMTlBDTm5HX2JqOXNha2cxeDEwSHJ6aGNaOFNJN0pIbXRNUjV5WTJBRVczVGprYm9LNU5lRGJlX2FaQ2NRRmdnZDZRVE9ENW1SejBjdkZuUEhoQktnYmRaRldoYkNfLWRVTWRtUmE4RVYzLUo3Wl9sS3gyX0NTb243WVVxWG9fYmtsYnVoTjYtUWFTc0lDTGp2ZXRQY3NfbFhDY21tcjdkaTg?oc=5",
+  "date": "2026-12-22T12:13:45Z",
+  "last_update": "2026-12-22T12:13:45Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Driver Claims Tesla Was Self-Driving In Fatal CHP Crash",
+    "title_original": "Driver Claims Tesla Was Self-Driving In Fatal CHP Crash",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY2tNQVdUVThkNnNRSHlsWEgtM0NTLWZSSU5Ja1VtVWZtMW1KQ2hiYkI3MzNOem9aR283T2RvTXptZU54cUY1azJaMkJfVlNoSEJKeW9SRmtkYWVkb0hTVVBjVno2WVUzYXVBOG14cVVvbno3dndnUTVJd2xyVTFtVjRtMU84ODFPdkxoNnFFTmFJRWczM0lVcEVJc0lNMHfSAacBQVVfeXFMTlBDTm5HX2JqOXNha2cxeDEwSHJ6aGNaOFNJN0pIbXRNUjV5WTJBRVczVGprYm9LNU5lRGJlX2FaQ2NRRmdnZDZRVE9ENW1SejBjdkZuUEhoQktnYmRaRldoYkNfLWRVTWRtUmE4RVYzLUo3Wl9sS3gyX0NTb243WVVxWG9fYmtsYnVoTjYtUWFTc0lDTGp2ZXRQY3NfbFhDY21tcjdkaTg?oc=5",
+    "outlet": "iHeart",
+    "lang": "en",
+    "published": "2026-12-22T12:13:45Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T13:44:23Z",
+  "ingested": "2026-12-22T13:44:23Z"
+ },
+ {
+  "id": "e-285",
+  "title": "BYD : 320 véhicules fraîchement débarqués touchés par les vagues et les flammes en Espagne",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcUxuTjJUNVV5bHdabTBmRlJyelAwbVJwb2U4cXRxZldxbko5UUlrUkVEVHBYbm8xbF94U040OEpkV3Y5dFFpVDAxSDFJZWNESFB0WkR2OFEzc3hlZjdlQmhLZ0hNOE9scEo5M2d4V2hkWWZmSmRwb0MtQWJnNTUzUlJNMjdJV1k5c0tISE1VSDNzeVJkb3ZWWDAyV0g5a3VQTFB1bU9EdG5aOG95TUM5YUtWVjdmWW9heWdfdExKbm5FYUdERnY4ZlV4a2EyblJya1hVNnhRZmFzekxHZ1JpaVQ5Nm5zNTJNcGQ1Y083ZUd0dw?oc=5",
+  "date": "2026-12-22T12:07:00Z",
+  "last_update": "2026-12-22T12:07:00Z",
+  "country": "France",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "fr",
+  "sources": [
+   {
+    "title": "BYD : 320 véhicules fraîchement débarqués touchés par les vagues et les flammes en Espagne",
+    "title_original": "BYD : 320 véhicules fraîchement débarqués touchés par les vagues et les flammes en Espagne",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcUxuTjJUNVV5bHdabTBmRlJyelAwbVJwb2U4cXRxZldxbko5UUlrUkVEVHBYbm8xbF94U040OEpkV3Y5dFFpVDAxSDFJZWNESFB0WkR2OFEzc3hlZjdlQmhLZ0hNOE9scEo5M2d4V2hkWWZmSmRwb0MtQWJnNTUzUlJNMjdJV1k5c0tISE1VSDNzeVJkb3ZWWDAyV0g5a3VQTFB1bU9EdG5aOG95TUM5YUtWVjdmWW9heWdfdExKbm5FYUdERnY4ZlV4a2EyblJya1hVNnhRZmFzekxHZ1JpaVQ5Nm5zNTJNcGQ1Y083ZUd0dw?oc=5",
+    "outlet": "Les Numériques",
+    "lang": "fr",
+    "published": "2026-12-22T12:07:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T13:44:23Z",
+  "ingested": "2026-12-22T13:44:23Z"
+ },
+ {
+  "id": "e-286",
+  "title": "Mareggiata e incendio in Spagna: 320 BYD danneggiate, 255 coinvolte nelle fiamme",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWHlsU2ZYdmhtSUdpdlRSNE5wdGVYSVlmOVpDZGVjbmFoSXBLLWp0MUJXdWluUWxNY0c4WTVxTUpZVFpJM1lvaXF2UHpBQ0ZNTDhSX212T1h1QWFielpuSWRoRkhBenJpclEzUVo2RHI4VU8xajg5a0dQdmJuY181YVkzMkFlRDNQN0Vrd2prcF96WV9kU3FXUXF2TWJGbVNUcGR5R09qdFlmUWs?oc=5",
+  "date": "2026-12-22T11:49:28Z",
+  "last_update": "2026-12-22T11:49:28Z",
+  "country": "Italy",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "it",
+  "sources": [
+   {
+    "title": "Mareggiata e incendio in Spagna: 320 BYD danneggiate, 255 coinvolte nelle fiamme",
+    "title_original": "Mareggiata e incendio in Spagna: 320 BYD danneggiate, 255 coinvolte nelle fiamme",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWHlsU2ZYdmhtSUdpdlRSNE5wdGVYSVlmOVpDZGVjbmFoSXBLLWp0MUJXdWluUWxNY0c4WTVxTUpZVFpJM1lvaXF2UHpBQ0ZNTDhSX212T1h1QWFielpuSWRoRkhBenJpclEzUVo2RHI4VU8xajg5a0dQdmJuY181YVkzMkFlRDNQN0Vrd2prcF96WV9kU3FXUXF2TWJGbVNUcGR5R09qdFlmUWs?oc=5",
+    "outlet": "Autoblog",
+    "lang": "it",
+    "published": "2026-12-22T11:49:28Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T13:44:23Z",
+  "ingested": "2026-12-22T13:44:23Z"
+ },
+ {
+  "id": "x-42266396e09d0a02",
+  "title": "🚨Crashed into a mound of earth at high speed: Fire brigade frees driver from wreckage Serious accident on the A6 in the direction of Heilbronn: A...",
+  "summary": "🚨Crashed into a mound of earth at high speed: Fire brigade frees driver from wreckage Serious accident on the A6 in the direction of Heilbronn: A Mercedes C63 AMG came off the road on Tuesday in the area of ​​the B2 exit in the direction of Roth. The W Instagram",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FcWVyMFdXNXNrR3hNSnVmWE9vWk1CU2ZkQV9lUXZ5TGs2SzFwM0c0OGZYWnVSMXNBN0xHckt3eW1IVU9oc1JGbTczQkNuR2tGcnc?oc=5",
+  "date": "2026-12-22T11:19:07Z",
+  "first_seen": "2026-12-22T13:02:01Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "🚨Crashed into a mound of earth at high speed: Fire brigade frees driver from wreckage Serious accident on the A6 in the direction of Heilbronn: A...",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FcWVyMFdXNXNrR3hNSnVmWE9vWk1CU2ZkQV9lUXZ5TGs2SzFwM0c0OGZYWnVSMXNBN0xHckt3eW1IVU9oc1JGbTczQkNuR2tGcnc?oc=5",
+    "outlet": "Instagram",
+    "lang": "de",
+    "published": "2026-12-22T11:19:07Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T13:44:23Z"
+ },
+ {
   "id": "x-3702f728059f528f",
   "title": "MZK bus accident on ul. Sosnkowski in Opole. Four people injured, the driver stuck",
   "summary": "MZK bus accident on ul. Sosnkowski in Opole. Four people injured, driver stuck 24Opole",
@@ -28,6 +204,38 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-22T12:24:52Z"
+ },
+ {
+  "id": "x-c5797e0aefdfa497",
+  "title": "Serious accident near Nerchau: Fire brigade frees trapped man - LVZ",
+  "summary": "Serious accident near Nerchau: Fire brigade frees trapped man LVZ - Leipziger Volkszeitung",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVkMzNUZYZTItYnQ2dk0yU1Vfdjl5OVpLT3VYM1VaLUVBZFBUSXB0aTZ6eWJjYng1VmZMazIyd3Y4cWVlTDR5RlVmSEFwcmxHdXBGdVBYY3pKSWUyRXI1bkR6SFNkQUhuaUJOVHhzZENqSm1TYjFYV3lNdEhNbmhmanl4M3BRRll4MXU0d0ozN3BJc3hVV0N1Sm9qRkJNejJFd2I1R1h3NjJnQ09KYmdCdlVGdFR4SUJtRlZaRVpRNV9iTEZ3YW9SQ1NydzdSb1ZkdWZ2aE5pdUTSAfQBQVVfeXFMT2xPckZweTJ4YXlVWDd0VTZRQjNEUzBWWWJ3V1NYbk9GRW5hLWVPaDlzYmxPQlNjNy1kZXRkLU13ajNhaVRnN05DY25WcGJyTUtPZ1ZZU3ByenN2T3pURmJuaXZPRUp4bjhzS1JZMXFhLVFjREhWdG1ETldCRk4yRjBiVThNdHR6b1A3amhueGUzbHY3enN3N3NIZEo4c3JUYV84enNVZDh1TThkSGlEcHBtR3ItOFdlbXRNOGMzRHpSZzU4aXIzME5McWFLNy1COGFCVjZmWk9BU0RxYXYtN3l4QUNNMmdTUzBQX1BkVE1RRzlNSA?oc=5",
+  "date": "2026-12-22T10:58:04Z",
+  "first_seen": "2026-12-22T13:02:03Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 11,
+  "sources": [
+   {
+    "title": "Serious accident near Nerchau: Fire brigade frees trapped man - LVZ",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVkMzNUZYZTItYnQ2dk0yU1Vfdjl5OVpLT3VYM1VaLUVBZFBUSXB0aTZ6eWJjYng1VmZMazIyd3Y4cWVlTDR5RlVmSEFwcmxHdXBGdVBYY3pKSWUyRXI1bkR6SFNkQUhuaUJOVHhzZENqSm1TYjFYV3lNdEhNbmhmanl4M3BRRll4MXU0d0ozN3BJc3hVV0N1Sm9qRkJNejJFd2I1R1h3NjJnQ09KYmdCdlVGdFR4SUJtRlZaRVpRNV9iTEZ3YW9SQ1NydzdSb1ZkdWZ2aE5pdUTSAfQBQVVfeXFMT2xPckZweTJ4YXlVWDd0VTZRQjNEUzBWWWJ3V1NYbk9GRW5hLWVPaDlzYmxPQlNjNy1kZXRkLU13ajNhaVRnN05DY25WcGJyTUtPZ1ZZU3ByenN2T3pURmJuaXZPRUp4bjhzS1JZMXFhLVFjREhWdG1ETldCRk4yRjBiVThNdHR6b1A3amhueGUzbHY3enN3N3NIZEo4c3JUYV84enNVZDh1TThkSGlEcHBtR3ItOFdlbXRNOGMzRHpSZzU4aXIzME5McWFLNy1COGFCVjZmWk9BU0RxYXYtN3l4QUNNMmdTUzBQX1BkVE1RRzlNSA?oc=5",
+    "outlet": "LVZ - Leipziger Volkszeitung",
+    "lang": "de",
+    "published": "2026-12-22T10:58:04Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T13:44:23Z"
  },
  {
   "id": "x-39d8e51e9d458847",
@@ -61,6 +269,63 @@
   "ingested": "2026-12-22T11:24:33Z"
  },
  {
+  "id": "e-293",
+  "title": "羅便臣道車禍｜電動車撞牆前亮煞車燈 李耀培：未必代表已踩迫力",
+  "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNNHVwcXlkR0lHU1JXaE42eGdoMDJRa1NBRGpZRWhvRmY0SGdLaDZIQzFRVjJOY05RYVRxRkN5dU90OEZvbmJLd3Z3SjdNTjVqMmFvN01LRkNhMFVpZW96VFNsRmRVdHhBRzdRV0JMdkRnbVl4TnBjZlh2Z2FodURsWHNpaXBSbkhLbmxvWEtVcXlOZ1B6TDRWcDl4aEdwMTZmV2pVM2E4YUpjZlZIcUoxWlNCOXJIenJ4bWdJekUtN2Mza1gzZzJpNmQ0T29QN0VlZEFRdmlmcEVKaGhvZU0yek9GOXRiaWhwRGtUSFRabGhrdXNvcFdkWV9lM2pjNnFzalVpNEtBTEYyT1hibDdYQm8zejlYbnZlbktGUWRxU25ISEtlTHNONzc5Ujh2MTVfY3F3Sk5CZkZIX1lBZ3lzTzA4MF9iM2tST2NDRzVmSVA1Y2Iydnp2VFFXaTB2ZXFXQ2phRXZBUTVBblZkTV9IOFdDbkpxTlcycHBXYlpNMEd2akpOLTB1VDlaREljbGpFbUx4SVdDYWFtSlpBWC1NRHAwbDA2UQ?oc=5",
+  "date": "2026-12-22T10:32:21Z",
+  "last_update": "2026-12-22T10:32:21Z",
+  "country": "Hong Kong",
+  "category": "micromobility",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "羅便臣道車禍｜電動車撞牆前亮煞車燈 李耀培：未必代表已踩迫力",
+    "title_original": "羅便臣道車禍｜電動車撞牆前亮煞車燈 李耀培：未必代表已踩迫力",
+    "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNNHVwcXlkR0lHU1JXaE42eGdoMDJRa1NBRGpZRWhvRmY0SGdLaDZIQzFRVjJOY05RYVRxRkN5dU90OEZvbmJLd3Z3SjdNTjVqMmFvN01LRkNhMFVpZW96VFNsRmRVdHhBRzdRV0JMdkRnbVl4TnBjZlh2Z2FodURsWHNpaXBSbkhLbmxvWEtVcXlOZ1B6TDRWcDl4aEdwMTZmV2pVM2E4YUpjZlZIcUoxWlNCOXJIenJ4bWdJekUtN2Mza1gzZzJpNmQ0T29QN0VlZEFRdmlmcEVKaGhvZU0yek9GOXRiaWhwRGtUSFRabGhrdXNvcFdkWV9lM2pjNnFzalVpNEtBTEYyT1hibDdYQm8zejlYbnZlbktGUWRxU25ISEtlTHNONzc5Ujh2MTVfY3F3Sk5CZkZIX1lBZ3lzTzA4MF9iM2tST2NDRzVmSVA1Y2Iydnp2VFFXaTB2ZXFXQ2phRXZBUTVBblZkTV9IOFdDbkpxTlcycHBXYlpNMEd2akpOLTB1VDlaREljbGpFbUx4SVdDYWFtSlpBWC1NRHAwbDA2UQ?oc=5",
+    "outlet": "香港01",
+    "lang": "zh",
+    "published": "2026-12-22T10:32:21Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T13:44:23Z",
+  "ingested": "2026-12-22T13:44:23Z"
+ },
+ {
+  "id": "e-283",
+  "title": "Großbrand im spanischen Hafen: Hunderte BYD-Autos brennen – Ursache noch unklar",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTWFfWVRXZGhLZm1GTzk4b2REdjFtYnkzbUxPY1BGQjJTdVZSUTdWUTJmbHF1UE5nenRSU1V0amp4WTc3Zzd2T0R3d0wtaTRTRV80eFhBVDJxeVBJTXFUSXg5RUJTU3VDWGEzeW1MQkpsWEJORm5FOVdRS3hENElZWWl6TlFOcW0tSTFVZGduVTRBNTd3U2hhaHZxWUFoUQ?oc=5",
+  "date": "2026-12-22T10:25:08Z",
+  "last_update": "2026-12-22T10:25:08Z",
+  "country": "Germany",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Großbrand im spanischen Hafen: Hunderte BYD-Autos brennen – Ursache noch unklar",
+    "title_original": "Großbrand im spanischen Hafen: Hunderte BYD-Autos brennen – Ursache noch unklar",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTWFfWVRXZGhLZm1GTzk4b2REdjFtYnkzbUxPY1BGQjJTdVZSUTdWUTJmbHF1UE5nenRSU1V0amp4WTc3Zzd2T0R3d0wtaTRTRV80eFhBVDJxeVBJTXFUSXg5RUJTU3VDWGEzeW1MQkpsWEJORm5FOVdRS3hENElZWWl6TlFOcW0tSTFVZGduVTRBNTd3U2hhaHZxWUFoUQ?oc=5",
+    "outlet": "Joyn",
+    "lang": "de",
+    "published": "2026-12-22T10:25:08Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T13:44:23Z",
+  "ingested": "2026-12-22T13:44:23Z"
+ },
+ {
   "id": "x-e9243cb05f392750",
   "title": "Violent accident near Grimma: BMW crashes into a tree, driver trapped in the car - was alcohol involved?",
   "summary": "Violent accident near Grimma: BMW crashes into a tree, driver trapped in the car - was alcohol involved? DAY24",
@@ -89,6 +354,119 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-22T10:29:34Z"
+ },
+ {
+  "id": "e-289",
+  "title": "罕見意外｜中國製電動車MIFA7半山失事 撞冧車場圍牆直墮20米起火司機不治",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2MXpsUU1sQnQ4WnU2c2lBS2pVUnV5Z3VuOVpDMVNrTnJGX2w5a25KbHJxT2FOZEZLN3dEazBuNHNOX21vTEpGcklacGFTT1BrdFRn?oc=5",
+  "date": "2026-12-22T09:33:27Z",
+  "last_update": "2026-12-22T09:33:27Z",
+  "country": "Taiwan",
+  "category": "micromobility",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "罕見意外｜中國製電動車MIFA7半山失事 撞冧車場圍牆直墮20米起火司機不治",
+    "title_original": "罕見意外｜中國製電動車MIFA7半山失事 撞冧車場圍牆直墮20米起火司機不治",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2MXpsUU1sQnQ4WnU2c2lBS2pVUnV5Z3VuOVpDMVNrTnJGX2w5a25KbHJxT2FOZEZLN3dEazBuNHNOX21vTEpGcklacGFTT1BrdFRn?oc=5",
+    "outlet": "追光者 Pulse HK News",
+    "lang": "zh",
+    "published": "2026-12-22T09:33:27Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T13:44:23Z",
+  "ingested": "2026-12-22T13:44:23Z"
+ },
+ {
+  "id": "e-292",
+  "title": "聽▶︎港聞｜電動車撞牆衝落羅便臣道起火 險砸小巴／是日冬至／政府預告過關高峰｜2026年12月22日",
+  "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxOdDVXNE40QlVBcVBFTEpDX0ctUDlyLWtoY20tajc3T1dfWDJrbVhNelhlVDJSbjJGcXhlelB2TkdvcFFJendwcWxyRkhfLXVucUw3X2psbThWZkJaWFdZZk5lV3lzc0pXWTR4TDlxWEhzSnVCa1o5YU94RTBBX2xGU0M5NGhMMXR1U2Fsc2RKeGVQNkVZLWo5T2VFUWtWNkk2X2wzRFJtYzJZV3N2YnphMjYxRFBYTkFIUWRvamVxaHdVM3F1STRXUHF3SGJyaW5NQThOUGQ3Q3BiNHNHYlljM3R4NTQySldMU0NCeU5WaG5rTmljbFFrYmJMNnpGU1JGODEtNzlSTjlqZ3N4ZjNyU2ZWWFVnMGgzZ0VVVVBfemJSWVVUcmVxU281QlFBalkybzVKNkVKQXF6YXJjeGlkMGZlWHFsdFU3V25JYU1DRm5kc0VIUE04NmJ3MWdDVVNlS21XZ2ZHZEJaMnp0V1V0NWNmNkxWN3RzT0tmSkFBbDV2RlFhQ0wtbmVIYUZmTXh5Mkp6MFdFOHJZQ2Rtb1ZjaWFDVDdEcmFHdHJsWHVsUzUwYmRZbk9fZ2xOVW1UZnhaX2tfM19zaDlyOFQ1UU40cGJWS0pwNzdOZTBMWm03dzI2ZmpPQlBZNGpOdzFlQ0YyMDdGV1V3?oc=5",
+  "date": "2026-12-22T09:15:00Z",
+  "last_update": "2026-12-22T09:15:00Z",
+  "country": "Taiwan",
+  "category": "micromobility",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "聽▶︎港聞｜電動車撞牆衝落羅便臣道起火 險砸小巴／是日冬至／政府預告過關高峰｜2026年12月22日",
+    "title_original": "聽▶︎港聞｜電動車撞牆衝落羅便臣道起火 險砸小巴／是日冬至／政府預告過關高峰｜2026年12月22日",
+    "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxOdDVXNE40QlVBcVBFTEpDX0ctUDlyLWtoY20tajc3T1dfWDJrbVhNelhlVDJSbjJGcXhlelB2TkdvcFFJendwcWxyRkhfLXVucUw3X2psbThWZkJaWFdZZk5lV3lzc0pXWTR4TDlxWEhzSnVCa1o5YU94RTBBX2xGU0M5NGhMMXR1U2Fsc2RKeGVQNkVZLWo5T2VFUWtWNkk2X2wzRFJtYzJZV3N2YnphMjYxRFBYTkFIUWRvamVxaHdVM3F1STRXUHF3SGJyaW5NQThOUGQ3Q3BiNHNHYlljM3R4NTQySldMU0NCeU5WaG5rTmljbFFrYmJMNnpGU1JGODEtNzlSTjlqZ3N4ZjNyU2ZWWFVnMGgzZ0VVVVBfemJSWVVUcmVxU281QlFBalkybzVKNkVKQXF6YXJjeGlkMGZlWHFsdFU3V25JYU1DRm5kc0VIUE04NmJ3MWdDVVNlS21XZ2ZHZEJaMnp0V1V0NWNmNkxWN3RzT0tmSkFBbDV2RlFhQ0wtbmVIYUZmTXh5Mkp6MFdFOHJZQ2Rtb1ZjaWFDVDdEcmFHdHJsWHVsUzUwYmRZbk9fZ2xOVW1UZnhaX2tfM19zaDlyOFQ1UU40cGJWS0pwNzdOZTBMWm03dzI2ZmpPQlBZNGpOdzFlQ0YyMDdGV1V3?oc=5",
+    "outlet": "TVB",
+    "lang": "zh",
+    "published": "2026-12-22T09:15:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T13:44:23Z",
+  "ingested": "2026-12-22T13:44:23Z"
+ },
+ {
+  "id": "e-287",
+  "title": "BYD perde cerca de 320 carros de uma remessa após ondas e incêndio; outros 4.150 ainda não têm avaliação de danos por água salgada",
+  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMHUxLWFHQ3o3ak10UWZpQUdrYmdZQXJHQkFmV0dnNFlJVjZ5b0t6V2FZbkVMUHZQRnNkU0h2RlVlRjBqUGVHbC1JODc3NTdjbjVjTlAzSzA3cG5NY1lLRVZaMjRyUVpJaElpSFhZdkY3RGdTOTh6OHBpVGhOdHZ2cGVfLU9uU1psbUx6cURuQnVsRUM1R2x4a2N5aDhacm9Jd0lYVWpUYThwQUotMl8tRWgzZWkyNFNXNnh6YzVkT2lzWEwzbWt6bnpVS0xRbkdnN29haGhPSjduSlliOFZZLWlEYTZWNG5la3k5Nm8wNXVTWTNZNWNtMHdjRndyQQ?oc=5",
+  "date": "2026-12-22T09:00:24Z",
+  "last_update": "2026-12-22T09:00:24Z",
+  "country": "Brazil",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "pt",
+  "sources": [
+   {
+    "title": "BYD perde cerca de 320 carros de uma remessa após ondas e incêndio; outros 4.150 ainda não têm avaliação de danos por água salgada",
+    "title_original": "BYD perde cerca de 320 carros de uma remessa após ondas e incêndio; outros 4.150 ainda não têm avaliação de danos por água salgada",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMHUxLWFHQ3o3ak10UWZpQUdrYmdZQXJHQkFmV0dnNFlJVjZ5b0t6V2FZbkVMUHZQRnNkU0h2RlVlRjBqUGVHbC1JODc3NTdjbjVjTlAzSzA3cG5NY1lLRVZaMjRyUVpJaElpSFhZdkY3RGdTOTh6OHBpVGhOdHZ2cGVfLU9uU1psbUx6cURuQnVsRUM1R2x4a2N5aDhacm9Jd0lYVWpUYThwQUotMl8tRWgzZWkyNFNXNnh6YzVkT2lzWEwzbWt6bnpVS0xRbkdnN29haGhPSjduSlliOFZZLWlEYTZWNG5la3k5Nm8wNXVTWTNZNWNtMHdjRndyQQ?oc=5",
+    "outlet": "Notícias Automotivas",
+    "lang": "pt",
+    "published": "2026-12-22T09:00:24Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T13:44:23Z",
+  "ingested": "2026-12-22T13:44:23Z"
+ },
+ {
+  "id": "e-291",
+  "title": "香港羅便臣道車禍 電動車突然從天而降 撞毀小巴車頭",
+  "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxOOXdMYnBfWldVWHJ1U29raXg5THZUVVQtWGdqR0JPT0dwdW9YY2pySHdTTm9CNXRVMl9wTG1OV01KM2p3UklHR0dZb2x0bVJXS3RGaEdrS1BtSEdoWUpDT0Z0TXAwY3hHbDk4dk1wVUpSaXl1Zld1emNGVGl3ZlVPOHBWbWc0anA2TzdvQjc1QWZ4MVBvUVVhY2ZaczFpb0V4dWVPbS14emlhY2FoZmFBVl9JWkdPMW13TDFzWlJUeFkxTXRTbW5TWFE0U2pJV0lhNTdXc2hWb0p5TW1WbzJsU2VDTHd5ZXFUUm9hT085ckFxd2JLemJ5d19HdWU5QnFZeElPZjFyYVNLZ1U2WDdWSnJIcmM5ZV96OTY4Zms1dTR6dW1uWktVbHk3c0JqNHdjTzhuZkkwZWVvdzFmNmF1c2xIV1F3SERzUnkyX1J0YmdCRnEyT0U2c2NlQUNyS0t1NnMwUDdYNm9uazJBc0liV19QMFdJZmFVd2YwaDZ0MHlhV0g2Nm9PTDJKQnYtWWV5VlpFaVRkNlR5UGc0NWxoYnR2VjFMX1RnTndPT2RsYzctNTg5NXZTT3BlbTVDaXBHM0xCWlJmZWlQcXBZSFNtNFdLT0NHMXYtb20xWTE0WDVsbF9wcmx2NHFhckR0Q2l0eVVQbHlJY2NuVlpkWFdWTnB6SHk?oc=5",
+  "date": "2026-12-22T08:52:00Z",
+  "last_update": "2026-12-22T08:52:00Z",
+  "country": "Hong Kong",
+  "category": "micromobility",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "香港羅便臣道車禍 電動車突然從天而降 撞毀小巴車頭",
+    "title_original": "香港羅便臣道車禍 電動車突然從天而降 撞毀小巴車頭",
+    "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxOOXdMYnBfWldVWHJ1U29raXg5THZUVVQtWGdqR0JPT0dwdW9YY2pySHdTTm9CNXRVMl9wTG1OV01KM2p3UklHR0dZb2x0bVJXS3RGaEdrS1BtSEdoWUpDT0Z0TXAwY3hHbDk4dk1wVUpSaXl1Zld1emNGVGl3ZlVPOHBWbWc0anA2TzdvQjc1QWZ4MVBvUVVhY2ZaczFpb0V4dWVPbS14emlhY2FoZmFBVl9JWkdPMW13TDFzWlJUeFkxTXRTbW5TWFE0U2pJV0lhNTdXc2hWb0p5TW1WbzJsU2VDTHd5ZXFUUm9hT085ckFxd2JLemJ5d19HdWU5QnFZeElPZjFyYVNLZ1U2WDdWSnJIcmM5ZV96OTY4Zms1dTR6dW1uWktVbHk3c0JqNHdjTzhuZkkwZWVvdzFmNmF1c2xIV1F3SERzUnkyX1J0YmdCRnEyT0U2c2NlQUNyS0t1NnMwUDdYNm9uazJBc0liV19QMFdJZmFVd2YwaDZ0MHlhV0g2Nm9PTDJKQnYtWWV5VlpFaVRkNlR5UGc0NWxoYnR2VjFMX1RnTndPT2RsYzctNTg5NXZTT3BlbTVDaXBHM0xCWlJmZWlQcXBZSFNtNFdLT0NHMXYtb20xWTE0WDVsbF9wcmx2NHFhckR0Q2l0eVVQbHlJY2NuVlpkWFdWTnB6SHk?oc=5",
+    "outlet": "堅料網",
+    "lang": "zh",
+    "published": "2026-12-22T08:52:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T13:44:23Z",
+  "ingested": "2026-12-22T13:44:23Z"
  },
  {
   "id": "x-65c4d3b153c15b01",
@@ -120,6 +498,62 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-22T09:31:42Z"
+ },
+ {
+  "id": "e-290",
+  "title": "羅便臣道車禍｜電動車撞穿牆墮樓起火司機亡 一文看事發救援經過",
+  "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNNnhVSUFDTkRGS3FiaE9mSGZjeDY4MjZhYVM2Nlp0dU5mSW00Vy1qNWJkQjUtRnZvSzN4aVB2WHZaMDZPR0NOM25va2ZuSUZxMlY3Nnc3b0FKN1l4YUZsQ3JVSUxHSjFoa1d5U0JNeHJZZjRPX3M5Q0gzLWMwVDVORVkwUUJ5b1pTTjB1djVIS1VHS3U2V1dKSXg5LWRsR24xZXdKV05kWFVmLU9iaTQzTGNJaDYzczhkbFotbEs5UGh4RmhCQkwxQnNkSjB3akt4OVNEN0JJRmxCSy0wNHZ2Y1lsZFl6bjBoOXJTZk1JNkVvcGZDY3BaVS1sY3FXMm1hRXpHQm9CTjlsVGxLRzJtRnFTZ3UtX3Nud1BiRmRHdTRJbnowdGNiLVlBUlNUUG1uRzJxOFR1UjRudlZHSU5xV0dLdXlwbmhvTTRKMFN4T3BUbWtvLXA3T0YycFZ0RzlFUFR6ZWxyaDAtRzBpQnlPUEZ3V2s1SzhFR2ZTV0Uxa2NVcFZTOWE2cVliUGJZSEluc0RaSFZZbFhZWENfeGdSbXBhcGlzRHN2STFfbWc2ZHo?oc=5",
+  "date": "2026-12-22T08:32:37Z",
+  "last_update": "2026-12-22T08:32:37Z",
+  "country": "Taiwan",
+  "category": "micromobility",
+  "types": [
+   "post-crash fire"
+  ],
+  "primary_type": "post-crash fire",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "羅便臣道車禍｜電動車撞穿牆墮樓起火司機亡 一文看事發救援經過",
+    "title_original": "羅便臣道車禍｜電動車撞穿牆墮樓起火司機亡 一文看事發救援經過",
+    "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNNnhVSUFDTkRGS3FiaE9mSGZjeDY4MjZhYVM2Nlp0dU5mSW00Vy1qNWJkQjUtRnZvSzN4aVB2WHZaMDZPR0NOM25va2ZuSUZxMlY3Nnc3b0FKN1l4YUZsQ3JVSUxHSjFoa1d5U0JNeHJZZjRPX3M5Q0gzLWMwVDVORVkwUUJ5b1pTTjB1djVIS1VHS3U2V1dKSXg5LWRsR24xZXdKV05kWFVmLU9iaTQzTGNJaDYzczhkbFotbEs5UGh4RmhCQkwxQnNkSjB3akt4OVNEN0JJRmxCSy0wNHZ2Y1lsZFl6bjBoOXJTZk1JNkVvcGZDY3BaVS1sY3FXMm1hRXpHQm9CTjlsVGxLRzJtRnFTZ3UtX3Nud1BiRmRHdTRJbnowdGNiLVlBUlNUUG1uRzJxOFR1UjRudlZHSU5xV0dLdXlwbmhvTTRKMFN4T3BUbWtvLXA3T0YycFZ0RzlFUFR6ZWxyaDAtRzBpQnlPUEZ3V2s1SzhFR2ZTV0Uxa2NVcFZTOWE2cVliUGJZSEluc0RaSFZZbFhZWENfeGdSbXBhcGlzRHN2STFfbWc2ZHo?oc=5",
+    "outlet": "香港01",
+    "lang": "zh",
+    "published": "2026-12-22T08:32:37Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T13:44:23Z",
+  "ingested": "2026-12-22T13:44:23Z"
+ },
+ {
+  "id": "e-294",
+  "title": "구미소방서, 전기자동차 화재예방 안전수칙 준수 당부",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvcXJpMHNBOXJod083eDNxX1NtOW1lb1ZaNWZkR0Z1TXZ2NWRLRW15RzJNaThuQ3pNRUhudTg3TlZ2WVVmaWZ3QkdVSm5Ta2NQaFFUT19lLW9jMmdUaU50X3NQTHdTTmtpbXlaXy1n0gFyQVVfeXFMTUR5eWViS1Y2YVRMMmltQ3BwbFpxSnEzVXY0eVItajRzVlAzYmtiZ3NsTndZY0dpM1VvNGdOTTJVSlJpYnppdHdZVEtYREV5YV9LWlM1SThOWFR1Yld6bUw0S3lVcU13eFZaQkhUNGpnME93?oc=5",
+  "date": "2026-12-22T07:55:46Z",
+  "last_update": "2026-12-22T07:55:46Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "구미소방서, 전기자동차 화재예방 안전수칙 준수 당부",
+    "title_original": "구미소방서, 전기자동차 화재예방 안전수칙 준수 당부",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvcXJpMHNBOXJod083eDNxX1NtOW1lb1ZaNWZkR0Z1TXZ2NWRLRW15RzJNaThuQ3pNRUhudTg3TlZ2WVVmaWZ3QkdVSm5Ta2NQaFFUT19lLW9jMmdUaU50X3NQTHdTTmtpbXlaXy1n0gFyQVVfeXFMTUR5eWViS1Y2YVRMMmltQ3BwbFpxSnEzVXY0eVItajRzVlAzYmtiZ3NsTndZY0dpM1VvNGdOTTJVSlJpYnppdHdZVEtYREV5YV9LWlM1SThOWFR1Yld6bUw0S3lVcU13eFZaQkhUNGpnME93?oc=5",
+    "outlet": "엔디엔뉴스",
+    "lang": "ko",
+    "published": "2026-12-22T07:55:46Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T13:44:23Z",
+  "ingested": "2026-12-22T13:44:23Z"
  },
  {
   "id": "e-262",
@@ -204,6 +638,35 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-22T07:49:59Z",
   "ingested": "2026-12-22T07:49:59Z"
+ },
+ {
+  "id": "e-295",
+  "title": "เจ้าของรถยนต์ไฟฟ้า Jaguar I-Pace หลายพันคนกำลังเผชิญกับข้อจำกัดในการชาร์จแบตเตอรี่เนื่องจากความเสี่ยงต่อการเกิดไฟไหม้",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2tUMG1UejNiSFpPVjByNnZZOW1TUWcwR1lQQlNrYzNVeGNxY3UtNGthZndfdk9DYnVqOGcxUkN6VlRmTk1XT2ltMnV4djJvbTAtWmJybmRTU29pLUxzaTh4dW1pMVFlS2xoWXdlbG5JRy1wQmZ4RnlKd1V0WDQ0WDViY0N5b0JGVDhkZWVRbC1DblJuYzNid3lIRzZlV1U?oc=5",
+  "date": "2026-12-22T06:31:08Z",
+  "last_update": "2026-12-22T06:31:08Z",
+  "country": "Thailand",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Jaguar I-Pace",
+  "lang": "th",
+  "sources": [
+   {
+    "title": "เจ้าของรถยนต์ไฟฟ้า Jaguar I-Pace หลายพันคนกำลังเผชิญกับข้อจำกัดในการชาร์จแบตเตอรี่เนื่องจากความเสี่ยงต่อการเกิดไฟไหม้",
+    "title_original": "เจ้าของรถยนต์ไฟฟ้า Jaguar I-Pace หลายพันคนกำลังเผชิญกับข้อจำกัดในการชาร์จแบตเตอรี่เนื่องจากความเสี่ยงต่อการเกิดไฟไหม้",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2tUMG1UejNiSFpPVjByNnZZOW1TUWcwR1lQQlNrYzNVeGNxY3UtNGthZndfdk9DYnVqOGcxUkN6VlRmTk1XT2ltMnV4djJvbTAtWmJybmRTU29pLUxzaTh4dW1pMVFlS2xoWXdlbG5JRy1wQmZ4RnlKd1V0WDQ0WDViY0N5b0JGVDhkZWVRbC1DblJuYzNid3lIRzZlV1U?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "th",
+    "published": "2026-12-22T06:31:08Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T13:44:23Z",
+  "ingested": "2026-12-22T13:44:23Z"
  },
  {
   "id": "x-b0df4e700153c532",
@@ -467,6 +930,97 @@
   "ingested": "2026-12-22T07:49:59Z"
  },
  {
+  "id": "x-dbc47e866785a6d1",
+  "title": "Fornovo, truck stuck in an alley - The photo",
+  "summary": "Yesterday the firefighters intervened due to a truck that got stuck in an alley in the historic centre: during the operations necessary to \"free\" the vehicle, the road and Piazza Matteotti became ...",
+  "url": "https://www.gazzettadiparma.it/fornovo/2026/12/22/news/fornovo-camion-incastrato-in-un-vicolo-la-foto-989148/",
+  "date": "2026-12-22T04:54:00Z",
+  "first_seen": "2026-12-22T13:02:09Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "image": "https://gazzettadiparma.cdn.m33cloud.com/resizer/600/315/true/2026_12_22/Progetto_senza_titolo_%2840%29-1797940408845.jpg--camion_incastrato_in_un_vicolo.webp?1797940419045",
+  "lang": "it",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Fornovo, truck stuck in an alley - The photo",
+    "url": "https://www.gazzettadiparma.it/fornovo/2026/12/22/news/fornovo-camion-incastrato-in-un-vicolo-la-foto-989148/",
+    "outlet": "Gazzetta di Parma",
+    "lang": "it",
+    "published": "2026-12-22T04:54:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T13:44:23Z"
+ },
+ {
+  "id": "x-39efd9f9d319ca6e",
+  "title": "Man trapped in van on its side after crash near Bodmin",
+  "summary": "A man was left trapped in a van that turned on its side following a crash near Bodmin. Emergency services were called to the scene at Sweetshouse at 10pm on Friday (December 18) following report of a ...",
+  "url": "https://www.cornwalllive.com/news/cornwall-news/man-trapped-van-side-after-11289651",
+  "date": "2026-12-22T04:47:00Z",
+  "first_seen": "2026-12-22T13:01:56Z",
+  "country": "United Kingdom",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "image": "https://i2-prod.cornwalllive.com/article11289669.ece/ALTERNATES/s1200d/0_Sweetshouse-near-Bodmin.jpg",
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Man trapped in van on its side after crash near Bodmin",
+    "url": "https://www.cornwalllive.com/news/cornwall-news/man-trapped-van-side-after-11289651",
+    "outlet": "Cornwall Live",
+    "lang": "en",
+    "published": "2026-12-22T04:47:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T13:44:23Z"
+ },
+ {
+  "id": "t-239",
+  "title": "Caserta, pile-up in the Variante tunnel: traffic at a standstill and ambulances on the scene",
+  "title_original": "Caserta, tamponamento a catena nella galleria della Variante: traffico in tilt e ambulanze sul posto",
+  "url": "https://casertaweb.com/notizie/caserta-tamponamento-a-catena-nella-galleria-della-variante-traffico-in-tilt-e-ambulanze-sul-posto/",
+  "date": "2026-12-22T03:27:00Z",
+  "last_update": "2026-12-22T03:27:00Z",
+  "country": "Switzerland",
+  "tunnel": "Galleria Variante",
+  "types": [
+   "crash"
+  ],
+  "lang": "it",
+  "sources": [
+   {
+    "title": "Caserta, pile-up in the Variante tunnel: traffic at a standstill and ambulances on the scene",
+    "title_original": "Caserta, tamponamento a catena nella galleria della Variante: traffico in tilt e ambulanze sul posto",
+    "url": "https://casertaweb.com/notizie/caserta-tamponamento-a-catena-nella-galleria-della-variante-traffico-in-tilt-e-ambulanze-sul-posto/",
+    "outlet": "Caserta Web",
+    "lang": "it",
+    "published": "2026-12-22T03:27:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-22T13:44:23Z",
+  "ingested": "2026-12-22T13:44:23Z"
+ },
+ {
   "id": "x-ed6a331b04a25cb4",
   "title": "Crash leaves driver pinned underneath vehicle, pronounced dead at the scene",
   "summary": "Crash leaves driver pinned underneath vehicle, pronounced dead at the scene WKOW",
@@ -701,6 +1255,33 @@
   "ingested": "2026-12-22T07:49:59Z"
  },
  {
+  "id": "t-240",
+  "title": "TWO ACCIDENTS IN A FEW MINUTES. MAJOR PILEUP IN THE REGGIA TUNNEL",
+  "title_original": "DUE INCIDENTI IN POCHI MINUTI. MAXI TAMPONAMENTO NELLA GALLERIA REGGIA",
+  "url": "https://www.casertakeste.it/due-incidenti-in-pochi-minuti-maxi-tamponamento-nella-galleria-reggia/",
+  "date": "2026-12-22T00:30:00Z",
+  "last_update": "2026-12-22T00:30:00Z",
+  "country": "Italy",
+  "types": [
+   "crash"
+  ],
+  "lang": "it",
+  "sources": [
+   {
+    "title": "TWO ACCIDENTS IN A FEW MINUTES. MAJOR PILEUP IN THE REGGIA TUNNEL",
+    "title_original": "DUE INCIDENTI IN POCHI MINUTI. MAXI TAMPONAMENTO NELLA GALLERIA REGGIA",
+    "url": "https://www.casertakeste.it/due-incidenti-in-pochi-minuti-maxi-tamponamento-nella-galleria-reggia/",
+    "outlet": "Caserta Kest'è",
+    "lang": "it",
+    "published": "2026-12-22T00:30:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-22T13:44:23Z",
+  "ingested": "2026-12-22T13:44:23Z"
+ },
+ {
   "id": "x-b9e88c7fe9cb6452",
   "title": "Traffic crash with person trapped in vehicle, Concord NC",
   "summary": "Traffic crash with person trapped in vehicle, Concord NC NewsBreak: Local News & Alerts",
@@ -763,7 +1344,7 @@
   "title": "Karson Wheeler: CHP mourns officer killed in suspected Bay Area DUI crash as Tesla autopilot claim raises questions",
   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOT3dETjBOQzhxc3hIbVdqLXJSN042WS1Zajgwdk5oNG1lTWZvbG1KVDYwbndjMnpoQkNfRmtVMURHNzdKaFNPcWF2aXQ4MWFIVGQzaGtPN19wVlNmTy1ldnJlVC1zU0E4M3V2cl9xOFJneDVOSGo2TDRoaDFiVm9uNjVuV2JMQ0ltdklqbGpVUDVqbExPZXpRS2F6Z0QwZkVVZVdEaE8zU2pIRXJZWmhGSzN1bVFIcjA0TU9kb0ttNEJWTUhyeC1vS3NkWEtRNXg1b0l2bnBCaXhsMmd3WVR2QnZPanVtN2xNdURrTdIB8gFBVV95cUxPUmJMRVp6YzFYQlFOVndQeVY0cnNBTjFGRncxdmV3aVRuV3RORGZiSWUxZGJZUFpnTTJrUzUxMFhPcTZSNE5aMUh1QjRKUVZDZGtVcWJUWU5hQll0bEZ6WXMxZmVVNGVZSHotenJpVmhIeFA1dXM4TUZjVFF3TzBtYV9QYm5Oc0NwU0NHaGM3X2hyd1hsLVJGd3NMSVotdXFOck9CYzJGRFpmNTQ5OVcwRnFiYWszM04weUFybzdfelUzcmhRanVsX2ZNNDRkNzZfeHJidW5YZG4taGMxby1aLWNTNVFrOW1MWG1jU2pvTkJHUQ?oc=5",
   "date": "2026-12-22T00:01:05Z",
-  "last_update": "2026-12-22T00:01:05Z",
+  "last_update": "2026-12-22T07:19:46Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -780,6 +1361,14 @@
     "outlet": "ABC7 Bay Area",
     "lang": "en",
     "published": "2026-12-22T00:01:05Z"
+   },
+   {
+    "title": "CHP mourns officer killed in suspected Bay Area DUI crash as Tesla autopilot claim raises questions",
+    "title_original": "CHP mourns officer killed in suspected Bay Area DUI crash as Tesla autopilot claim raises questions",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5hTFQ1eVcxQVJSZTVwdmdUU0M3bnluZVFGejZfb3RoZlctY0t6eXN2elFCd2NYZkFZUzZKa21yaEtiSE9KbGVVWFNXaUlzZw?oc=5",
+    "outlet": "ABC30 Fresno",
+    "lang": "en",
+    "published": "2026-12-22T07:19:46Z"
    }
   ],
   "feed": "ev",
@@ -821,7 +1410,7 @@
   "title": "Tesla Autopilot: Neue Klage nach tödlichem Unfall",
   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVDlvNWEyVWp0YzZINVhLbnVVMlhRQnFqcG5sNlJNQnBpcFhHVDNFNVN1YUZoMF9pb2FKVFJkeTJycFhpdG1XUXZzMzhDanBmTThENlpzbVg2dk4xbzRzOUlWamtianlUU3UzWWNDWFN4QklvY1hPRWNrZ2R1VURnalRFcHZVTU9DdklXdkpIVkRvZHpRdTlPT1NocmxBSHlhRUZvUWpySzdmdkh2enpBT0pTY1ROOVNWMlE?oc=5",
   "date": "2026-12-21T23:24:56Z",
-  "last_update": "2026-12-21T23:24:56Z",
+  "last_update": "2026-12-22T08:33:29Z",
   "country": "Germany",
   "category": "passenger EV",
   "types": [
@@ -839,6 +1428,22 @@
     "outlet": "KarloBag.eu",
     "lang": "de",
     "published": "2026-12-21T23:24:56Z"
+   },
+   {
+    "title": "Dinslaken - Polizei sucht Fahrerin eines roten Tesla nach Unfall / Zeugen gesucht",
+    "title_original": "Dinslaken - Polizei sucht Fahrerin eines roten Tesla nach Unfall / Zeugen gesucht",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUDBMMWpvS3dlSjIzbnF2RDZZaEUtN3ZlRGFBaTBYMXAxdDJvcEFqTVU5emllUE9HVXh6ZG9semlqRjloSUdYdF9sTzFKNmFSamlTMWhvR2xFSm00emFHOGFLZVJhaE5Ua05SbGJQSWJUVGQ3OWRaZ3pESm1oLUVRdnk3SXdobllySm9XNGNuYmUyaWlEWl9TNEJB?oc=5",
+    "outlet": "Radio K.W.",
+    "lang": "de",
+    "published": "2026-12-22T07:06:00Z"
+   },
+   {
+    "title": "Dinslaken: Polizei sucht Fahrerin eines roten Tesla nach einem Unfall",
+    "title_original": "Dinslaken: Polizei sucht Fahrerin eines roten Tesla nach einem Unfall",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTFJUc3g1d05lNnFPTlJoOUZFT1U0TVlUdkR0Smh5VUNiY1VEUFFlaGhKbWhhbnBDdm1ZU3lsaDdyZW5rVk1uLTBINnM5eDRYNEd3ZlF2enh2d205b0tYTkhycERFbk9TQTJmdzczZjB4MWpqRmxwMWhGZEEzTWt1TjBjOUt0YUw4TTBJSTg1b3VWcHZ1NVBCZnBtT3lfdXRPaE9UM1Y2ZG8zdkJPTWRXc1YwWE9QMndrU0E0NkttRm9SNnotZTc1VFpUYjc4c0RZalU0eW1RS00?oc=5",
+    "outlet": "NRZ",
+    "lang": "de",
+    "published": "2026-12-22T08:33:29Z"
    }
   ],
   "feed": "ev",
@@ -3045,6 +3650,64 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-21T16:27:58Z",
   "ingested": "2026-12-21T16:27:58Z"
+ },
+ {
+  "id": "e-281",
+  "title": "Fire at Tesla showroom in Naxal",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXelZRbTE0ZlRfUl9ySEZndUJXM201cE10Z002V2tMNmFHNFBjMURTRnJJQzRXc3FVSnlEYzBIVTdoOTJyVTVhWWtvMU9tR2lMQktkU0xCWHBuR0p0ajZ0X19uR21RXzg?oc=5",
+  "date": "2026-12-21T05:03:48Z",
+  "last_update": "2026-12-21T05:03:48Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Fire at Tesla showroom in Naxal",
+    "title_original": "Fire at Tesla showroom in Naxal",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXelZRbTE0ZlRfUl9ySEZndUJXM201cE10Z002V2tMNmFHNFBjMURTRnJJQzRXc3FVSnlEYzBIVTdoOTJyVTVhWWtvMU9tR2lMQktkU0xCWHBuR0p0ajZ0X19uR21RXzg?oc=5",
+    "outlet": "TechPana",
+    "lang": "en",
+    "published": "2026-12-21T05:03:48Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T13:44:23Z",
+  "ingested": "2026-12-22T13:44:23Z"
+ },
+ {
+  "id": "e-296",
+  "title": "İspanya'da Diane Fırtınası Felaketi: Limandaki BYD Araçlar Alev Aldı",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSUJNRnlVLWZTbUtSY1dnSVRJTmc0NjFGNnFMci1WYkdpUkNkVjNPMkVpUzJmblVaemtPNGJLVGljeWpoNERvbDNDSHFpN2xkUUNxSG1tUVgzOEE1d1FqYl96VC1SMFNVYzFHN3RtWXZON3Jackw3WElGN1RDQ29EbzBuUUl1blFZcWloTjJCWi1BUEl6TUFWYVI3ei1EdmtBUDJKVWM5M0vSAa4BQVVfeXFMUDctLXE4T0hxdXNCeXVsdm9heFlRc21fTzFtZi1jamVBNzd5RjYxdlBRaThOOGk5ZS01dTFtNWhkVERQUEJMUFYzS1lvWUVrOXI0TnBlRjMybzB3dlh5ZjVFNGotSGtxZTFxc3NZOFg3U2dPWmt6MXNic2xZVC1JNUtreG1Ebm1YcUZud1R6WkhNX2VlRW1MRGtJZ3ptQS1VanVPeTUtSE5CelVhVllB?oc=5",
+  "date": "2026-12-21T04:56:41Z",
+  "last_update": "2026-12-21T04:56:41Z",
+  "country": "Turkey",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "İspanya'da Diane Fırtınası Felaketi: Limandaki BYD Araçlar Alev Aldı",
+    "title_original": "İspanya'da Diane Fırtınası Felaketi: Limandaki BYD Araçlar Alev Aldı",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSUJNRnlVLWZTbUtSY1dnSVRJTmc0NjFGNnFMci1WYkdpUkNkVjNPMkVpUzJmblVaemtPNGJLVGljeWpoNERvbDNDSHFpN2xkUUNxSG1tUVgzOEE1d1FqYl96VC1SMFNVYzFHN3RtWXZON3Jackw3WElGN1RDQ29EbzBuUUl1blFZcWloTjJCWi1BUEl6TUFWYVI3ei1EdmtBUDJKVWM5M0vSAa4BQVVfeXFMUDctLXE4T0hxdXNCeXVsdm9heFlRc21fTzFtZi1jamVBNzd5RjYxdlBRaThOOGk5ZS01dTFtNWhkVERQUEJMUFYzS1lvWUVrOXI0TnBlRjMybzB3dlh5ZjVFNGotSGtxZTFxc3NZOFg3U2dPWmt6MXNic2xZVC1JNUtreG1Ebm1YcUZud1R6WkhNX2VlRW1MRGtJZ3ptQS1VanVPeTUtSE5CelVhVllB?oc=5",
+    "outlet": "Afyon Yerel Haber",
+    "lang": "tr",
+    "published": "2026-12-21T04:56:41Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T13:44:23Z",
+  "ingested": "2026-12-22T13:44:23Z"
  },
  {
   "id": "e-210",
@@ -5634,7 +6297,7 @@
   "title": "Dihantam Ombak Besar, Ratusan Mobil BYD Rusak dan Terbakar",
   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVWdBN1BJbmxOTk05cHdIdWhFSHNCbWZ2Zk02TUxyTzFwR3lyNjFhVmVWRkxTSVdwTTl3TmN3cDRZNl9PaWxfVlJVa3UtcVVTWUVVZU9tQ1ZJSWgzdlIyOTZWVXZvNElSUWxsbFo3c0UyenlHNnYtWmRmTTdSUnV4RVAzYzh5WEQ2cjlYNDJxbFo?oc=5",
   "date": "2026-12-20T08:00:00Z",
-  "last_update": "2026-12-22T06:28:40Z",
+  "last_update": "2026-12-22T10:20:00Z",
   "country": "Indonesia",
   "category": "passenger EV",
   "types": [
@@ -5701,6 +6364,14 @@
     "published": "2026-12-22T02:20:00Z"
    },
    {
+    "title": "Badai Dahsyat Menghantam Pelabuhan di Spanyol, 255 Mobil Listrik BYD Terbakar",
+    "title_original": "Badai Dahsyat Menghantam Pelabuhan di Spanyol, 255 Mobil Listrik BYD Terbakar",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNXh3ZGR3RFlfN2lpMEdzQnU2Uy02dTl2SUlCMTlpU2FsZzZWTU44akUyMUFQVjY3TnZ2c2gwYzZ0SkY3YXdNUFFadWdEZnl3MHBqaU5SWjZKbXYtUFRfVHdkYkdNcjQ3WkpGZHloSU1iSEt3Qk5ZQ3JtN3RqejhiU3M2TWlnUDNqQ0M0am5IX3Naa3pxbURkZUxkYlNRR3Z0RWZnVUt0d0trdXo2MWhJS2t3?oc=5",
+    "outlet": "EtIndonesia",
+    "lang": "id",
+    "published": "2026-12-22T04:23:50Z"
+   },
+   {
     "title": "Diterjang Badai di Pelabuhan, Ratusan Mobil BYD Terbakar",
     "title_original": "Diterjang Badai di Pelabuhan, Ratusan Mobil BYD Terbakar",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORWhZR042WVNQX0Rjbjc3U29NX2tybERZLTVKN2QxZFM0Z0RGMUY0Wl9nb2JLTUhONUhwcGJON0QwMUFwYmd2TFVxQWw4elFLRzNRdVVCN1oyUTNvc19qRk5ReWF3ek1RQUM0QllGNTk5QTV4OXltUTRLYVIxaXRkUzVxOG03SDZwcDBzdWtBWHd5LWRCLXItVkdVbkl4S3RnaG5z0gGoAUFVX3lxTE5oTG5jenNEWnZxOVZILTRtcGlwbGJ1bjNkaDFpZExabTlCOUF3OEtZVUZSb1FkQWFsaXNxLUl2MmRFVU5TLVByWHFBUzVqNW1HcUVNc0I3b294Mm1EeEVqdzJSR2hrWGdkd0JJdmpSMUVueGRnd0h0MW1YMUR4MTFHUG5icl9UdkJPSi1kMFc4YUJpbmdMVm5BVlBFVFVobDFiQ3BaNjhLTQ?oc=5",
@@ -5715,6 +6386,30 @@
     "outlet": "TribunWow.com",
     "lang": "id",
     "published": "2026-12-22T06:28:40Z"
+   },
+   {
+    "title": "Ratusan Mobil Listrik BYD Terbakar di Pelabuhan Gijon Spanyol seusai Dihantam Badai Diane",
+    "title_original": "Ratusan Mobil Listrik BYD Terbakar di Pelabuhan Gijon Spanyol seusai Dihantam Badai Diane",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSEFoWHEzTjlnNHh5Q0R1ZUNtM0JaU2RyVmhxSGI2M256MTluTi1HSVFRZmdnTVNlWXhGTEVfZWRud2pBZjRabHI3WkFTd0Z2YlNvVHJ3VnBNZ0VnYTBfNHhvZ19zR01pUHZfMi1RWEwxVEIweElsTmQtWUt6TF9zaC1VMVl6RDhVc2hob2twN2xVLVFzS3NDYVg2QjBtQkFmTGU3Mm1pcDRSbzIzU29YRTlKZ0ZFWU1MbkpaX3d5dE81ZTVE?oc=5",
+    "outlet": "TribunWow.com",
+    "lang": "id",
+    "published": "2026-12-22T06:28:40Z"
+   },
+   {
+    "title": "Diterjang Badai di Pelabuhan, Kok Bisa Ratusan Mobil BYD Terbakar?",
+    "title_original": "Diterjang Badai di Pelabuhan, Kok Bisa Ratusan Mobil BYD Terbakar?",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeTJwQXE5SjUtcTlLOG41SWVyVWVxM0JQYkZjdk1lemR6RUJTOVBmZ2FGV0F3cnp4Z0RUdmFSTzNpRzJUREhsd3o1M3Y4Q19HWnAwcG82RG1ob0l5eVg1VzF6WlllWDFUNU1NZ0Z4T0pwRU01c3hUSERGVzVtU0FhWlB3MVpIeXFaUlFOLWRnMzlrU013MzJjeGRJMThRSTNCSDZhQ0JIa3h2UUZzelBj0gG0AUFVX3lxTE9JWmlqVGV6YnZua0Y5OEk0VkdMSE1xRW9HdEJDWTNJVkd4aWFfMVJXaXRQbjJGVUczdHoxSFBMcnpsZU5iOFNTemxzTERlVDBZZHpnWjA5N3JpTTlsbi1FUUxoME55SEVJNmE0S3hLY2JiU3IyQjktbFlTYnVRZDl4Z3ZOSEFjNlJ6NzVMWHZ0WVY1bkZpY1NWN1FCQjdHNGVwY0Mwckx2VTNNalNrQm80NGVIaA?oc=5",
+    "outlet": "detikOto",
+    "lang": "id",
+    "published": "2026-12-22T09:43:36Z"
+   },
+   {
+    "title": "255 Mobil BYD Terbakar Diterjang Badai Diane, Simak Kronologinya",
+    "title_original": "255 Mobil BYD Terbakar Diterjang Badai Diane, Simak Kronologinya",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSlJIN2tUNGgtTHM0TWpFY1lsaHRCREhBc3NHZEFKWTQzNnUtSi1KdjlENFdCWE84VC1ZdURCMUFscXBaMktBTk1fSkVSNWY2QUNrdm00S1NvQzVVRW9ab3BybXJCbWVRQzd0S25wbEotcE01RHJ4V1NsSVVEZmRoNk9wYUcwQ2kxX1pGYk9rbTlvYjRvRV8wSjdjUXhmZFJ3QklkUTFyNDg?oc=5",
+    "outlet": "Tirto.id",
+    "lang": "id",
+    "published": "2026-12-22T10:20:00Z"
    }
   ],
   "feed": "ev",
@@ -7912,6 +8607,14 @@
     "published": "2026-12-22T04:58:00Z"
    },
    {
+    "title": "Tausende Besitzer des Elektrofahrzeugs Jaguar I-Pace sehen sich aufgrund der Brandgefahr mit Einschränkungen beim Laden der Batterie konfrontiert.",
+    "title_original": "Tausende Besitzer des Elektrofahrzeugs Jaguar I-Pace sehen sich aufgrund der Brandgefahr mit Einschränkungen beim Laden der Batterie konfrontiert.",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWMzajM5VkcwdFIxdzBTSHBwSy1OM19sOVp4Tm9HMkxOdXhqbzhEa2FHSTdHMGdzV3Bwb1pHQjByOFdLS0VPYUk5MmFBaktvSEw1VmE5eC1VQTlkTllDWGZMazZXNDJ2TEJpUGZ5blZqT0ZBNnhMS1FtVVhFNDgxdlJ2cTEyRk53Y1g1TEhjeWVqZ1lDTVZtQmExS2JoLWc?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "de",
+    "published": "2026-12-22T06:03:27Z"
+   },
+   {
     "title": "数千人のジャガーI-PACE電気自動車の所有者が、火災の危険性のため、バッテリー充電に制限を受けている。",
     "title_original": "数千人のジャガーI-PACE電気自動車の所有者が、火災の危険性のため、バッテリー充電に制限を受けている。",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZjJGc215dUxWRW9KWWhkYXB0TkppdFVscU5RLU1YcU5qWU1sQlRsOG1JWUN6SXozYUhESEJlMHVFTF95V2ZPOUEtdzc1RGxNZ0x2V0dZNmZwcV82aDZRaTlyMFpfWFVfUC16SDJRc25tbDBmWDU1ZGo0QXRtTTBUMXVvUmN3ZFNFY3hPdnlPTFJPNUhlTVZiOVVncmw0MFE?oc=5",
@@ -9286,7 +9989,7 @@
   "title": "Tesla pulls robotaxis off faster roads after Cybercab crash near Austin",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40cWZYQjA4VVdlb1ltcDFaZEl4TWFyMDRWT2hYd3dQTFNNd3QzQXItdlZNSzVQQ2t2N3lqaGZGT1lqTHlNemhWWUdzWmtob3ZsVWhLOTYwZU5ROUpWcnc0QlZyeHB1N1RtZzVRNWN1OE1GQQ?oc=5",
   "date": "2026-12-18T12:29:04Z",
-  "last_update": "2026-12-18T12:31:37Z",
+  "last_update": "2026-12-22T11:08:00Z",
   "country": "France",
   "category": "passenger EV",
   "types": [
@@ -9311,6 +10014,14 @@
     "outlet": "Quartz en Français",
     "lang": "fr",
     "published": "2026-12-18T12:31:37Z"
+   },
+   {
+    "title": "Tesla Cybercab : des restrictions apparaissent après l’accident",
+    "title_original": "Tesla Cybercab : des restrictions apparaissent après l’accident",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMG14U21KMVZwNHZyNW9mZzk2Q1luRnc0ZHFPWFd1RmF0MnpQTEJDajFkaE1HczZtTDN1Uk5nVjBiX3NLMk9EaUw0Ym9QYy1ueHI5RzhDcm9MR2hmMmRWbm9uNkMxdkxDZ0EzMGhsTGRadjFpZEdDdHlFTm56d05xZXFEcGctZzlYMXE0Q01sNVF5a3NERjBrZQ?oc=5",
+    "outlet": "Softonic",
+    "lang": "fr",
+    "published": "2026-12-22T11:08:00Z"
    }
   ],
   "feed": "ev",
@@ -19115,7 +19826,7 @@
   "title": "A BYD EV catches fire while Flash Charging, could be first known incident of its kind [VIDEO]",
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xclZIa21kR3Fhd0laWHFsWVlITUdwa3pjM0d4cjNwSVVhYXAtNFgzM1BjRWdvNWRUYWN1dENMNUc1aVdYQl9MalYycHloYVp0aHgzenc3QVpoMTZ6a0d1SA?oc=5",
   "date": "2026-12-15T04:00:00Z",
-  "last_update": "2026-12-21T15:48:54Z",
+  "last_update": "2026-12-22T06:11:12Z",
   "country": "China",
   "category": "passenger EV",
   "types": [
@@ -19909,6 +20620,30 @@
     "outlet": "AutoNext.co",
     "lang": "en",
     "published": "2026-12-21T15:48:54Z"
+   },
+   {
+    "title": "Carro da BYD pega fogo em carregador ultrarrápido de 1.500 kW na China",
+    "title_original": "Carro da BYD pega fogo em carregador ultrarrápido de 1.500 kW na China",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MUnlkTC04cndTbC1JWlU1SWhHcmZrTnVDdFViVmZtUHBCbjdyMGgzMXhEV0dlQXFFV2w1TWp5eHhLV1lBYW94YlJwR3pXbk5uM1ozSWRpX1BQSFpTMTBlNm50M2g5R1g2aWNR?oc=5",
+    "outlet": "AutoPapo",
+    "lang": "pt",
+    "published": "2026-12-21T17:00:00Z"
+   },
+   {
+    "title": "[POPULER OTOMOTIF] Keluhan Baterai EV China, Ratusan BYD Terbakar",
+    "title_original": "[POPULER OTOMOTIF] Keluhan Baterai EV China, Ratusan BYD Terbakar",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUkFDNFlsbU1XeGRjaUw2UGV5OWdaMkUtc1prN0VabHYwdmFBSGpMTHRfWnhYM2tRamNVZktpeGZKTWtYVGl0ZU1iSmhFWlIzYXBaQUNtVjlBYk1MSmN6LXRfRTVndnFjeEdhdnN4STIxbWxHRHN4N0VDdHEtSWxZRnRqTHFXTnJic2JsRDNKR2FXdm1tc0VsRGJXQXV4NWNzbnZ2ekwtQzNoY1hiVVFvLVpub0lFeGdYQ3VRTGJqSzdaVmVmS2FCdTY1aEpSTHho?oc=5",
+    "outlet": "Kompas.com",
+    "lang": "id",
+    "published": "2026-12-21T23:02:00Z"
+   },
+   {
+    "title": "BYD Seal 06 terbakar saat pengisian daya Flash Charging di China",
+    "title_original": "BYD Seal 06 terbakar saat pengisian daya Flash Charging di China",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT1RkSmhGSXJFdlhTSERkdFRrYnEtdldkUkNxYmp4UUtSaklzaW9XSUs1eTlxRFZXU0ZpM19UbDlUZ0tMMEJEdG51Mi13NnpNWHpSR0hLZ1R1MW9OMUZzRllqWndnUGdRUlJoNE1VdlhQWl9TZmxzTk1fUDBrS01JajZOVS1lNXhQQWM1clF2Y1RrRy1RQU9HV1ZBZ3RQUVJzbGJwd3Z4TmxiRXNWaXlQT0RLbV9JalhMUjY1ckVNcGVHWjNKaVEwdHZIMA?oc=5",
+    "outlet": "CNN Indonesia",
+    "lang": "id",
+    "published": "2026-12-22T06:11:12Z"
    }
   ],
   "feed": "ev",
