@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-f5310a72987e4037",
+  "title": "Serious accident of an MZK bus in Opole. Driver stuck in vehicle (VIDEO)",
+  "summary": "Serious accident of an MZK bus in Opole. Driver stuck in vehicle (VIDEO) Straight from Opole Province",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3J0OS1qS3hrZW5VSjMxUGIwcnlHc1BBbmRHQmF0WnpSOUduVHRlS1c0ZG5DT0doNTh6OUhHNkVsZWFFX09kRFhPYVNjV1lySkx0VEcyekZCZkt3RFk0aElHYm5CQ0IzWl9pMGxtT21jSElrZW9PRWtnc1R1TGN2a29VdHVFZjNvZGZqZG9MeGRudG9ZVGJ4U1NRSnVyY3JXeVVIeGJR?oc=5",
+  "date": "2026-12-22T15:45:00Z",
+  "first_seen": "2026-12-22T15:54:42Z",
+  "country": "Poland",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "zakleszcz"
+  ],
+  "lang": "pl",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Serious accident of an MZK bus in Opole. Driver stuck in vehicle (VIDEO)",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3J0OS1qS3hrZW5VSjMxUGIwcnlHc1BBbmRHQmF0WnpSOUduVHRlS1c0ZG5DT0doNTh6OUhHNkVsZWFFX09kRFhPYVNjV1lySkx0VEcyekZCZkt3RFk0aElHYm5CQ0IzWl9pMGxtT21jSElrZW9PRWtnc1R1TGN2a29VdHVFZjNvZGZqZG9MeGRudG9ZVGJ4U1NRSnVyY3JXeVVIeGJR?oc=5",
+    "outlet": "Prosto z Opolskiego",
+    "lang": "pl",
+    "published": "2026-12-22T15:45:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T16:30:24Z"
+ },
+ {
   "id": "x-f7e891478275bc03",
   "title": "Serious accident of an MZK bus in Opole. The driver was trapped in the vehicle, five people were injured",
   "summary": "Serious accident of an MZK bus in Opole. Driver trapped in the vehicle, five people injured. Tygodnik Ziemi Opolskiej",
@@ -314,7 +344,7 @@
    "trapped"
   ],
   "lang": "en",
-  "score": 8,
+  "score": 11,
   "sources": [
    {
     "title": "Firefighters rescue trapped driver after two-car crash north of New Church",
@@ -616,6 +646,38 @@
   "ingested": "2026-12-22T13:44:23Z"
  },
  {
+  "id": "x-d0e2abbcf01dacf0",
+  "title": "Valencia firefighters invest 1.1 million in new equipment to rescue people trapped in accidents",
+  "summary": "The Provincial Firefighters Consortium of Valencia has allocated 1,120,715 euros to the purchase of 22 complete sets of tools...",
+  "url": "https://valencianews.es/comunidad-valenciana/bomberos-valencia-equipos-excarcelacion-rescate-accidentes/",
+  "date": "2026-12-22T07:31:00Z",
+  "first_seen": "2026-12-22T15:54:38Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad",
+   "bomberos"
+  ],
+  "image": "https://valencianews.es/wp-content/uploads/2026/12/excarc1.jpg",
+  "lang": "es",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Valencia firefighters invest 1.1 million in new equipment to rescue people trapped in accidents",
+    "url": "https://valencianews.es/comunidad-valenciana/bomberos-valencia-equipos-excarcelacion-rescate-accidentes/",
+    "outlet": "Valencia News: Últimas noticias de Valencia",
+    "lang": "es",
+    "published": "2026-12-22T07:31:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T16:30:24Z"
+ },
+ {
   "id": "e-262",
   "title": "Firefighters forced back by sudden explosion while tackling burning electric car on Robinson Road",
   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSnNOelV1ZTFWMEF4Mi04SVN0V0l3V2lmQWYxLUh3YnI2eEY5WnpHXzZFTGpCdDdSMWswV0RKUkZ1eEZxRkVwYl84Y2xwNVdnYXhoY3lDQnBGb2stOWdBV09UaXZjTFIzcTliWW1DRUNXY3BwUWtsM1BlSXl5RUlEeEU2YlFQSDdzMUxBVVpiVFZFTzlxelhBWWlhNUhrOV9VYWdaT0ZLcllPWTkzeXpqVHZ4dmlMbTM0VTh0andBUDJtamM?oc=5",
@@ -642,6 +704,32 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-22T07:49:59Z",
   "ingested": "2026-12-22T07:49:59Z"
+ },
+ {
+  "id": "t-244",
+  "title": "Pod miastem ruszy drążenie wielkiego tunelu. Wcześniej zaczęły się walić kamienice",
+  "url": "https://www.portalsamorzadowy.pl/gospodarka-komunalna/pod-miastem-ruszy-drazenie-wielkiego-tunelu-wczesniej-zaczely-sie-walic-kamienice,688708.html",
+  "date": "2026-12-22T06:51:00Z",
+  "last_update": "2026-12-22T06:51:00Z",
+  "country": "Poland",
+  "types": [
+   "crash"
+  ],
+  "lang": "pl",
+  "sources": [
+   {
+    "title": "Pod miastem ruszy drążenie wielkiego tunelu. Wcześniej zaczęły się walić kamienice",
+    "title_original": "Pod miastem ruszy drążenie wielkiego tunelu. Wcześniej zaczęły się walić kamienice",
+    "url": "https://www.portalsamorzadowy.pl/gospodarka-komunalna/pod-miastem-ruszy-drazenie-wielkiego-tunelu-wczesniej-zaczely-sie-walic-kamienice,688708.html",
+    "outlet": "Portal Samorządowy",
+    "lang": "pl",
+    "published": "2026-12-22T06:51:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-22T16:30:24Z",
+  "ingested": "2026-12-22T16:30:24Z"
  },
  {
   "id": "e-273",
@@ -914,6 +1002,39 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-22T07:49:59Z",
   "ingested": "2026-12-22T07:49:59Z"
+ },
+ {
+  "id": "x-964e7b8248b45a5e",
+  "title": "Valencia firefighters incorporate 22 release teams for 1.1 million",
+  "summary": "The Provincial Fire Consortium has already received four battery-powered rescue teams and will add another ten in 2027 to improve care for people trapped in traffic accidents...",
+  "url": "https://actualidadvalencia.com/valencia-equipos-excarcelacion-bomberos/",
+  "date": "2026-12-22T05:09:00Z",
+  "first_seen": "2026-12-22T15:54:38Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad",
+   "bomberos",
+   "excarcel"
+  ],
+  "image": "https://actualidadvalencia.com/wp-content/uploads/2026/12/excarc.webp",
+  "lang": "es",
+  "score": 13,
+  "sources": [
+   {
+    "title": "Valencia firefighters incorporate 22 release teams for 1.1 million",
+    "url": "https://actualidadvalencia.com/valencia-equipos-excarcelacion-bomberos/",
+    "outlet": "Actualidad Valencia",
+    "lang": "es",
+    "published": "2026-12-22T05:09:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T16:30:24Z"
  },
  {
   "id": "x-aa2797138b129ccc",
@@ -1434,6 +1555,33 @@
   "ingested": "2026-12-22T04:32:37Z"
  },
  {
+  "id": "t-242",
+  "title": "Hvalfjörður Tunnel expected to reopen at 1 pm following four-car collision",
+  "url": "https://icelandmonitor.mbl.is/news/nature_and_travel/2026/12/22/hvalfjordur_tunnel_expected_to_reopen_at_1_pm_follo/",
+  "date": "2026-12-22T00:12:00Z",
+  "last_update": "2026-12-22T00:12:00Z",
+  "country": "South Africa",
+  "tunnel": "Hvalfjörður Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Hvalfjörður Tunnel expected to reopen at 1 pm following four-car collision",
+    "title_original": "Hvalfjörður Tunnel expected to reopen at 1 pm following four-car collision",
+    "url": "https://icelandmonitor.mbl.is/news/nature_and_travel/2026/12/22/hvalfjordur_tunnel_expected_to_reopen_at_1_pm_follo/",
+    "outlet": "Iceland Monitor",
+    "lang": "en",
+    "published": "2026-12-22T00:12:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-22T16:30:24Z",
+  "ingested": "2026-12-22T16:30:24Z"
+ },
+ {
   "id": "e-272",
   "title": "半山羅便臣道電動車撞冧停車場圍牆 翻墮馬路起火 男司機當場亡",
   "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxONVoxdVZnWmdmY1AyZGdvSmJkUkc4VFYtUUpNNTFrNGpOTWdYLVA0TUZleEtIcXRDNENfWFQ3bnc4b3FkY2FGRjFQcmIzVFg4NDFXeVMtWElZSjRaenFCWHl6V19HWGVaSDB2TUlldzNJT0tpYU9CVGlJTk84dHNPRVhVbC1SMHRQSUJGMG5nLTlLODRLbGVBbFoxS1JhREgtUmpvYnFTOGVqOS14U0hTcEs4NjJubUs1SDlfUEpqcGdGT3dUUUJXdUFWa05wRWRWelpBSkNBeEJvTFdGcGxiamphMGtjZ244QnAyRDRCeFFYanNaQTJ3MlNWcUlNZEk4dXo1Z0laVnBWTHZnT1BXd0NhZWFTbl9nZjltZlRaV2FPZDk5eTZfSUZ6SlkwX0ozWTFQM2NZMk1JYl9CVVB2V1RUV1p2Z0FuT0xNRzJmSFBOcVJUNkhNM2oxOXdpZUZ2NDBXRndQV0dqUjJDdXhsWUJnRmZqZzM4TFAweEN2RWw1SXJLZ1MwZ2VpYnRLbXc3QnNGNkhuSVpIWFpxTFUtMl9ib3lna2pnZy1VQnc1MWQ?oc=5",
@@ -1926,6 +2074,32 @@
   "ingested": "2026-12-21T19:28:57Z"
  },
  {
+  "id": "t-243",
+  "title": "Investigation into tunnel on the border with Belarus concluded in Lithuania: No border guard was dragged across the border or injured",
+  "url": "https://nashaniva.com/en/412200",
+  "date": "2026-12-21T18:36:00Z",
+  "last_update": "2026-12-21T18:36:00Z",
+  "country": "Sweden",
+  "types": [
+   "other"
+  ],
+  "lang": "sv",
+  "sources": [
+   {
+    "title": "Investigation into tunnel on the border with Belarus concluded in Lithuania: No border guard was dragged across the border or injured",
+    "title_original": "Investigation into tunnel on the border with Belarus concluded in Lithuania: No border guard was dragged across the border or injured",
+    "url": "https://nashaniva.com/en/412200",
+    "outlet": "Nasha Niva",
+    "lang": "sv",
+    "published": "2026-12-21T18:36:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-22T16:30:24Z",
+  "ingested": "2026-12-22T16:30:24Z"
+ },
+ {
   "id": "x-cecb47791f02b1cb",
   "title": "Vehicle Rolls Over In Shelton, Firefighters Free Trapped Driver: FD",
   "summary": "Vehicle Rolls Over In Shelton, Firefighters Free Trapped Driver: FD Patch",
@@ -1955,6 +2129,65 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-21T19:28:57Z"
+ },
+ {
+  "id": "x-206a82b01644f2c8",
+  "title": "The Provincial Council of Valencia invests 1.1 million euros in release tools for traffic accidents",
+  "summary": "The Provincial Firefighters Consortium acquires 22 pieces of equipment, of which four have already been received and another ten will be incorporated during 2027...",
+  "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261222/diputacion-valencia-invierte-11-millones-euros-herramientas-excarcelacion-accidentes-trafico_494543.html",
+  "date": "2026-12-21T18:16:00Z",
+  "first_seen": "2026-12-22T15:54:38Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "bomberos",
+   "excarcel"
+  ],
+  "image": "https://www.eldebate.com/files/article_social/files/fp/uploads/2026/12/22/6b2a9431ab222.r_d.1965-936-2930.jpeg",
+  "lang": "es",
+  "score": 9,
+  "sources": [
+   {
+    "title": "The Provincial Council of Valencia invests 1.1 million euros in release tools for traffic accidents",
+    "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261222/diputacion-valencia-invierte-11-millones-euros-herramientas-excarcelacion-accidentes-trafico_494543.html",
+    "outlet": "El Debate",
+    "lang": "es",
+    "published": "2026-12-21T18:16:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T16:30:24Z"
+ },
+ {
+  "id": "t-241",
+  "title": "Traforo del Monte Bianco, aperto il dialogo tra sindacati e GSA per i lavoratori antincendio e primo soccorso",
+  "url": "https://aostasera.it/notizie/lavoro/traforo-del-monte-bianco-aperto-il-dialogo-tra-sindacati-e-gsa-per-i-lavoratori-antincendio-e-primo-soccorso/",
+  "date": "2026-12-21T18:13:00Z",
+  "last_update": "2026-12-21T18:13:00Z",
+  "country": "France / Italy",
+  "tunnel": "Mont Blanc Tunnel",
+  "types": [
+   "fire"
+  ],
+  "lang": "it",
+  "sources": [
+   {
+    "title": "Traforo del Monte Bianco, aperto il dialogo tra sindacati e GSA per i lavoratori antincendio e primo soccorso",
+    "title_original": "Traforo del Monte Bianco, aperto il dialogo tra sindacati e GSA per i lavoratori antincendio e primo soccorso",
+    "url": "https://aostasera.it/notizie/lavoro/traforo-del-monte-bianco-aperto-il-dialogo-tra-sindacati-e-gsa-per-i-lavoratori-antincendio-e-primo-soccorso/",
+    "outlet": "Aostasera",
+    "lang": "it",
+    "published": "2026-12-21T18:13:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-22T16:30:24Z",
+  "ingested": "2026-12-22T16:30:24Z"
  },
  {
   "id": "t-236",
@@ -14439,7 +14672,7 @@
   "title": "Man Charged After I-80 Tunnel Crash Deaths Enters Not Guilty Pleas",
   "url": "https://www.msn.com/en-in/news/other/tunnel-experts-warn-of-2nd-blast-at-asansol-mine-cite-damaged-ventilation-system-fire-hazard/ar-AA2jMyIw",
   "date": "2026-12-17T07:05:25Z",
-  "last_update": "2026-12-21T16:00:00Z",
+  "last_update": "2026-12-22T06:59:00Z",
   "country": "United States",
   "types": [
    "fire",
@@ -14513,6 +14746,14 @@
     "outlet": "KWCH",
     "lang": "en",
     "published": "2026-12-21T16:00:00Z"
+   },
+   {
+    "title": "Driver pleads guilty to North Shore tunnel crash that critically injured construction worker",
+    "title_original": "Driver pleads guilty to North Shore tunnel crash that critically injured construction worker",
+    "url": "https://bringmethenews.com/minnesota-news/driver-pleads-guilty-to-north-shore-tunnel-crash-that-critically-injured-construction-worker",
+    "outlet": "Bring Me The News",
+    "lang": "en",
+    "published": "2026-12-22T06:59:00Z"
    }
   ],
   "feed": "tunnel",
@@ -15877,6 +16118,38 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-16T19:24:41Z",
   "ingested": "2026-12-16T19:24:41Z"
+ },
+ {
+  "id": "x-202e4dc0de4200e6",
+  "title": "Car overturns on Provincial Road 5 between Mondovì and Villanova: driver pulled from the wreckage by firefighters",
+  "summary": "Independent accident on the afternoon of Wednesday 16 December near the chapel of San Giovanni: the man, who remained conscious, was entrusted to the care of the 118 health workers.",
+  "url": "https://www.targatocn.it/2026/12/16/leggi-notizia/argomenti/cronaca-1/articolo/auto-si-ribalta-sulla-provinciale-5-tra-mondovi-e-villanova-conducente-estratto-dalle-lamiere-dai-1.html",
+  "date": "2026-12-16T18:04:00Z",
+  "first_seen": "2026-12-16T18:51:41Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "estratt",
+   "vigili del fuoco"
+  ],
+  "image": "https://www.targatocn.it/fileadmin/archivio/targatocn/2025/09/ambulanza.jpeg",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Car overturns on Provincial Road 5 between Mondovì and Villanova: driver pulled from the wreckage by firefighters",
+    "url": "https://www.targatocn.it/2026/12/16/leggi-notizia/argomenti/cronaca-1/articolo/auto-si-ribalta-sulla-provinciale-5-tra-mondovi-e-villanova-conducente-estratto-dalle-lamiere-dai-1.html",
+    "outlet": "Targatocn.it",
+    "lang": "it",
+    "published": "2026-12-16T18:04:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-16T19:24:41Z",
+  "lang": "it"
  },
  {
   "id": "e-91",
@@ -18198,38 +18471,6 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-16T12:14:30Z",
   "ingested": "2026-12-16T12:14:30Z"
- },
- {
-  "id": "x-202e4dc0de4200e6",
-  "title": "Car overturns on Provincial Road 5 between Mondovì and Villanova: driver pulled from the wreckage by firefighters",
-  "summary": "Independent accident on the afternoon of Wednesday 16 December near the chapel of San Giovanni: the man, who remained conscious, was entrusted to the care of the 118 health workers.",
-  "url": "https://www.targatocn.it/2026/12/16/leggi-notizia/argomenti/cronaca-1/articolo/auto-si-ribalta-sulla-provinciale-5-tra-mondovi-e-villanova-conducente-estratto-dalle-lamiere-dai-1.html",
-  "date": "2026-12-15T21:04:00Z",
-  "first_seen": "2026-12-16T18:51:41Z",
-  "country": "Italy",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "estratt",
-   "vigili del fuoco"
-  ],
-  "image": "https://www.targatocn.it/fileadmin/archivio/targatocn/2025/09/ambulanza.jpeg",
-  "score": 9,
-  "sources": [
-   {
-    "title": "Car overturns on Provincial Road 5 between Mondovì and Villanova: driver pulled from the wreckage by firefighters",
-    "url": "https://www.targatocn.it/2026/12/16/leggi-notizia/argomenti/cronaca-1/articolo/auto-si-ribalta-sulla-provinciale-5-tra-mondovi-e-villanova-conducente-estratto-dalle-lamiere-dai-1.html",
-    "outlet": "Targatocn.it",
-    "lang": "it",
-    "published": "2026-12-15T21:04:00Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-16T19:24:41Z",
-  "lang": "it"
  },
  {
   "id": "t-87",
