@@ -791,6 +791,37 @@
   "ingested": "2026-12-22T07:49:59Z"
  },
  {
+  "id": "x-5730d97e18141b79",
+  "title": "Drivers freed from car after tree accident on B65",
+  "summary": "BARSINGHAUSEN/WINNINGHAUSEN (red). Today several fire departments were alerted to a traffic accident on Federal Highway 65 at 10:31 a.m. Between Barsinghausen and Winninghausen there was a car against a...",
+  "url": "https://deister-echo.de/autofahrer-nach-baumunfall-auf-der-b65-aus-pkw-befreit/",
+  "date": "2026-12-22T06:13:00Z",
+  "first_seen": "2026-12-22T14:57:12Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Drivers freed from car after tree accident on B65",
+    "url": "https://deister-echo.de/autofahrer-nach-baumunfall-auf-der-b65-aus-pkw-befreit/",
+    "outlet": "deister-echo",
+    "lang": "de",
+    "published": "2026-12-22T06:13:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T15:29:40Z"
+ },
+ {
   "id": "e-269",
   "title": "半山電動車飛墮｜電動車撞破圍牆墮坡起火 62歲司機不治 小巴撞殘骸幸避過一劫",
   "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPNFgyemE4TUpleWZ1SWpkUHBfbE5idXhYWVdsdFc4eldmNGRoZnVDY3RWMU0tMDVIelUtRU05Ui1SWUVqR1ZBSWVjQTlwOU9nU0pnVmhhLUhTT2ZJQV90T085V2dVQUxJU0FlYTZXbXNxY3drZDZQcmdGN2hzemlKOHNFbEh6dDdpRWExVnJLdzhuQ1duTUJnMjkwMnN1Qm5uRkowUzBydEF5NGRDMnVwMElyaWRNNU5Vd3ZjTXVpVThBaTFLc2dRUG9qYTFGMXNabEcya2ZFaEhmS0FUX0NVZE9hUFkzZmIycFI0TzVrNkQtNFBPMFdkUEZXUWRNNGVWRUhvOWpSOF9mbHdpUUdRbTYxd2FpX29ES2p4OU5kamxobUtCdnlKMTNYRF8wdlVPcHFJaERvZlcwWUdRWm5SVzNoRmdSSjFuNnFaX3V6T0QzOFhlOHFrQ1dudU8xYnNIRkxsTnctdk95ZC1m?oc=5",
@@ -1109,6 +1140,37 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-22T09:31:42Z"
+ },
+ {
+  "id": "x-47e0d1c3f7a5797a",
+  "title": "B65: Serious traffic accident",
+  "summary": "The emergency services prepared access via a drainage ditch for possible transport with a rescue helicopter. They also created a rescue platform and a multifunctional...",
+  "url": "https://www.schaumburger-wochenblatt.de/b65-schwerer-verkehrsunfall-fahrer-aus-pkw-befreit/cnt-id-ps-f5b462c1-66c7-4912-ad6f-36402ea4bf70",
+  "date": "2026-12-22T03:00:00Z",
+  "first_seen": "2026-12-22T14:57:12Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit"
+  ],
+  "image": "https://www.schaumburger-wochenblatt.de/api/asset/public/media/WVRGa1pEVXdORFF0TXpVNQJw4OnSeYtLd5Oxl_iHlKq2ANAGKknWM4KNSuzNm3mpWsCRB4Nf_FO1pBYpof8KiE550jeAYs6fOPbMlH8dqe3hjZqOntHrgVFRfhLuUi2pWSBvxu967A951ne5AWl6iqkd0MoS2Jl6Fop3DrUgx5o=?preset=large16x9",
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "B65: Serious traffic accident",
+    "url": "https://www.schaumburger-wochenblatt.de/b65-schwerer-verkehrsunfall-fahrer-aus-pkw-befreit/cnt-id-ps-f5b462c1-66c7-4912-ad6f-36402ea4bf70",
+    "outlet": "Schaumburger Wochenblatt",
+    "lang": "de",
+    "published": "2026-12-22T03:00:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T15:29:40Z"
  },
  {
   "id": "e-271",
@@ -2018,6 +2080,39 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-22T07:49:59Z",
   "ingested": "2026-12-22T07:49:59Z"
+ },
+ {
+  "id": "x-b435cf41a3d36348",
+  "title": "The Firefighters Consortium invests 1.1 million in extrication tools for traffic accidents",
+  "summary": "The entity dependent on the Provincial Council of Valencia acquires 22 pieces of equipment to improve the service for extracting trapped people, of which four have already been received and another ten will be incorporated during 2027",
+  "url": "https://valenciaplaza.com/valenciaplaza/comarca-y-empresa/el-consorcio-de-bomberos-invierte-11-millones-en-herramientas-de-excarcelacion-para-accidentes-de-trafico",
+  "date": "2026-12-21T17:37:00Z",
+  "first_seen": "2026-12-22T14:57:17Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad",
+   "bomberos",
+   "excarcel"
+  ],
+  "image": "https://d31u1w5651ly23.cloudfront.net/articulos/articulos-1994417.jpg",
+  "lang": "es",
+  "score": 13,
+  "sources": [
+   {
+    "title": "The Firefighters Consortium invests 1.1 million in extrication tools for traffic accidents",
+    "url": "https://valenciaplaza.com/valenciaplaza/comarca-y-empresa/el-consorcio-de-bomberos-invierte-11-millones-en-herramientas-de-excarcelacion-para-accidentes-de-trafico",
+    "outlet": "Valencia Plaza",
+    "lang": "es",
+    "published": "2026-12-21T17:37:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T15:29:40Z"
  },
  {
   "id": "e-241",
@@ -9622,6 +9717,36 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-19T13:13:24Z",
   "ingested": "2026-12-19T13:13:24Z"
+ },
+ {
+  "id": "x-e91bb85d18eab952",
+  "title": "City sanitation worker injured, pinned against truck after crash in South Philly",
+  "summary": "City sanitation worker injured, pinned against truck after crash in South Philly PHL17.com",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNXzJwa2FuelVxNXh1c0ltdi1OYl9yeVlhbHJ6cVk5Y3dReVNtUXV3dnRaNFV5VFpNUXZCSV9WUHR5TWtXd1ZCWElCNkk4RWZqRDUxTjZ6RGF0YWRmOG5ETko0YmdQZ1JKaWFLLTVEUW4xZ29RcF9zNUlwY3V6QTRpTkd1MHZKSnFpQ0wzd240X1FYWGRBSk40Tnh2cnl0Zk1mVHQ5MGNQVHZBWHdWdnc?oc=5",
+  "date": "2026-12-18T21:08:26Z",
+  "first_seen": "2026-12-22T14:56:59Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "pinned"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "City sanitation worker injured, pinned against truck after crash in South Philly",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNXzJwa2FuelVxNXh1c0ltdi1OYl9yeVlhbHJ6cVk5Y3dReVNtUXV3dnRaNFV5VFpNUXZCSV9WUHR5TWtXd1ZCWElCNkk4RWZqRDUxTjZ6RGF0YWRmOG5ETko0YmdQZ1JKaWFLLTVEUW4xZ29RcF9zNUlwY3V6QTRpTkd1MHZKSnFpQ0wzd240X1FYWGRBSk40Tnh2cnl0Zk1mVHQ5MGNQVHZBWHdWdnc?oc=5",
+    "outlet": "PHL17.com",
+    "lang": "en",
+    "published": "2026-12-18T21:08:26Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T15:29:40Z"
  },
  {
   "id": "e-158",
