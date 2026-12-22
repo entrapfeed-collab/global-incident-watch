@@ -1,5 +1,64 @@
 [
  {
+  "id": "e-257",
+  "title": "Tesla Autopilot: Neue Klage nach tödlichem Unfall",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVDlvNWEyVWp0YzZINVhLbnVVMlhRQnFqcG5sNlJNQnBpcFhHVDNFNVN1YUZoMF9pb2FKVFJkeTJycFhpdG1XUXZzMzhDanBmTThENlpzbVg2dk4xbzRzOUlWamtianlUU3UzWWNDWFN4QklvY1hPRWNrZ2R1VURnalRFcHZVTU9DdklXdkpIVkRvZHpRdTlPT1NocmxBSHlhRUZvUWpySzdmdkh2enpBT0pTY1ROOVNWMlE?oc=5",
+  "date": "2026-12-21T23:24:56Z",
+  "last_update": "2026-12-21T23:24:56Z",
+  "country": "Germany",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)",
+   "follow-up: lawsuit/legal"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Tesla Autopilot: Neue Klage nach tödlichem Unfall",
+    "title_original": "Tesla Autopilot: Neue Klage nach tödlichem Unfall",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVDlvNWEyVWp0YzZINVhLbnVVMlhRQnFqcG5sNlJNQnBpcFhHVDNFNVN1YUZoMF9pb2FKVFJkeTJycFhpdG1XUXZzMzhDanBmTThENlpzbVg2dk4xbzRzOUlWamtianlUU3UzWWNDWFN4QklvY1hPRWNrZ2R1VURnalRFcHZVTU9DdklXdkpIVkRvZHpRdTlPT1NocmxBSHlhRUZvUWpySzdmdkh2enpBT0pTY1ROOVNWMlE?oc=5",
+    "outlet": "KarloBag.eu",
+    "lang": "de",
+    "published": "2026-12-21T23:24:56Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T01:47:58Z",
+  "ingested": "2026-12-22T01:47:58Z"
+ },
+ {
+  "id": "e-261",
+  "title": "[POPULER OTOMOTIF] Keluhan Baterai EV China, Ratusan BYD Terbakar",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUkFDNFlsbU1XeGRjaUw2UGV5OWdaMkUtc1prN0VabHYwdmFBSGpMTHRfWnhYM2tRamNVZktpeGZKTWtYVGl0ZU1iSmhFWlIzYXBaQUNtVjlBYk1MSmN6LXRfRTVndnFjeEdhdnN4STIxbWxHRHN4N0VDdHEtSWxZRnRqTHFXTnJic2JsRDNKR2FXdm1tc0VsRGJXQXV4NWNzbnZ2ekwtQzNoY1hiVVFvLVpub0lFeGdYQ3VRTGJqSzdaVmVmS2FCdTY1aEpSTHho?oc=5",
+  "date": "2026-12-21T23:02:00Z",
+  "last_update": "2026-12-21T23:02:00Z",
+  "country": "China",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "id",
+  "sources": [
+   {
+    "title": "[POPULER OTOMOTIF] Keluhan Baterai EV China, Ratusan BYD Terbakar",
+    "title_original": "[POPULER OTOMOTIF] Keluhan Baterai EV China, Ratusan BYD Terbakar",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUkFDNFlsbU1XeGRjaUw2UGV5OWdaMkUtc1prN0VabHYwdmFBSGpMTHRfWnhYM2tRamNVZktpeGZKTWtYVGl0ZU1iSmhFWlIzYXBaQUNtVjlBYk1MSmN6LXRfRTVndnFjeEdhdnN4STIxbWxHRHN4N0VDdHEtSWxZRnRqTHFXTnJic2JsRDNKR2FXdm1tc0VsRGJXQXV4NWNzbnZ2ekwtQzNoY1hiVVFvLVpub0lFeGdYQ3VRTGJqSzdaVmVmS2FCdTY1aEpSTHho?oc=5",
+    "outlet": "Kompas.com",
+    "lang": "id",
+    "published": "2026-12-21T23:02:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T01:47:58Z",
+  "ingested": "2026-12-22T01:47:58Z"
+ },
+ {
   "id": "x-8978e206aff6b13f",
   "title": "Serious accident in Bottrop - trapped driver dies in ambulance",
   "summary": "Serious accident in Bottrop - trapped driver dies in WAZ ambulance",
@@ -28,6 +87,92 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-21T22:21:50Z"
+ },
+ {
+  "id": "e-251",
+  "title": "Video: Saltwater Flooding Sparks Massive Electric Car Fire at Port of Gijon",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQanhYcTFjbGZDNVNFb29sTHZCZ3lQZXN5c05BSkJ5SEVGVkRTT19Fb2RaVmYweWdDbGd4dU1IUVBMMWlyZGpRTS1XempkcWFHWGozUWRIalRGVEpMdm91ZHdrV0FJZXlWbWJfOWdQckUwZVU5VmZJZFBOcGxfLW9UUEJ6LXlKT3NPV01BZmJMb1NhVFpWQk1yWXczVmtxWVNWQmdoMmJuMkhvdGxnY0ZpcWR3MA?oc=5",
+  "date": "2026-12-21T21:04:00Z",
+  "last_update": "2026-12-21T21:04:00Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "submersion"
+  ],
+  "primary_type": "submersion",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Video: Saltwater Flooding Sparks Massive Electric Car Fire at Port of Gijon",
+    "title_original": "Video: Saltwater Flooding Sparks Massive Electric Car Fire at Port of Gijon",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQanhYcTFjbGZDNVNFb29sTHZCZ3lQZXN5c05BSkJ5SEVGVkRTT19Fb2RaVmYweWdDbGd4dU1IUVBMMWlyZGpRTS1XempkcWFHWGozUWRIalRGVEpMdm91ZHdrV0FJZXlWbWJfOWdQckUwZVU5VmZJZFBOcGxfLW9UUEJ6LXlKT3NPV01BZmJMb1NhVFpWQk1yWXczVmtxWVNWQmdoMmJuMkhvdGxnY0ZpcWR3MA?oc=5",
+    "outlet": "The Maritime Executive",
+    "lang": "en",
+    "published": "2026-12-21T21:04:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T01:47:58Z",
+  "ingested": "2026-12-22T01:47:58Z"
+ },
+ {
+  "id": "e-260",
+  "title": "スペインで発生した火災により、BYDの乗用車250台以上が焼失",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOalc5QVRMOUlFbnFjX2ZBWGsyMHYtMzNFN29vVFlmUHotTWZCc0Z2dnFrYTRCdnFxZ3I3TGQ5anhUMTFPOFA1NG5JOUt1ZFc1T2VHT0lJcktQcFRzTlB1eVRIN0dTRHR5VTZOc2h4SnN1OXpyV2NNaUZfRl9BQjlGOTZjWHc2ZkkyckpUN3ZWbGY4ckFsaUlOSzBCdDZ2bi1PZXRXTmFfNA?oc=5",
+  "date": "2026-12-21T20:32:57Z",
+  "last_update": "2026-12-21T20:32:57Z",
+  "country": "Japan",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "スペインで発生した火災により、BYDの乗用車250台以上が焼失",
+    "title_original": "スペインで発生した火災により、BYDの乗用車250台以上が焼失",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOalc5QVRMOUlFbnFjX2ZBWGsyMHYtMzNFN29vVFlmUHotTWZCc0Z2dnFrYTRCdnFxZ3I3TGQ5anhUMTFPOFA1NG5JOUt1ZFc1T2VHT0lJcktQcFRzTlB1eVRIN0dTRHR5VTZOc2h4SnN1OXpyV2NNaUZfRl9BQjlGOTZjWHc2ZkkyckpUN3ZWbGY4ckFsaUlOSzBCdDZ2bi1PZXRXTmFfNA?oc=5",
+    "outlet": "Informat.ro",
+    "lang": "ja",
+    "published": "2026-12-21T20:32:57Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T01:47:58Z",
+  "ingested": "2026-12-22T01:47:58Z"
+ },
+ {
+  "id": "e-259",
+  "title": "Incendio de coches eléctricos BYD en El Musel: 320 afectados",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRGpFZFAtYVAxZS1aTjRmaFdRcUJuYnREeWRNa0ZqbXRxRWxkVGRqVkJJNUgzTW5uLWMzVWZXcjlFcmI4Q05zY01CNEp0YnJ5a2ZpYjlGMUd0UWpYbTkzX3djWTFRMXRHenQ4WFFCV1l4T2RpbkV6cFBrdmMzQlhzeFluV20weEhTUmItbkF3QmljTUFSdW5xU1E3b3AzcXFnZkhGd2xVTDkzOC1Ic21Ic0JYSUphLTY0THI4TDhYdDloVXdLaWpmb1JGSGFXa3V3SHdET1h0ZWZZbVkzN05RZ0Z6RQ?oc=5",
+  "date": "2026-12-21T20:02:35Z",
+  "last_update": "2026-12-21T20:02:35Z",
+  "country": "Spain",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "es",
+  "sources": [
+   {
+    "title": "Incendio de coches eléctricos BYD en El Musel: 320 afectados",
+    "title_original": "Incendio de coches eléctricos BYD en El Musel: 320 afectados",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRGpFZFAtYVAxZS1aTjRmaFdRcUJuYnREeWRNa0ZqbXRxRWxkVGRqVkJJNUgzTW5uLWMzVWZXcjlFcmI4Q05zY01CNEp0YnJ5a2ZpYjlGMUd0UWpYbTkzX3djWTFRMXRHenQ4WFFCV1l4T2RpbkV6cFBrdmMzQlhzeFluV20weEhTUmItbkF3QmljTUFSdW5xU1E3b3AzcXFnZkhGd2xVTDkzOC1Ic21Ic0JYSUphLTY0THI4TDhYdDloVXdLaWpmb1JGSGFXa3V3SHdET1h0ZWZZbVkzN05RZ0Z6RQ?oc=5",
+    "outlet": "Renovables Verdes",
+    "lang": "es",
+    "published": "2026-12-21T20:02:35Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T01:47:58Z",
+  "ingested": "2026-12-22T01:47:58Z"
  },
  {
   "id": "x-6e27f0e0396f0ac6",
@@ -266,6 +411,34 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-21T17:24:19Z"
+ },
+ {
+  "id": "t-231",
+  "title": "Van fire brought under control in the Boquerón 1 tunnel on the Caracas–La Guaira highway (+Images)",
+  "title_original": "Controlado incendio de camioneta en el túnel Boquerón 1 de la autopista Caracas–La Guaira (+Imágenes)",
+  "url": "https://www.laiguana.tv/articulos/1672351-controlado-incendio-de-camioneta-en-el-tunel-boqueron-1/",
+  "date": "2026-12-21T15:17:00Z",
+  "last_update": "2026-12-21T15:17:00Z",
+  "country": "Spain",
+  "tunnel": "Túnel Boquerón",
+  "types": [
+   "fire"
+  ],
+  "lang": "es",
+  "sources": [
+   {
+    "title": "Van fire brought under control in the Boquerón 1 tunnel on the Caracas–La Guaira highway (+Images)",
+    "title_original": "Controlado incendio de camioneta en el túnel Boquerón 1 de la autopista Caracas–La Guaira (+Imágenes)",
+    "url": "https://www.laiguana.tv/articulos/1672351-controlado-incendio-de-camioneta-en-el-tunel-boqueron-1/",
+    "outlet": "laiguana",
+    "lang": "es",
+    "published": "2026-12-21T15:17:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-22T01:47:58Z",
+  "ingested": "2026-12-22T01:47:58Z"
  },
  {
   "id": "x-63400b72ed2e91d0",
@@ -764,6 +937,34 @@
   "ingested": "2026-12-21T13:45:00Z"
  },
  {
+  "id": "t-230",
+  "title": "[Ken-O Expressway] Large truck accident in the Akiruno Tunnel. Inner-loop lane restrictions...",
+  "title_original": "【圏央道】あきる野トンネル内で大型トラック事故 内回り車線規制 ...",
+  "url": "https://www.chiba-tv.com/plus/detail/2026122344730",
+  "date": "2026-12-21T10:01:00Z",
+  "last_update": "2026-12-21T10:01:00Z",
+  "country": "Japan",
+  "tunnel": "Akiruno Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "[Ken-O Expressway] Large truck accident in the Akiruno Tunnel. Inner-loop lane restrictions...",
+    "title_original": "【圏央道】あきる野トンネル内で大型トラック事故 内回り車線規制 ...",
+    "url": "https://www.chiba-tv.com/plus/detail/2026122344730",
+    "outlet": "チバテレ｜千葉テレビ放送株式会社",
+    "lang": "ja",
+    "published": "2026-12-21T10:01:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-22T01:47:58Z",
+  "ingested": "2026-12-22T01:47:58Z"
+ },
+ {
   "id": "x-d3cfeb271cb12d7e",
   "title": "Casualty freed from overturned vehicle on major Birmingham roundabout",
   "summary": "Casualty freed from overturned vehicle on major Birmingham roundabout Express and Star",
@@ -998,7 +1199,7 @@
   "title": "DTC electric bus ploughs into several people in Delhi's Sangam Vihar, crashes into wall; 5 rushed to AIIMS",
   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcm1MRVY4NG1hTWJXZ0Nxekp3ZnJudWpHSWFkSFlfVUpHc0FnczJQaHRRUm81M2RwM1ZMa01ObV9zRllfQzlnZ0FxWkkzYTNjT2hWeDJmUmhlcU1ZbHBxTDlvNXhaT1lHMGpRc3djLXRpNUU3cDE1enFrRHc3TFhyYUpiRjR2NFBqMFVhb2RUYlRUUTZOS0RVZnpNNExxTnJ2QUxiQ3VKUFQ0b21lQXpPbC0wRVRURm03MDdkQ19HV3RSdVRPNWUxNWFucmU4SlhIV2tpTEllQ0h3TVA5MlAwN0pZRHJtQ3Q1VkhmOXJoalM1anJXVVhGMERaV3FPN3BJR0U2SXFXaw?oc=5",
   "date": "2026-12-21T08:49:00Z",
-  "last_update": "2026-12-21T17:06:00Z",
+  "last_update": "2026-12-21T20:32:23Z",
   "country": "India",
   "category": "bus",
   "types": [
@@ -1018,6 +1219,14 @@
    {
     "title": "At least 7 dead, 30 injured after DTC electric bus ploughs into pedestrians, crashes into wall in Delhi's",
     "title_original": "At least 7 dead, 30 injured after DTC electric bus ploughs into pedestrians, crashes into wall in Delhi's",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcm1MRVY4NG1hTWJXZ0Nxekp3ZnJudWpHSWFkSFlfVUpHc0FnczJQaHRRUm81M2RwM1ZMa01ObV9zRllfQzlnZ0FxWkkzYTNjT2hWeDJmUmhlcU1ZbHBxTDlvNXhaT1lHMGpRc3djLXRpNUU3cDE1enFrRHc3TFhyYUpiRjR2NFBqMFVhb2RUYlRUUTZOS0RVZnpNNExxTnJ2QUxiQ3VKUFQ0b21lQXpPbC0wRVRURm03MDdkQ19HV3RSdVRPNWUxNWFucmU4SlhIV2tpTEllQ0h3TVA5MlAwN0pZRHJtQ3Q1VkhmOXJoalM1anJXVVhGMERaV3FPN3BJR0U2SXFXa9IBjAJBVV95cUxQUl9JX3lXQVhjVXZScnpzZmo1OG5Sd010OXZXbG1SUmRMLVNPSXBKREtYYW5PMVBma0kwaFlaT01nQTZxVExTWUwwQlZJWWtndVNiR2wwMHA3dmhNd2NTbGNlN3czc1R1dURnOWZOTVVSSHB3VlRRZGdqOUFndlJJU0otRjY0Nm5nWWtQQUxxczE2Vml2cVYtQ1hEX0dIekdiN25MMXRCUHhCVlhXVlVRY2I2Nm9KTE9JQkthTlpYX251bE9MWG45aHZvRFdEX2s2NElMWWNXZ1BTT1ZWNHFLYmpvYkdZMHhzRXVYOGdvck0zMy1SeGxhN2FZNW9xUG9UV2VNQjdxRkVLY1VL?oc=5",
+    "outlet": "The Times of India",
+    "lang": "en",
+    "published": "2026-12-21T08:49:00Z"
+   },
+   {
+    "title": "At least 8 dead, 30 injured after DTC electric bus ploughs into pedestrians, crashes into wall in Delhi's",
+    "title_original": "At least 8 dead, 30 injured after DTC electric bus ploughs into pedestrians, crashes into wall in Delhi's",
     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcm1MRVY4NG1hTWJXZ0Nxekp3ZnJudWpHSWFkSFlfVUpHc0FnczJQaHRRUm81M2RwM1ZMa01ObV9zRllfQzlnZ0FxWkkzYTNjT2hWeDJmUmhlcU1ZbHBxTDlvNXhaT1lHMGpRc3djLXRpNUU3cDE1enFrRHc3TFhyYUpiRjR2NFBqMFVhb2RUYlRUUTZOS0RVZnpNNExxTnJ2QUxiQ3VKUFQ0b21lQXpPbC0wRVRURm03MDdkQ19HV3RSdVRPNWUxNWFucmU4SlhIV2tpTEllQ0h3TVA5MlAwN0pZRHJtQ3Q1VkhmOXJoalM1anJXVVhGMERaV3FPN3BJR0U2SXFXa9IBjAJBVV95cUxQUl9JX3lXQVhjVXZScnpzZmo1OG5Sd010OXZXbG1SUmRMLVNPSXBKREtYYW5PMVBma0kwaFlaT01nQTZxVExTWUwwQlZJWWtndVNiR2wwMHA3dmhNd2NTbGNlN3czc1R1dURnOWZOTVVSSHB3VlRRZGdqOUFndlJJU0otRjY0Nm5nWWtQQUxxczE2Vml2cVYtQ1hEX0dIekdiN25MMXRCUHhCVlhXVlVRY2I2Nm9KTE9JQkthTlpYX251bE9MWG45aHZvRFdEX2s2NElMWWNXZ1BTT1ZWNHFLYmpvYkdZMHhzRXVYOGdvck0zMy1SeGxhN2FZNW9xUG9UV2VNQjdxRkVLY1VL?oc=5",
     "outlet": "The Times of India",
     "lang": "en",
@@ -1056,12 +1265,36 @@
     "published": "2026-12-21T11:45:16Z"
    },
    {
+    "title": "New Delhi: Damaged DTC Electric Bus After Fatal Accident In Sangam Vihar #Gallery",
+    "title_original": "New Delhi: Damaged DTC Electric Bus After Fatal Accident In Sangam Vihar #Gallery",
+    "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQTlpyQmhDS2s1VEk3NGZKT2Z5SmxrSERpNS1XNVZwOG92VEczZ1QxZFJsNzRxNmtISTl3SjFNZXBKSVd5b1U5ZlZRSEpxRHhoN0xyZkdTbk5NWHE5MnNrSWNYU1dqdEF1MDJvRXFjMmJCTzVvci1wYnoxZ2p6LTQtckZIdFlkNmFqV21qWVRfLTZZSzB0SWZrRFVDcWZyeEJoZS0wbmhnUEFYS1c0S195V0RobjRNMFVQZWRmT2pCQ2JhU3RqZEd2NlBpaHJxNk0tbVpNSXVybkhXRE1HQ2xxUG5lbXBKR3pUWW1mb3FSRTNDN0VhU0dlOS1NYi1ULWxBdG9qbnFHTzB4dkl0OWEtV3VPSGtxSmNfMEtYZUc1ZTR0ZFdmdGNxYm1jMVQ5V2lOdGVSR0preFJjQWxxU01raDhJcS1Ya3o5WUR2SFVoVHlpZVIzMV94Unc5VDdGUdIB3gJBVV95cUxQTlpyQmhDS2s1VEk3NGZKT2Z5SmxrSERpNS1XNVZwOG92VEczZ1QxZFJsNzRxNmtISTl3SjFNZXBKSVd5b1U5ZlZRSEpxRHhoN0xyZkdTbk5NWHE5MnNrSWNYU1dqdEF1MDJvRXFjMmJCTzVvci1wYnoxZ2p6LTQtckZIdFlkNmFqV21qWVRfLTZZSzB0SWZrRFVDcWZyeEJoZS0wbmhnUEFYS1c0S195V0RobjRNMFVQZWRmT2pCQ2JhU3RqZEd2NlBpaHJxNk0tbVpNSXVybkhXRE1HQ2xxUG5lbXBKR3pUWW1mb3FSRTNDN0VhU0dlOS1NYi1ULWxBdG9qbnFHTzB4dkl0OWEtV3VPSGtxSmNfMEtYZUc1ZTR0ZFdmdGNxYm1jMVQ5V2lOdGVSR0preFJjQWxxU01raDhJcS1Ya3o5WUR2SFVoVHlpZVIzMV94Unc5VDdGUQ?oc=5",
+    "outlet": "Social News XYZ",
+    "lang": "en",
+    "published": "2026-12-21T12:00:53Z"
+   },
+   {
+    "title": "Delhi DTC Bus Accident: Several Killed as Electric Bus Runs Over Pedestrians in Sangam Vihar",
+    "title_original": "Delhi DTC Bus Accident: Several Killed as Electric Bus Runs Over Pedestrians in Sangam Vihar",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc2RjeGJlNzJKZTlDUmtqQXVrdDV6UklGbEdTd2lJQXJtYUVUUmpxaXpwZHppMXhBWlVfaXNKX0VwRDU1eVVLR1NPdG1rR0tJRmh4Z1M3LV9LUkd5VURuaVZ2dVNXYllMMy1OSm9nZXVjOHFLOHB3czQ4dldBNEhueXVHOWl4OHVCWU1lcUZwR0V5REIz?oc=5",
+    "outlet": "theopenpress.in",
+    "lang": "en",
+    "published": "2026-12-21T14:11:00Z"
+   },
+   {
     "title": "Delhi bus crash: Eight killed, 36 injured as DTC e-bus hits traffic signal",
     "title_original": "Delhi bus crash: Eight killed, 36 injured as DTC e-bus hits traffic signal",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcm9Xd3lxN25YSG0wWHFmTHlQSjdIS0toQ1lCQWt6eEI1djlhaFJuR09OME9jY3RBdUp6SzY1VXhjTzZHQ0FkemZDWEtYbDJHOTY4ZVJhNHVrZkZwUjVoanhNbEZaamQxbmRsZWRYSEdvQUVzUnZQZG1IRVo3N0lwYkdjVHJqNWhmWUVremJaVW90UFR3aTFzZUlza0FDcmNLc0HSAacBQVVfeXFMTjNPVVE5SnNlbDF4bFQ4RXNCME5iNE1QU19VTWNlcVY1bVRBZ3VkYmFKajZ2Tjl2R1l0S2dQZVgyQWczbThiUTVyenBKbEtYaGlDZnBWQWZYWmpQZHhYdjRoV1c3X09iTDBvZzRETFVkak9ra25DbzRFUS1ubzhFZmQ2cHhhRGZrOUhmdXBaVWFhQXdVV24welpFY1FCLUtvcDhVdF9XVUE?oc=5",
     "outlet": "OrissaPOST",
     "lang": "en",
     "published": "2026-12-21T17:06:00Z"
+   },
+   {
+    "title": "Delhi Bus Accident: 7 Killed, 30 Injured as DTC Electric Bus Runs Over Pedestrians in Sangam Vihar",
+    "title_original": "Delhi Bus Accident: 7 Killed, 30 Injured as DTC Electric Bus Runs Over Pedestrians in Sangam Vihar",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZTlFWmIzRmlDSWFHT0c1RFptSklzT0xJbmpFd1B3Z1dvVGpjdlE1ZE9TSG5vcFpHTUdlYkJHOVhLTFdQLTdVdUhVQXNEdW9SNWJUR3RLWW1GNGRvQU1wUGtoVDN5eFdYTk9QQ0lSUFpyb2xhYk5zNWZ3ZElvSGZXcndJUEFjUERuTV92Qnl3bUZoWDAzWXA3UDdKMVA4alhMd0hheWQwamMwMS1PTTI4MTBGalB1bHQ0V2p6VGxEbmtPNkxoU0p6aw?oc=5",
+    "outlet": "asombarta.in",
+    "lang": "en",
+    "published": "2026-12-21T20:32:23Z"
    }
   ],
   "feed": "ev",
@@ -1473,6 +1706,35 @@
   "ingested": "2026-12-21T14:34:00Z"
  },
  {
+  "id": "e-256",
+  "title": "250 BYD EVs Engulfed in Flames... Thermal Runaway? Possibilities Narrowed Down to Two",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Ha1Q3YklsZExjT1A3dlE5aGtDMlVqR05Fb1NyYzQzNUdhaldwNFZrUzk0TzZPdWpQZFNBdGctSGM0Mkl0eTQ4aXNqUldOTzZXSXhXYVlsT1lEZFlnNkNMU1Q1SjVNV3dUQ0k1TVh30gFmQVVfeXFMUENyNnVLTUtWTWZac0xWZFpqeDJqZFpZNnZEODhFd2l0WVVNalpUVGs0eDZZb19SOGhYTzZDT2Q5QmFXOUI5aVRGU1hjNUlUUy03UDNmX2doRXZoWUdLcG1Bc01MbTN3?oc=5",
+  "date": "2026-12-21T05:36:30Z",
+  "last_update": "2026-12-21T05:36:30Z",
+  "country": "New Zealand",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "250 BYD EVs Engulfed in Flames... Thermal Runaway? Possibilities Narrowed Down to Two",
+    "title_original": "250 BYD EVs Engulfed in Flames... Thermal Runaway? Possibilities Narrowed Down to Two",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Ha1Q3YklsZExjT1A3dlE5aGtDMlVqR05Fb1NyYzQzNUdhaldwNFZrUzk0TzZPdWpQZFNBdGctSGM0Mkl0eTQ4aXNqUldOTzZXSXhXYVlsT1lEZFlnNkNMU1Q1SjVNV3dUQ0k1TVh30gFmQVVfeXFMUENyNnVLTUtWTWZac0xWZFpqeDJqZFpZNnZEODhFd2l0WVVNalpUVGs0eDZZb19SOGhYTzZDT2Q5QmFXOUI5aVRGU1hjNUlUUy03UDNmX2doRXZoWUdLcG1Bc01MbTN3?oc=5",
+    "outlet": "SBS 뉴스",
+    "lang": "en",
+    "published": "2026-12-21T05:36:30Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T01:47:58Z",
+  "ingested": "2026-12-22T01:47:58Z"
+ },
+ {
   "id": "e-211",
   "title": "充電別超過8小時！電動車鋰電池自燃頻傳 專家揭「這動作」最危險",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DdGFvRHVOUkYyQVFlWlVIZEYyZTJrVnd0dF95STh5enB1VjQxUkc2U0Q2N3E5QkljOG0xR3lFVURrc0RYcExwdThqZ3hXZTA?oc=5",
@@ -1866,6 +2128,36 @@
   "ingested": "2026-12-21T08:03:49Z"
  },
  {
+  "id": "e-252",
+  "title": "Tulare City Fire crews remove occupants after Tesla pinned beneath big rig",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSWJGMUhpajdrMHNORUNBQW9ld01Kc2cteVNjamNCbTZKcDhPVTJZUDhaTXpwRFl5YzExVlBJdWlzZ3RfSVY5OC1RbFk3VnlJQWw1bWZXUXN0bGJGZTNsRGR2djZOeWg2cFBzeWtsamxuNGdSTVFZQTNHdTRDdUZtV015QnVQUFYxVG5xaHBvWk53V09USS1PbDhndTNZN0VoR29VWkVXTzlhZ1lmWGpRcVl6N3hiWWpOc3c?oc=5",
+  "date": "2026-12-21T02:09:16Z",
+  "last_update": "2026-12-21T02:09:16Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "entrapment/extrication",
+   "post-crash fire"
+  ],
+  "primary_type": "entrapment/extrication",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Tulare City Fire crews remove occupants after Tesla pinned beneath big rig",
+    "title_original": "Tulare City Fire crews remove occupants after Tesla pinned beneath big rig",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSWJGMUhpajdrMHNORUNBQW9ld01Kc2cteVNjamNCbTZKcDhPVTJZUDhaTXpwRFl5YzExVlBJdWlzZ3RfSVY5OC1RbFk3VnlJQWw1bWZXUXN0bGJGZTNsRGR2djZOeWg2cFBzeWtsamxuNGdSTVFZQTNHdTRDdUZtV015QnVQUFYxVG5xaHBvWk53V09USS1PbDhndTNZN0VoR29VWkVXTzlhZ1lmWGpRcVl6N3hiWWpOc3c?oc=5",
+    "outlet": "kmph.com",
+    "lang": "en",
+    "published": "2026-12-21T02:09:16Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T01:47:58Z",
+  "ingested": "2026-12-22T01:47:58Z"
+ },
+ {
   "id": "t-207",
   "title": "Un poids lourd en feu dans le tunnel de Toulon, la circulation totalement interrompue",
   "url": "https://www.msn.com/fr-fr/actualite/other/un-poids-lourd-en-feu-dans-le-tunnel-de-toulon-la-circulation-totalement-interrompue/ar-AA2k2p1N",
@@ -1897,7 +2189,7 @@
   "title": "34 people taken to hospital after tunnel fire in western Japan",
   "url": "https://www.msn.com/en-xl/news/news/dozens-fall-ill-taken-to-hospital-after-tunnel-fire-in-western-japan/ar-AA2k2rQq",
   "date": "2026-12-21T02:00:00Z",
-  "last_update": "2026-12-21T06:54:00Z",
+  "last_update": "2026-12-21T16:00:00Z",
   "country": "Japan",
   "types": [
    "fire"
@@ -1919,6 +2211,22 @@
     "outlet": "Xinhuanet",
     "lang": "en",
     "published": "2026-12-21T06:54:00Z"
+   },
+   {
+    "title": "39 people taken to hospital after truck fire in Yamaguchi tunnel",
+    "title_original": "トラック火災 39人病院搬送 山口のトンネル",
+    "url": "https://www.gifu-np.co.jp/articles/-/822361",
+    "outlet": "岐阜新聞Web",
+    "lang": "ja",
+    "published": "2026-12-21T07:01:00Z"
+   },
+   {
+    "title": "Dozens fall ill, taken to hospital, after tunnel fire in western Japan",
+    "title_original": "Dozens fall ill, taken to hospital, after tunnel fire in western Japan",
+    "url": "https://mainichi.jp/english/articles/20261222/p2g/00m/0na/002000c",
+    "outlet": "The Mainichi",
+    "lang": "en",
+    "published": "2026-12-21T16:00:00Z"
    }
   ],
   "feed": "tunnel",
@@ -3176,11 +3484,11 @@
  },
  {
   "id": "t-205",
-  "title": "Truck catches fire in tunnel, people inhale smoke... Approximately 40 people transported to hospital, Yamaguchi...",
-  "title_original": "トンネル内でトラック炎上 煙吸うなど…およそ40人を搬送 山口 ...",
+  "title": "Truck fire in a tunnel in Hofu City results in 39 people being transported to hospital, smoke fills tunnel, and approximately 60 people feel unwell",
+  "title_original": "防府市のトンネルでトラック火災39人搬送煙が充満、約60人体調不良",
   "url": "https://news.ntv.co.jp/category/society/671329073d114a368319b9e5fc5371ba",
   "date": "2026-12-20T16:31:00Z",
-  "last_update": "2026-12-20T16:31:00Z",
+  "last_update": "2026-12-21T16:00:00Z",
   "country": "Japan",
   "types": [
    "fire"
@@ -3194,6 +3502,14 @@
     "outlet": "日テレNEWS NNN",
     "lang": "ja",
     "published": "2026-12-20T16:31:00Z"
+   },
+   {
+    "title": "Truck fire in a tunnel in Hofu City results in 39 people being transported to hospital, smoke fills tunnel, and approximately 60 people feel unwell",
+    "title_original": "防府市のトンネルでトラック火災39人搬送煙が充満、約60人体調不良",
+    "url": "https://yama.minato-yamaguchi.co.jp/e-yama/articles/114739",
+    "outlet": "山口新聞 電子版",
+    "lang": "ja",
+    "published": "2026-12-21T16:00:00Z"
    }
   ],
   "feed": "tunnel",
@@ -3576,6 +3892,34 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-20T17:34:58Z"
+ },
+ {
+  "id": "e-253",
+  "title": "Electric vehicle fire behind Marsh Street home, Ruther Glen VA",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONzBWaUpBamJ5TV9uVndpNDZqWkg2ekJsaWVFd2NDT0ZWMzN5NllaMjExVUVGZ09TeXFTVUxUUmUzUklGNnRoX2VRRXd3enRXX0Z0cjVzSENWSUNLNGRMUy1WRUxFTWphV2Ixa2hGZm8wNUR1YzRmWVQ5ZnQ3UDZCZ1R3WU9tTllkbHlQcEY5TTdMUzZyaW80NEhBZ2k2TGtKOUhTbkRhVHUxcTRvWUhPc051LWV6VFlET0tz?oc=5",
+  "date": "2026-12-20T15:07:38Z",
+  "last_update": "2026-12-20T15:07:38Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire in structure/garage"
+  ],
+  "primary_type": "fire in structure/garage",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Electric vehicle fire behind Marsh Street home, Ruther Glen VA",
+    "title_original": "Electric vehicle fire behind Marsh Street home, Ruther Glen VA",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONzBWaUpBamJ5TV9uVndpNDZqWkg2ekJsaWVFd2NDT0ZWMzN5NllaMjExVUVGZ09TeXFTVUxUUmUzUklGNnRoX2VRRXd3enRXX0Z0cjVzSENWSUNLNGRMUy1WRUxFTWphV2Ixa2hGZm8wNUR1YzRmWVQ5ZnQ3UDZCZ1R3WU9tTllkbHlQcEY5TTdMUzZyaW80NEhBZ2k2TGtKOUhTbkRhVHUxcTRvWUhPc051LWV6VFlET0tz?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-20T15:07:38Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T01:47:58Z",
+  "ingested": "2026-12-22T01:47:58Z"
  },
  {
   "id": "e-200",
@@ -9304,7 +9648,7 @@
   "title": "Mobil BYD Diduga Terbakar Saat Menggunakan Flash Charging",
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLUdMNlBHQ0pSUmREWWZtaFFxRjl3NXF6ZmdPZHJzR21GYUV0aDgwWmZ1bFp2TlJ1ODVra2MzZGI5eVZnUzZ5d19GUWpnMTF4a1k5RUJTekRDeDRDemVGMVVqSVFpT3YzMGlRMWpnRHQxbzM4elZnenNvd2VOVUE5bDBsaEp0NllNSEN0Njgzb3ZSRUxTd2c?oc=5",
   "date": "2026-12-18T00:09:43Z",
-  "last_update": "2026-12-21T14:16:55Z",
+  "last_update": "2026-12-21T23:33:57Z",
   "country": "Indonesia",
   "category": "passenger EV",
   "types": [
@@ -9362,6 +9706,14 @@
     "outlet": "HARIAN MISTAR",
     "lang": "id",
     "published": "2026-12-21T14:16:55Z"
+   },
+   {
+    "title": "255 Unit Mobil Listrik BYD Terbakar di Pelabuhan Gijon Spanyol, Ini Penyebabnya",
+    "title_original": "255 Unit Mobil Listrik BYD Terbakar di Pelabuhan Gijon Spanyol, Ini Penyebabnya",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONHVNVUZkS1c1bUxxRXpmRHVacEVyaE5MSllia0ZmNU9qcXdjLVdrZzZEMnB3ME9Ma3VyTHphdVUwMmh1eW1xNFJENnd1b3FRaGR1NmE5bWpyd29Xc1FJX2M3V1lpbmZESFdJa2RCc0Z2LWd4aEdBd0VrZnBBSk9sb2JyNmZTWmN0TXNGZ2xrWVpwZ0FscWlXeDZkeGVqU1lXMk9PTk1oMEZLZkdobmtTaDBab2xEMEI0?oc=5",
+    "outlet": "TribunWow.com",
+    "lang": "id",
+    "published": "2026-12-21T23:33:57Z"
    }
   ],
   "feed": "ev",
@@ -9793,6 +10145,36 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-20T01:31:49Z",
   "ingested": "2026-12-20T01:31:49Z"
+ },
+ {
+  "id": "x-d262b60c6f9f0d38",
+  "title": "One dead after vehicle pinned between two semis in Boone County crash",
+  "summary": "One dead after vehicle pinned between two semis in Boone County crash WHO13.com",
+  "url": "https://www.msn.com/en-us/news/other/one-dead-after-vehicle-pinned-between-two-semis-in-boone-county-crash/ar-AA2iez7m",
+  "date": "2026-12-17T17:19:39Z",
+  "first_seen": "2026-12-22T01:06:17Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "pinned"
+  ],
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "One dead after vehicle pinned between two semis in Boone County crash",
+    "url": "https://www.msn.com/en-us/news/other/one-dead-after-vehicle-pinned-between-two-semis-in-boone-county-crash/ar-AA2iez7m",
+    "outlet": "WHO13.com",
+    "lang": "en",
+    "published": "2026-12-17T17:19:39Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T01:47:58Z"
  },
  {
   "id": "e-119",
@@ -16233,6 +16615,37 @@
   "ingested": "2026-12-16T12:14:30Z"
  },
  {
+  "id": "x-6ca314f22c7ad43b",
+  "title": "Serious traffic accident between Burtenbach and Jettingen: One person trapped",
+  "summary": "Serious traffic accident between Burtenbach and Jettingen: One person trapped Allgäuer Zeitung",
+  "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-verkehrsunfall-zwischen-burtenbach-und-jettingen-eine-person-eingeklemmt/ar-AA2jxeHH",
+  "date": "2026-12-15T12:43:23Z",
+  "first_seen": "2026-12-14T18:29:25Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "image": "https://images.mgpd.de/img/115886952/crop/c16_9-w1200/589042583/939708534/cp5nk63fjg-v6-ax-s2048.jpg",
+  "lang": "de",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Serious traffic accident between Burtenbach and Jettingen: One person trapped",
+    "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-verkehrsunfall-zwischen-burtenbach-und-jettingen-eine-person-eingeklemmt/ar-AA2jxeHH",
+    "outlet": "Allgäuer Zeitung",
+    "lang": "de",
+    "published": "2026-12-15T12:43:23Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-16T12:14:30Z"
+ },
+ {
   "id": "x-07186cf5a3cc2d50",
   "title": "Rollover crash with children trapped in vehicle, Ypsilanti MI",
   "summary": "Rollover crash with children trapped in vehicle, Ypsilanti MI NewsBreak: Local News & Alerts",
@@ -17858,6 +18271,30 @@
     "published": "2026-12-20T14:32:00Z"
    },
    {
+    "title": "Storm Diane waves smash through Gijon port sea wall and set off fire that destroys 255 new Chinese electric cars",
+    "title_original": "Storm Diane waves smash through Gijon port sea wall and set off fire that destroys 255 new Chinese electric cars",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbE9acG1hd2tNNGtieVNQcG1rTFlsTUVVYXp0eHNuNzZJaEo0aXJhclhfWXpQeHRETklIeGlZUjRhUkRHMWNXanpqTnJQOHVRc3lFcW5Ud1FZWnpuV216bHVHWmN2RlhPaE83ZTBlVE5vRGhiazZiX0l3YWxPZTRjdVFhcEU?oc=5",
+    "outlet": "Olive Press News Spain",
+    "lang": "en",
+    "published": "2026-12-20T17:45:00Z"
+   },
+   {
+    "title": "Why did electric cars catch fire at Gijón port in Storm Diane? Waves broke the sea wall, then 255 cars burned",
+    "title_original": "Why did electric cars catch fire at Gijón port in Storm Diane? Waves broke the sea wall, then 255 cars burned",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHU1QWo1RXF5OWwwT2E4eXZZNkNzVHJFMDZUQU03VjZiQjVxQ3dfZlRqVVVRT2FweWx3eUQzY0JyQm5pM3BBS3pGWkZTQl8zaHpYT2xXRy05YVoxcVJzZnJhVmhXdW9zZjh1YU1WRkNRazh4dmtMUFRIc3BQQnFmMUZRMERlSDR3bG9RMXFrdzBwY2h2Z1BvMHQ3QnN5c2lHWC10dw?oc=5",
+    "outlet": "Nacionale",
+    "lang": "en",
+    "published": "2026-12-20T18:48:49Z"
+   },
+   {
+    "title": "Why did BYD cars catch fire at Gijón port in Storm Diane? Waves broke the sea wall, then 255 burned",
+    "title_original": "Why did BYD cars catch fire at Gijón port in Storm Diane? Waves broke the sea wall, then 255 burned",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHU1QWo1RXF5OWwwT2E4eXZZNkNzVHJFMDZUQU03VjZiQjVxQ3dfZlRqVVVRT2FweWx3eUQzY0JyQm5pM3BBS3pGWkZTQl8zaHpYT2xXRy05YVoxcVJzZnJhVmhXdW9zZjh1YU1WRkNRazh4dmtMUFRIc3BQQnFmMUZRMERlSDR3bG9RMXFrdzBwY2h2Z1BvMHQ3QnN5c2lHWC10dw?oc=5",
+    "outlet": "Nacionale",
+    "lang": "en",
+    "published": "2026-12-20T18:48:49Z"
+   },
+   {
     "title": "Actualizado: BYD confirma que en total 320 coches eléctricos han quedado afectados por el temporal, no solo por el incendio",
     "title_original": "Actualizado: BYD confirma que en total 320 coches eléctricos han quedado afectados por el temporal, no solo por el incendio",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYzJBRlNUZGlrbkk0SDY1aDBZWEx3UHVTUllWajB6N0Y5Qk43WUFGczNibWlCaHJrdUs4T3ZSTDRpYXpja29FbGdIS3hEWkM1b1cwYmppNDI4SmFSRzRFVW9YTkhGQV9kTHpXczlxSElXcDdzalBmbjJyMk5WNUtqMGoxX2Z2WUFhbUhhT1pqeERLRzdURjdhbHJFbmRYTmZuTFJickhoV1o2WlY4VEttOUIwUUtoUkxIaFBhLS1wX1RtdDZRZF9jNnZaVk9qUjFsdjZFNUlyUEJjSjg?oc=5",
@@ -18425,42 +18862,11 @@
   "ingested": "2026-12-16T12:14:30Z"
  },
  {
-  "id": "x-6ca314f22c7ad43b",
-  "title": "Serious traffic accident between Burtenbach and Jettingen: One person trapped",
-  "summary": "According to the police, there was a serious accident on the state road between Burtenbach and Jettingen. The rescue workers are now on site.",
-  "url": "https://www.augsburger-allgemeine.de/guenzburg/schwerer-verkehrsunfall-zwischen-burtenbach-und-jettingen-eine-person-eingeklemmt-115890465",
-  "date": "2026-12-14T18:18:33Z",
-  "first_seen": "2026-12-14T18:29:25Z",
-  "country": "Germany",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "eingeklemmt"
-  ],
-  "image": "https://images.mgpd.de/img/115886952/crop/c16_9-w1200/589042583/939708534/cp5nk63fjg-v6-ax-s2048.jpg",
-  "lang": "de",
-  "score": 6,
-  "sources": [
-   {
-    "title": "Serious traffic accident between Burtenbach and Jettingen: One person trapped",
-    "url": "https://www.augsburger-allgemeine.de/guenzburg/schwerer-verkehrsunfall-zwischen-burtenbach-und-jettingen-eine-person-eingeklemmt-115890465",
-    "outlet": "augsburger-allgemeine",
-    "lang": "de",
-    "published": "2026-12-14T18:18:33Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-16T12:14:30Z"
- },
- {
   "id": "e-32",
   "title": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPUlM1NlhtSFB2VHhudjhESDZlMVVabkRpZ0lwbWFfc0RxRXZ6V1ZlRHZSTXM2d3ZsSzBUN0pGVWFKYzJBX3E5ZWJscWRoMHl5RnAwRkUwMlpMWklWR1pVSGJnTWFyXy02ejJ4dUotY0F5ZHBqeFBNYmZzRmoyWGxZWjdFbGtMMG1ic2FHOW1yY3lLUHk3cjdVYjR2Y0JjbDVfWGNVd1JDbEsxYzZwd0RzMnpxODhuSHV5bzNobDM5MWJ6QllOb0NxaGN3RHk1TGNyOEU1NTljUUdWRDJhRktnT2NJWHpwYTN2TmRJZnFhNTVWcEFCU0l4enFfcDV2UVRYcDhNZGtabWRHNEdNWnpiUGp6QQ?oc=5",
   "date": "2026-12-14T17:05:00Z",
-  "last_update": "2026-12-21T02:56:01Z",
+  "last_update": "2026-12-21T23:24:56Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -18470,7 +18876,7 @@
    "fire (unspecified)"
   ],
   "primary_type": "entrapment/extrication",
-  "vehicle": "Tesla Model 3",
+  "vehicle": "Tesla SEMI",
   "lang": "en",
   "sources": [
    {
@@ -18536,6 +18942,38 @@
     "outlet": "People.com",
     "lang": "en",
     "published": "2026-12-21T02:56:01Z"
+   },
+   {
+    "title": "Stockton Crash: Tesla Driver Killed Between Two Semi-Trucks",
+    "title_original": "Stockton Crash: Tesla Driver Killed Between Two Semi-Trucks",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcmJFaWV1eWxwWEtPdHVlRmlXaEYybC1fQVpJT0h3WVRtT0tZdmJYYUExOVpZNS04RlpzZUprZUdrX3JNaEI0ZEYwYUNaYWhyYU5XYUdlRmxETXhtQ2tpR1RDZ2VMajlnNXBGcWVTb19BMFhCS0ZOU2QySTJ2TkQ2WXN3QzA2cXRlR21GNktBMzl1SFhacEh6aEtB?oc=5",
+    "outlet": "Hoodline",
+    "lang": "en",
+    "published": "2026-12-21T14:51:56Z"
+   },
+   {
+    "title": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
+    "title_original": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM05UeldkVE96a1U0SFlUSXBkWmpVNWRUT1VlUlFPalRweUlPcTEwMFhrbGZXMnk0QmZ4Q2FfZ0ZYX0pYZGlDbTBmVzFKRFZfOEV0R2VCdUlhZ2tSWlBpRHNwWW13d29uNVhCVXllbG1RQVlXal9oZXhUR0JHM1lBQlF3aXd1enNB?oc=5",
+    "outlet": "Electrek",
+    "lang": "en",
+    "published": "2026-12-21T23:02:00Z"
+   },
+   {
+    "title": "Tesla Autopilot faces new lawsuit after fatal crash",
+    "title_original": "Tesla Autopilot faces new lawsuit after fatal crash",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWXdSRFRudWdYanRzN0NJdDlYQjE3T3l1V2dPOVloQXNWYTUtVDYybUZxbmk4am5HYWw3aVY5T1lQUmJ3TENIRzVaSTZKVHdER01GY1ppNVdoaW44WWFJNWVYT0RzVjc1TzU4QzBLY3NaYlBBQlJPMXhQSHA3RlNrX1ROSExoUUVaQkR5YkdvQkx2YjJUdGxnR3RCVDRtcUxfQWk2RGU2NWNFZkxnY3BNSkdVSGQ1NXlod2ZrbXB3?oc=5",
+    "outlet": "KarloBag.eu",
+    "lang": "en",
+    "published": "2026-12-21T23:24:56Z"
+   },
+   {
+    "title": "Tesla Autopilot : nouvelle plainte après un accident mortel",
+    "title_original": "Tesla Autopilot : nouvelle plainte après un accident mortel",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYi1qRkJYS3BWREZ2NHFtQXRMdGFlTlR1V0dpckJLRUdMTUxYSW9WNktja0JiY3lrMng0OTBYTEtGTW51NzU4UmdpclhTbGhfMG9qZWliazdjaTRTSjBQQm5odVBTbDFBZGNscndEZXVNOEN3bWtBbnRLczE5eUtsQ1FzNUlMWHhqOG5VYk1CbDAyUFJNYXRwM0NLTUNLcXZiMm1nemlpVnlrMkMzTTl5Rmx3Wnlnd2VKdUZ6MHdrWQ?oc=5",
+    "outlet": "KarloBag.eu",
+    "lang": "fr",
+    "published": "2026-12-21T23:24:56Z"
    }
   ],
   "feed": "ev",
