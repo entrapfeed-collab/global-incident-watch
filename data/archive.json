@@ -60,6 +60,35 @@
   "ingested": "2026-12-22T21:18:21Z"
  },
  {
+  "id": "x-448f1ba3ca4adfc2",
+  "title": "Auto tampona un camion in A31: conducente estratto dalle lamiere. Chiusa l’autostrada",
+  "summary": "Auto tampona un camion in A31: conducente estratto dalle lamiere. Chiusa l’autostrada Il Giornale di Vicenza",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWFQ2alNpN2tIQUtkai03ZW1wWUplTkwzWXNsSHZJT1pFSk5CODdhWEdwWldscVFoMjc1Y2s2blVEZzNWUTl4WE9FcTRuWUdMbFZZZDJQZVplZWRzcTJzam9rSW5sY0R6Y2lGc2ctb2ZuWTN2MlZkSVh4T3lmeUVkd2dEdGJlWHMzV1NxTDJPNVhZMXBwOVZuMXozdVBSalVTbkdzTGhXNGpjNlFidUU0MEhyVVlFR2xkYmZqSXdQY0NWNjdpdzFSaUs4LUMtQ18ycFZ0THlmYmVyTlhKdWNpdVhyWDI4YkNWVUZ3Zk1YTHdvcGFk0gH6AUFVX3lxTFBlZlN4SkcyTEJaY1FGN1RNS3N0Q0lCX0M4bUFmQ2RqeEdOU1NnLXItNUUyNUktaXpSNnhOWFlHVEtxa25hN0xNSnFPVmRXUWNtYXdFVGNOTUJTRl9hdXFYemJuQmNOT2dDTzU4N2NBclNBWU1GZFRqZVRlUzFKQzFmb2UwZS1Fb2hZd1N1YnF6MjBoRWNmMll3Y296TmpXZW1McjZ6TTl0UkxlWG9sN3RsNE0wOEpFTWhBUGl5R3ZKdjZPNWhvS3VfcWotZUFZemZEc1p5dEo1ZGpnZ0JMbW5PWDlwSTM3M3U2UU9iZXUwbkt3aWpQcXoxTHc?oc=5",
+  "date": "2026-12-22T19:37:43Z",
+  "first_seen": "2026-12-22T22:45:34Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "estratt"
+  ],
+  "score": 6,
+  "sources": [
+   {
+    "title": "Auto tampona un camion in A31: conducente estratto dalle lamiere. Chiusa l’autostrada",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWFQ2alNpN2tIQUtkai03ZW1wWUplTkwzWXNsSHZJT1pFSk5CODdhWEdwWldscVFoMjc1Y2s2blVEZzNWUTl4WE9FcTRuWUdMbFZZZDJQZVplZWRzcTJzam9rSW5sY0R6Y2lGc2ctb2ZuWTN2MlZkSVh4T3lmeUVkd2dEdGJlWHMzV1NxTDJPNVhZMXBwOVZuMXozdVBSalVTbkdzTGhXNGpjNlFidUU0MEhyVVlFR2xkYmZqSXdQY0NWNjdpdzFSaUs4LUMtQ18ycFZ0THlmYmVyTlhKdWNpdVhyWDI4YkNWVUZ3Zk1YTHdvcGFk0gH6AUFVX3lxTFBlZlN4SkcyTEJaY1FGN1RNS3N0Q0lCX0M4bUFmQ2RqeEdOU1NnLXItNUUyNUktaXpSNnhOWFlHVEtxa25hN0xNSnFPVmRXUWNtYXdFVGNOTUJTRl9hdXFYemJuQmNOT2dDTzU4N2NBclNBWU1GZFRqZVRlUzFKQzFmb2UwZS1Fb2hZd1N1YnF6MjBoRWNmMll3Y296TmpXZW1McjZ6TTl0UkxlWG9sN3RsNE0wOEpFTWhBUGl5R3ZKdjZPNWhvS3VfcWotZUFZemZEc1p5dEo1ZGpnZ0JMbW5PWDlwSTM3M3U2UU9iZXUwbkt3aWpQcXoxTHc?oc=5",
+    "outlet": "Il Giornale di Vicenza",
+    "lang": null,
+    "published": "2026-12-22T19:37:43Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T23:17:10Z"
+ },
+ {
   "id": "x-2c73526a7cd15dc7",
   "title": "Scooter rider trapped under car after serious collision in The Hague",
   "summary": "A serious traffic accident occurred between a passenger car and a scooter on Tuesday evening, December 22, at the intersection of the Rijswijkse Waterweg and the Van Essendijk.",
@@ -362,6 +391,36 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-22T19:33:29Z",
   "ingested": "2026-12-22T19:33:29Z"
+ },
+ {
+  "id": "x-95b0bc092ca9d645",
+  "title": "Kapolei Crash Pins Woman In Wreckage, Shuts Down H-1 Westbound",
+  "summary": "A 40-year-old woman was critically injured and pinned inside her vehicle Monday afternoon, December 21, 2026, after a multi-vehicle crash shut down the westbound lanes of H-1 in the Kapolei/Makakilo ...",
+  "url": "https://hoodline.com/2026/12/kapolei-crash-pins-woman-in-wreckage-shuts-down-h-1-westbound/",
+  "date": "2026-12-22T13:35:00Z",
+  "first_seen": "2026-12-22T22:45:16Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "pinned"
+  ],
+  "image": "https://img.hoodline.com/2026/12/kapolei-crash-pins-woman-in-wreckage-shuts-down-h-1-westbound.webp",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Kapolei Crash Pins Woman In Wreckage, Shuts Down H-1 Westbound",
+    "url": "https://hoodline.com/2026/12/kapolei-crash-pins-woman-in-wreckage-shuts-down-h-1-westbound/",
+    "outlet": "Hoodline",
+    "lang": null,
+    "published": "2026-12-22T13:35:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T23:17:10Z"
  },
  {
   "id": "x-f7e891478275bc03",
