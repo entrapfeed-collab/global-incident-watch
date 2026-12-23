@@ -1,6 +1,19 @@
 {
  "articles": [
   {
+   "id": "a24a50d585ed",
+   "title": "Dalmatians, Drills, and Dousing Fires: Special Olympics Athletes Train in Texas-First Dallas Program",
+   "url": "https://www.firefighternation.com/lifestyle/firefighter-life/dalmatians-drills-and-dousing-fires-special-olympics-athletes-train-in-texas-first-dallas-program/",
+   "source": "Firefighter Nation",
+   "date": "2026-12-23T18:55:16Z",
+   "summary": "Dallas Fire-Rescue launched a first-of-its-kind Texas academy for 14 Special Olympics athletes, teaching firefighting and 911 skills over two Saturdays in Dallas.",
+   "image": "https://www.firefighternation.com/wp-content/uploads/2025/08/Dallas-Fire-Rescue.jpg",
+   "topics": [
+    "extrication"
+   ],
+   "added": "2026-12-23T20:20:24Z"
+  },
+  {
    "id": "8b33755b70d7",
    "title": "New EV Firefighting Course: Tactical Considerations for Electric Vehicle Fire Response",
    "url": "https://www.fireengineering.com/fire-safety/new-ev-firefighting-course-tactical-considerations-for-electric-vehicle-fire-response/",
@@ -4095,5 +4108,5 @@
    "added": "2026-12-19T09:43:53Z"
   }
  ],
- "updated": "2026-12-23T19:31:32Z"
+ "updated": "2026-12-23T20:20:24Z"
 }

@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-62b421028deaf5d0",
+  "title": "Casualty cut free after crash on Carlyon Road in St Austell",
+  "summary": "Casualty cut free after crash on Carlyon Road in St Austell CornishStuff",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ0tsemJ2TWpLWnBWYlRQV2g2VGN4YWlPUGFrR2VFRUFKSVE0NGVjQzJ6Y0poRi15LWR4WnMza3hHdDc3aTYwdjJESUcwMHBLdENfNzY0anlSUU9jWmQ3WDJqaTJDeUwwbWpGdUJnM2UzeU8ySGNPdVJHY3VXb182VEF6SjFyWmxZRGlsRndZYWZKMXVGUUs4RzlKNWU?oc=5",
+  "date": "2026-12-23T19:34:33Z",
+  "first_seen": "2026-12-23T19:51:35Z",
+  "country": "United Kingdom",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "cut free"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Casualty cut free after crash on Carlyon Road in St Austell",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ0tsemJ2TWpLWnBWYlRQV2g2VGN4YWlPUGFrR2VFRUFKSVE0NGVjQzJ6Y0poRi15LWR4WnMza3hHdDc3aTYwdjJESUcwMHBLdENfNzY0anlSUU9jWmQ3WDJqaTJDeUwwbWpGdUJnM2UzeU8ySGNPdVJHY3VXb182VEF6SjFyWmxZRGlsRndZYWZKMXVGUUs4RzlKNWU?oc=5",
+    "outlet": "CornishStuff",
+    "lang": "en",
+    "published": "2026-12-23T19:34:33Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T20:20:22Z"
+ },
+ {
   "id": "x-0e683f68f61e5454",
   "title": "Crash between cars in Valsugana, driver stuck between the sheets of metal",
   "summary": "Crash between cars in Valsugana, driver stuck between the sheets of metal VicenzaToday",
@@ -795,6 +825,37 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-23T07:50:08Z",
   "ingested": "2026-12-23T07:50:08Z"
+ },
+ {
+  "id": "x-ce5f0af6519c3158",
+  "title": "Driver trapped after car leaves roadway, hits embankment, goes airborne and rolls over in wooded area near Woodstock",
+  "summary": "A man was hospitalized after his vehicle went off the roadway into a wooded area, struck an embankment, went airborne and rolled over, leaving him trapped inside near Woodstock Tuesday evening, fire officials said.",
+  "url": "https://www.lakemchenryscanner.com/2026/12/23/driver-trapped-after-car-leaves-roadway-hits-embankment-goes-airborne-and-rolls-over-in-wooded-area-near-woodstock/",
+  "date": "2026-12-23T05:34:00Z",
+  "first_seen": "2026-12-23T19:51:30Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "image": "https://www.lakemchenryscanner.com/wp-content/uploads/2026/12/WFRD-Lily-Pond-Rollover-12_22_26-0004-scaled.jpg",
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Driver trapped after car leaves roadway, hits embankment, goes airborne and rolls over in wooded area near Woodstock",
+    "url": "https://www.lakemchenryscanner.com/2026/12/23/driver-trapped-after-car-leaves-roadway-hits-embankment-goes-airborne-and-rolls-over-in-wooded-area-near-woodstock/",
+    "outlet": "Lake and McHenry County Scanner",
+    "lang": "en",
+    "published": "2026-12-23T05:34:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T20:20:22Z"
  },
  {
   "id": "t-261",
