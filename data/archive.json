@@ -322,6 +322,59 @@
   "ingested": "2026-12-23T07:50:08Z"
  },
  {
+  "id": "t-259",
+  "title": "京成電鉄押上線脱線事故 手前のトンネルで脱線していた可能性",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261223de96046",
+  "date": "2026-12-23T00:56:00Z",
+  "last_update": "2026-12-23T00:56:00Z",
+  "country": "Japan",
+  "types": [
+   "crash"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "京成電鉄押上線脱線事故 手前のトンネルで脱線していた可能性",
+    "title_original": "京成電鉄押上線脱線事故 手前のトンネルで脱線していた可能性",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96046",
+    "outlet": "news.web",
+    "lang": "ja",
+    "published": "2026-12-23T00:56:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-23T10:30:09Z",
+  "ingested": "2026-12-23T10:30:09Z"
+ },
+ {
+  "id": "t-257",
+  "title": "Colisão no túnel dos Viveiros deixa mulher ferida",
+  "url": "https://www.jm-madeira.pt/not%C3%ADcias/ocorr-ncias/30011914/colisao-no-tunel-dos-viveiros-deixa-mulher-ferida.html",
+  "date": "2026-12-23T00:41:00Z",
+  "last_update": "2026-12-23T00:41:00Z",
+  "country": "Brazil",
+  "tunnel": "Túnel Viveiros",
+  "types": [
+   "crash"
+  ],
+  "lang": "pt",
+  "sources": [
+   {
+    "title": "Colisão no túnel dos Viveiros deixa mulher ferida",
+    "title_original": "Colisão no túnel dos Viveiros deixa mulher ferida",
+    "url": "https://www.jm-madeira.pt/not%C3%ADcias/ocorr-ncias/30011914/colisao-no-tunel-dos-viveiros-deixa-mulher-ferida.html",
+    "outlet": "JM Madeira",
+    "lang": "pt",
+    "published": "2026-12-23T00:41:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-23T10:30:09Z",
+  "ingested": "2026-12-23T10:30:09Z"
+ },
+ {
   "id": "x-4b59c7adfaff55ce",
   "title": "Upstate man dies after being extricated from vehicle following head-on crash",
   "summary": "Upstate man dies after being extricated from vehicle following head-on crash WYFF",
@@ -343,13 +396,14 @@
     "title": "Upstate man dies after being extricated from vehicle following head-on crash",
     "url": "https://www.msn.com/en-us/news/other/upstate-man-dies-after-being-extricated-from-vehicle-following-head-on-crash/ar-AA2k85so",
     "outlet": "WYFF",
-    "lang": null,
+    "lang": "en",
     "published": "2026-12-23T00:02:00Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-23T09:31:54Z"
+  "ingested": "2026-12-23T09:31:54Z",
+  "lang": "en"
  },
  {
   "id": "x-dd9cbea072e8154c",
@@ -838,6 +892,32 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-22T19:33:29Z",
   "ingested": "2026-12-22T19:33:29Z"
+ },
+ {
+  "id": "t-258",
+  "title": "도로공사 전북본부 남원지사, 고속도로 최초 ‘터널 안심탈출 패키지’ 도입",
+  "url": "https://www.domin.co.kr/news/articleView.html?idxno=1579826",
+  "date": "2026-12-22T18:18:00Z",
+  "last_update": "2026-12-22T18:18:00Z",
+  "country": "South Korea",
+  "types": [
+   "fire"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "도로공사 전북본부 남원지사, 고속도로 최초 ‘터널 안심탈출 패키지’ 도입",
+    "title_original": "도로공사 전북본부 남원지사, 고속도로 최초 ‘터널 안심탈출 패키지’ 도입",
+    "url": "https://www.domin.co.kr/news/articleView.html?idxno=1579826",
+    "outlet": "전북도민일보",
+    "lang": "ko",
+    "published": "2026-12-22T18:18:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-23T10:30:09Z",
+  "ingested": "2026-12-23T10:30:09Z"
  },
  {
   "id": "x-9222459cef68dead",
@@ -8087,6 +8167,37 @@
   "ingested": "2026-12-20T17:34:58Z"
  },
  {
+  "id": "x-fbc21e3c168ce371",
+  "title": "Paderborn fire department pulls car with trapped driver from tree - Westfalen-Blatt",
+  "summary": "Paderborn fire department pulls car with trapped driver from Westfalen-Blatt tree",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeVZsLTlYaHREQkZ0UTZhWHY3UUoxRDJZV1Znc3ZYVkItVjBWVG41MlNmeXE0RWEtRlJ3RzQ2TlVsQ2l2T1p6MnVLMmNObi1Gd3IwdUlJeGQ0OTB3TTJDX1JBU1lwd180S3dxZzZwaFFmTnFDR3p6SWdXek9SQnN0WF91TW9vS0tKcy14aUdIUWNmMXdqbXFzS1FKVExZX19kUXVyNWNiMmxZZ3BRTG5lLWVudklxWmJGVGY2el9RTVc?oc=5",
+  "date": "2026-12-20T16:14:00Z",
+  "first_seen": "2026-12-23T09:55:40Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Paderborn fire department pulls car with trapped driver from tree - Westfalen-Blatt",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeVZsLTlYaHREQkZ0UTZhWHY3UUoxRDJZV1Znc3ZYVkItVjBWVG41MlNmeXE0RWEtRlJ3RzQ2TlVsQ2l2T1p6MnVLMmNObi1Gd3IwdUlJeGQ0OTB3TTJDX1JBU1lwd180S3dxZzZwaFFmTnFDR3p6SWdXek9SQnN0WF91TW9vS0tKcy14aUdIUWNmMXdqbXFzS1FKVExZX19kUXVyNWNiMmxZZ3BRTG5lLWVudklxWmJGVGY2el9RTVc?oc=5",
+    "outlet": "Westfalen-Blatt",
+    "lang": "de",
+    "published": "2026-12-20T16:14:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T10:30:09Z"
+ },
+ {
   "id": "t-192",
   "title": "山口 防府 国道2号のトンネルで車両火災 約60人体調不良",
   "url": "https://news.web.nhk/newsweb/na/nd-20261221de95050",
@@ -10062,13 +10173,14 @@
     "title": "Driver extricated after medical emergency causes crash: CSFD",
     "url": "https://www.msn.com/en-us/news/other/driver-extricated-after-medical-emergency-causes-crash-csfd/ar-AA2jWZgw",
     "outlet": "Yahoo",
-    "lang": null,
+    "lang": "en",
     "published": "2026-12-19T21:07:44Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-23T09:31:54Z"
+  "ingested": "2026-12-23T09:31:54Z",
+  "lang": "en"
  },
  {
   "id": "x-64d824955fb0cf50",
@@ -12077,13 +12189,14 @@
     "title": "Vehicle crash with trapped person on West Case Road, Columbus OH",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT1ZzelBnMkJXd3pFTkNFWF9TVHVmQUZLMDVuVWFwUUwxNGw5NXVIMEk3S2hNQkJ2X1VCVHZuQjhHZDB6cVUtVmJlT3hBdldNOE5WeW96anJiX3p4WUZGd3J4ZV9DY3I0ZU15Q3NwYThwOHV4YTZPSUtDT004Sm1vbDc3Q1FYZ1B0bnJNVWljajBuTUNteDBUdEQyNmR5eEsxbGswcjU4WGRFQUZTa2ZnVXZsbkNyVTZZLUdoRk94YV9zQng1?oc=5",
     "outlet": "NewsBreak: Local News & Alerts",
-    "lang": null,
+    "lang": "en",
     "published": "2026-12-18T23:40:23Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-23T09:31:54Z"
+  "ingested": "2026-12-23T09:31:54Z",
+  "lang": "en"
  },
  {
   "id": "x-61472a29a5886744",
@@ -12108,13 +12221,14 @@
     "title": "83-year-old woman extricated from Lexus after suffering critical injuries in crash - Villages-News.com",
     "url": "https://www.villages-news.com/2026/12/18/83-year-old-woman-extricated-from-lexus-after-suffering-critical-injuries-in-crash/",
     "outlet": "Villages-News.com",
-    "lang": null,
+    "lang": "en",
     "published": "2026-12-18T23:30:54Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-23T09:31:54Z"
+  "ingested": "2026-12-23T09:31:54Z",
+  "lang": "en"
  },
  {
   "id": "t-164",
@@ -15034,13 +15148,14 @@
     "title": "VBPD: Driver extricated following crash on N. Lynnhaven Road",
     "url": "https://www.msn.com/en-us/news/other/vbpd-driver-extricated-following-crash-on-n-lynnhaven-road/ar-AA2jNqzI",
     "outlet": "WAVY.com",
-    "lang": null,
+    "lang": "en",
     "published": "2026-12-17T17:31:10Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-23T09:31:54Z"
+  "ingested": "2026-12-23T09:31:54Z",
+  "lang": "en"
  },
  {
   "id": "e-180",
@@ -24341,7 +24456,7 @@
   "title_original": "隧道火灾联合应急演练",
   "url": "https://www.sohu.com/a/1114989283_122475294",
   "date": "2026-12-14T13:15:00Z",
-  "last_update": "2026-12-22T16:01:00Z",
+  "last_update": "2026-12-22T19:29:00Z",
   "country": "Taiwan",
   "tunnel": "Fenghuangling Tunnel",
   "types": [
@@ -24471,6 +24586,14 @@
     "outlet": "66wz",
     "lang": "zh",
     "published": "2026-12-22T16:01:00Z"
+   },
+   {
+    "title": "桌面推演+现场实操，直击望岳路隧道消防综合演练全过程！",
+    "title_original": "桌面推演+现场实操，直击望岳路隧道消防综合演练全过程！",
+    "url": "https://www.sohu.com/a/1118845108_121106991",
+    "outlet": "搜狐",
+    "lang": "zh",
+    "published": "2026-12-22T19:29:00Z"
    }
   ],
   "feed": "tunnel",
