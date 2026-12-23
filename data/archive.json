@@ -1415,6 +1415,37 @@
   "ingested": "2026-12-23T01:46:34Z"
  },
  {
+  "id": "x-6df8124638900437",
+  "title": "The Provincial Firefighters Consortium of Valencia invests in extrication tools for traffic accidents",
+  "summary": "The Provincial Firefighters Consortium of Valencia, an organization dependent on the Provincial Council of Valencia, continues to strengthen its material resources with an investment of 1,120,715 euros destined to the...",
+  "url": "https://www.levante-emv.com/videos/levante-tv/2026/12/23/consorcio-provincial-bomberos-valencia-invierte-137781125.html",
+  "date": "2026-12-22T13:50:00Z",
+  "first_seen": "2026-12-23T10:53:36Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "bomberos",
+   "excarcel"
+  ],
+  "lang": "es",
+  "score": 9,
+  "sources": [
+   {
+    "title": "The Provincial Firefighters Consortium of Valencia invests in extrication tools for traffic accidents",
+    "url": "https://www.levante-emv.com/videos/levante-tv/2026/12/23/consorcio-provincial-bomberos-valencia-invierte-137781125.html",
+    "outlet": "Levante-EMV",
+    "lang": "es",
+    "published": "2026-12-22T13:50:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T11:25:48Z"
+ },
+ {
   "id": "x-95b0bc092ca9d645",
   "title": "Kapolei Crash Pins Woman In Wreckage, Shuts Down H-1 Westbound",
   "summary": "A 40-year-old woman was critically injured and pinned inside her vehicle Monday afternoon, December 21, 2026, after a multi-vehicle crash shut down the westbound lanes of H-1 in the Kapolei/Makakilo ...",
