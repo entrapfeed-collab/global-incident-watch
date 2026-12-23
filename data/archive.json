@@ -469,6 +469,66 @@
   "ingested": "2026-12-23T12:24:25Z"
  },
  {
+  "id": "x-7237086f124b8be8",
+  "title": "Two-vehicle crash with trapped driver on Cedartown Hwy, Rome GA",
+  "summary": "Two-vehicle crash with trapped driver on Cedartown Hwy, Rome GA NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZy1iU2FqQ2xDeFRuYzB2bHpwS29tVzNkRWRqTmlRYjVPT0VtTkJtQVh6VU9oaVk1YXRJV2NWUmFzSkdmOTI1b1ZCS2k1Sk84aEZBM3REeHk4NWhlZFB1eXNrMV9wd2JrY1VFMHZLSjV3SU9WM3VQelM3d0E4OWk0cHRMNEY2c0g4ZkIyVXBfSlJWTkl0dndEVlljQWlmb2VyYVoyOEdmNXY2X3hUbkc3WEtUeUxLeWVsbWV4VQ?oc=5",
+  "date": "2026-12-23T10:56:33Z",
+  "first_seen": "2026-12-23T22:46:48Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Two-vehicle crash with trapped driver on Cedartown Hwy, Rome GA",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZy1iU2FqQ2xDeFRuYzB2bHpwS29tVzNkRWRqTmlRYjVPT0VtTkJtQVh6VU9oaVk1YXRJV2NWUmFzSkdmOTI1b1ZCS2k1Sk84aEZBM3REeHk4NWhlZFB1eXNrMV9wd2JrY1VFMHZLSjV3SU9WM3VQelM3d0E4OWk0cHRMNEY2c0g4ZkIyVXBfSlJWTkl0dndEVlljQWlmb2VyYVoyOEdmNXY2X3hUbkc3WEtUeUxLeWVsbWV4VQ?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-23T10:56:33Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T23:21:10Z"
+ },
+ {
+  "id": "x-30082047030522b4",
+  "title": "Vehicle crash with person trapped on I-10, Buckeye AZ",
+  "summary": "Vehicle crash with person trapped on I-10, Buckeye AZ NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVjFJUlJxZGJPeC1rNS10X2oxYTBObnNPazZ0ZkpPdGRKWnZjSTRJcW1taHhIdG1VSm1tNDZUN09ra3dTLWNsendDRllhTFhDNGNzVEVRMXNQM0MxMk1PTEpuRHo2U1dKNmI2aHV5NldHU1p3SU41M0QxUlV6U3NtSGpHS3VvRVR1NjM0cUJuVUVXeEh1RUQtS3MzX01CejBQZldBdWU3QWJ6cXh3NDRYS3hFTWg?oc=5",
+  "date": "2026-12-23T10:53:06Z",
+  "first_seen": "2026-12-23T22:46:48Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Vehicle crash with person trapped on I-10, Buckeye AZ",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVjFJUlJxZGJPeC1rNS10X2oxYTBObnNPazZ0ZkpPdGRKWnZjSTRJcW1taHhIdG1VSm1tNDZUN09ra3dTLWNsendDRllhTFhDNGNzVEVRMXNQM0MxMk1PTEpuRHo2U1dKNmI2aHV5NldHU1p3SU41M0QxUlV6U3NtSGpHS3VvRVR1NjM0cUJuVUVXeEh1RUQtS3MzX01CejBQZldBdWU3QWJ6cXh3NDRYS3hFTWg?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-23T10:53:06Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T23:21:10Z"
+ },
+ {
   "id": "e-328",
   "title": "Tesla sieht sich nach tödlichem Autopilot-Unfall einer neuen Klage gegenüber",
   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNFZDbG5LdFh6a2pYRFdMekRFZU5JRDcwMkVKWG5aMEJKV2hfVmNEbnY1Q19RNlZKbXNYVXRQMWFUUmtma2xXOWgtNGY4RWxvdkowSTU3U3ZsejdMaXVpUUhiQTZnWlVTSGpVcUlEUU1QMExfVzVKQzJFb0NvcWhZOHM0czZDcmp4b3E5ZHp0cjJkWWg4SWgyZklfSDd4QmltZGRveF9qOFFiYUtQdHFoekNsY0w0SVp3bEF0YzlBNXdLT3pITXhqWnB3?oc=5",
@@ -10997,6 +11057,36 @@
   "ingested": "2026-12-21T08:03:49Z"
  },
  {
+  "id": "x-5e77757638289b5c",
+  "title": "Vehicle crash with trapped person at intersection, Columbus OH",
+  "summary": "Vehicle crash with trapped person at intersection, Columbus OH NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVnNYUmpVZWFXOTBzV3UyLW9IdXFTY3Q1ZjdwcS1YaFA2YXJacFFhc0NwVXpab1l4SzF3WDkzQVl1SnNYcVc5UlNENWxXc2F6b1VGZkFkb3QwcEVIUE5ybzN4SUdSRUJtaVptSG5QMUtmUWF6d2ZkRU1oMWNxNjZPM2dmT2plS0J2WjA4LUJlNm4ybTdIM3hxTmZSYkVKVk9lNTRMcFU2VHpkX1Q1eGtXZGYzSC1QVXUyLVEyMjRycldwUQ?oc=5",
+  "date": "2026-12-20T04:36:32Z",
+  "first_seen": "2026-12-23T22:46:48Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Vehicle crash with trapped person at intersection, Columbus OH",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVnNYUmpVZWFXOTBzV3UyLW9IdXFTY3Q1ZjdwcS1YaFA2YXJacFFhc0NwVXpab1l4SzF3WDkzQVl1SnNYcVc5UlNENWxXc2F6b1VGZkFkb3QwcEVIUE5ybzN4SUdSRUJtaVptSG5QMUtmUWF6d2ZkRU1oMWNxNjZPM2dmT2plS0J2WjA4LUJlNm4ybTdIM3hxTmZSYkVKVk9lNTRMcFU2VHpkX1Q1eGtXZGYzSC1QVXUyLVEyMjRycldwUQ?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-20T04:36:32Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T23:21:10Z"
+ },
+ {
   "id": "t-218",
   "title": "Smoke Incursion: A Race Against Time | Multiple Departments in the Industrial Park Conduct a Realistic Emergency Drill for a Fire in the Dushu Lake Tunnel",
   "title_original": "浓烟来袭 生死时速 | 园区多部门开展独墅湖隧道火灾实战化应急演练",
@@ -11749,6 +11839,36 @@
   "ingested": "2026-12-20T01:31:49Z"
  },
  {
+  "id": "x-e85865f99a407b7a",
+  "title": "Vehicle crash with possible extrication, Columbus OH",
+  "summary": "Vehicle crash with possible extrication, Columbus OH NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQblV2bHZxNEgzM1lIWTNTYWhnQ19pVkFieU9JUGFjdmk3UGdMSHAwa1RMU1R6UjA5UkxiX2dIdVY0V0VibnhCODZ2S1RiMU5RY08tMGZ2N2NLb0FVcDhMR01OcHNVbkUtOVRIcnpkRlVPa21RUTU2bGRLeFVnV2d1Rm9xS1N0N0VfX1VaUkR2ak96S0M0anBEQ0preF84NzBWWVZ4TlNLSmhnWWJMMU5QZnd2dDY?oc=5",
+  "date": "2026-12-19T18:36:06Z",
+  "first_seen": "2026-12-23T22:46:48Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extrication"
+  ],
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Vehicle crash with possible extrication, Columbus OH",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQblV2bHZxNEgzM1lIWTNTYWhnQ19pVkFieU9JUGFjdmk3UGdMSHAwa1RMU1R6UjA5UkxiX2dIdVY0V0VibnhCODZ2S1RiMU5RY08tMGZ2N2NLb0FVcDhMR01OcHNVbkUtOVRIcnpkRlVPa21RUTU2bGRLeFVnV2d1Rm9xS1N0N0VfX1VaUkR2ak96S0M0anBEQ0preF84NzBWWVZ4TlNLSmhnWWJMMU5QZnd2dDY?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-19T18:36:06Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T23:21:10Z"
+ },
+ {
   "id": "x-c29d46b798236ef9",
   "title": "Maury County Crash: 2 Drivers Extricated on Hampshire Pike",
   "summary": "Maury County Crash: 2 Drivers Extricated on Hampshire Pike Hoodline",
@@ -11976,6 +12096,36 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-19T19:20:43Z"
+ },
+ {
+  "id": "x-af7d90b93a226ea2",
+  "title": "Vehicle crash with person trapped at South Hamilton, Columbus OH",
+  "summary": "Vehicle crash with person trapped at South Hamilton, Columbus OH NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbTVURlcwa0FsdjZYOVdyUkYzWFpFRXdPVXlCYlllRXJRNmE2c0VoV3I4Rmc2aWN0TnFxWTRJRkhDYlJKcGgxaTJmMUhOcTg4aHB3eFhZNUhoaHlkZjNKdHVOVWFTazRSZV9COTRQRWZvaS1wVkdGLWJtc2trN0ZOMFVxNkE2MGJlN1V6UllramRPbl9iVHRpTHplT0xsS25RaGdkMFBuNzFHb3dtRmo0V1EySVRRd1k5R1RkOUdGLVFvWnhw?oc=5",
+  "date": "2026-12-19T13:47:37Z",
+  "first_seen": "2026-12-23T22:46:48Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Vehicle crash with person trapped at South Hamilton, Columbus OH",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbTVURlcwa0FsdjZYOVdyUkYzWFpFRXdPVXlCYlllRXJRNmE2c0VoV3I4Rmc2aWN0TnFxWTRJRkhDYlJKcGgxaTJmMUhOcTg4aHB3eFhZNUhoaHlkZjNKdHVOVWFTazRSZV9COTRQRWZvaS1wVkdGLWJtc2trN0ZOMFVxNkE2MGJlN1V6UllramRPbl9iVHRpTHplT0xsS25RaGdkMFBuNzFHb3dtRmo0V1EySVRRd1k5R1RkOUdGLVFvWnhw?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-19T13:47:37Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T23:21:10Z"
  },
  {
   "id": "x-6dc0e1782132de91",
