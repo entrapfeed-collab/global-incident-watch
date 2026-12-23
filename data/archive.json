@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-94798338f742a03d",
+  "title": "All lanes of Pee Dee Highway blocked after crash with entrapment",
+  "summary": "All lanes of Pee Dee Highway blocked after crash with entrapment WPDE",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa1JIOXRiZFZZLUp4dldvc3FFMVQycHJrVmZRRjVqSzVrVWNXa1JBNlI1M3I5cVUxanVLRjUzNmRTR3ZRSEFHOWdxZFNXYVFVRXF2SFd6VzZPc1oydHRrMGFnS2M4MUhpaGFXQVhDQWRkbUNEOXlLZXNxTGJUeFR2NTZlLUVkLUJ4TUlFWkQ2RktsV2NwRTBv?oc=5",
+  "date": "2026-12-23T11:10:26Z",
+  "first_seen": "2026-12-23T11:49:21Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "entrapment"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "All lanes of Pee Dee Highway blocked after crash with entrapment",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa1JIOXRiZFZZLUp4dldvc3FFMVQycHJrVmZRRjVqSzVrVWNXa1JBNlI1M3I5cVUxanVLRjUzNmRTR3ZRSEFHOWdxZFNXYVFVRXF2SFd6VzZPc1oydHRrMGFnS2M4MUhpaGFXQVhDQWRkbUNEOXlLZXNxTGJUeFR2NTZlLUVkLUJ4TUlFWkQ2RktsV2NwRTBv?oc=5",
+    "outlet": "WPDE",
+    "lang": "en",
+    "published": "2026-12-23T11:10:26Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T12:24:25Z"
+ },
+ {
   "id": "x-aa7a0aac0ba7aa43",
   "title": "Truck driver gets stuck after an accident: saved by firefighters on the A11",
   "summary": "Truck driver gets stuck after an accident: saved by firefighters on the A11 VTrend",
