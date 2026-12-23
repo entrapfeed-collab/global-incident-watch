@@ -1,5 +1,36 @@
 [
  {
+  "id": "x-4c952fd3e52edf72",
+  "title": "The fire brigade has been alerted: Serious accident on the L424 near Sulz – person trapped",
+  "summary": "Fire brigade is alerted: Serious accident on the L424 near Sulz - person trapped Schwarzwälder Bote",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNTZ0OHQ5cVR6Sm93U2tsTWkxYzh6ekxmc0RzUWZKcFpWc0ctSlZfVEJ2RGp6bFUwZDdfd3FGajFTa29OU29Uc1JBY2ItcWRLY1ZTd3JibEtySXdtYkFqejdydXIwbHdiTTA1d0dlb0NPU1BwUXFKLWNpUnhtaVFuM2dlTjl1bDNMS011eXdsMndZQTFqUm8waEVnY3hCSFVkYWZLVVJDemhKN0ItUEhJOUR4OE1DQTh6dzJEVGV2bjNGRFQ4ZjdhV0xfWXItbEd2V3VEQjVWQjhPc3U1a2Z0Mw?oc=5",
+  "date": "2026-12-23T15:47:46Z",
+  "first_seen": "2026-12-23T15:54:38Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "The fire brigade has been alerted: Serious accident on the L424 near Sulz – person trapped",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNTZ0OHQ5cVR6Sm93U2tsTWkxYzh6ekxmc0RzUWZKcFpWc0ctSlZfVEJ2RGp6bFUwZDdfd3FGajFTa29OU29Uc1JBY2ItcWRLY1ZTd3JibEtySXdtYkFqejdydXIwbHdiTTA1d0dlb0NPU1BwUXFKLWNpUnhtaVFuM2dlTjl1bDNMS011eXdsMndZQTFqUm8waEVnY3hCSFVkYWZLVVJDemhKN0ItUEhJOUR4OE1DQTh6dzJEVGV2bjNGRFQ4ZjdhV0xfWXItbEd2V3VEQjVWQjhPc3U1a2Z0Mw?oc=5",
+    "outlet": "Schwarzwälder Bote",
+    "lang": "de",
+    "published": "2026-12-23T15:47:46Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T16:29:39Z"
+ },
+ {
   "id": "x-046864eb62a5e775",
   "title": "Emergency services at scene of crash as person trapped in vehicle",
   "summary": "Emergency services at scene of crash as person trapped in vehicle Belfast Telegraph",
@@ -179,6 +210,37 @@
   "ingested": "2026-12-23T09:31:54Z"
  },
  {
+  "id": "x-88957e60440b346d",
+  "title": "“Practiced civil courage”: Badenova employees free a trapped cyclist in Freiburg",
+  "summary": "A 77-year-old cyclist fell in Freiburg on Wednesday morning. He was dragged by a car and trapped underneath. Badenova employees, who happened to be there, did not hesitate...",
+  "url": "https://www.baden24.de/freiburg/unfall-badenova-mitarbeiter-befreien-eingeklemmten-radfahrer-in-freiburg-zivilcourage-weihnachten-94652982.html",
+  "date": "2026-12-23T07:53:00Z",
+  "first_seen": "2026-12-23T15:54:40Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "image": "https://www.baden24.de/assets/images/45/363/45363706-unfallstelle-3Hef.jpg",
+  "lang": "de",
+  "score": 6,
+  "sources": [
+   {
+    "title": "“Practiced civil courage”: Badenova employees free a trapped cyclist in Freiburg",
+    "url": "https://www.baden24.de/freiburg/unfall-badenova-mitarbeiter-befreien-eingeklemmten-radfahrer-in-freiburg-zivilcourage-weihnachten-94652982.html",
+    "outlet": "baden24",
+    "lang": "de",
+    "published": "2026-12-23T07:53:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T16:29:39Z"
+ },
+ {
   "id": "e-336",
   "title": "Khoảnh khắc ô tô điện bất ngờ rơi từ trên cao xuống đường, bốc cháy dữ dội",
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOFgtUVl2RkI2WF9EN1IzUVA3eXhoNW5mUFlkaElIWWpaMjI3NndNLTdLZHEyZVlBNXBOZEVuMmY5VWgyY01KV18zaThRNEp4czFfYWx1Q2RiQjlYYzJhOUpvVXg0eTF0eEJhNEpVZlNiZkhqUmQtZEpnWE85cWFKUml6YmF0ZkMtSF9sWVVkVDN2OFVWNjlmTUJKcTI?oc=5",
@@ -205,6 +267,37 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-23T13:43:48Z",
   "ingested": "2026-12-23T13:43:48Z"
+ },
+ {
+  "id": "x-adccaa38e16bd73d",
+  "title": "Police News Freiburg im Breisgau, December 23, 2026: Freiburg: Cyclist injured and trapped after accident, witnesses sought",
+  "summary": "On Wednesday morning, December 23rd, 2026, around 8:50 a.m., there was a traffic accident in the Rankackerweg/Opfinger Straße/Krozinger Straße intersection area involving a cyclist and two cars. According to previous...",
+  "url": "https://www.news.de/lokales/860294896/blaulicht-news-polizei-einsatz-freiburg-im-breisgau-23-12-26-unfall-und-brand-heute/1/",
+  "date": "2026-12-23T07:29:00Z",
+  "first_seen": "2026-12-23T15:54:38Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "image": "https://media.news.de/resources/thumbs/c0/84/857728920_1200x675/beispielbild-unfall-fuer-das-presseportal-1649768118.jpg",
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Police News Freiburg im Breisgau, December 23, 2026: Freiburg: Cyclist injured and trapped after accident, witnesses sought",
+    "url": "https://www.news.de/lokales/860294896/blaulicht-news-polizei-einsatz-freiburg-im-breisgau-23-12-26-unfall-und-brand-heute/1/",
+    "outlet": "News.de",
+    "lang": "de",
+    "published": "2026-12-23T07:29:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T16:29:39Z"
  },
  {
   "id": "x-2f7db2dd3e834c36",
@@ -235,6 +328,65 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-23T09:31:54Z"
+ },
+ {
+  "id": "t-267",
+  "title": "\"Derailment in a tunnel\" What? Seats came loose, resulting in serious injuries... Keisei Line \"derailment\"...",
+  "title_original": "“トンネル内で脱線”何が？座席が外れ重傷者も…京成線“脱線 ...",
+  "url": "https://news.yahoo.co.jp/articles/f3f92f733b11c479586577e92d7a56c2819f2be6",
+  "date": "2026-12-23T06:57:00Z",
+  "last_update": "2026-12-23T06:57:00Z",
+  "country": "Japan",
+  "types": [
+   "crash",
+   "rail"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "\"Derailment in a tunnel\" What? Seats came loose, resulting in serious injuries... Keisei Line \"derailment\"...",
+    "title_original": "“トンネル内で脱線”何が？座席が外れ重傷者も…京成線“脱線 ...",
+    "url": "https://news.yahoo.co.jp/articles/f3f92f733b11c479586577e92d7a56c2819f2be6",
+    "outlet": "Yahoo!ニュース",
+    "lang": "ja",
+    "published": "2026-12-23T06:57:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-23T16:29:39Z",
+  "ingested": "2026-12-23T16:29:39Z"
+ },
+ {
+  "id": "x-b5f9d8b91c962af0",
+  "title": "POL-FR: Freiburg: Cyclist injured and trapped after a traffic accident",
+  "summary": "Freiburg (ots) - On Wednesday morning, December 23rd, 2026, around 8:50 a.m., there was a traffic accident in the intersection area of ​​Rankackerweg/Opfinger Straße/Krozinger Straße, in which...",
+  "url": "https://www.presseportal.de/blaulicht/pm/110970/6415944",
+  "date": "2026-12-23T06:50:00Z",
+  "first_seen": "2026-12-23T15:54:38Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "image": "https://www.presseportal.de/some-default.jpg",
+  "lang": "de",
+  "score": 6,
+  "sources": [
+   {
+    "title": "POL-FR: Freiburg: Cyclist injured and trapped after a traffic accident",
+    "url": "https://www.presseportal.de/blaulicht/pm/110970/6415944",
+    "outlet": "presseportal.de",
+    "lang": "de",
+    "published": "2026-12-23T06:50:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T16:29:39Z"
  },
  {
   "id": "x-ac552159982b8f3b",
@@ -723,7 +875,7 @@
  },
  {
   "id": "t-260",
-  "title": "Accident dans le tunnel La Fontaine: une voie fermée en direction de Montréal",
+  "title": "An accident in the La Fontaine Tunnel forced the closure of one lane",
   "url": "https://www.journaldemontreal.com/2026/12/23/accident-dans-le-tunnel-la-fontaine-une-voie-fermee-en-direction-de-montreal",
   "date": "2026-12-22T23:59:00Z",
   "last_update": "2026-12-22T23:59:00Z",
@@ -740,12 +892,22 @@
     "outlet": "Le Journal de Montréal",
     "lang": "fr",
     "published": "2026-12-22T23:59:00Z"
+   },
+   {
+    "title": "An accident in the La Fontaine Tunnel forced the closure of one lane",
+    "title_original": "Un accident dans le tunnel La Fontaine a forcé la fermeture d'une voie",
+    "url": "https://www.tvanouvelles.ca/2026/12/23/accident-dans-le-tunnel-la-fontaine-une-voie-fermee-en-direction-de-montreal",
+    "outlet": "TVA Nouvelles",
+    "lang": "fr",
+    "published": "2026-12-22T23:59:00Z"
    }
   ],
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-23T13:43:48Z",
-  "ingested": "2026-12-23T13:43:48Z"
+  "ingested": "2026-12-23T13:43:48Z",
+  "title_original": "Un accident dans le tunnel La Fontaine a forcé la fermeture d'une voie",
+  "tunnel": "La Fontaine Tunnel"
  },
  {
   "id": "x-dd9cbea072e8154c",
@@ -1207,6 +1369,37 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-22T20:27:40Z"
+ },
+ {
+  "id": "x-a959458204c7d4c4",
+  "title": "Five people injured after an MZK bus collided with a truck in Opole. The driver was trapped in the vehicle",
+  "summary": "Serious bus accident in Opole on ul. Sosnkowski. An MZK bus hit the back of a truck semi-trailer - five people were injured, the driver was sober",
+  "url": "https://www.ratownictwo.opole.pl/2026/12/piec-osob-rannych-po-zderzeniu-autobusu-mzk-z-ciezarowka-w-opolu-kierowca-zakleszczony/",
+  "date": "2026-12-22T18:55:36Z",
+  "first_seen": "2026-12-23T15:54:49Z",
+  "country": "Poland",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "zakleszcz"
+  ],
+  "image": "https://www.ratownictwo.opole.pl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-18.26.37-4-1.jpeg",
+  "lang": "pl",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Five people injured after an MZK bus collided with a truck in Opole. The driver was trapped in the vehicle",
+    "url": "https://www.ratownictwo.opole.pl/2026/12/piec-osob-rannych-po-zderzeniu-autobusu-mzk-z-ciezarowka-w-opolu-kierowca-zakleszczony/",
+    "outlet": "O!Polskie Ratownictwo - www.ratownictwo.opole.pl",
+    "lang": "pl",
+    "published": "2026-12-22T18:55:36Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T16:29:39Z"
  },
  {
   "id": "t-252",
@@ -7989,9 +8182,10 @@
   "title_original": "सूडान की अल-वहश सोना खदान में सुरंग ढही, 43 मजदूरों की मौत; 47 घायल",
   "url": "https://peoplesupdate.com/sudan-gold-mine-accident-202136",
   "date": "2026-12-20T22:33:00Z",
-  "last_update": "2026-12-23T04:04:00Z",
+  "last_update": "2026-12-23T06:05:00Z",
   "country": "India",
   "types": [
+   "fire",
    "explosion",
    "crash",
    "collapse",
@@ -8026,12 +8220,36 @@
     "published": "2026-12-22T19:41:00Z"
    },
    {
+    "title": "Flooded tunnels prolong agony for families after deadly mine blast in India",
+    "title_original": "Flooded tunnels prolong agony for families after deadly India mine blast",
+    "url": "https://www.mining.com/web/flooded-tunnels-prolong-agony-for-families-after-deadly-india-mine-blast/",
+    "outlet": "MINING.COM",
+    "lang": "fr",
+    "published": "2026-12-23T00:48:00Z"
+   },
+   {
     "title": "Les tunnels inondés prolongent le calvaire des familles après l’explosion meurtrière dans une mine en Inde",
     "title_original": "Les tunnels inondés prolongent le calvaire des familles après l’explosion meurtrière dans une mine en Inde",
     "url": "https://www.zonebourse.com/actualite-bourse/les-tunnels-inondes-prolongent-le-calvaire-des-familles-apres-la-explosion-meurtriere-dans-une-mine-ce7959dadc8bf62d",
     "outlet": "Zonebourse",
     "lang": "fr",
     "published": "2026-12-23T04:04:00Z"
+   },
+   {
+    "title": "Tensions in West Asia: Two ships hit mines in the Strait of Hormuz...",
+    "title_original": "पश्चिम एशिया तनाव: होर्मुज स्ट्रेट में बारूदी सुरंगों से टकराए दो ...",
+    "url": "https://www.amarujala.com/world/two-oil-tankers-hit-sea-mines-in-strait-of-hormuz-catch-fire-after-explosions-2026-12-23",
+    "outlet": "अमर उजाला",
+    "lang": "hi",
+    "published": "2026-12-23T05:43:00Z"
+   },
+   {
+    "title": "Recovery of Indian coal mine stalls as flooded tunnels pose new challenge",
+    "title_original": "India coal mine recovery stalls as flooded tunnels pose fresh challenge",
+    "url": "https://www.asiaone.com/asia/india-coal-mine-recovery-stalls",
+    "outlet": "AsiaOne",
+    "lang": "fr",
+    "published": "2026-12-23T06:05:00Z"
    }
   ],
   "feed": "tunnel",
@@ -20356,11 +20574,11 @@
  },
  {
   "id": "t-98",
-  "title": "Tunnel fire leaves 26 dead; bus passengers were trapped",
+  "title": "Silver sedan suddenly swerves and hits guardrail at tunnel exit in Zhejiang, China",
   "title_original": "Incendio en túnel deja 26 muertos; pasajeros de autobús quedaron atrapados",
   "url": "https://www.sohu.com/a/1115971983_121106902",
   "date": "2026-12-16T09:20:00Z",
-  "last_update": "2026-12-21T00:25:00Z",
+  "last_update": "2026-12-21T04:00:00Z",
   "country": "China",
   "tunnel": "Jikeng Tunnel",
   "types": [
@@ -20369,7 +20587,7 @@
    "drill"
   ],
   "dead": 26,
-  "lang": "es",
+  "lang": "en",
   "sources": [
    {
     "title": "Learning from the fire accident in the Jikeng Tunnel on the Shenhai Expressway, the Xifeng County Fire and Rescue Bureau, in collaboration with various parties...",
@@ -20418,6 +20636,14 @@
     "outlet": "搜狐",
     "lang": "zh",
     "published": "2026-12-21T00:25:00Z"
+   },
+   {
+    "title": "Silver sedan suddenly swerves and hits guardrail at tunnel exit in Zhejiang, China",
+    "title_original": "Silver sedan suddenly swerves and hits guardrail at tunnel exit in Zhejiang, China",
+    "url": "https://www.msn.com/en-gb/news/other/silver-sedan-suddenly-swerves-and-hits-guardrail-at-tunnel-exit-in-zhejiang-china/vi-AA2kcO7r",
+    "outlet": "Newsflare on MSN",
+    "lang": "en",
+    "published": "2026-12-21T04:00:00Z"
    }
   ],
   "feed": "tunnel",
