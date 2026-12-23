@@ -1,5 +1,33 @@
 [
  {
+  "id": "e-304",
+  "title": "Charging EV Car Catches Fire At Montgomery Mall",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX0dQU3BjdE9IZkM1Nm1NZ01lQVpwOFV0RV9za0Fvc0lOa2NhMVNNeV9FbEJxSGpmX1lUQXFJTmdWbVZ4bmdkWXpPMVdMVy00WG1KU1o1a1FwVlNwY25vNTdqbWo2d3JpLXVJZUM5MmYxa3BPaEhZZlo1clItRTl5Qy1JSUdVb2c5Z3JVb3BWdG5ZRnJIaVHSAasBQVVfeXFMT0lGaHB4OTA4WmwzU3l0OWlCMUZaWmtHZVJGZHZ1U2lCSnRZMnhNVW5ZbHZmU1RhV1VNRkdCMTJlLUVfXzlkYmdNanRncEp4ZmZBZmJGWUNvRTFoTUhfVEM3czFBclM3RS00UDVIREZZM1FER3RtWWJRa1pZWDB3cjVXd2twYVZmZ2pjelJjTElxTG1qYmxtS0FRQmNvWW5vY0hsNExpTE5BdUhn?oc=5",
+  "date": "2026-12-22T21:42:45Z",
+  "last_update": "2026-12-22T21:42:45Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire while charging"
+  ],
+  "primary_type": "fire while charging",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Charging EV Car Catches Fire At Montgomery Mall",
+    "title_original": "Charging EV Car Catches Fire At Montgomery Mall",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX0dQU3BjdE9IZkM1Nm1NZ01lQVpwOFV0RV9za0Fvc0lOa2NhMVNNeV9FbEJxSGpmX1lUQXFJTmdWbVZ4bmdkWXpPMVdMVy00WG1KU1o1a1FwVlNwY25vNTdqbWo2d3JpLXVJZUM5MmYxa3BPaEhZZlo1clItRTl5Qy1JSUdVb2c5Z3JVb3BWdG5ZRnJIaVHSAasBQVVfeXFMT0lGaHB4OTA4WmwzU3l0OWlCMUZaWmtHZVJGZHZ1U2lCSnRZMnhNVW5ZbHZmU1RhV1VNRkdCMTJlLUVfXzlkYmdNanRncEp4ZmZBZmJGWUNvRTFoTUhfVEM3czFBclM3RS00UDVIREZZM1FER3RtWWJRa1pZWDB3cjVXd2twYVZmZ2pjelJjTElxTG1qYmxtS0FRQmNvWW5vY0hsNExpTE5BdUhn?oc=5",
+    "outlet": "Patch",
+    "lang": "en",
+    "published": "2026-12-22T21:42:45Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-23T01:46:34Z",
+  "ingested": "2026-12-23T01:46:34Z"
+ },
+ {
   "id": "x-4987ea354f927d26",
   "title": "A11 motorway: accident with a lorry between east and west Prato. Driver stuck. Traffic at a standstill",
   "summary": "The firefighters of the Prato Command intervened today evening, 22 December 2026, on the A11 Firenze Mare motorway, in the stretch that goes from Prato Ovest to Prato Est",
@@ -29,6 +57,54 @@
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-22T22:22:14Z",
   "lang": "it"
+ },
+ {
+  "id": "e-303",
+  "title": "Electric vehicle fire outside Montgomery Mall prompts evacuation of garage, parking lot",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeW5HMDlWeGo1dGhqeTd3TVdKdm9JYm8zZ21IVEdaNjIxYnRQVFJEU2VBSkxib1psYi1PLVU5N1NMeF83bnl5VXhKVWtRdzFaWTdMVWZHQWpkaWk1YlJSalJJTnZnU1VkcEhTSEkycTdlNW1UY3FZS09hWFAyQXJmcjFvR2lqbHB0VlNQV2loNGV6TkI2RVVua3NkdFZaYzRpcm1weUNR0gGrAUFVX3lxTE1ya2M5RGJ5SkhzMzBsUDVBTjVtTjM4NGJDbURRYjRuaUd4VGhtN2taRW1UVldUTEdQd3BZdkRoN25mZm1fMFRjWkVBV0stcDc4a2U2QUxqS1BvUm1hZ0FCa1gzWmtoN0JyMFltTkxtM0h4MWZaSC1aVFU5a21yak9oaFJkR29mbFdKNTRwVjdybHZmNkozR0FSeF94ek42ZTdvajJMcWlTSEZ6QQ?oc=5",
+  "date": "2026-12-22T21:14:01Z",
+  "last_update": "2026-12-23T00:25:33Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire in structure/garage"
+  ],
+  "primary_type": "fire in structure/garage",
+  "suppression": [
+   "evacuation: evacuation",
+   "evacuation: Evacuation"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Electric vehicle fire outside Montgomery Mall prompts evacuation of garage, parking lot",
+    "title_original": "Electric vehicle fire outside Montgomery Mall prompts evacuation of garage, parking lot",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeW5HMDlWeGo1dGhqeTd3TVdKdm9JYm8zZ21IVEdaNjIxYnRQVFJEU2VBSkxib1psYi1PLVU5N1NMeF83bnl5VXhKVWtRdzFaWTdMVWZHQWpkaWk1YlJSalJJTnZnU1VkcEhTSEkycTdlNW1UY3FZS09hWFAyQXJmcjFvR2lqbHB0VlNQV2loNGV6TkI2RVVua3NkdFZaYzRpcm1weUNR0gGrAUFVX3lxTE1ya2M5RGJ5SkhzMzBsUDVBTjVtTjM4NGJDbURRYjRuaUd4VGhtN2taRW1UVldUTEdQd3BZdkRoN25mZm1fMFRjWkVBV0stcDc4a2U2QUxqS1BvUm1hZ0FCa1gzWmtoN0JyMFltTkxtM0h4MWZaSC1aVFU5a21yak9oaFJkR29mbFdKNTRwVjdybHZmNkozR0FSeF94ek42ZTdvajJMcWlTSEZ6QQ?oc=5",
+    "outlet": "FOX 5 DC",
+    "lang": "en",
+    "published": "2026-12-22T21:14:01Z"
+   },
+   {
+    "title": "Electric vehicle fire at Montgomery Mall prompts evacuation of garage, parking lot",
+    "title_original": "Electric vehicle fire at Montgomery Mall prompts evacuation of garage, parking lot",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZjlqUEhXYWVNN1lGTFNOY3VBRGhsZWZXbFJELXYxOUhDSVNJQ1lVa2V4Zl9tbEJUXzQ4dDV1U0I3OFczYjJEdm9EdUlNRGFTN3hNeFBzZUFFMXgwZGt6OUcyTUtTd0RCeXNIR2hyU0RZX0ZUT1cwYzhhN1o5akFjdnF6aDUtOHUzcGNZdGRBbU9iTnhFU3FUdGRlWlo5Zw?oc=5",
+    "outlet": "cedarnews.net",
+    "lang": "en",
+    "published": "2026-12-22T21:26:42Z"
+   },
+   {
+    "title": "Update: EV Fire Prompts Partial Evacuation of Montgomery Mall Parking Garage",
+    "title_original": "Update: EV Fire Prompts Partial Evacuation of Montgomery Mall Parking Garage",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZmJjMXZ0WFI1TXA2TkUxeGlMVk5MaEw2UG1qcE1sc0xHOEpHTUFlQVg4TDNlczJWNldlZk9OdWY1eDhXQUVqMF9fUU5nYUtJelFRZmJyT0xfaWwyZm9wRjhzeGg2R1pDdk1oOXBJMjVCRzBzOXBnVUhIaWx1TzlkX1B5SUJoLUhrcm5uTmRlUW91RGZmZFJxR05wTllCNTlyUFNv?oc=5",
+    "outlet": "The MoCo Show -",
+    "lang": "en",
+    "published": "2026-12-23T00:25:33Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-23T01:46:34Z",
+  "ingested": "2026-12-23T01:46:34Z"
  },
  {
   "id": "x-381293aa3d7a8ba4",
@@ -61,6 +137,63 @@
   "ingested": "2026-12-22T21:18:21Z"
  },
  {
+  "id": "e-305",
+  "title": "WATCH: Electric Car Goes Up In Flames While Plugged In At Montgomery Mall Days Before Christmas",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcFhzUW9zanpCX3BMRVFXRVUtN19TaHdZV1Fqb2hhejd0dTJ4dWUwQ2JVaU54UU82UUNGY2RjWS1mZW5hTTA2bGtSVVpNclRLQWsxUkRyNkNmYTNKUlllUTZUcmVHc0pEQmU4YTdMZjhiZ285N0g3aGZpWUlKSXV4STZDZVpna3JUdEdhNnlYaw?oc=5",
+  "date": "2026-12-22T20:41:49Z",
+  "last_update": "2026-12-22T20:41:49Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire while charging"
+  ],
+  "primary_type": "fire while charging",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "WATCH: Electric Car Goes Up In Flames While Plugged In At Montgomery Mall Days Before Christmas",
+    "title_original": "WATCH: Electric Car Goes Up In Flames While Plugged In At Montgomery Mall Days Before Christmas",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcFhzUW9zanpCX3BMRVFXRVUtN19TaHdZV1Fqb2hhejd0dTJ4dWUwQ2JVaU54UU82UUNGY2RjWS1mZW5hTTA2bGtSVVpNclRLQWsxUkRyNkNmYTNKUlllUTZUcmVHc0pEQmU4YTdMZjhiZ285N0g3aGZpWUlKSXV4STZDZVpna3JUdEdhNnlYaw?oc=5",
+    "outlet": "DailyVoice.com",
+    "lang": "en",
+    "published": "2026-12-22T20:41:49Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-23T01:46:34Z",
+  "ingested": "2026-12-23T01:46:34Z"
+ },
+ {
+  "id": "e-311",
+  "title": "電動車撞穿牆墮20米坡起火爆炸62歲外籍司機被困不治「天眼」揭車輛突加速向前衝- 香港",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KS0g4Z2twSnljd21WZENOcGxYdXNONGxQYkRBWW50WVVETnRoczlEcnVPZWxNa1NSX0xfM2JKYnlXYkhabFFQb1ItdE5IMUxySHY1SlBQSTVqVXZ5QVYzdVdlMEgwUjZJOGxRTy1GNWp0cW11NEo0?oc=5",
+  "date": "2026-12-22T20:27:32Z",
+  "last_update": "2026-12-22T20:27:32Z",
+  "country": "Hong Kong",
+  "category": "micromobility",
+  "types": [
+   "entrapment/extrication",
+   "fire (unspecified)"
+  ],
+  "primary_type": "entrapment/extrication",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "電動車撞穿牆墮20米坡起火爆炸62歲外籍司機被困不治「天眼」揭車輛突加速向前衝- 香港",
+    "title_original": "電動車撞穿牆墮20米坡起火爆炸62歲外籍司機被困不治「天眼」揭車輛突加速向前衝- 香港",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KS0g4Z2twSnljd21WZENOcGxYdXNONGxQYkRBWW50WVVETnRoczlEcnVPZWxNa1NSX0xfM2JKYnlXYkhabFFQb1ItdE5IMUxySHY1SlBQSTVqVXZ5QVYzdVdlMEgwUjZJOGxRTy1GNWp0cW11NEo0?oc=5",
+    "outlet": "香港文匯報",
+    "lang": "zh",
+    "published": "2026-12-22T20:27:32Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-23T01:46:34Z",
+  "ingested": "2026-12-23T01:46:34Z"
+ },
+ {
   "id": "x-448f1ba3ca4adfc2",
   "title": "Car hits a truck on the A31: driver pulled from the wreckage. The highway is closed",
   "summary": "Car hits a truck on the A31: driver pulled from the wreckage. The Il Giornale di Vicenza motorway closed",
@@ -89,6 +222,34 @@
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-22T23:17:10Z",
   "lang": "it"
+ },
+ {
+  "id": "e-312",
+  "title": "東方日報A1：撞穿圍牆從天降 電動車爆炸司機亡",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVTVweTV4bGRGVi1ZTUlKanpLeDk5YUVuQWZmSkUySnkzSWF4Um9JOTBxeFhXb0JNX1VLQkNnR1diTVZKWlI2aDRFVVU3UFRZSFMzVGRYV0tJNGI4WEw1czEyQklxTlVNSTVwZnV4cWVuc05qa2VxaU9mdHVmbENGMzB4czZQNDN1TDNn?oc=5",
+  "date": "2026-12-22T19:36:44Z",
+  "last_update": "2026-12-22T19:36:44Z",
+  "country": "Taiwan",
+  "category": "micromobility",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "東方日報A1：撞穿圍牆從天降 電動車爆炸司機亡",
+    "title_original": "東方日報A1：撞穿圍牆從天降 電動車爆炸司機亡",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVTVweTV4bGRGVi1ZTUlKanpLeDk5YUVuQWZmSkUySnkzSWF4Um9JOTBxeFhXb0JNX1VLQkNnR1diTVZKWlI2aDRFVVU3UFRZSFMzVGRYV0tJNGI4WEw1czEyQklxTlVNSTVwZnV4cWVuc05qa2VxaU9mdHVmbENGMzB4czZQNDN1TDNn?oc=5",
+    "outlet": "on.cc東網",
+    "lang": "zh",
+    "published": "2026-12-22T19:36:44Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-23T01:46:34Z",
+  "ingested": "2026-12-23T01:46:34Z"
  },
  {
   "id": "x-2c73526a7cd15dc7",
@@ -245,6 +406,38 @@
   "ingested": "2026-12-22T18:21:55Z"
  },
  {
+  "id": "x-91143676619a0164",
+  "title": "Scooter rider trapped under car after serious accident in The Hague, rushed to hospital",
+  "summary": "A scooter rider was seriously injured on Tuesday in a collision with a passenger car at the intersection of the Rijswijkse Waterweg and the Van Essendijk in The Hague. The impact caused the woman to fall under the car and become trapped.",
+  "url": "https://www.ad.nl/112-nieuws-den-haag/scooterrijdster-bekneld-onder-auto-na-ernstig-ongeval-in-den-haag-met-spoed-naar-ziekenhuis~a5853147/",
+  "date": "2026-12-22T16:47:00Z",
+  "first_seen": "2026-12-23T01:09:42Z",
+  "country": "Netherlands",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "image": "https://images.ad.nl/MjY3MzZhMDFlZGJkNDVkOGIxNmYvZGlvLzI4MTU3MTYxMC9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-scooter-onder-de-auto",
+  "lang": "nl",
+  "score": 11,
+  "sources": [
+   {
+    "title": "Scooter rider trapped under car after serious accident in The Hague, rushed to hospital",
+    "url": "https://www.ad.nl/112-nieuws-den-haag/scooterrijdster-bekneld-onder-auto-na-ernstig-ongeval-in-den-haag-met-spoed-naar-ziekenhuis~a5853147/",
+    "outlet": "AD.nl",
+    "lang": "nl",
+    "published": "2026-12-22T16:47:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T01:46:34Z"
+ },
+ {
   "id": "x-ec6ca9d7d8e8e754",
   "title": "Car leaves the road and crashes into a tree. The injured man had to be extricated",
   "summary": "Car leaves the road and crashes into a tree. The injured person had to be extricated contato.lu",
@@ -337,6 +530,34 @@
   "ingested": "2026-12-22T17:27:32Z"
  },
  {
+  "id": "e-307",
+  "title": "E-Auto in der Garage: Beton, Wallbox und Brandschutz",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM2s1b1ZhU0dpTlI4UV9rMUVLWXBuRVhGUnFkZC01SVZZRTNtSmJYZTlkR0JjeDQ1RXVGQXo4dVVYRGJXdFJ0cmdSVm92amxEYVdZY1R4VHpCdkpDZ2JFWmE3Y0ZoTGhuS1BGYVlzZEpmWnVMeUl1eFpGQTJSOU9fV3R1QlFiRnppOUQzVXMzZU95bFBpeHVhbGd3bFg1Tmh3ZXE5MjdjSVY?oc=5",
+  "date": "2026-12-22T15:47:36Z",
+  "last_update": "2026-12-22T15:47:36Z",
+  "country": "Germany",
+  "category": "passenger EV",
+  "types": [
+   "fire in structure/garage"
+  ],
+  "primary_type": "fire in structure/garage",
+  "lang": "de",
+  "sources": [
+   {
+    "title": "E-Auto in der Garage: Beton, Wallbox und Brandschutz",
+    "title_original": "E-Auto in der Garage: Beton, Wallbox und Brandschutz",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM2s1b1ZhU0dpTlI4UV9rMUVLWXBuRVhGUnFkZC01SVZZRTNtSmJYZTlkR0JjeDQ1RXVGQXo4dVVYRGJXdFJ0cmdSVm92amxEYVdZY1R4VHpCdkpDZ2JFWmE3Y0ZoTGhuS1BGYVlzZEpmWnVMeUl1eFpGQTJSOU9fV3R1QlFiRnppOUQzVXMzZU95bFBpeHVhbGd3bFg1Tmh3ZXE5MjdjSVY?oc=5",
+    "outlet": "Wochenblatt Reporter",
+    "lang": "de",
+    "published": "2026-12-22T15:47:36Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-23T01:46:34Z",
+  "ingested": "2026-12-23T01:46:34Z"
+ },
+ {
   "id": "x-f5310a72987e4037",
   "title": "Serious accident of an MZK bus in Opole. Driver stuck in vehicle (VIDEO)",
   "summary": "Serious accident of an MZK bus in Opole. Driver stuck in vehicle (VIDEO) Straight from Opole Province",
@@ -393,6 +614,33 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-22T19:33:29Z",
   "ingested": "2026-12-22T19:33:29Z"
+ },
+ {
+  "id": "t-250",
+  "title": "'Crash 2' Lee Min-ki uncovers corruption in tunnel construction… Kwak Sun-young appointed as new team leader",
+  "title_original": "'크래시2' 이민기, 터널 공사 비리 밝혀냈다…곽선영 새 팀장 발탁",
+  "url": "https://www.msn.com/ko-kr/news/other/%ED%81%AC%EB%9E%98%EC%8B%9C2-%EC%9D%B4%EB%AF%BC%EA%B8%B0-%ED%84%B0%EB%84%90-%EA%B3%B5%EC%82%AC-%EB%B9%84%EB%A6%AC-%EB%B0%9D%ED%98%80%EB%83%88%EB%8B%A4-%EA%B3%BD%EC%84%A0%EC%98%81-%EC%83%88-%ED%8C%80%EC%9E%A5-%EB%B0%9C%ED%83%81/ar-AA2k95FB",
+  "date": "2026-12-22T14:49:42Z",
+  "last_update": "2026-12-22T14:49:42Z",
+  "country": "South Korea",
+  "types": [
+   "crash"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "'Crash 2' Lee Min-ki uncovers corruption in tunnel construction… Kwak Sun-young appointed as new team leader",
+    "title_original": "'크래시2' 이민기, 터널 공사 비리 밝혀냈다…곽선영 새 팀장 발탁",
+    "url": "https://www.msn.com/ko-kr/news/other/%ED%81%AC%EB%9E%98%EC%8B%9C2-%EC%9D%B4%EB%AF%BC%EA%B8%B0-%ED%84%B0%EB%84%90-%EA%B3%B5%EC%82%AC-%EB%B9%84%EB%A6%AC-%EB%B0%9D%ED%98%80%EB%83%88%EB%8B%A4-%EA%B3%BD%EC%84%A0%EC%98%81-%EC%83%88-%ED%8C%80%EC%9E%A5-%EB%B0%9C%ED%83%81/ar-AA2k95FB",
+    "outlet": "싱글리스트 on MSN",
+    "lang": "ko",
+    "published": "2026-12-22T14:49:42Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-23T01:46:34Z",
+  "ingested": "2026-12-23T01:46:34Z"
  },
  {
   "id": "x-95b0bc092ca9d645",
@@ -854,6 +1102,36 @@
   "ingested": "2026-12-22T11:24:33Z"
  },
  {
+  "id": "t-249",
+  "title": "Shenyang Fire Department Conducts Tunnel Fire Emergency Rescue Drill in Collaboration with Multiple Departments",
+  "title_original": "沈阳消防联合多部门开展隧道火灾应急救援演练",
+  "url": "https://www.sohu.com/a/1118550971_349287",
+  "date": "2026-12-22T10:36:00Z",
+  "last_update": "2026-12-22T10:36:00Z",
+  "country": "Taiwan",
+  "tunnel": "Shenyang Fire Department Conducts Tunnel",
+  "types": [
+   "fire",
+   "crash",
+   "drill"
+  ],
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "Shenyang Fire Department Conducts Tunnel Fire Emergency Rescue Drill in Collaboration with Multiple Departments",
+    "title_original": "沈阳消防联合多部门开展隧道火灾应急救援演练",
+    "url": "https://www.sohu.com/a/1118550971_349287",
+    "outlet": "搜狐",
+    "lang": "zh",
+    "published": "2026-12-22T10:36:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-23T01:46:34Z",
+  "ingested": "2026-12-23T01:46:34Z"
+ },
+ {
   "id": "e-293",
   "title": "羅便臣道車禍｜電動車撞牆前亮煞車燈 李耀培：未必代表已踩迫力",
   "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNNHVwcXlkR0lHU1JXaE42eGdoMDJRa1NBRGpZRWhvRmY0SGdLaDZIQzFRVjJOY05RYVRxRkN5dU90OEZvbmJLd3Z3SjdNTjVqMmFvN01LRkNhMFVpZW96VFNsRmRVdHhBRzdRV0JMdkRnbVl4TnBjZlh2Z2FodURsWHNpaXBSbkhLbmxvWEtVcXlOZ1B6TDRWcDl4aEdwMTZmV2pVM2E4YUpjZlZIcUoxWlNCOXJIenJ4bWdJekUtN2Mza1gzZzJpNmQ0T29QN0VlZEFRdmlmcEVKaGhvZU0yek9GOXRiaWhwRGtUSFRabGhrdXNvcFdkWV9lM2pjNnFzalVpNEtBTEYyT1hibDdYQm8zejlYbnZlbktGUWRxU25ISEtlTHNONzc5Ujh2MTVfY3F3Sk5CZkZIX1lBZ3lzTzA4MF9iM2tST2NDRzVmSVA1Y2Iydnp2VFFXaTB2ZXFXQ2phRXZBUTVBblZkTV9IOFdDbkpxTlcycHBXYlpNMEd2akpOLTB1VDlaREljbGpFbUx4SVdDYWFtSlpBWC1NRHAwbDA2UQ?oc=5",
@@ -880,6 +1158,34 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-22T13:44:23Z",
   "ingested": "2026-12-22T13:44:23Z"
+ },
+ {
+  "id": "t-247",
+  "title": "[Breaking News] Traffic accident at the entrance of Busan Hwangnyeong Tunnel… causing congestion during the morning commute",
+  "title_original": "[속보] 부산 황령터널 입구 교통사고 발생…출근길 정체",
+  "url": "https://www.etoday.co.kr/news/view/2664308",
+  "date": "2026-12-22T10:32:00Z",
+  "last_update": "2026-12-22T10:32:00Z",
+  "country": "South Korea",
+  "tunnel": "Busan Hwangnyeong Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "[Breaking News] Traffic accident at the entrance of Busan Hwangnyeong Tunnel… causing congestion during the morning commute",
+    "title_original": "[속보] 부산 황령터널 입구 교통사고 발생…출근길 정체",
+    "url": "https://www.etoday.co.kr/news/view/2664308",
+    "outlet": "이투데이",
+    "lang": "ko",
+    "published": "2026-12-22T10:32:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-23T01:46:34Z",
+  "ingested": "2026-12-23T01:46:34Z"
  },
  {
   "id": "e-283",
@@ -1027,6 +1333,34 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-22T13:44:23Z",
   "ingested": "2026-12-22T13:44:23Z"
+ },
+ {
+  "id": "t-248",
+  "title": "BREAKING NEWS | Fire inside a tunnel in Puerto Vallarta mobilizes firefighters; traffic is restricted",
+  "title_original": "ÚLTIMA HORA | Incendio dentro de túnel en Puerto Vallarta moviliza a bomberos; limitan la circulación",
+  "url": "https://www.aztecajalisco.com/noticias-jalisco-local/ultima-hora-incendio-dentro-de-tunel-en-puerto-vallarta-moviliza-a-bomberos-limitan-la-circulacion/",
+  "date": "2026-12-22T09:10:00Z",
+  "last_update": "2026-12-22T09:10:00Z",
+  "country": "Spain",
+  "tunnel": "Túnel Puerto Vallarta",
+  "types": [
+   "fire"
+  ],
+  "lang": "es",
+  "sources": [
+   {
+    "title": "BREAKING NEWS | Fire inside a tunnel in Puerto Vallarta mobilizes firefighters; traffic is restricted",
+    "title_original": "ÚLTIMA HORA | Incendio dentro de túnel en Puerto Vallarta moviliza a bomberos; limitan la circulación",
+    "url": "https://www.aztecajalisco.com/noticias-jalisco-local/ultima-hora-incendio-dentro-de-tunel-en-puerto-vallarta-moviliza-a-bomberos-limitan-la-circulacion/",
+    "outlet": "TV Azteca Jalisco",
+    "lang": "es",
+    "published": "2026-12-22T09:10:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-23T01:46:34Z",
+  "ingested": "2026-12-23T01:46:34Z"
  },
  {
   "id": "e-287",
@@ -1202,6 +1536,36 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-22T19:33:29Z",
   "ingested": "2026-12-22T19:33:29Z"
+ },
+ {
+  "id": "x-7114baa1180ec290",
+  "title": "Overturned vehicle with person pinned in Brooklyn, Brooklyn NY",
+  "summary": "Overturned vehicle with person pinned in Brooklyn, Brooklyn NY NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbHdJc09KRVUxVHNuYzAxT2RkUHRYcUFHTXBEMmtQcmpRd2lwdkU3YW9sTGVjTm5Vc3hXaHhzS0x3YW5yWW5Da2NsblRNYV9kQjV4REVOeHBuZzBub1Zlb3NxeW1nVWwtb19iRGdvaHdndmNBVG1URTNUUkw1QUJicEphVnFac1dCYjhLeWRMdk0yZDBvaVc4V2JEa0ZhM3RIOFRHUzhSdUVlLTlyYS1TU1ZJa0ZTXzZCQVlZ?oc=5",
+  "date": "2026-12-22T08:10:45Z",
+  "first_seen": "2026-12-23T01:09:26Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "pinned"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Overturned vehicle with person pinned in Brooklyn, Brooklyn NY",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbHdJc09KRVUxVHNuYzAxT2RkUHRYcUFHTXBEMmtQcmpRd2lwdkU3YW9sTGVjTm5Vc3hXaHhzS0x3YW5yWW5Da2NsblRNYV9kQjV4REVOeHBuZzBub1Zlb3NxeW1nVWwtb19iRGdvaHdndmNBVG1URTNUUkw1QUJicEphVnFac1dCYjhLeWRMdk0yZDBvaVc4V2JEa0ZhM3RIOFRHUzhSdUVlLTlyYS1TU1ZJa0ZTXzZCQVlZ?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-22T08:10:45Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T01:46:34Z"
  },
  {
   "id": "e-294",
@@ -1548,36 +1912,6 @@
     "outlet": "i-CABLE",
     "lang": "zh",
     "published": "2026-12-22T05:27:40Z"
-   }
-  ],
-  "feed": "ev",
-  "source_name": "EV Incident Monitor",
-  "first_seen": "2026-12-22T07:49:59Z",
-  "ingested": "2026-12-22T07:49:59Z"
- },
- {
-  "id": "e-264",
-  "title": "Lawsuit accuses Tesla of marketing, tech failures surrounding autopilot features in a deadly 2025 Monmouth crash",
-  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVWRiclRBVjMtODdlcFdBeGdwaDBkRlgtLWxYQm1MMUEtSDBYT0hTZGtxZzFKMnF5MVdkQWZ1UklVMVh1T0ZJMXpOMUhFMjNBRHZjd0FOMHo3YTItbHFJZ25RS2RxaEZfMXk2d1dDdHl6ZEJxelJHUkp3Z2hlWjVMbmxOdFVrSlBBaEtUZktCNnN5UWVQUWZFbkJIdFhyeWJYektMOS00STdRZ2I1MUVzOWtMWVhJaDczRWdaZU93b1RmT05FUzY1SlY5MWVqMnV1eER0blRtRmdRUUJyaHFmanRWdlRpd3hXc2c?oc=5",
-  "date": "2026-12-22T05:20:41Z",
-  "last_update": "2026-12-22T05:20:41Z",
-  "country": "United States",
-  "category": "passenger EV",
-  "types": [
-   "crash (no fire reported)",
-   "follow-up: lawsuit/legal"
-  ],
-  "primary_type": "crash (no fire reported)",
-  "vehicle": "Tesla",
-  "lang": "en",
-  "sources": [
-   {
-    "title": "Lawsuit accuses Tesla of marketing, tech failures surrounding autopilot features in a deadly 2025 Monmouth crash",
-    "title_original": "Lawsuit accuses Tesla of marketing, tech failures surrounding autopilot features in a deadly 2025 Monmouth crash",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVWRiclRBVjMtODdlcFdBeGdwaDBkRlgtLWxYQm1MMUEtSDBYT0hTZGtxZzFKMnF5MVdkQWZ1UklVMVh1T0ZJMXpOMUhFMjNBRHZjd0FOMHo3YTItbHFJZ25RS2RxaEZfMXk2d1dDdHl6ZEJxelJHUkp3Z2hlWjVMbmxOdFVrSlBBaEtUZktCNnN5UWVQUWZFbkJIdFhyeWJYektMOS00STdRZ2I1MUVzOWtMWVhJaDczRWdaZU93b1RmT05FUzY1SlY5MWVqMnV1eER0blRtRmdRUUJyaHFmanRWdlRpd3hXc2c?oc=5",
-    "outlet": "WQAD",
-    "lang": "en",
-    "published": "2026-12-22T05:20:41Z"
    }
   ],
   "feed": "ev",
@@ -2757,6 +3091,115 @@
   "ingested": "2026-12-21T20:20:28Z"
  },
  {
+  "id": "e-264",
+  "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzlkWnVINTlFWTJMVTVlVHk5Y1Vtb0V4eHVKVTBwN1RsaGVUNUt0YUVHLWxOSEZkSEh4U05zRWswNzd3ZXNWQ0VtLVI0VmZaeHNQall0a2NZTjBkdUVNREhYZ1Zvd1B2OUNDX2Rkby1KSEJnUkRBUkJkT2NsbVlyWTVvUHJPYTJDVnVHOFNMZTZfRDlxdXY4anN3VWVmd0ZELTNOSmJ4YVFkUFJyUTV3NGlJRzhETzhrZUFz?oc=5",
+  "date": "2026-12-21T19:10:31Z",
+  "last_update": "2026-12-23T00:49:00Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "follow-up: lawsuit/legal"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla SEMI",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
+    "title_original": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzlkWnVINTlFWTJMVTVlVHk5Y1Vtb0V4eHVKVTBwN1RsaGVUNUt0YUVHLWxOSEZkSEh4U05zRWswNzd3ZXNWQ0VtLVI0VmZaeHNQall0a2NZTjBkdUVNREhYZ1Zvd1B2OUNDX2Rkby1KSEJnUkRBUkJkT2NsbVlyWTVvUHJPYTJDVnVHOFNMZTZfRDlxdXY4anN3VWVmd0ZELTNOSmJ4YVFkUFJyUTV3NGlJRzhETzhrZUFz?oc=5",
+    "outlet": "NBC News",
+    "lang": "en",
+    "published": "2026-12-21T19:10:31Z"
+   },
+   {
+    "title": "Lawsuit accuses Tesla of marketing, tech failures surrounding autopilot features in a deadly 2025 Monmouth crash",
+    "title_original": "Lawsuit accuses Tesla of marketing, tech failures surrounding autopilot features in a deadly 2025 Monmouth crash",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVWRiclRBVjMtODdlcFdBeGdwaDBkRlgtLWxYQm1MMUEtSDBYT0hTZGtxZzFKMnF5MVdkQWZ1UklVMVh1T0ZJMXpOMUhFMjNBRHZjd0FOMHo3YTItbHFJZ25RS2RxaEZfMXk2d1dDdHl6ZEJxelJHUkp3Z2hlWjVMbmxOdFVrSlBBaEtUZktCNnN5UWVQUWZFbkJIdFhyeWJYektMOS00STdRZ2I1MUVzOWtMWVhJaDczRWdaZU93b1RmT05FUzY1SlY5MWVqMnV1eER0blRtRmdRUUJyaHFmanRWdlRpd3hXc2c?oc=5",
+    "outlet": "WQAD",
+    "lang": "en",
+    "published": "2026-12-22T05:20:41Z"
+   },
+   {
+    "title": "Doctor Decapitated After Tesla 'Autopilot' Slammed Into Semi After Tracking The Truck For 11 Seconds, Lawsuit Claims",
+    "title_original": "Doctor Decapitated After Tesla 'Autopilot' Slammed Into Semi After Tracking The Truck For 11 Seconds, Lawsuit Claims",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdE9OSkNGb0FRQzVHWU1lYVNmQ3dpZjdOcVdsVkpONUppNVdBWWJ1NGh2VkR0bk9ldjRPUGUxYzRaZlkxNW9nMllkZkRaMmdhVmZXZ1NOc0NlaGYzbUluZU9VZ0huYTZLckdpbl9OZjJaY00wb29PMkx2bjRaekViR0VZU2I5dHkx?oc=5",
+    "outlet": "Jalopnik",
+    "lang": "en",
+    "published": "2026-12-22T15:59:42Z"
+   },
+   {
+    "title": "La veuve d'un médecin de l'Illinois poursuit Tesla après un accident mortel en Autopilot avec un semi-remorque.",
+    "title_original": "La veuve d'un médecin de l'Illinois poursuit Tesla après un accident mortel en Autopilot avec un semi-remorque.",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU3pEdGx4VHltc0tCUWxoMnN6RFhrSW1VUmF3WUszaW5OX1IyQkFuUkIwLVFPMnN5eHdPUjNjeTJWa0Mwd0Z0RjExTzlPSWVjaGxyQmZSUGV3OU1LWFVkWlZsazlHcW1wb2x1emxMaEhBZXJheXkxbXVpLTRzWDd3ZQ?oc=5",
+    "outlet": "Quartz en Français",
+    "lang": "fr",
+    "published": "2026-12-22T19:31:45Z"
+   },
+   {
+    "title": "Doctor decapitated in Tesla crash while allegedly on autopilot, lawsuit says",
+    "title_original": "Doctor decapitated in Tesla crash while allegedly on autopilot, lawsuit says",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOVprOG81YXQtQ19XSE9LcTd0QzJUSy1EejZqTlBzNFdwNHJiZGUyZ0Q4THA3bjgxdWI0NkpESWUxcGpvMHpaWjNXT29aSFBRQmxYbVdLc1FWUGkzX0I5bUQxWlNDN1pnaWN3T0JndjRYTGxvMjBjTkVpWmJzNm1vSXdzQkYtR3NMcGVFeWNR?oc=5",
+    "outlet": "Global News",
+    "lang": "en",
+    "published": "2026-12-22T20:00:37Z"
+   },
+   {
+    "title": "Tesla sued by widow of Illinois doctor decapitated in ‘Autopilot' crash",
+    "title_original": "Tesla sued by widow of Illinois doctor decapitated in ‘Autopilot' crash",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3RobVRnYmFsR1FadU9XZHJjeF8wM2xKN2R6QXplLXJnZ2FGTU9waTRLdXpKNUF1RFdCQUd1ajQ5aDhpZGNCQ0xTVTRuWC1KRmVkMVAzTlpfS3RsYUZPa0dvS1NNSUVYMDlhTWFKZUo0UmJkSEZmRFlMMzJ2ZTZiUWlaVjhySHdjVmJNRWFaQUtCeGI5QUFLaGtvcjZVM05GYVZ1TVNHNDVGdDlidjJpSlZn0gG6AUFVX3lxTE5Db0VNUE5mVXdFMjlwWFJOM0ZlM0hITm41U3N5RGgySnc1VmZGbzZsb1F5YTlad3ZYY0N3UTdFcjMxNXNNRHQ1UnI5b1FnUlJzN2FGN0dJU0ZkdjQ2cGg2eHdPMkY2Rkt1RGg1N2ZwbEpzVkxPM3ppWmNuWWw1OHlpdjJBUE4ycHkyQTI0U0hNeEJCdXZyMEV0ajVTNEVUcFpTSTJkMlhNTWxYY3pMWFpmV2F1SVU0ek0wZw?oc=5",
+    "outlet": "NBC 5 Chicago",
+    "lang": "en",
+    "published": "2026-12-22T20:16:08Z"
+   },
+   {
+    "title": "Doctor decapitated in Tesla crash; widow sues over Autopilot, lawsuit says",
+    "title_original": "Doctor decapitated in Tesla crash; widow sues over Autopilot, lawsuit says",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaHhlTnE1elZzMUozR2xJMmdaUkNnSWQ0TWFxRUZjT3dmTS1FaFBGcFRmWXdNX1pDLWhqaHh4SXB2RzdMN25scFJqOHAxRlBGYlloUmxvMEVsa1ljQlF0YXJiN1EtX2Y5SUlJd192dmd5Q3hkZGh0c1VPcjg5aFR2dlJDQnBuYTZyN2JDV09hMGlLUGxjZUtxeWhtaGdkZVBzdmpDNTF5ZTI?oc=5",
+    "outlet": "Periskopi",
+    "lang": "en",
+    "published": "2026-12-22T20:20:24Z"
+   },
+   {
+    "title": "Family of Peoria doctor killed in 2025 crash adds Tesla to lawsuit",
+    "title_original": "Family of Peoria doctor killed in 2025 crash adds Tesla to lawsuit",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb0V1d2NVSGVtbGJVUnJaWVpyeVNBRDdIUTQ2dUNVcVFRQVQxX1MwdGdjWHNjb1k1Y3JQdnRTZGcydHAtYUxacE81VWVCS1gzWjdwcGxSWEw3cnpDaGlJY2RweFM0bFZCVHF5Yk1Ic0FRNm5ZWWhUaWdBcEoyZEktZ0RSdnp5dS1nZGhvYksyOE5GcTQ5cUtiZzh2VzZBWVVxNGpfRTRDQVlTemFJWHc?oc=5",
+    "outlet": "WCBU Peoria",
+    "lang": "en",
+    "published": "2026-12-22T21:33:46Z"
+   },
+   {
+    "title": "Tesla sued after Illinois doctor decapitated in ‘Autopilot’ crash",
+    "title_original": "Tesla sued after Illinois doctor decapitated in ‘Autopilot’ crash",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdTd5SFdWMDlWQ3JLaFdSdVJxSUhHRzZkdU5Ka3B3RlpjMjVwanBTeTZmazBHNWZ3elp6TGZabS1kZTNGWjZ6b1NZVl9IREZOU241M29lbDN3dU5lTTlNblN6TGhTZG5YYnhhOExLQlJyTFRuWElKN3RaVEJ1dVRsc0N6eFZad2lHOW8tdzBEbFV3Z2dFcGFmbi1iSdIBoAFBVV95cUxNNmpLYURjbi1ubWNYa3k5YkNETl9CTkE3c0dyWFpaaXZtVl9Ea2UwcUNSX3FrbnZycEszbDlpWlpxMXRVTlBBaUU5a0tjRkt6UEN5OFZ3cmFqWXVMVEFQcTgxTzFpeTU3cnFSeUFHbUhaOXZlYkFBS2pOWVh3Zy1MSmNNdDNxUm5iYWFfaWRnSDBVal91cmlFd0xVTXl4NGRj?oc=5",
+    "outlet": "FOX 10 Phoenix",
+    "lang": "en",
+    "published": "2026-12-22T21:37:16Z"
+   },
+   {
+    "title": "Man killed after 'autopilot' Tesla slammed into truck, lawsuit says",
+    "title_original": "Man killed after 'autopilot' Tesla slammed into truck, lawsuit says",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRHV1SVVuQUdhYmFncXRHdkhvazlpSmJOMHhfNmR3N1dIYktWX1hGZW9SZHB3aFM3N3VOdFdPSnVLRWYtWFF3RHp0aWRmRElPTTl3bk4wMXNVV3I5VzRDNW85WFlJSWtpclZ3ZDktM083MnA2OTV5NVNGRS1oSEloTERQVC1EUm1FTjlOa05BOFdMOGtnaEQ3ODdtUFlsY1pUd2N2RksteExaSzBlQzYySEY0dEs2ZmVLVjRQX0xR?oc=5",
+    "outlet": "Daily Mail",
+    "lang": "en",
+    "published": "2026-12-22T21:52:32Z"
+   },
+   {
+    "title": "Family of Illinois doctor files lawsuit against Tesla for fatal 2025 crash",
+    "title_original": "Family of Illinois doctor files lawsuit against Tesla for fatal 2025 crash",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS1BoZUsyX3JDSC1MdUpYU1IySnlaMlhWSnJlOF9SejdhalJIc3VuLWxkYTlBdFdNNF9ueExQdGlGdVk2M1ZaZDdSRkt5cFVFSGV6SWY4QjNqY0hMZERTSFNtRFh5Wi1zcDJ2YmpGdkJleXlKSXh0b3NFUVdCZDduOWQ3M052TlIxeTdieVA0cXY5dHhydDFPU2dDQy1Dd1BYX1hUdXIxeldQQlpERHRBaXMxbw?oc=5",
+    "outlet": "CBS News",
+    "lang": "en",
+    "published": "2026-12-23T00:49:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T07:49:59Z",
+  "ingested": "2026-12-22T07:49:59Z"
+ },
+ {
   "id": "e-247",
   "title": "El Tesla Cybercab no aparca, da vueltas sin parar hasta que lo llamas, y ahí traslada el problema a la calle",
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRHlvLWk1SGdqWUFZWmVSZ3hjdjZCMVE4ZlRJcXIyaGw4bXdzUnFlcXJtdnhNaFUxRW1nUVAydHRhQVNTeW4yTFp4bzc4Rm1GNl9lX0VWZ2VXdUhPblUzblkzRmViemllRXZUVkpKMjdLR0FNd0RtX3FjcEVGeHpqNVpQVUtmWXprZEl2RnZvYlFqMEdfVnc?oc=5",
@@ -2876,10 +3319,10 @@
  },
  {
   "id": "t-241",
-  "title": "Traforo del Monte Bianco, aperto il dialogo tra sindacati e GSA per i lavoratori antincendio e primo soccorso",
+  "title": "Mont Blanc Tunnel: troubled waters for GSA, the company responsible for fire safety services",
   "url": "https://aostasera.it/notizie/lavoro/traforo-del-monte-bianco-aperto-il-dialogo-tra-sindacati-e-gsa-per-i-lavoratori-antincendio-e-primo-soccorso/",
   "date": "2026-12-21T18:13:00Z",
-  "last_update": "2026-12-21T18:13:00Z",
+  "last_update": "2026-12-22T16:10:00Z",
   "country": "France / Italy",
   "tunnel": "Mont Blanc Tunnel",
   "types": [
@@ -2894,12 +3337,21 @@
     "outlet": "Aostasera",
     "lang": "it",
     "published": "2026-12-21T18:13:00Z"
+   },
+   {
+    "title": "Mont Blanc Tunnel: troubled waters for GSA, the company responsible for fire safety services",
+    "title_original": "Traforo del Monte Bianco, acque agitate per Gsa l’azienda che si occupa del servizio antincendio",
+    "url": "https://www.lavalleenotizie.it/economia/traforo-del-monte-bianco-acque-agitate-per-gsa-lazienda-che-si-occupa-del-servizio-antincendio/",
+    "outlet": "lavalleenotizie",
+    "lang": "it",
+    "published": "2026-12-22T16:10:00Z"
    }
   ],
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-22T16:30:24Z",
-  "ingested": "2026-12-22T16:30:24Z"
+  "ingested": "2026-12-22T16:30:24Z",
+  "title_original": "Traforo del Monte Bianco, acque agitate per Gsa l’azienda che si occupa del servizio antincendio"
  },
  {
   "id": "t-236",
@@ -4010,6 +4462,35 @@
   "ingested": "2026-12-21T19:28:57Z"
  },
  {
+  "id": "e-310",
+  "title": "Nieves Roqueñí, presidenta del Puerto de Gijón, tras el incendio que calcinó 255 coches de BYD: “Pese a los daños materiales, no se detectó peligro alguno para la población”",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNDl0UDVPY1RTOXZidnBlZ3dKdzNsRWN3OG5GWko4b1hwLVNPUVVUUHhzZGRvUGR4VElIRlBlZm4ybGctMTFKQ0lZOXd4c0N0S1ZoSzVQSzJBOHhXSmFyQjl1bW9rSE1tTHZkTTIwSUxHS2ticGQxSjE0SnJ6Y0U3UXFkcEZBa0VKVm4xRDVQVWpDTUdhVHNuQy12bDVrVW5hR3BkYmZsTDJYMjBmMVFxcEJRbGhQWWd1SjdndHFtR0FwSEFra2RSN0VXbGh3UdIB0wFBVV95cUxPMGVnNGRYaUJKRGxfYWZMYWp3cGJGVlBsMUhuQVlCREMySjRzbTJwdTBEVHdOd2FCUDMyaVA4ZGhQME9ZOHpaZTVEaUxWM3diNEVBMDBwaktLMVNIcS1xZkZNRjBvVkZEajFVTG1jTDJFOVZCTXM5amJva2JQdWk0X2JRWm91aGtXQ0tROW13TUtnYXJ3Uk9pcE1Yc2hYLUJZUnhUZm1tMU1WRGwtQkJSd1dZUF9Bc1JVd2psWERDWmlVZjdTZXo4MmRCM2ZaTDJWd1I4?oc=5",
+  "date": "2026-12-21T09:45:00Z",
+  "last_update": "2026-12-21T09:45:00Z",
+  "country": "Spain",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "es",
+  "sources": [
+   {
+    "title": "Nieves Roqueñí, presidenta del Puerto de Gijón, tras el incendio que calcinó 255 coches de BYD: “Pese a los daños materiales, no se detectó peligro alguno para la población”",
+    "title_original": "Nieves Roqueñí, presidenta del Puerto de Gijón, tras el incendio que calcinó 255 coches de BYD: “Pese a los daños materiales, no se detectó peligro alguno para la población”",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNDl0UDVPY1RTOXZidnBlZ3dKdzNsRWN3OG5GWko4b1hwLVNPUVVUUHhzZGRvUGR4VElIRlBlZm4ybGctMTFKQ0lZOXd4c0N0S1ZoSzVQSzJBOHhXSmFyQjl1bW9rSE1tTHZkTTIwSUxHS2ticGQxSjE0SnJ6Y0U3UXFkcEZBa0VKVm4xRDVQVWpDTUdhVHNuQy12bDVrVW5hR3BkYmZsTDJYMjBmMVFxcEJRbGhQWWd1SjdndHFtR0FwSEFra2RSN0VXbGh3UdIB0wFBVV95cUxPMGVnNGRYaUJKRGxfYWZMYWp3cGJGVlBsMUhuQVlCREMySjRzbTJwdTBEVHdOd2FCUDMyaVA4ZGhQME9ZOHpaZTVEaUxWM3diNEVBMDBwaktLMVNIcS1xZkZNRjBvVkZEajFVTG1jTDJFOVZCTXM5amJva2JQdWk0X2JRWm91aGtXQ0tROW13TUtnYXJ3Uk9pcE1Yc2hYLUJZUnhUZm1tMU1WRGwtQkJSd1dZUF9Bc1JVd2psWERDWmlVZjdTZXo4MmRCM2ZaTDJWd1I4?oc=5",
+    "outlet": "Motorpasión",
+    "lang": "es",
+    "published": "2026-12-21T09:45:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-23T01:46:34Z",
+  "ingested": "2026-12-23T01:46:34Z"
+ },
+ {
   "id": "t-227",
   "title": "\"When I opened the window, there was a burning smell.\" A vehicle in a tunnel in Hofu City, Yamaguchi Prefecture...",
   "title_original": "「窓を開けてたら焦げ臭かった」山口・防府市のトンネルで車両 ...",
@@ -4520,7 +5001,7 @@
   "title": "Tin nóng quốc tế 21/12: Hơn 250 xe điện bốc cháy dữ dội tại cảng biển Tây Ban Nha",
   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlhmUHMwbzY4SlQ4YkFHeVRVeW1yOTVXaGxjUGpodGtfWTdBZ3JsUDh4Y25xbm9UbDJaV1ozTHN6a00xbzdWZTNGWWhZc0V0QkwtUEpINkVNa2hiMWQ0R1NaWUFzclA4YXdsNUVkWlpMOVpodFlnUEw5dWl3VkJJV1o2WnNZNWhoRGEzSzFESTlXU2RhN29od1JONHNjLV9rZk1xMWdPNHEyZW8zcUNHQlgzdXIyOGFCd2RyWVNpcHo2ZVk3amhRejFvQQ?oc=5",
   "date": "2026-12-21T07:28:00Z",
-  "last_update": "2026-12-21T09:27:00Z",
+  "last_update": "2026-12-23T00:45:03Z",
   "country": "Vietnam",
   "category": "passenger EV",
   "types": [
@@ -4544,12 +5025,21 @@
     "outlet": "CafeBiz",
     "lang": "vi",
     "published": "2026-12-21T09:27:00Z"
+   },
+   {
+    "title": "Hơn 250 xe điện của BYD bốc cháy do... nước biển?",
+    "title_original": "Hơn 250 xe điện của BYD bốc cháy do... nước biển?",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWkJaSVpQTE4zMTA2ZG8wMHNxUjVtQUhYLWVMVUZTOFJ4SXZ5TXdRZjcyYWtETHJFRktQU0JSdzQ1aEVVU3gxaFVRcm83QnlzLTRKb3NEbm1RVGw2amwtVmpMSFI0ZW5SWGJjY3ZoMElMa2VBLU1OdlNFOW1MbGhYTi1qTFVIR1l2OE44bDROZTI?oc=5",
+    "outlet": "Znews",
+    "lang": "vi",
+    "published": "2026-12-23T00:45:03Z"
    }
   ],
   "feed": "ev",
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-21T08:03:49Z",
-  "ingested": "2026-12-21T08:03:49Z"
+  "ingested": "2026-12-21T08:03:49Z",
+  "vehicle": "BYD"
  },
  {
   "id": "e-219",
@@ -11601,7 +12091,7 @@
   "title": "比亞迪電動車在閃充過程中起火",
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wbjhJZFdmeE1SNHpVZGJ2aHkySUFWZnVHc0h3NjVMVlZGaVJSQThELXhxOFFjbFFnaUp3RTVhb0YxX01mQ0tqcVk1VjF3bUxVcnRwUjNKcXYxcmxRNzkycW1qZnhrdEk?oc=5",
   "date": "2026-12-18T11:12:15Z",
-  "last_update": "2026-12-21T07:26:31Z",
+  "last_update": "2026-12-23T00:48:19Z",
   "country": "Taiwan",
   "category": "passenger EV",
   "types": [
@@ -11634,6 +12124,14 @@
     "outlet": "Mobile01",
     "lang": "zh",
     "published": "2026-12-21T07:26:31Z"
+   },
+   {
+    "title": "比亞迪320輛新車在西班牙港口毀損！「海浪打壞防波堤」後起火",
+    "title_original": "比亞迪320輛新車在西班牙港口毀損！「海浪打壞防波堤」後起火",
+    "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQTURDd000M3lHZm96YWg5NFMzb0NSblYzbWxITlYwUXZmbXZBTXZjV01xUTNXVllod0Q4RnhRQXVrTEpZa21XTThTSzRCSkpUM0NvRE0weFI4TDhSbXNzdnU1MEg2bFZBa2R0cjdUX2FXU2R3TWpxNVRXX1pvS01aTUl4V0RpZGZ1MlF1QXdjdkRwdTZMNmE2TGMwR1dydk1FQUVLOUxHeDZMUHVVSU4zcXlnblFGdGFsSDd1blA1eTJSZThTaVBzYjkwSmhiaVMtOGZlUWF1MWkwdnNMSHBIZ2J0RUNoM1J2QjAzaXpqdVJFY0c4MFV2eG5KY1oxUHQtaUNVdHpIcm1RWV8yaEZydlc4c1MxaWFXOG4tU3YtaC02LUR0OEI2MFM5a29TMlVsdDlBWEdQMTVWWDl6OXdSbnFVUVdBU3paWlN2RGR3?oc=5",
+    "outlet": "TEEPR 亮新聞",
+    "lang": "zh",
+    "published": "2026-12-23T00:48:19Z"
    }
   ],
   "feed": "ev",
@@ -21936,6 +22434,22 @@
     "published": "2026-12-22T06:11:12Z"
    },
    {
+    "title": "BYD Flash Charging: video toont brandende elektrische auto",
+    "title_original": "BYD Flash Charging: video toont brandende elektrische auto",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNFFUYndDLXMtX1RBNmY1VHU0UUtwQ0pheFAxYkxtM0RfRU1oNW9sVVBhNTUzSDRacnkxX195MnJwZVpZUE1GakZ6NXpNQW4zNnlEeS00U3JtWEw3MzhBNk1Hb1dsYVVuaXF3N01JaDdjVFpkb3hyMnVsWnFDbEtJVVJ0N2taZXNLWWRORFZWQTd1aFZXVlE?oc=5",
+    "outlet": "www.evactueel.nl",
+    "lang": "nl",
+    "published": "2026-12-22T13:11:00Z"
+   },
+   {
+    "title": "BYD Flash Charging: un vídeo muestra un coche eléctrico en llamas",
+    "title_original": "BYD Flash Charging: un vídeo muestra un coche eléctrico en llamas",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlQ3cHU5MkpyV3Ita0hVaElMMl9GaW5yWkZjMGFoMVJGSjdJYnI4X2pLaHloUFlLTzlvdDlkb1VPUERaQWNNSG1XY3RISGFMT0RicTR6dUoyUWxrS3A4aW52V0FyazNxeGhuMWttaVlDRW1kOGtVVzJIQkVvUl9hamhDajdPWFRDYXdnUEZZaVRpUHI5SHY1dTd3OG9hZ3laUTd1cHVfM2ZUTjg?oc=5",
+    "outlet": "www.movilidadelectrica.es",
+    "lang": "es",
+    "published": "2026-12-22T13:11:00Z"
+   },
+   {
     "title": "Actualizado: BYD confirma que en total 320 coches híbridos enchufables han quedado afectados por el temporal, no solo por el incendio",
     "title_original": "Actualizado: BYD confirma que en total 320 coches híbridos enchufables han quedado afectados por el temporal, no solo por el incendio",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYzJBRlNUZGlrbkk0SDY1aDBZWEx3UHVTUllWajB6N0Y5Qk43WUFGczNibWlCaHJrdUs4T3ZSTDRpYXpja29FbGdIS3hEWkM1b1cwYmppNDI4SmFSRzRFVW9YTkhGQV9kTHpXczlxSElXcDdzalBmbjJyMk5WNUtqMGoxX2Z2WUFhbUhhT1pqeERLRzdURjdhbHJFbmRYTmZuTFJickhoV1o2WlY4VEttOUIwUUtoUkxIaFBhLS1wX1RtdDZRZF9jNnZaVk9qUjFsdjZFNUlyUEJjSjg?oc=5",
@@ -22412,7 +22926,7 @@
   "title": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPUlM1NlhtSFB2VHhudjhESDZlMVVabkRpZ0lwbWFfc0RxRXZ6V1ZlRHZSTXM2d3ZsSzBUN0pGVWFKYzJBX3E5ZWJscWRoMHl5RnAwRkUwMlpMWklWR1pVSGJnTWFyXy02ejJ4dUotY0F5ZHBqeFBNYmZzRmoyWGxZWjdFbGtMMG1ic2FHOW1yY3lLUHk3cjdVYjR2Y0JjbDVfWGNVd1JDbEsxYzZwd0RzMnpxODhuSHV5bzNobDM5MWJ6QllOb0NxaGN3RHk1TGNyOEU1NTljUUdWRDJhRktnT2NJWHpwYTN2TmRJZnFhNTVWcEFCU0l4enFfcDV2UVRYcDhNZGtabWRHNEdNWnpiUGp6QQ?oc=5",
   "date": "2026-12-14T17:05:00Z",
-  "last_update": "2026-12-22T16:44:52Z",
+  "last_update": "2026-12-22T21:01:44Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -22528,6 +23042,22 @@
     "outlet": "Gadget Review",
     "lang": "en",
     "published": "2026-12-22T16:44:52Z"
+   },
+   {
+    "title": "Witwe eines Arztes aus Illinois verklagt Tesla wegen tödlichem Autopilot-Unfall mit Lkw.",
+    "title_original": "Witwe eines Arztes aus Illinois verklagt Tesla wegen tödlichem Autopilot-Unfall mit Lkw.",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVm1OYlI2Z1kzdkxqVzN5WE5RZVZGVGVzQnlGU0NidE1pNTF0TjRZa3NUNHhoQ0s5QkNEUm9pNzdZb1VVNmhQZEdPVWNUYXhRSzFfT1JWamJ5X2xGVmNzMHBFazdxQXdGOVpXT3E1RDNGQV9rRzhtbXEzYWxCYklPcg?oc=5",
+    "outlet": "Quartz auf Deutsch",
+    "lang": "de",
+    "published": "2026-12-22T19:31:38Z"
+   },
+   {
+    "title": "Tesla Aktie: Witwe verklagt Tesla nach tödlichem Autopilot-Unfall",
+    "title_original": "Tesla Aktie: Witwe verklagt Tesla nach tödlichem Autopilot-Unfall",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORDhLZkxUR2p4Ty0xWGZ0RHc1UXN4Q2NXM0d6amduOXZfaEZEeVBaUDd3RTk5RzRoMklzUGQxbF9IYjFfRm44RHdoaUY2bGhKWHNMTmJoZzVmMi1UVy1DdXZqcFQxNjRaZlE5RXR1bmtJd2dXRTAzc3Y0b0RVcWVPNDh4dzVoSDBUWnRzUDJ3eGVRT1dmRE1CUzJZeE8?oc=5",
+    "outlet": "Goldesel.de",
+    "lang": "de",
+    "published": "2026-12-22T21:01:44Z"
    }
   ],
   "feed": "ev",
