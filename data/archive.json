@@ -1,8 +1,8 @@
 [
  {
   "id": "x-dd9cbea072e8154c",
-  "title": "Automobilist bekneld na botsing met tram Loevesteinlaan Den Haag",
-  "summary": "Automobilist bekneld na botsing met tram Loevesteinlaan Den Haag District8.net",
+  "title": "Motorist trapped after collision with tram Loevesteinlaan The Hague",
+  "summary": "Motorist trapped after collision with tram Loevesteinlaan The Hague District8.net",
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTzE0eDhaZHRwSzVWTk1YWXVuc1RqTXdUZHpfWEJXXzNQZnZxd2RaZVZYVUloelVVWGFMbElTRVBWekhqakpHb2ZuejNSSVJIU0JMdTNYUG1lazlHcFlpeDZSVkpqQmItbTVXQUdSZzh4SmpXb3JhLTcwUnhyT0hHYlJLRDU4Q0N5MndrSFlVeHJ2MDBkY2c?oc=5",
   "date": "2026-12-22T23:57:58Z",
   "first_seen": "2026-12-23T02:55:39Z",
@@ -18,16 +18,17 @@
   "score": 11,
   "sources": [
    {
-    "title": "Automobilist bekneld na botsing met tram Loevesteinlaan Den Haag",
+    "title": "Motorist trapped after collision with tram Loevesteinlaan The Hague",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTzE0eDhaZHRwSzVWTk1YWXVuc1RqTXdUZHpfWEJXXzNQZnZxd2RaZVZYVUloelVVWGFMbElTRVBWekhqakpHb2ZuejNSSVJIU0JMdTNYUG1lazlHcFlpeDZSVkpqQmItbTVXQUdSZzh4SmpXb3JhLTcwUnhyT0hHYlJLRDU4Q0N5MndrSFlVeHJ2MDBkY2c?oc=5",
     "outlet": "District8.net",
-    "lang": null,
+    "lang": "nl",
     "published": "2026-12-22T23:57:58Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-23T03:31:04Z"
+  "ingested": "2026-12-23T03:31:04Z",
+  "lang": "nl"
  },
  {
   "id": "e-304",
@@ -312,6 +313,33 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-22T20:27:40Z"
+ },
+ {
+  "id": "t-252",
+  "title": "Provision of safety equipment for highway tunnel fire preparedness",
+  "title_original": "고속도로 터널 화재 대비 안전 용품 비치",
+  "url": "https://www.msn.com/ko-kr/news/other/%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C-%ED%84%B0%EB%84%90-%ED%99%94%EC%9E%AC-%EB%8C%80%EB%B9%84-%EC%95%88%EC%A0%84-%EC%9A%A9%ED%92%88-%EB%B9%84%EC%B9%98/ar-AA2kaBSd",
+  "date": "2026-12-22T18:27:41Z",
+  "last_update": "2026-12-22T18:27:41Z",
+  "country": "South Korea",
+  "types": [
+   "fire"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "Provision of safety equipment for highway tunnel fire preparedness",
+    "title_original": "고속도로 터널 화재 대비 안전 용품 비치",
+    "url": "https://www.msn.com/ko-kr/news/other/%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C-%ED%84%B0%EB%84%90-%ED%99%94%EC%9E%AC-%EB%8C%80%EB%B9%84-%EC%95%88%EC%A0%84-%EC%9A%A9%ED%92%88-%EB%B9%84%EC%B9%98/ar-AA2kaBSd",
+    "outlet": "전주MBC on MSN",
+    "lang": "ko",
+    "published": "2026-12-22T18:27:41Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-23T04:34:15Z",
+  "ingested": "2026-12-23T04:34:15Z"
  },
  {
   "id": "e-297",
@@ -1067,6 +1095,33 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-23T00:15:03Z"
+ },
+ {
+  "id": "t-251",
+  "title": "‘Crash 2’ concludes its investigation into the tunnel corruption scandal… The final episode achieves a viewership rating of 4.0%",
+  "title_original": "‘크래시2’ 터널 비리 추적 마무리…최종회 시청률 4.0%",
+  "url": "https://news.jkn.co.kr/post/1188237",
+  "date": "2026-12-22T11:03:00Z",
+  "last_update": "2026-12-22T11:03:00Z",
+  "country": "South Korea",
+  "types": [
+   "crash"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "‘Crash 2’ concludes its investigation into the tunnel corruption scandal… The final episode achieves a viewership rating of 4.0%",
+    "title_original": "‘크래시2’ 터널 비리 추적 마무리…최종회 시청률 4.0%",
+    "url": "https://news.jkn.co.kr/post/1188237",
+    "outlet": "재경일보",
+    "lang": "ko",
+    "published": "2026-12-22T11:03:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-23T04:34:15Z",
+  "ingested": "2026-12-23T04:34:15Z"
  },
  {
   "id": "x-c5797e0aefdfa497",
@@ -15220,8 +15275,8 @@
  },
  {
   "id": "x-4e5fab80a24c88e3",
-  "title": "Auto begint te rollen, vrouw raakt met voet bekneld",
-  "summary": "Auto begint te rollen, vrouw raakt met voet bekneld 112 Nederland",
+  "title": "Car starts rolling, woman's foot gets trapped",
+  "summary": "Car starts to roll, woman's foot becomes trapped 112 Netherlands",
   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaGtKQWZjNnlUanFnOHIxTFFSenBlVTgzMWxvRWx2WlFtXzJHSFNnUlVqMnRDdV8xeVprR3VoSjQtMXVMSmEtVXFiMksyS3BXYldJZUpwUWVSZzJPN21EMUFvSnhLc09OQW9DOThpT3B0aU9RcjZxWUNDZ3BFNTU0dk1qWHV3NHFZay1FdnFvNkV1MG5vWWNB?oc=5",
   "date": "2026-12-17T11:23:46Z",
   "first_seen": "2026-12-23T02:07:14Z",
@@ -15237,16 +15292,17 @@
   "score": 10,
   "sources": [
    {
-    "title": "Auto begint te rollen, vrouw raakt met voet bekneld",
+    "title": "Car starts rolling, woman's foot gets trapped",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaGtKQWZjNnlUanFnOHIxTFFSenBlVTgzMWxvRWx2WlFtXzJHSFNnUlVqMnRDdV8xeVprR3VoSjQtMXVMSmEtVXFiMksyS3BXYldJZUpwUWVSZzJPN21EMUFvSnhLc09OQW9DOThpT3B0aU9RcjZxWUNDZ3BFNTU0dk1qWHV3NHFZay1FdnFvNkV1MG5vWWNB?oc=5",
     "outlet": "112 Nederland",
-    "lang": null,
+    "lang": "nl",
     "published": "2026-12-17T11:23:46Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-23T02:33:07Z"
+  "ingested": "2026-12-23T02:33:07Z",
+  "lang": "nl"
  },
  {
   "id": "x-65757bfc095ba680",
@@ -16342,8 +16398,8 @@
  },
  {
   "id": "x-06b7b2f2b25f6778",
-  "title": "Auto si ribalta a Molassana, anziano incastrato salvato dai vigili del fuoco. Strada chiusa per un'ora",
-  "summary": "Momenti di apprensione a Molassana, a Genova dove intorno alle 12 un'auto si è ribaltata. Alla guida c'era un uomo anziano, rimasto incastrato nell'abitacolo.",
+  "title": "Car overturns in Molassana, trapped elderly man saved by firefighters. Road closed for an hour",
+  "summary": "Moments of apprehension in Molassana, Genoa where around 12 a car overturned. An elderly man was driving and was stuck in the passenger compartment.",
   "url": "https://www.primocanale.it/cronaca/74859-genova-molassana-auto-ribaltata-anziano-incastrato-vigili-del-fuoco.html",
   "date": "2026-12-17T05:50:00Z",
   "first_seen": "2026-12-17T14:54:34Z",
@@ -16361,10 +16417,10 @@
   "score": 8,
   "sources": [
    {
-    "title": "Auto si ribalta a Molassana, anziano incastrato salvato dai vigili del fuoco. Strada chiusa per un'ora",
+    "title": "Car overturns in Molassana, trapped elderly man saved by firefighters. Road closed for an hour",
     "url": "https://www.primocanale.it/cronaca/74859-genova-molassana-auto-ribaltata-anziano-incastrato-vigili-del-fuoco.html",
     "outlet": "Primocanale",
-    "lang": null,
+    "lang": "it",
     "published": "2026-12-17T05:50:00Z"
    }
   ],
@@ -23361,11 +23417,11 @@
  },
  {
   "id": "t-52",
-  "title": "[Safe Qianxinan] Wangmo County Conducts Emergency Drill for Tunnel Accidents",
-  "title_original": "【平安黔西南】望谟县开展隧道突发事故应急演练",
+  "title": "Joint Emergency Drill for Tunnel Fires",
+  "title_original": "隧道火灾联合应急演练",
   "url": "https://www.sohu.com/a/1114989283_122475294",
   "date": "2026-12-14T13:15:00Z",
-  "last_update": "2026-12-20T19:24:00Z",
+  "last_update": "2026-12-22T16:01:00Z",
   "country": "Taiwan",
   "tunnel": "Fenghuangling Tunnel",
   "types": [
@@ -23487,6 +23543,14 @@
     "outlet": "feng.ifeng.com",
     "lang": "zh",
     "published": "2026-12-20T19:24:00Z"
+   },
+   {
+    "title": "Joint Emergency Drill for Tunnel Fires",
+    "title_original": "隧道火灾联合应急演练",
+    "url": "https://www.66wz.com/facts/system/2026/12/23/105894073.shtml",
+    "outlet": "66wz",
+    "lang": "zh",
+    "published": "2026-12-22T16:01:00Z"
    }
   ],
   "feed": "tunnel",
