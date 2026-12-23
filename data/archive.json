@@ -1,5 +1,66 @@
 [
  {
+  "id": "x-aa7a0aac0ba7aa43",
+  "title": "Truck driver gets stuck after an accident: saved by firefighters on the A11",
+  "summary": "Truck driver gets stuck after an accident: saved by firefighters on the A11 VTrend",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWVJjVWhvMUF0TzdGQUZEYkxmczJsbTlJX0NCRFMwZFc3NS1uSFNLZnZhUlhIZndYUXk2clJOU2NmeGR6enRXVWVJa0ZBZmJRU1NMSjVncnJhS3M2Q2dJNDZJUXdEYXVWcVFxZFFFRU4xcUh4aVRZU3UwU2RRRnducXJ1WnBmREl0WEw5NXJVRC1JOEdxZjRycFJvdlhYdlU2cDJQSw?oc=5",
+  "date": "2026-12-23T08:07:05Z",
+  "first_seen": "2026-12-23T08:17:02Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "lang": "it",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Truck driver gets stuck after an accident: saved by firefighters on the A11",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWVJjVWhvMUF0TzdGQUZEYkxmczJsbTlJX0NCRFMwZFc3NS1uSFNLZnZhUlhIZndYUXk2clJOU2NmeGR6enRXVWVJa0ZBZmJRU1NMSjVncnJhS3M2Q2dJNDZJUXdEYXVWcVFxZFFFRU4xcUh4aVRZU3UwU2RRRnducXJ1WnBmREl0WEw5NXJVRC1JOEdxZjRycFJvdlhYdlU2cDJQSw?oc=5",
+    "outlet": "VTrend",
+    "lang": "it",
+    "published": "2026-12-23T08:07:05Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T09:31:54Z"
+ },
+ {
+  "id": "x-2f7db2dd3e834c36",
+  "title": "Elderly motorcyclist killed after being trapped under car in Daro crash",
+  "summary": "Elderly motorcyclist killed after being trapped under car in Daro crash DayakDaily",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVjlrQlJHSVRxeUx6T1ZackRCMDI1dGdxMl8zeWtaWnNwVXhYbjQ4LWZOTzM3cEFENFRPQS1wMEx2ZjlHNkFpcUdvRl9wRFVGaEhQZUJnVDdoVVRrS2lfdG9jZWFWSUZnVE13UjBDVkFjSENhQlJDd3VST3FXMVVnR3dfWFcteXBiUDlNQlRNZFB3SEdKUjlUNkJEQQ?oc=5",
+  "date": "2026-12-23T07:22:34Z",
+  "first_seen": "2026-12-23T08:16:41Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Elderly motorcyclist killed after being trapped under car in Daro crash",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVjlrQlJHSVRxeUx6T1ZackRCMDI1dGdxMl8zeWtaWnNwVXhYbjQ4LWZOTzM3cEFENFRPQS1wMEx2ZjlHNkFpcUdvRl9wRFVGaEhQZUJnVDdoVVRrS2lfdG9jZWFWSUZnVE13UjBDVkFjSENhQlJDd3VST3FXMVVnR3dfWFcteXBiUDlNQlRNZFB3SEdKUjlUNkJEQQ?oc=5",
+    "outlet": "DayakDaily",
+    "lang": "en",
+    "published": "2026-12-23T07:22:34Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T09:31:54Z"
+ },
+ {
   "id": "e-314",
   "title": "Crash involving electric car sparks fire, leaves Scottsdale intersection closed for hours",
   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOT1dXejVxR2hMeUlEdkFlb1dMcU5EWkxVUXMwQ1pYZFRKcHRWOUR1ZF9LOXpDRWJwYWMzYmdrTzNSNmcxMm1aUzVXc0NSa0FoUDI4dTh3WGJaalF0V3BMUDZuYnNYaGx2NGdqcFpvYVBlUkY1dXd2eTRZei1oYjFqTUpYR0hib1UtTmpyU3U3WUI2RUR4MllhVUpxS19CZ0llSDdONUFRdDhWbnVmYjFoOWR6UVdsMGRIRHVQUF9YX1JsdkdOMUNRXzdRamVmbGNXSEs3enpMNndHdFRsZkZVN21pVmdVUENfYXJ6bjNkRGFUUnhEMjg2MFRTRFluSjNVUDRNbGhn?oc=5",
@@ -83,6 +144,38 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-23T07:50:08Z",
   "ingested": "2026-12-23T07:50:08Z"
+ },
+ {
+  "id": "x-04323fb833b6a85c",
+  "title": "Car lands on its side and occupants become trapped on A27 in Utrecht, air ambulance landed",
+  "summary": "A car left the road on the A27 exit near Utrecht during the night from Tuesday to Wednesday. The car came to a stop on its side. This caused the occupants to become trapped. An air ambulance has landed on the highway.",
+  "url": "https://www.ad.nl/112-nieuws-utrecht/auto-belandt-op-zijkant-en-inzittenden-raakten-bekneld-op-a27-in-utrecht-traumahelikopter-geland~af89cfc0/",
+  "date": "2026-12-23T03:29:09Z",
+  "first_seen": "2026-12-23T08:17:00Z",
+  "country": "Netherlands",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "image": "https://images.ad.nl/NmFjNWRiZjY2ZjUxYjM5ZjA4NmQvZGlvLzI4MTU3OTY0Ny9mb2N1cy1hbmQtZmlsbC8wLjUwLzAuNTAvMTIwMC82MzA/de-brandweer-heeft-de-auto-opengeknipt-om-de-inzittenden-te-bevrijden",
+  "lang": "nl",
+  "score": 10,
+  "sources": [
+   {
+    "title": "Car lands on its side and occupants become trapped on A27 in Utrecht, air ambulance landed",
+    "url": "https://www.ad.nl/112-nieuws-utrecht/auto-belandt-op-zijkant-en-inzittenden-raakten-bekneld-op-a27-in-utrecht-traumahelikopter-geland~af89cfc0/",
+    "outlet": "AD.nl",
+    "lang": "nl",
+    "published": "2026-12-23T03:29:09Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T09:31:54Z"
  },
  {
   "id": "e-324",
@@ -227,6 +320,36 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-23T07:50:08Z",
   "ingested": "2026-12-23T07:50:08Z"
+ },
+ {
+  "id": "x-4b59c7adfaff55ce",
+  "title": "Upstate man dies after being extricated from vehicle following head-on crash",
+  "summary": "Upstate man dies after being extricated from vehicle following head-on crash WYFF",
+  "url": "https://www.msn.com/en-us/news/other/upstate-man-dies-after-being-extricated-from-vehicle-following-head-on-crash/ar-AA2k85so",
+  "date": "2026-12-23T00:02:00Z",
+  "first_seen": "2026-12-23T09:02:02Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "score": 10,
+  "sources": [
+   {
+    "title": "Upstate man dies after being extricated from vehicle following head-on crash",
+    "url": "https://www.msn.com/en-us/news/other/upstate-man-dies-after-being-extricated-from-vehicle-following-head-on-crash/ar-AA2k85so",
+    "outlet": "WYFF",
+    "lang": null,
+    "published": "2026-12-23T00:02:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T09:31:54Z"
  },
  {
   "id": "x-dd9cbea072e8154c",
@@ -1811,6 +1934,36 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-22T13:44:23Z",
   "ingested": "2026-12-22T13:44:23Z"
+ },
+ {
+  "id": "x-4808797709eaed52",
+  "title": "Accident between car and truck: two people stuck between the sheets of metal",
+  "summary": "Collision between a car and a truck on the A31, between Longare and Albettone, towards Rovigo: two occupants were stuck in the passenger compartment ...",
+  "url": "https://www.oggitreviso.it/auto-e-camion-si-scontrano-sulla-a31-23-12-2026",
+  "date": "2026-12-22T10:21:00Z",
+  "first_seen": "2026-12-23T08:17:03Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat"
+  ],
+  "lang": "it",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Accident between car and truck: two people stuck between the sheets of metal",
+    "url": "https://www.oggitreviso.it/auto-e-camion-si-scontrano-sulla-a31-23-12-2026",
+    "outlet": "Oggi Treviso",
+    "lang": "it",
+    "published": "2026-12-22T10:21:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T09:31:54Z"
  },
  {
   "id": "x-e9243cb05f392750",
@@ -9888,6 +10041,36 @@
   "lang": "nl"
  },
  {
+  "id": "x-ddbeccf4d46ef7ed",
+  "title": "Driver extricated after medical emergency causes crash: CSFD",
+  "summary": "Driver extricated after medical emergency causes crash: CSFD Yahoo",
+  "url": "https://www.msn.com/en-us/news/other/driver-extricated-after-medical-emergency-causes-crash-csfd/ar-AA2jWZgw",
+  "date": "2026-12-19T21:07:44Z",
+  "first_seen": "2026-12-23T09:02:02Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "score": 9,
+  "sources": [
+   {
+    "title": "Driver extricated after medical emergency causes crash: CSFD",
+    "url": "https://www.msn.com/en-us/news/other/driver-extricated-after-medical-emergency-causes-crash-csfd/ar-AA2jWZgw",
+    "outlet": "Yahoo",
+    "lang": null,
+    "published": "2026-12-19T21:07:44Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T09:31:54Z"
+ },
+ {
   "id": "x-64d824955fb0cf50",
   "title": "Man is trapped in wreckage after collision between car and trailer in Coruripe",
   "summary": "A 50-year-old victim was rescued by Samu with serious injuries in the village of Poxim and transferred by helicopter to HGE, in Maceió.",
@@ -11872,6 +12055,66 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-20T09:16:13Z"
+ },
+ {
+  "id": "x-41fa62e3a0a5dfda",
+  "title": "Vehicle crash with trapped person on West Case Road, Columbus OH",
+  "summary": "Vehicle crash with trapped person on West Case Road, Columbus OH NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT1ZzelBnMkJXd3pFTkNFWF9TVHVmQUZLMDVuVWFwUUwxNGw5NXVIMEk3S2hNQkJ2X1VCVHZuQjhHZDB6cVUtVmJlT3hBdldNOE5WeW96anJiX3p4WUZGd3J4ZV9DY3I0ZU15Q3NwYThwOHV4YTZPSUtDT004Sm1vbDc3Q1FYZ1B0bnJNVWljajBuTUNteDBUdEQyNmR5eEsxbGswcjU4WGRFQUZTa2ZnVXZsbkNyVTZZLUdoRk94YV9zQng1?oc=5",
+  "date": "2026-12-18T23:40:23Z",
+  "first_seen": "2026-12-23T09:02:02Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "score": 7,
+  "sources": [
+   {
+    "title": "Vehicle crash with trapped person on West Case Road, Columbus OH",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT1ZzelBnMkJXd3pFTkNFWF9TVHVmQUZLMDVuVWFwUUwxNGw5NXVIMEk3S2hNQkJ2X1VCVHZuQjhHZDB6cVUtVmJlT3hBdldNOE5WeW96anJiX3p4WUZGd3J4ZV9DY3I0ZU15Q3NwYThwOHV4YTZPSUtDT004Sm1vbDc3Q1FYZ1B0bnJNVWljajBuTUNteDBUdEQyNmR5eEsxbGswcjU4WGRFQUZTa2ZnVXZsbkNyVTZZLUdoRk94YV9zQng1?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": null,
+    "published": "2026-12-18T23:40:23Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T09:31:54Z"
+ },
+ {
+  "id": "x-61472a29a5886744",
+  "title": "83-year-old woman extricated from Lexus after suffering critical injuries in crash - Villages-News.com",
+  "summary": "83-year-old woman extricated from Lexus after suffering critical injuries in crash Villages-News.com",
+  "url": "https://www.villages-news.com/2026/12/18/83-year-old-woman-extricated-from-lexus-after-suffering-critical-injuries-in-crash/",
+  "date": "2026-12-18T23:30:54Z",
+  "first_seen": "2026-12-23T09:02:02Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "image": "https://www.villages-news.com/wp-content/uploads/2026/12/This-Lexus-was-involved-in-the-crash-Friday-on-U.S.-Hwy.-441-1.jpg",
+  "score": 9,
+  "sources": [
+   {
+    "title": "83-year-old woman extricated from Lexus after suffering critical injuries in crash - Villages-News.com",
+    "url": "https://www.villages-news.com/2026/12/18/83-year-old-woman-extricated-from-lexus-after-suffering-critical-injuries-in-crash/",
+    "outlet": "Villages-News.com",
+    "lang": null,
+    "published": "2026-12-18T23:30:54Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T09:31:54Z"
  },
  {
   "id": "t-164",
@@ -14768,6 +15011,36 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-17T19:27:42Z"
+ },
+ {
+  "id": "x-a4dc4855e3cb21b1",
+  "title": "VBPD: Driver extricated following crash on N. Lynnhaven Road",
+  "summary": "VBPD: Driver extricated following crash on N. Lynnhaven Road WAVY.com",
+  "url": "https://www.msn.com/en-us/news/other/vbpd-driver-extricated-following-crash-on-n-lynnhaven-road/ar-AA2jNqzI",
+  "date": "2026-12-17T17:31:10Z",
+  "first_seen": "2026-12-23T09:02:02Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "score": 9,
+  "sources": [
+   {
+    "title": "VBPD: Driver extricated following crash on N. Lynnhaven Road",
+    "url": "https://www.msn.com/en-us/news/other/vbpd-driver-extricated-following-crash-on-n-lynnhaven-road/ar-AA2jNqzI",
+    "outlet": "WAVY.com",
+    "lang": null,
+    "published": "2026-12-17T17:31:10Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T09:31:54Z"
  },
  {
   "id": "e-180",
