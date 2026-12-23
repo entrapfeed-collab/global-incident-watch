@@ -707,6 +707,34 @@
   "ingested": "2026-12-23T09:31:54Z"
  },
  {
+  "id": "t-271",
+  "title": "Keisei Electric Railway derailment accident: Did it derail in the tunnel immediately after leaving Oshiage Station?",
+  "title_original": "京成電鉄脱線事故 押上駅出発してすぐのトンネル内で脱線か",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261224de96565",
+  "date": "2026-12-23T07:17:00Z",
+  "last_update": "2026-12-23T07:17:00Z",
+  "country": "Japan",
+  "types": [
+   "crash",
+   "rail"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "Keisei Electric Railway derailment accident: Did it derail in the tunnel immediately after leaving Oshiage Station?",
+    "title_original": "京成電鉄脱線事故 押上駅出発してすぐのトンネル内で脱線か",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261224de96565",
+    "outlet": "news.web",
+    "lang": "ja",
+    "published": "2026-12-23T07:17:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-23T22:22:09Z",
+  "ingested": "2026-12-23T22:22:09Z"
+ },
+ {
   "id": "t-267",
   "title": "\"Derailment in a tunnel\" What? Seats came loose, resulting in serious injuries... Keisei Line \"derailment\"...",
   "title_original": "“トンネル内で脱線”何が？座席が外れ重傷者も…京成線“脱線 ...",
@@ -1322,7 +1350,7 @@
   "title": "An accident in the La Fontaine Tunnel forced the closure of one lane",
   "url": "https://www.journaldemontreal.com/2026/12/23/accident-dans-le-tunnel-la-fontaine-une-voie-fermee-en-direction-de-montreal",
   "date": "2026-12-22T23:59:00Z",
-  "last_update": "2026-12-22T23:59:00Z",
+  "last_update": "2026-12-23T04:59:22Z",
   "country": "Canada",
   "types": [
    "crash"
@@ -1344,6 +1372,14 @@
     "outlet": "TVA Nouvelles",
     "lang": "fr",
     "published": "2026-12-22T23:59:00Z"
+   },
+   {
+    "title": "Collision in the La Fontaine Tunnel: One lane closed in the direction of Montreal",
+    "title_original": "Collision dans le tunnel La Fontaine : une voie fermée en direction de Montréal",
+    "url": "https://www.msn.com/fr-ca/actualites/other/collision-dans-le-tunnel-la-fontaine-une-voie-ferm%C3%A9e-en-direction-de-montr%C3%A9al/ar-AA2kcSku",
+    "outlet": "TVA Nouvelles via MSN",
+    "lang": "fr",
+    "published": "2026-12-23T04:59:22Z"
    }
   ],
   "feed": "tunnel",
@@ -8534,10 +8570,10 @@
  },
  {
   "id": "t-208",
-  "title": "京成押上線、あす以降も押上―青砥で見合わせ…トンネル内の枕木 ...",
+  "title": "Keisei Oshiage Line derailment: Wheel marks on the sleepers, inside the tunnel just before the stopping point...",
   "url": "https://www.jiji.com/jc/article?k=000000324.000016501&g=prt",
   "date": "2026-12-20T23:46:00Z",
-  "last_update": "2026-12-22T23:16:00Z",
+  "last_update": "2026-12-23T02:00:00Z",
   "country": "Japan",
   "types": [
    "crash",
@@ -8560,12 +8596,21 @@
     "outlet": "読売新聞オンライン",
     "lang": "ja",
     "published": "2026-12-22T23:16:00Z"
+   },
+   {
+    "title": "Keisei Oshiage Line derailment: Wheel marks on the sleepers, inside the tunnel just before the stopping point...",
+    "title_original": "京成押上線脱線 枕木の上に車輪の痕跡 停止位置手前のトンネル内 ...",
+    "url": "https://news.infoseek.co.jp/article/tbs_3179729/",
+    "outlet": "Infoseekニュース",
+    "lang": "ja",
+    "published": "2026-12-23T02:00:00Z"
    }
   ],
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-21T13:45:00Z",
-  "ingested": "2026-12-21T13:45:00Z"
+  "ingested": "2026-12-21T13:45:00Z",
+  "title_original": "京成押上線脱線 枕木の上に車輪の痕跡 停止位置手前のトンネル内 ..."
  },
  {
   "id": "x-9d394f5fc3a256ff",
