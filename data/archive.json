@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-046864eb62a5e775",
+  "title": "Emergency services at scene of crash as person trapped in vehicle",
+  "summary": "Emergency services at scene of crash as person trapped in vehicle Belfast Telegraph",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOFRxS3JORm0yZ0FfR1gtU1dHMXpRN2ROVTlibnpWWVBLNVQ5dEVWNS1ZbHc2R2QyMXVNelN6Nms4bEM3Mm5zVVJuenhTQmJxak1QMW5EalBPdzhKNzVpSmlpTnNERVZLTVcwcm1vOUF5MUVQYWJyQV9GaFl1Rml4VDhzZk1ReWVHMDBjWUFJNVNYUHU5b0tlWklCUkxFWU9Fc053VG5zUm9kUVNTT3dUWXNaSllNOHVITmFXVmNjcFNoNkVFckVTSTBMQmxHc0lqdkV4TWNR?oc=5",
+  "date": "2026-12-23T14:45:00Z",
+  "first_seen": "2026-12-23T14:58:59Z",
+  "country": "United Kingdom",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Emergency services at scene of crash as person trapped in vehicle",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOFRxS3JORm0yZ0FfR1gtU1dHMXpRN2ROVTlibnpWWVBLNVQ5dEVWNS1ZbHc2R2QyMXVNelN6Nms4bEM3Mm5zVVJuenhTQmJxak1QMW5EalBPdzhKNzVpSmlpTnNERVZLTVcwcm1vOUF5MUVQYWJyQV9GaFl1Rml4VDhzZk1ReWVHMDBjWUFJNVNYUHU5b0tlWklCUkxFWU9Fc053VG5zUm9kUVNTT3dUWXNaSllNOHVITmFXVmNjcFNoNkVFckVTSTBMQmxHc0lqdkV4TWNR?oc=5",
+    "outlet": "Belfast Telegraph",
+    "lang": "en",
+    "published": "2026-12-23T14:45:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T15:30:43Z"
+ },
+ {
   "id": "e-332",
   "title": "Família de médico processa Tesla por acidente com Autopilot",
   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTUFJMDdZa3VSNEZaN044eVp5LW1RS2pScExPQUxMaXFNbllLeTRIazI3LWNPZGI5OTBTZFlqZ3hZS0I5RkZISjRfdTNBbjB6eFhVeWt2aW5BVEIxR1o1dXk2d2YzaktIMkRhOUE1eWxIQUxoZVpzY0ItdEpfakVSSHBBZ0RhT1FNMmY4SWFPazZRNGRicDRaSVhpajFXb1VNdGc?oc=5",
@@ -205,6 +235,39 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-23T09:31:54Z"
+ },
+ {
+  "id": "x-ac552159982b8f3b",
+  "title": ": Badenova employees free a trapped cyclist in Freiburg",
+  "summary": "Didn't hesitate for a second: Badenova employees freed a cyclist trapped under a car in Freiburg on Tuesday morning - even before the fire department arrived. The police are currently looking for the person who caused the accident.",
+  "url": "https://www.schwarzwaelder-bote.de/lokales/freiburg/lob-von-der-feuerwehr-badenova-mitarbeiter-befreien-eingeklemmten-radfahrer-in-freiburg-79892632.html",
+  "date": "2026-12-23T06:46:00Z",
+  "first_seen": "2026-12-23T14:59:06Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://cdn.schwarzwaelder-bote.de/2026/12/23/23f258ab-4747-48b3-9e3c-3c233dea47dc.jpg?width=1200&crop=4284%2C2410%2C0%2C1651&format=webp&token=93dba8d1845dc0344daf98190a4b836b345c1eaa8d29c5991baf5b69eb4075a0",
+  "lang": "de",
+  "score": 12,
+  "sources": [
+   {
+    "title": ": Badenova employees free a trapped cyclist in Freiburg",
+    "url": "https://www.schwarzwaelder-bote.de/lokales/freiburg/lob-von-der-feuerwehr-badenova-mitarbeiter-befreien-eingeklemmten-radfahrer-in-freiburg-79892632.html",
+    "outlet": "Schwarzwälder Bote",
+    "lang": "de",
+    "published": "2026-12-23T06:46:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T15:30:43Z"
  },
  {
   "id": "e-314",
