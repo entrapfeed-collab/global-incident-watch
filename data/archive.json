@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-7fa848b7188bbf38",
+  "title": "Veneto - Collision between car and van, both end up in the ditch: driver stuck in the passenger compartment",
+  "summary": "Veneto - Collision between car and van, both end up in the ditch: driver stuck in the passenger compartment TViWeb",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUW9YRVJMbGlIc2xDS2JsSVdpV2lNNVFaLVZjVG9waUhvMjZ4Umt3NVBxOEVvMWwzRDBmYXVWSk5iZjZyWndYeVZ4a2EzZnExS3A5ZE91M09fUnlyajQ4Q2dDOHo1VjQ1U2k2YmJPdkhSOGRraEthYzdaMmgxYkVWMXU5OThYN1RaZDJoYmFXVkZtREgwSUxwa0xRVHAtQkt0d2c3WTFVSm1zRnF2TTFYTENNc3lWaGlNMy1EUTRHU04?oc=5",
+  "date": "2026-12-24T11:41:00Z",
+  "first_seen": "2026-12-24T11:51:32Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat"
+  ],
+  "lang": "it",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Veneto - Collision between car and van, both end up in the ditch: driver stuck in the passenger compartment",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUW9YRVJMbGlIc2xDS2JsSVdpV2lNNVFaLVZjVG9waUhvMjZ4Umt3NVBxOEVvMWwzRDBmYXVWSk5iZjZyWndYeVZ4a2EzZnExS3A5ZE91M09fUnlyajQ4Q2dDOHo1VjQ1U2k2YmJPdkhSOGRraEthYzdaMmgxYkVWMXU5OThYN1RaZDJoYmFXVkZtREgwSUxwa0xRVHAtQkt0d2c3WTFVSm1zRnF2TTFYTENNc3lWaGlNMy1EUTRHU04?oc=5",
+    "outlet": "TViWeb",
+    "lang": "it",
+    "published": "2026-12-24T11:41:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-24T12:25:51Z"
+ },
+ {
   "id": "x-d397f95228cb4a33",
   "title": "Cessalto, collision between car and van: a driver remains stuck in the passenger compartment",
   "summary": "Cessalto, collision between car and van: a driver remains stuck in the passenger compartment La Piazza Web",
@@ -15,7 +45,7 @@
    "incastrat"
   ],
   "lang": "it",
-  "score": 6,
+  "score": 9,
   "sources": [
    {
     "title": "Cessalto, collision between car and van: a driver remains stuck in the passenger compartment",
@@ -15477,6 +15507,36 @@
   "ingested": "2026-12-19T07:32:38Z"
  },
  {
+  "id": "x-1b473fc858881109",
+  "title": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer - Oshessen|News",
+  "summary": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer East Hesse|News",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTjJjUEM3NWRBQ3R5aTBRckVCX2laT2xsSzF5R2pJam9DdTJOUkVoa2pJcEt6Vm9SSWpUVUxZa0FTX2FuUVVSdmFndXhUM240TzJ2SmdVSnBvYWZsZVhzeHhGUTVtaWpoaUUtTDlpeE43SmJHNWFab01IZmRlS3A2bVFXNXU5NFQ0YVE4bnNSYi1pZlh1SFViY1lPOHlFeF90eFRZM0FTbmJKQ3dFZ1RTd3kwSGdhdw?oc=5",
+  "date": "2026-12-18T13:18:45Z",
+  "first_seen": "2026-12-18T11:47:13Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer - Oshessen|News",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTjJjUEM3NWRBQ3R5aTBRckVCX2laT2xsSzF5R2pJam9DdTJOUkVoa2pJcEt6Vm9SSWpUVUxZa0FTX2FuUVVSdmFndXhUM240TzJ2SmdVSnBvYWZsZVhzeHhGUTVtaWpoaUUtTDlpeE43SmJHNWFab01IZmRlS3A2bVFXNXU5NFQ0YVE4bnNSYi1pZlh1SFViY1lPOHlFeF90eFRZM0FTbmJKQ3dFZ1RTd3kwSGdhdw?oc=5",
+    "outlet": "Osthessen|News",
+    "lang": "de",
+    "published": "2026-12-18T13:18:45Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-18T12:19:34Z"
+ },
+ {
   "id": "x-043e3524b66e533d",
   "title": "Man Trapped And Seriously Injured In Indian Head Highway Crash, Two Hospitalized",
   "summary": "Man Trapped And Seriously Injured In Indian Head Highway Crash, Two Hospitalized The BayNet",
@@ -15768,36 +15828,6 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-18T20:17:23Z"
- },
- {
-  "id": "x-1b473fc858881109",
-  "title": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer - Oshessen|News",
-  "summary": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer East Hesse|News",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTjJjUEM3NWRBQ3R5aTBRckVCX2laT2xsSzF5R2pJam9DdTJOUkVoa2pJcEt6Vm9SSWpUVUxZa0FTX2FuUVVSdmFndXhUM240TzJ2SmdVSnBvYWZsZVhzeHhGUTVtaWpoaUUtTDlpeE43SmJHNWFab01IZmRlS3A2bVFXNXU5NFQ0YVE4bnNSYi1pZlh1SFViY1lPOHlFeF90eFRZM0FTbmJKQ3dFZ1RTd3kwSGdhdw?oc=5",
-  "date": "2026-12-18T11:14:17Z",
-  "first_seen": "2026-12-18T11:47:13Z",
-  "country": "Germany",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "eingeklemmt"
-  ],
-  "lang": "de",
-  "score": 7,
-  "sources": [
-   {
-    "title": "Serious accident on the A7 near Uttrichshausen: car trapped under tractor-trailer - Oshessen|News",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTjJjUEM3NWRBQ3R5aTBRckVCX2laT2xsSzF5R2pJam9DdTJOUkVoa2pJcEt6Vm9SSWpUVUxZa0FTX2FuUVVSdmFndXhUM240TzJ2SmdVSnBvYWZsZVhzeHhGUTVtaWpoaUUtTDlpeE43SmJHNWFab01IZmRlS3A2bVFXNXU5NFQ0YVE4bnNSYi1pZlh1SFViY1lPOHlFeF90eFRZM0FTbmJKQ3dFZ1RTd3kwSGdhdw?oc=5",
-    "outlet": "Osthessen|News",
-    "lang": "de",
-    "published": "2026-12-18T11:14:17Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-18T12:19:34Z"
  },
  {
   "id": "t-160",
