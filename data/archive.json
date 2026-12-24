@@ -21,13 +21,45 @@
     "title": "Tulare County, CA – Injuries Reported in 2-Vehicle Collision on Highway 190The two-vehicle collision occurred on December 23 on Highway 190 near…",
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbkVTTm9pQ1ctSWlsODZtNDY0M053R2dqbVdYbkk0RDBET05VSUFiZ19ldnN5c1pWM3U3UHRac3ZVQ2cwMlJMSk9ZZXIyd05WQUR3VmtOTnBLaW5iV05mRHNKSFdxNHJlNjFjWktxN1k2aFdBbDRKU25tZ1VIZWZUVWU1WkZNd0ZBNW44dVhyZzZUUlZKZU9XczVISzFJTVUySlRNMTJ6UGtOVGNhazJFUEVZUWdLTFVqSWlHU0t3QlY3Ym9HR0w2RE8xVDRiLTVnN19zc05kR2RyN1dEUXc?oc=5",
     "outlet": "Facebook",
-    "lang": null,
+    "lang": "en",
     "published": "2026-12-24T08:49:52Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-24T09:32:25Z"
+  "ingested": "2026-12-24T09:32:25Z",
+  "lang": "en"
+ },
+ {
+  "id": "x-41bf77f8a4ec4a43",
+  "title": "Head-on collision between two vehicles in Livadia – Fire Service called to free trapped occupants",
+  "summary": "Head-on collision between two vehicles in Livadia – Fire Service called to free trapped occupants Ink.com",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONS1FUTk3a2p2Tl9kWE5kQTdMelItd2dZSzRTUFhCMEpBMnBVcXdKN0hfRGw0TXRaLXQ4WVZlbEZNd1ZjZTBDYnJLXzFuci1HUmk0SURmMnlGdElkY2hBTk9JTXBfVkJKV3QySFhoRHUzV0ZWbVBMRnQ3RkRLY1JGcGRySFE3OHdGS1dTYk9iZW1PeVJuQUVOa1JaUWM4VGtQb3NWNk1JdmhSR0dxRW5YcHo0ZklpbFd6T0pWLVRB?oc=5",
+  "date": "2026-12-24T07:31:15Z",
+  "first_seen": "2026-12-24T09:55:58Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "fire service",
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Head-on collision between two vehicles in Livadia – Fire Service called to free trapped occupants",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONS1FUTk3a2p2Tl9kWE5kQTdMelItd2dZSzRTUFhCMEpBMnBVcXdKN0hfRGw0TXRaLXQ4WVZlbEZNd1ZjZTBDYnJLXzFuci1HUmk0SURmMnlGdElkY2hBTk9JTXBfVkJKV3QySFhoRHUzV0ZWbVBMRnQ3RkRLY1JGcGRySFE3OHdGS1dTYk9iZW1PeVJuQUVOa1JaUWM4VGtQb3NWNk1JdmhSR0dxRW5YcHo0ZklpbFd6T0pWLVRB?oc=5",
+    "outlet": "Ink.com",
+    "lang": "en",
+    "published": "2026-12-24T07:31:15Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-24T10:35:55Z"
  },
  {
   "id": "x-1c753afb051f897a",
@@ -713,6 +745,33 @@
   "ingested": "2026-12-24T04:35:04Z"
  },
  {
+  "id": "t-276",
+  "title": "Fatal accident at the tunnel exit: A car overturned!",
+  "title_original": "Tünel çıkışında feci kaza: Otomobil takla attı!",
+  "url": "https://www.pusulagazetesi.com.tr/tunel-cikisinda-feci-kaza-otomobil-takla-atti",
+  "date": "2026-12-23T14:27:00Z",
+  "last_update": "2026-12-23T14:27:00Z",
+  "country": "Turkey",
+  "types": [
+   "crash"
+  ],
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Fatal accident at the tunnel exit: A car overturned!",
+    "title_original": "Tünel çıkışında feci kaza: Otomobil takla attı!",
+    "url": "https://www.pusulagazetesi.com.tr/tunel-cikisinda-feci-kaza-otomobil-takla-atti",
+    "outlet": "Pusula Gazetesi",
+    "lang": "tr",
+    "published": "2026-12-23T14:27:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-24T10:35:55Z",
+  "ingested": "2026-12-24T10:35:55Z"
+ },
+ {
   "id": "e-344",
   "title": "Un adolescent reconstruit une Tesla accidentée et retrouve les images de la collision",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR3BfVG5kNnpvVndUbHNtNno1OW9YVlRzUDJYTmJzamRKelBEWlIzcGFlekVCZ1lhYWZNb0l3MjVOcjIwVzhEM1h1UDBSWlRZcDVmTTRCRW9kNlAtbTliaTk4S1hrV1Azb21mMExpRjFvamdMcW01Sm9oSjNGa094X3hmM0phT0NaNUVXNVpUc3NQMS1mREVzV21tWU5iX3BFc3dsc3ZxSXZvWG9pX0RQZnNkdTNBUWc3QzRv?oc=5",
@@ -800,10 +859,11 @@
   "title_original": "1만2500시간 봉사자, 터널 화재 진압 의용소방대원 ‘제야의 종’ 울린다",
   "url": "https://www.khan.co.kr/article/202612241115001",
   "date": "2026-12-23T13:15:00Z",
-  "last_update": "2026-12-23T13:15:00Z",
+  "last_update": "2026-12-23T18:20:00Z",
   "country": "South Korea",
   "types": [
-   "fire"
+   "fire",
+   "crash"
   ],
   "lang": "ko",
   "sources": [
@@ -814,6 +874,14 @@
     "outlet": "경향신문",
     "lang": "ko",
     "published": "2026-12-23T13:15:00Z"
+   },
+   {
+    "title": "Bucheon Fire Department: Worker trapped in a 20-meter-deep tunnel construction site… Rescued using a crane.",
+    "title_original": "부천소방서, 지하 20m 터널 공사현장 끼임 사고… 크레인 활용해 작업자 구조",
+    "url": "https://www.nbnnews.co.kr/news/articleView.html?idxno=1080322",
+    "outlet": "내외뉴스통신",
+    "lang": "ko",
+    "published": "2026-12-23T18:20:00Z"
    }
   ],
   "feed": "tunnel",
@@ -4409,6 +4477,34 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-22T16:30:24Z",
   "ingested": "2026-12-22T16:30:24Z"
+ },
+ {
+  "id": "t-275",
+  "title": "Landshut: Road closure on the Josef-Deimer Tunnel in Achdorf today, December 22, 2026",
+  "title_original": "Landshut: Straßensperrung auf Josef-Deimer-Tunnel in Achdorf heute, am 22.12.2026",
+  "url": "https://www.news.de/auto/860292547/verkehrsmeldung-landshut-zur-verkehrsstoerung-wegen-unfall-am-22-12-2026-einschraenkungen-im-verkehr-staugefahr-in-landshut-plz-84036-achdorf-auf-las14-auf-josef-deimer-tunnel/1/",
+  "date": "2026-12-22T06:45:00Z",
+  "last_update": "2026-12-22T06:45:00Z",
+  "country": "Germany",
+  "tunnel": "Josef-Deimer Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Landshut: Road closure on the Josef-Deimer Tunnel in Achdorf today, December 22, 2026",
+    "title_original": "Landshut: Straßensperrung auf Josef-Deimer-Tunnel in Achdorf heute, am 22.12.2026",
+    "url": "https://www.news.de/auto/860292547/verkehrsmeldung-landshut-zur-verkehrsstoerung-wegen-unfall-am-22-12-2026-einschraenkungen-im-verkehr-staugefahr-in-landshut-plz-84036-achdorf-auf-las14-auf-josef-deimer-tunnel/1/",
+    "outlet": "news.de",
+    "lang": "de",
+    "published": "2026-12-22T06:45:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-24T10:35:55Z",
+  "ingested": "2026-12-24T10:35:55Z"
  },
  {
   "id": "e-273",
