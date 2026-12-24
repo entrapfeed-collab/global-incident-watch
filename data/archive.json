@@ -440,6 +440,35 @@
   "ingested": "2026-12-23T15:30:43Z"
  },
  {
+  "id": "t-274",
+  "title": "The third \"atomic bomb\" tragedy for posterity: The Futamata Tunnel explosion accident in Soeda Town, Fukuoka Prefecture...",
+  "title_original": "三発目の〝原爆〟悲劇後世に 福岡・添田町の二又トンネル爆発事故 ...",
+  "url": "https://www.msn.com/ja-jp/news/other/%E4%B8%89%E7%99%BA%E7%9B%AE%E3%81%AE-%E5%8E%9F%E7%88%86-%E6%82%B2%E5%8A%87%E5%BE%8C%E4%B8%96%E3%81%AB-%E7%A6%8F%E5%B2%A1-%E6%B7%BB%E7%94%B0%E7%94%BA%E3%81%AE%E4%BA%8C%E5%8F%88%E3%83%88%E3%83%B3%E3%83%8D%E3%83%AB%E7%88%86%E7%99%BA%E4%BA%8B%E6%95%85-%E8%AA%9E%E3%82%8A%E9%83%A8%E3%81%AE%E8%87%AA%E7%AD%86%E5%8E%9F%E7%A8%BF-%E7%94%BA%E3%81%AB%E5%AF%84%E8%B4%88/ar-AA2kf1v9",
+  "date": "2026-12-23T14:34:32Z",
+  "last_update": "2026-12-23T14:34:32Z",
+  "country": "Japan",
+  "tunnel": "Futamata Tunnel",
+  "types": [
+   "explosion",
+   "crash"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "The third \"atomic bomb\" tragedy for posterity: The Futamata Tunnel explosion accident in Soeda Town, Fukuoka Prefecture...",
+    "title_original": "三発目の〝原爆〟悲劇後世に 福岡・添田町の二又トンネル爆発事故 ...",
+    "url": "https://www.msn.com/ja-jp/news/other/%E4%B8%89%E7%99%BA%E7%9B%AE%E3%81%AE-%E5%8E%9F%E7%88%86-%E6%82%B2%E5%8A%87%E5%BE%8C%E4%B8%96%E3%81%AB-%E7%A6%8F%E5%B2%A1-%E6%B7%BB%E7%94%B0%E7%94%BA%E3%81%AE%E4%BA%8C%E5%8F%88%E3%83%88%E3%83%B3%E3%83%8D%E3%83%AB%E7%88%86%E7%99%BA%E4%BA%8B%E6%95%85-%E8%AA%9E%E3%82%8A%E9%83%A8%E3%81%AE%E8%87%AA%E7%AD%86%E5%8E%9F%E7%A8%BF-%E7%94%BA%E3%81%AB%E5%AF%84%E8%B4%88/ar-AA2kf1v9",
+    "outlet": "西日本新聞 on MSN",
+    "lang": "ja",
+    "published": "2026-12-23T14:34:32Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-24T04:35:04Z",
+  "ingested": "2026-12-24T04:35:04Z"
+ },
+ {
   "id": "e-344",
   "title": "Un adolescent reconstruit une Tesla accidentée et retrouve les images de la collision",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR3BfVG5kNnpvVndUbHNtNno1OW9YVlRzUDJYTmJzamRKelBEWlIzcGFlekVCZ1lhYWZNb0l3MjVOcjIwVzhEM1h1UDBSWlRZcDVmTTRCRW9kNlAtbTliaTk4S1hrV1Azb21mMExpRjFvamdMcW01Sm9oSjNGa094X3hmM0phT0NaNUVXNVpUc3NQMS1mREVzV21tWU5iX3BFc3dsc3ZxSXZvWG9pX0RQZnNkdTNBUWc3QzRv?oc=5",
@@ -504,6 +533,33 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-23T19:31:29Z",
   "ingested": "2026-12-23T19:31:29Z"
+ },
+ {
+  "id": "t-273",
+  "title": "Volunteer firefighter who has served 12,500 hours and fought tunnel fires rings the \"New Year's Eve Bell.\"",
+  "title_original": "1만2500시간 봉사자, 터널 화재 진압 의용소방대원 ‘제야의 종’ 울린다",
+  "url": "https://www.khan.co.kr/article/202612241115001",
+  "date": "2026-12-23T13:15:00Z",
+  "last_update": "2026-12-23T13:15:00Z",
+  "country": "South Korea",
+  "types": [
+   "fire"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "Volunteer firefighter who has served 12,500 hours and fought tunnel fires rings the \"New Year's Eve Bell.\"",
+    "title_original": "1만2500시간 봉사자, 터널 화재 진압 의용소방대원 ‘제야의 종’ 울린다",
+    "url": "https://www.khan.co.kr/article/202612241115001",
+    "outlet": "경향신문",
+    "lang": "ko",
+    "published": "2026-12-23T13:15:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-24T04:35:04Z",
+  "ingested": "2026-12-24T04:35:04Z"
  },
  {
   "id": "e-332",
@@ -1420,11 +1476,11 @@
  },
  {
   "id": "t-269",
-  "title": "Five people seriously or lightly injured in \"train derailment\" on the Keisei Oshiage Line. \"Signs of derailment in the tunnel...\"",
-  "title_original": "京成押上線の“列車脱線”で5人重軽傷 「トンネルの中に脱線痕 ...",
+  "title": "Derailment on the Keisei Line leaves five people seriously or lightly injured. The derailment began inside a tunnel.",
+  "title_original": "京成線で脱線 5人が重軽傷 トンネルの中から脱線始まる",
   "url": "https://news.infoseek.co.jp/article/tbs_3179696/",
   "date": "2026-12-23T02:00:00Z",
-  "last_update": "2026-12-23T02:00:00Z",
+  "last_update": "2026-12-23T19:28:00Z",
   "country": "Japan",
   "types": [
    "crash",
@@ -1439,6 +1495,30 @@
     "outlet": "Infoseekニュース",
     "lang": "ja",
     "published": "2026-12-23T02:00:00Z"
+   },
+   {
+    "title": "Derailment on the Keisei Line leaves five people seriously or lightly injured. The derailment began inside a tunnel.",
+    "title_original": "京成線で脱線 5人が重軽傷 トンネルの中から脱線始まる",
+    "url": "https://www.nagoyatv.com/news/syakai.html?id=000557561",
+    "outlet": "名古屋テレビ【メ～テレ】",
+    "lang": "ja",
+    "published": "2026-12-23T14:07:00Z"
+   },
+   {
+    "title": "Keisei Electric Railway train driver: \"No unusual handover at Oshiage Station.\" 170 meters ahead, a tunnel...",
+    "title_original": "京成電鉄の運転士「押上駅で特異な引き継ぎなし」 170m先トンネル ...",
+    "url": "https://www.fnn.jp/articles/-/1177885",
+    "outlet": "FNNプライムオンライン",
+    "lang": "ja",
+    "published": "2026-12-23T16:00:00Z"
+   },
+   {
+    "title": "Five people seriously or lightly injured in a derailment on the Keisei Line. The latest news on the derailment that started inside a tunnel...",
+    "title_original": "京成線で脱線 5人が重軽傷 トンネルの中から脱線始まる最新の社会 ...",
+    "url": "https://abema.tv/video/episode/89-42_s0_p557561",
+    "outlet": "ABEMA",
+    "lang": "ja",
+    "published": "2026-12-23T19:28:00Z"
    }
   ],
   "feed": "tunnel",
