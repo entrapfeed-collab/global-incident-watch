@@ -148,6 +148,34 @@
   "ingested": "2026-12-24T12:25:51Z"
  },
  {
+  "id": "t-285",
+  "title": "Warning for Lower Silesia 12/24/2026 7:12 PM. S3 TS-26 Tunnel blocked",
+  "title_original": "Ostrzeżenie dla Dolnośląskiego 24.12.2026 19:12. Zablokowana S3 Tunel TS-26",
+  "url": "https://wroclaw.naszemiasto.pl/ostrzezenie-dla-dolnoslaskiego-24-12-2026-19-12-zablokowana-s3-tunel-ts-26/ar/c1p1-19787375",
+  "date": "2026-12-24T11:12:00Z",
+  "last_update": "2026-12-24T11:12:00Z",
+  "country": "Poland",
+  "tunnel": "PM. S3 TS-26 Tunnel",
+  "types": [
+   "fire"
+  ],
+  "lang": "pl",
+  "sources": [
+   {
+    "title": "Warning for Lower Silesia 12/24/2026 7:12 PM. S3 TS-26 Tunnel blocked",
+    "title_original": "Ostrzeżenie dla Dolnośląskiego 24.12.2026 19:12. Zablokowana S3 Tunel TS-26",
+    "url": "https://wroclaw.naszemiasto.pl/ostrzezenie-dla-dolnoslaskiego-24-12-2026-19-12-zablokowana-s3-tunel-ts-26/ar/c1p1-19787375",
+    "outlet": "Wrocław Nasze Miasto",
+    "lang": "pl",
+    "published": "2026-12-24T11:12:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-24T22:21:06Z",
+  "ingested": "2026-12-24T22:21:06Z"
+ },
+ {
   "id": "x-d397f95228cb4a33",
   "title": "Cessalto, collision between car and van: a driver remains stuck in the passenger compartment",
   "summary": "Cessalto, collision between car and van: a driver remains stuck in the passenger compartment La Piazza Web",
@@ -485,6 +513,33 @@
   "ingested": "2026-12-24T10:35:55Z"
  },
  {
+  "id": "t-283",
+  "title": "Canning Town Flyover : Woman dies after East India Dock Tunnel crash",
+  "url": "https://www.london-now.co.uk/news/26846891.canning-town-flyover-woman-dies-east-india-dock-tunnel-crash/",
+  "date": "2026-12-24T06:11:00Z",
+  "last_update": "2026-12-24T06:11:00Z",
+  "country": "India",
+  "tunnel": "India Dock Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Canning Town Flyover : Woman dies after East India Dock Tunnel crash",
+    "title_original": "Canning Town Flyover : Woman dies after East India Dock Tunnel crash",
+    "url": "https://www.london-now.co.uk/news/26846891.canning-town-flyover-woman-dies-east-india-dock-tunnel-crash/",
+    "outlet": "london-now",
+    "lang": "en",
+    "published": "2026-12-24T06:11:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-24T22:21:06Z",
+  "ingested": "2026-12-24T22:21:06Z"
+ },
+ {
   "id": "x-1c753afb051f897a",
   "title": "Overturned car crash with occupant trapped in Southington, Southington CT",
   "summary": "Overturned car crash with occupant trapped in Southington, Southington CT NewsBreak: Local News & Alerts",
@@ -754,8 +809,8 @@
   "id": "t-277",
   "title": "Six injured in collision in Ceuta Tunnel in Porto",
   "title_original": "Seis feridos em colisão no Túnel de Ceuta no Porto",
-  "url": "https://www.ojogo.pt/extra/artigo/despiste-no-tunel-de-ceuta-no-porto-provoca-seis-feridos-dois-em-estado-grave/18162400",
-  "date": "2026-12-24T02:16:00Z",
+  "url": "https://www.cmjornal.pt/portugal/detalhe/despiste-no-tunel-de-ceuta-no-porto-faz-seis-feridos",
+  "date": "2026-12-24T01:07:00Z",
   "last_update": "2026-12-24T05:03:00Z",
   "country": "Portugal",
   "tunnel": "Ceuta Tunnel",
@@ -765,6 +820,14 @@
   ],
   "lang": "pt",
   "sources": [
+   {
+    "title": "Crash in the Ceuta Tunnel in Porto leaves six injured",
+    "title_original": "Despiste no Túnel de Ceuta no Porto faz seis feridos",
+    "url": "https://www.cmjornal.pt/portugal/detalhe/despiste-no-tunel-de-ceuta-no-porto-faz-seis-feridos",
+    "outlet": "Correio da Manhã",
+    "lang": "pt",
+    "published": "2026-12-24T01:07:00Z"
+   },
    {
     "title": "Crash in the Ceuta Tunnel in Porto leaves six injured, two in serious condition",
     "title_original": "Despiste no Túnel de Ceuta, no Porto, provoca seis feridos, dois em estado grave",
@@ -1618,6 +1681,36 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-24T04:35:04Z",
   "ingested": "2026-12-24T04:35:04Z"
+ },
+ {
+  "id": "t-284",
+  "title": "Focusing on the Challenges of Tunnel Fires to Strengthen the Defense Line for Coordinated Response | Nantong City Conducts Tunnel Fire Extinguishing and Rescue Operations...",
+  "title_original": "聚焦隧道火灾难点 筑牢联动处置防线｜南通市开展隧道火灾灭火救援 ...",
+  "url": "https://www.sohu.com/a/1118902817_121106832",
+  "date": "2026-12-23T12:24:00Z",
+  "last_update": "2026-12-23T12:24:00Z",
+  "country": "Taiwan",
+  "tunnel": "Nantong City Conducts Tunnel",
+  "types": [
+   "fire",
+   "crash",
+   "drill"
+  ],
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "Focusing on the Challenges of Tunnel Fires to Strengthen the Defense Line for Coordinated Response | Nantong City Conducts Tunnel Fire Extinguishing and Rescue Operations...",
+    "title_original": "聚焦隧道火灾难点 筑牢联动处置防线｜南通市开展隧道火灾灭火救援 ...",
+    "url": "https://www.sohu.com/a/1118902817_121106832",
+    "outlet": "搜狐",
+    "lang": "zh",
+    "published": "2026-12-23T12:24:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-24T22:21:06Z",
+  "ingested": "2026-12-24T22:21:06Z"
  },
  {
   "id": "e-332",
@@ -15189,6 +15282,38 @@
   "ingested": "2026-12-19T10:40:36Z"
  },
  {
+  "id": "x-375d20159eeb916f",
+  "title": "Serious accident in Flachgau: 3 injured, person trapped",
+  "summary": "Three people were injured in a traffic accident in Thalgau on Friday evening, two of them seriously. The fire department had to free one person from the car.",
+  "url": "https://www.weekend.at/bundesland/salzburg/unfall-thalgau-fuschler-strasse-loeschzug-unterdorf",
+  "date": "2026-12-19T02:23:00Z",
+  "first_seen": "2026-12-19T09:42:53Z",
+  "country": "Austria",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://s3.eu-central-1.amazonaws.com/at-wknd-s3/production/s3fs-public/sites/default/files/styles/facebook/public/2026-12/unfall-thalgau-fuschler-strasse.jpeg",
+  "lang": "de",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Serious accident in Flachgau: 3 injured, person trapped",
+    "url": "https://www.weekend.at/bundesland/salzburg/unfall-thalgau-fuschler-strasse-loeschzug-unterdorf",
+    "outlet": "weekend.at",
+    "lang": "de",
+    "published": "2026-12-19T02:23:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T10:14:11Z"
+ },
+ {
   "id": "x-c8ada7c3db4d8f4e",
   "title": "Hampstead Driver Pinned Under Own Car After Gas Station Crash, Airlifted to Boston",
   "summary": "Hampstead Driver Pinned Under Own Car After Gas Station Crash, Airlifted to Boston Hoodline",
@@ -16349,38 +16474,6 @@
   "first_seen": "2026-12-18T13:37:56Z",
   "ingested": "2026-12-18T13:37:56Z",
   "title_original": "Tesla retire les robotaxis des routes rapides après un accident de Cybercab près d'Austin."
- },
- {
-  "id": "x-375d20159eeb916f",
-  "title": "Serious accident in Flachgau: 3 injured, person trapped",
-  "summary": "Three people were injured in a traffic accident in Thalgau on Friday evening, two of them seriously. The fire department had to free one person from the car.",
-  "url": "https://www.weekend.at/bundesland/salzburg/unfall-thalgau-fuschler-strasse-loeschzug-unterdorf",
-  "date": "2026-12-18T12:22:00Z",
-  "first_seen": "2026-12-19T09:42:53Z",
-  "country": "Austria",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "eingeklemmt",
-   "feuerwehr"
-  ],
-  "image": "https://s3.eu-central-1.amazonaws.com/at-wknd-s3/production/s3fs-public/sites/default/files/styles/facebook/public/2026-12/unfall-thalgau-fuschler-strasse.jpeg",
-  "lang": "de",
-  "score": 9,
-  "sources": [
-   {
-    "title": "Serious accident in Flachgau: 3 injured, person trapped",
-    "url": "https://www.weekend.at/bundesland/salzburg/unfall-thalgau-fuschler-strasse-loeschzug-unterdorf",
-    "outlet": "weekend.at",
-    "lang": "de",
-    "published": "2026-12-18T12:22:00Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-19T10:14:11Z"
  },
  {
   "id": "e-132",
