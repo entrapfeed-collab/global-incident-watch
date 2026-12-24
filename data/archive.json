@@ -1,5 +1,34 @@
 [
  {
+  "id": "e-380",
+  "title": "Electric Jaguar Fire Destroys Grandmother's Harrogate Home",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mYjZJUENHbGlKVmk2UExwQ1Y2dU1vaHhsTUlGdkE4MHJGbHRuVVEySUJ1aHBxZXFCaldlTm9KQ1VMcC00a1RkekY0REFLNVNKNW1TcEljWXF0OWNQS0FoMUc0cm9kcDVFU3c?oc=5",
+  "date": "2026-12-24T18:14:00Z",
+  "last_update": "2026-12-24T18:14:00Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire in structure/garage"
+  ],
+  "primary_type": "fire in structure/garage",
+  "vehicle": "Jaguar",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Electric Jaguar Fire Destroys Grandmother's Harrogate Home",
+    "title_original": "Electric Jaguar Fire Destroys Grandmother's Harrogate Home",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mYjZJUENHbGlKVmk2UExwQ1Y2dU1vaHhsTUlGdkE4MHJGbHRuVVEySUJ1aHBxZXFCaldlTm9KQ1VMcC00a1RkekY0REFLNVNKNW1TcEljWXF0OWNQS0FoMUc0cm9kcDVFU3c?oc=5",
+    "outlet": "cwibc.co.id",
+    "lang": "en",
+    "published": "2026-12-24T18:14:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-24T19:28:14Z",
+  "ingested": "2026-12-24T19:28:14Z"
+ },
+ {
   "id": "x-9cf937b5cca7cf64",
   "title": "Firefighters extricate 2 people after vehicle goes down 12-foot embankment, lands on its side in creek in Huntley",
   "summary": "Firefighters extricate 2 people after vehicle goes down 12-foot embankment, lands on its side in creek in Huntley Lake and McHenry County Scanner",
@@ -29,6 +58,36 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-24T18:18:26Z"
+ },
+ {
+  "id": "e-379",
+  "title": "Mercedes-Benz hit with class-action lawsuit in U.S. over EQB battery fire risk",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX2VXZnBBdFAtUldnQ2l3NmptSHVFbE9qcWZ2M1VLSHZuUGRDdkg2QzZNZE1OaS1KTFpCWTNfZFB3MzRCUUZHNHQ1eFlybmtEZTZKbDRIaEhTYllwZVJSNFRuaDk1RVVjaUNmdTNGcG56VzFkN2hDQ1ptcF9kdUdWNUZxNXZ2czl2TjJndw?oc=5",
+  "date": "2026-12-24T15:51:00Z",
+  "last_update": "2026-12-24T15:51:00Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)",
+   "follow-up: lawsuit/legal"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Mercedes-Benz EQB",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Mercedes-Benz hit with class-action lawsuit in U.S. over EQB battery fire risk",
+    "title_original": "Mercedes-Benz hit with class-action lawsuit in U.S. over EQB battery fire risk",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX2VXZnBBdFAtUldnQ2l3NmptSHVFbE9qcWZ2M1VLSHZuUGRDdkg2QzZNZE1OaS1KTFpCWTNfZFB3MzRCUUZHNHQ1eFlybmtEZTZKbDRIaEhTYllwZVJSNFRuaDk1RVVjaUNmdTNGcG56VzFkN2hDQ1ptcF9kdUdWNUZxNXZ2czl2TjJndw?oc=5",
+    "outlet": "Drive Tesla Canada",
+    "lang": "en",
+    "published": "2026-12-24T15:51:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-24T19:28:14Z",
+  "ingested": "2026-12-24T19:28:14Z"
  },
  {
   "id": "e-368",
@@ -117,6 +176,63 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-24T11:29:04Z"
+ },
+ {
+  "id": "e-383",
+  "title": "웨이모, 정밀 사고 데이터로 안전성 입증…테슬라 방식과 차별화 선언",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQXBzb3ZGTEY2Q0tyanlZeS1VWmpYdUJHV2phNjVrd3Y5TUhiWERBUkdkM1o1UmpTWE9EMHkyV3ZUdTlRS050dy1zRGQ1SW5JQWZZRk41Q2lNTzd1ek1kZXNxMkV5ZFQxZHhwZjVyV1pfcWxLUzZfVm9kX2czVzJLbmJWekdCWkxyVUJ2dnZDZ3EzRnZIZFlMVDU3TXFGX0JEQ2JVeVplMzR2UXR1NFk1bXMxWS1NVUpzYTdFWmwwMjBRV1NYcXdPMTZmUVAxS1k1b3k4MzZZT09Gb0ZkclcyaVMxOA?oc=5",
+  "date": "2026-12-24T10:25:22Z",
+  "last_update": "2026-12-24T10:25:22Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "웨이모, 정밀 사고 데이터로 안전성 입증…테슬라 방식과 차별화 선언",
+    "title_original": "웨이모, 정밀 사고 데이터로 안전성 입증…테슬라 방식과 차별화 선언",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQXBzb3ZGTEY2Q0tyanlZeS1VWmpYdUJHV2phNjVrd3Y5TUhiWERBUkdkM1o1UmpTWE9EMHkyV3ZUdTlRS050dy1zRGQ1SW5JQWZZRk41Q2lNTzd1ek1kZXNxMkV5ZFQxZHhwZjVyV1pfcWxLUzZfVm9kX2czVzJLbmJWekdCWkxyVUJ2dnZDZ3EzRnZIZFlMVDU3TXFGX0JEQ2JVeVplMzR2UXR1NFk1bXMxWS1NVUpzYTdFWmwwMjBRV1NYcXdPMTZmUVAxS1k1b3k4MzZZT09Gb0ZkclcyaVMxOA?oc=5",
+    "outlet": "다나와 자동차",
+    "lang": "ko",
+    "published": "2026-12-24T10:25:22Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-24T19:28:14Z",
+  "ingested": "2026-12-24T19:28:14Z"
+ },
+ {
+  "id": "e-382",
+  "title": "上汽大通電動車墜落起火 運輸署提醒的士車隊留意MIFA 7",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WbXEtcGxwLTBrZmZnMmxiYUZtUGNkZ21hNGJCTVRibU9MRWtJMlM0VEtNTTY1UU8xVnJwTUhyVmp6R21NZDBPZ2lhTzY4cXVGb1pCS05CS2FIQkpvMFhGMHdfekJvSUZtajVHa0psOEpUaTRlV1NBc0Y0VQ?oc=5",
+  "date": "2026-12-24T09:16:00Z",
+  "last_update": "2026-12-24T09:16:00Z",
+  "country": "Taiwan",
+  "category": "micromobility",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "上汽大通電動車墜落起火 運輸署提醒的士車隊留意MIFA 7",
+    "title_original": "上汽大通電動車墜落起火 運輸署提醒的士車隊留意MIFA 7",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WbXEtcGxwLTBrZmZnMmxiYUZtUGNkZ21hNGJCTVRibU9MRWtJMlM0VEtNTTY1UU8xVnJwTUhyVmp6R21NZDBPZ2lhTzY4cXVGb1pCS05CS2FIQkpvMFhGMHdfekJvSUZtajVHa0psOEpUaTRlV1NBc0Y0VQ?oc=5",
+    "outlet": "香港商报",
+    "lang": "zh",
+    "published": "2026-12-24T09:16:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-24T19:28:14Z",
+  "ingested": "2026-12-24T19:28:14Z"
  },
  {
   "id": "e-374",
@@ -674,6 +790,14 @@
     "published": "2026-12-24T02:33:00Z"
    },
    {
+    "title": "Crash in the Ceuta Tunnel in Porto leaves six injured. The vehicle was carrying one extra passenger.",
+    "title_original": "Despiste no Túnel de Ceuta, no Porto, faz seis feridos. Veículo seguia com um passageiro a mais",
+    "url": "https://novumcanal.pt/2026/12/despiste-no-tunel-de-ceuta-no-porto-faz-seis-feridos-veiculo-seguia-com-um-passageiro-a-mais/",
+    "outlet": "Novum Canal",
+    "lang": "pt",
+    "published": "2026-12-24T04:01:00Z"
+   },
+   {
     "title": "Seis feridos em despiste no Túnel de Ceuta, no Porto",
     "title_original": "Seis feridos em despiste no Túnel de Ceuta, no Porto",
     "url": "https://www.nowcanal.pt/portugal/detalhe/seis-feridos-em-despiste-no-tunel-de-ceuta-no-porto",
@@ -960,7 +1084,7 @@
   "title": "Tesla detected truck 11 seconds before crash that killed Indian American doctor, lawsuit alleges",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ3E1LVZFSFNOV0JHeTJrRjFyb3lmZzk4b21MbmEzclNfSW5tNEJETjR0V0wzSHZIQk11S3VxdEcwUTBIVjZVZ2plZ3lLOVNOMHowLXcwaHdNNVVXd1ZReGQxVlNVSWMySUxhUXFDZF9xSUlhakp3bmt0amd4UFMwWjJWSm4xN3czLXRHUkw1dFRXUDRIcExLYXVrX0NmOE5naHRzUA?oc=5",
   "date": "2026-12-23T18:14:45Z",
-  "last_update": "2026-12-23T18:14:45Z",
+  "last_update": "2026-12-24T12:44:29Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -978,6 +1102,14 @@
     "outlet": "The American Bazaar",
     "lang": "en",
     "published": "2026-12-23T18:14:45Z"
+   },
+   {
+    "title": "Family of U.S. doctor killed in crash while using Tesla Autopilot files lawsuit",
+    "title_original": "Family of U.S. doctor killed in crash while using Tesla Autopilot files lawsuit",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX0xzWGN0c1lxTG4yMmhNb3ZmbXByazBTcFNKbnhnS0ZlWnRXa1JLUVRlQ3NmMWFMZU14NTJmRFlsZk5WMkNhNF90dUpCMFM0NndwOU1xTkZhVXNLYkIyaFdRNW4zSVdHb0lrS0ZGLWF6QmRaRmoxWG9qUDBBa0JPa3RxRkNva2JSZHp6elJJVmJFVXJIZGtJSHBCdGl3UF9vMnpSODAzMlp4WDhvYW9qN0N2UExVOFRIc0E?oc=5",
+    "outlet": "CTV News",
+    "lang": "en",
+    "published": "2026-12-24T12:44:29Z"
    }
   ],
   "feed": "ev",
@@ -7048,6 +7180,14 @@
     "outlet": "TechSpot",
     "lang": "en",
     "published": "2026-12-23T19:55:00Z"
+   },
+   {
+    "title": "Illinois family sues Tesla over deadly crash",
+    "title_original": "Illinois family sues Tesla over deadly crash",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWSWp5UmoxeWNHNkk2a1dhNmNtMENhNi1pTUUxZElXUWZaX3pNQ0ZfUEg1UXlFRXVkdkxLOXpJTEtpR1VYa2Jaa1piX1JKWlh5akJBTUlaSUc3el85b0lHZWJHRE1oaFM0RDhGUjJsX3c3TW9YMzVj0gF8QVVfeXFMTnpINzREZmZXYU92ZzRzd0xTdktyYWVHV2loNDhTU3Y1dnkzd2ZiMmVRNUFZR092QThzYmpWZzNzWVQyT0tmRk9qdTlBZE5CRHhNdXV3NDZaQ0JiM2ZnaTUwY1l5bjVUWG9RZFo1SUF1eXZ1cDVxTHhTUjZNcQ?oc=5",
+    "outlet": "WGN-TV",
+    "lang": "en",
+    "published": "2026-12-24T01:50:18Z"
    },
    {
     "title": "Tesla Driver Killed in Crash Involving Two Semi-Trucks on Interstate 5 in San Joaquin County",
