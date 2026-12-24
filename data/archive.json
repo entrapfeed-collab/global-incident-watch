@@ -20,13 +20,14 @@
     "title": "Trapped driver rescued after 2-vehicle crash sends truck off road in Tulare, officials say",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeWRyX1VSQ2RmMEVIazFMVzMwVG92ajJyRERwUndvdTd4VlFadVI1UjVsUUpBTWFoOWIzMDRjdDc0V0hrMV9hVlUyLXdWeFNvSlNZVGhMYk9wRkxfMndNaUw5NDlzXy1JNkd5M1ZxSXdUcEFsbm9lMHFDTjZTQXhQWkFSZm5jN0JyUG9na1lkMXDSAZYBQVVfeXFMTUI1UkpLcWc2RXpMNG1mTVEwN3RiTTVqQnlrbWQ3TXA2bVhBVGt4YTlncHNFSXczd1loeFZaWW1nRUIyYy1fWHZWNGp2U2czVTliTEVUZ3pOMFpFUWVaUGwta002aXd2NmJxaFREN1NIekpIUUR3WDZwUEV3VWxQZHpIZFk2NU5ibDVYN0ZTU2lDWmNFcGdn?oc=5",
     "outlet": "YourCentralValley.com",
-    "lang": null,
+    "lang": "en",
     "published": "2026-12-24T02:34:48Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-24T05:33:23Z"
+  "ingested": "2026-12-24T05:33:23Z",
+  "lang": "en"
  },
  {
   "id": "x-9188cd413143e30a",
@@ -234,6 +235,36 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-23T19:31:29Z",
   "ingested": "2026-12-23T19:31:29Z"
+ },
+ {
+  "id": "x-d63d404a8a7614da",
+  "title": "Vehicle crash with extrication on I-71 northbound, Columbus OH",
+  "summary": "Vehicle crash with extrication on I-71 northbound, Columbus OH NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOXdKbVlYTExqcThVYzA3OXNLcXFxcF94VlA0d0p2dEJqOTFRWno2Z3pNdGhiLUdQNTR0cUlHV3dDdkhia0FtblI5amhSQ05kZjk0d1NOX25rSFZNbmFETnFOZEZEX0Q4bEdIenE5dmgtSU1QQmJ6aEZycUhBR19uUGFSLXUtSlhacDNUbkRXOEhZT3cxcm1OSlNuRTlYa1B3cXdIZFkzQXlpS3BOUzMybXVfWGRKTG5MUFVHd2NfcGhUdw?oc=5",
+  "date": "2026-12-23T17:59:39Z",
+  "first_seen": "2026-12-24T05:56:31Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extrication"
+  ],
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Vehicle crash with extrication on I-71 northbound, Columbus OH",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOXdKbVlYTExqcThVYzA3OXNLcXFxcF94VlA0d0p2dEJqOTFRWno2Z3pNdGhiLUdQNTR0cUlHV3dDdkhia0FtblI5amhSQ05kZjk0d1NOX25rSFZNbmFETnFOZEZEX0Q4bEdIenE5dmgtSU1QQmJ6aEZycUhBR19uUGFSLXUtSlhacDNUbkRXOEhZT3cxcm1OSlNuRTlYa1B3cXdIZFkzQXlpS3BOUzMybXVfWGRKTG5MUFVHd2NfcGhUdw?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-23T17:59:39Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-24T06:33:10Z"
  },
  {
   "id": "e-337",
@@ -12122,6 +12153,37 @@
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-19T23:10:31Z",
   "lang": "nl"
+ },
+ {
+  "id": "x-76014e8b82030960",
+  "title": "Blackboard, child stuck in the chair in the auditorium. The firefighters arrive",
+  "summary": "Blackboard, child stuck in the chair in the auditorium. The firefighters arrive Il Secolo XIX",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSEdOZjV4elI1T2ZpTUR3dWpfbEFoTXdHbXpVV0ZnOTRJQmhNbS0wWGptS3VzWmVJOHNlSnhYVHN2bzJxM2o1aGlWYmdfVGdIV2thWEZkeUNZN1g1YmxKQi1HSzIxZFU4cWlFYWhJT2ZrcTRLbnNOMS1mbXhiMTN4em44RVZsU1hRR0RWTE9KMG8yOUk?oc=5",
+  "date": "2026-12-19T21:47:00Z",
+  "first_seen": "2026-12-24T05:56:53Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "lang": "it",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Blackboard, child stuck in the chair in the auditorium. The firefighters arrive",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSEdOZjV4elI1T2ZpTUR3dWpfbEFoTXdHbXpVV0ZnOTRJQmhNbS0wWGptS3VzWmVJOHNlSnhYVHN2bzJxM2o1aGlWYmdfVGdIV2thWEZkeUNZN1g1YmxKQi1HSzIxZFU4cWlFYWhJT2ZrcTRLbnNOMS1mbXhiMTN4em44RVZsU1hRR0RWTE9KMG8yOUk?oc=5",
+    "outlet": "Il Secolo XIX",
+    "lang": "it",
+    "published": "2026-12-19T21:47:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-24T06:33:10Z"
  },
  {
   "id": "x-ddbeccf4d46ef7ed",
