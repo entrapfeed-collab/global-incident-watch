@@ -1,5 +1,33 @@
 [
  {
+  "id": "e-368",
+  "title": "Hong Kong Horror: Electric Vehicle Plunges 20m From Car Park, Driver Dies After Catching Fire (WATCH)",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQ2FZdUc4Q0FOUU9pbXc1QUdBb1JHZmdzSnk1bVY3OHNpOVRFRG1rOUNLLVI1WGkwcDBrZ0YwZGNwMU5rY2I3YVJvVEhFd05EMjZ3THpuTnhHaUFpdzZzR3c3N250ZUh5eDdSUHpUUzVvWGs0ak5sbGpHMW9MS1VxVWh2SlRnV21Bc2lublhxRmJreXNtSjl6RlRRdjMyZlBuSGtFaV8tMExkcU00R3N2YWozTkhrN3hxQ1JuRDJlREhSZ2daVDludTYwdl9Ha2RsX2JkcEVRTnhmT2MweXFSZ0FlazU1eHpGZ0REddIB8gFBVV95cUxQN3ozeUZWUHAxYmhETkRJX1l3b05RbFFqcnB4WUxFcG9RdE1zVlZYcDIxb1p0ZXVlakEyXzVPck1QLTJfYzNmbWt2RTJIeU9YSWVpNEdmUXJVaWd2cjg0NGh1d3lCa2RPZ250YnJlcGZtR0x4ZUpwNm5nY0ctZ2JaUUtpSHFnMHVMQzhjX1FWbDQ5dUJlbkVUU3k1ODFWVVZYekctbW9SSk1MaGtVUk1OMVBHUVNRdmotbjlKQXBNbjdZRlphc3dsYTZ1ZnlFNXd3UGNiYmZ3T1d5R1htT2lXNXRTNnhHYXpzcjh5S0ZOM0tNUQ?oc=5",
+  "date": "2026-12-24T12:22:24Z",
+  "last_update": "2026-12-24T12:22:24Z",
+  "country": "Hong Kong",
+  "category": "passenger EV",
+  "types": [
+   "fire in structure/garage"
+  ],
+  "primary_type": "fire in structure/garage",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Hong Kong Horror: Electric Vehicle Plunges 20m From Car Park, Driver Dies After Catching Fire (WATCH)",
+    "title_original": "Hong Kong Horror: Electric Vehicle Plunges 20m From Car Park, Driver Dies After Catching Fire (WATCH)",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQ2FZdUc4Q0FOUU9pbXc1QUdBb1JHZmdzSnk1bVY3OHNpOVRFRG1rOUNLLVI1WGkwcDBrZ0YwZGNwMU5rY2I3YVJvVEhFd05EMjZ3THpuTnhHaUFpdzZzR3c3N250ZUh5eDdSUHpUUzVvWGs0ak5sbGpHMW9MS1VxVWh2SlRnV21Bc2lublhxRmJreXNtSjl6RlRRdjMyZlBuSGtFaV8tMExkcU00R3N2YWozTkhrN3hxQ1JuRDJlREhSZ2daVDludTYwdl9Ha2RsX2JkcEVRTnhmT2MweXFSZ0FlazU1eHpGZ0REddIB8gFBVV95cUxQN3ozeUZWUHAxYmhETkRJX1l3b05RbFFqcnB4WUxFcG9RdE1zVlZYcDIxb1p0ZXVlakEyXzVPck1QLTJfYzNmbWt2RTJIeU9YSWVpNEdmUXJVaWd2cjg0NGh1d3lCa2RPZ250YnJlcGZtR0x4ZUpwNm5nY0ctZ2JaUUtpSHFnMHVMQzhjX1FWbDQ5dUJlbkVUU3k1ODFWVVZYekctbW9SSk1MaGtVUk1OMVBHUVNRdmotbjlKQXBNbjdZRlphc3dsYTZ1ZnlFNXd3UGNiYmZ3T1d5R1htT2lXNXRTNnhHYXpzcjh5S0ZOM0tNUQ?oc=5",
+    "outlet": "Asianet Newsable",
+    "lang": "en",
+    "published": "2026-12-24T12:22:24Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-24T13:42:19Z",
+  "ingested": "2026-12-24T13:42:19Z"
+ },
+ {
   "id": "x-7fa848b7188bbf38",
   "title": "Veneto - Collision between car and van, both end up in the ditch: driver stuck in the passenger compartment",
   "summary": "Veneto - Collision between car and van, both end up in the ditch: driver stuck in the passenger compartment TViWeb",
@@ -60,6 +88,70 @@
   "ingested": "2026-12-24T11:29:04Z"
  },
  {
+  "id": "e-374",
+  "title": "(有片) 粉嶺充電站電動車起火街頭濃煙密布途人走避- 香港",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15SW5VYWdPMHh2Rlk4T1pER3Z1Q1BZX2x3Z09jLXltUGlGemFVbFdEbUs2dzJ3bEM0OV95N0VfRDhMblNxRzdVRTVleHQ5RmxBQnd5bU5wZFhwLWNTT295NFdIa0cyazI4UEVrSUIzZWVyN2FpOFBz?oc=5",
+  "date": "2026-12-24T09:08:02Z",
+  "last_update": "2026-12-24T09:08:02Z",
+  "country": "Hong Kong",
+  "category": "micromobility",
+  "types": [
+   "fire while charging"
+  ],
+  "primary_type": "fire while charging",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "(有片) 粉嶺充電站電動車起火街頭濃煙密布途人走避- 香港",
+    "title_original": "(有片) 粉嶺充電站電動車起火街頭濃煙密布途人走避- 香港",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15SW5VYWdPMHh2Rlk4T1pER3Z1Q1BZX2x3Z09jLXltUGlGemFVbFdEbUs2dzJ3bEM0OV95N0VfRDhMblNxRzdVRTVleHQ5RmxBQnd5bU5wZFhwLWNTT295NFdIa0cyazI4UEVrSUIzZWVyN2FpOFBz?oc=5",
+    "outlet": "香港文匯報",
+    "lang": "zh",
+    "published": "2026-12-24T09:08:02Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-24T13:42:19Z",
+  "ingested": "2026-12-24T13:42:19Z"
+ },
+ {
+  "id": "e-376",
+  "title": "粉嶺安居街工貿廣場電動車充電站冒煙起火 消防開喉救熄 初步無人受傷",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY0Jma2lZd0tPY01DdVU1NThsWnB0ZG00VjBBSU5jalRIT2xMM25qMHpLNlUtdTVKTkxWYnhSRGlLUDJVLXl5MkZ2aVBjX2o1eVQzSGxMaHJmVEpkQlpNZy10bDVpankyM3I2SVdoX2l6aTk4MDJaNzFRTzlIVGRPWnRLYlZHMWhHU3hV?oc=5",
+  "date": "2026-12-24T09:04:20Z",
+  "last_update": "2026-12-24T09:44:33Z",
+  "country": "Taiwan",
+  "category": "micromobility",
+  "types": [
+   "fire while charging"
+  ],
+  "primary_type": "fire while charging",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "粉嶺電動車充電站起火冒濃煙 消防開喉救熄查原因",
+    "title_original": "粉嶺電動車充電站起火冒濃煙 消防開喉救熄查原因",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY0Jma2lZd0tPY01DdVU1NThsWnB0ZG00VjBBSU5jalRIT2xMM25qMHpLNlUtdTVKTkxWYnhSRGlLUDJVLXl5MkZ2aVBjX2o1eVQzSGxMaHJmVEpkQlpNZy10bDVpankyM3I2SVdoX2l6aTk4MDJaNzFRTzlIVGRPWnRLYlZHMWhHU3hV?oc=5",
+    "outlet": "on.cc東網",
+    "lang": "zh",
+    "published": "2026-12-24T09:04:20Z"
+   },
+   {
+    "title": "粉嶺安居街工貿廣場電動車充電站冒煙起火 消防開喉救熄 初步無人受傷",
+    "title_original": "粉嶺安居街工貿廣場電動車充電站冒煙起火 消防開喉救熄 初步無人受傷",
+    "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxQbmwtSzdqTjljU0tzMDNRVWRTbi1TbE0wMGVDTnpGNXVheGtUbllJRWpSQnkydTd3TTNzd0xyMFBEeE1WZ2ZKUW9lMkdWTUJhbFJOdFJSemtPbm0yeDJqWmhmRFNXWHRJSmdvZjJWdVZRTmttQjRBSEZ0a2VoVm5OZDdEOFNBVjFNeFl5bFNlVW9oMTl3WDlOaUFkUmRjZUpYTTZheS05UEY1MWxGR1NuZVZUSlhMWmpvd0ptMzdqV256MUN1REFkSW82aHpyRVdkUmExakdmdWxvRkZZRGt1TFZ5WGRWOTlWdkxJdVN1dUhHMzlzOTBkOXlTaVkwVkZaUXdyUTk4OVhBcGRkS1N3aHFwV0xUOGRKZ2h0Y19lNXU3UlZZZzZ0ZFZlZ0hXWU5EbGxidE1lakpnSDJwNTlCdHdFaEhpaWpOYkpLT2ZTdVpVc00zVFhrMW4yRldRME42enlqNTIxaUw5dUpNRVl6QjJkS3FKdXZQb282bmk4VG8xcjNjMU9YQ0ZVdUlVR2ZpYkp1NzVGTGFwd016WmlOOGliSmNEZGV0bDQwR2ZkQVFGRTI4azF0SFVKVFo0c3U2NFIwanBKWEpMLWljb0x0dC1wZE9kUExYQ284WUdia2tTZm13Y19xRGFqRnB5S3VlaGo5Z1VQeDlVS0hzLXljd3BHOTF1Q3NibHlxelBR?oc=5",
+    "outlet": "全民新聞",
+    "lang": "zh",
+    "published": "2026-12-24T09:44:33Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-24T13:42:19Z",
+  "ingested": "2026-12-24T13:42:19Z"
+ },
+ {
   "id": "x-f227c234fc7b97a0",
   "title": "Tulare County, CA – Injuries Reported in 2-Vehicle Collision on Highway 190The two-vehicle collision occurred on December 23 on Highway 190 near…",
   "summary": "Tulare County, CA – Injuries Reported in 2-Vehicle Collision on Highway 190The two-vehicle collision occurred on December 23 on Highway 190 near Pierpoint Springs. Tulare County, CA – Injuries were reported in a traffic collision that happened Wednesday in Tulare County, authorities reported. The two-vehicle collision occurred on December 23 on Highway 190 near Pierpoint Springs. According to the Tulare County Fire Department (https://tularecounty.ca.gov/fire), a Ford truck and a Chevrolet Equinox were involved in the crash. Responding firefighters found the truck off the roadway and over an e",
@@ -89,6 +181,98 @@
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-24T09:32:25Z",
   "lang": "en"
+ },
+ {
+  "id": "e-366",
+  "title": "Fire breaks out at Hong Kong electric vehicle charging station, no injuries reported",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVFZhUF9pYk52UTJaUEwxTFphdkVMYU1EdGh3MXowd0N1SGJnY0h0ZjdtQlZpOHhFeXFsU2RrTXNCLVQycjlidnZtMUhEd0JvY0ZmcFlLaG9BNXl1TkxnZUEwRVBaSWttYnllUFVqLVAxUlU4VktLQktnanpvVjhpaFhyRFZUTy1reFNoRW1mdlpiNWNLdngwMlhvajJWMzNm?oc=5",
+  "date": "2026-12-24T08:41:32Z",
+  "last_update": "2026-12-24T08:41:32Z",
+  "country": "Hong Kong",
+  "category": "passenger EV",
+  "types": [
+   "fire while charging"
+  ],
+  "primary_type": "fire while charging",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Fire breaks out at Hong Kong electric vehicle charging station, no injuries reported",
+    "title_original": "Fire breaks out at Hong Kong electric vehicle charging station, no injuries reported",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVFZhUF9pYk52UTJaUEwxTFphdkVMYU1EdGh3MXowd0N1SGJnY0h0ZjdtQlZpOHhFeXFsU2RrTXNCLVQycjlidnZtMUhEd0JvY0ZmcFlLaG9BNXl1TkxnZUEwRVBaSWttYnllUFVqLVAxUlU4VktLQktnanpvVjhpaFhyRFZUTy1reFNoRW1mdlpiNWNLdngwMlhvajJWMzNm?oc=5",
+    "outlet": "China Labour Bulletin",
+    "lang": "en",
+    "published": "2026-12-24T08:41:32Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-24T13:42:19Z",
+  "ingested": "2026-12-24T13:42:19Z"
+ },
+ {
+  "id": "e-375",
+  "title": "粉嶺電動車充電期間起火",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUVVsVmZhMlNqRnUyWmNjaHVQSURwOE03RHlqSFZsZ2dzc0pWWHc0MmVLVTJLeFc5djhJRkY1VUxlaEwxOFhvSzRyRHN2c0pIbi1SQXFWUU1sNHhYbjRqOW8yZ0pZQ1JNX3NvdlN2aU1yYVZUcVoxdDBlR2NheEhzaC1pRW51ZDhPOTM0a1hLTjBySzhkZzhlR1pmZk80bXNyVE5CZjFkNXN1bzJ0WHJoLW9RLXN6STFEM2x6cTBzSlhyRENmN0xBZjJUM3h3cFFFYV91ZnIzV1NHeVlWU1hPRUlB?oc=5",
+  "date": "2026-12-24T08:41:32Z",
+  "last_update": "2026-12-24T08:55:59Z",
+  "country": "Taiwan",
+  "category": "micromobility",
+  "types": [
+   "fire while charging"
+  ],
+  "primary_type": "fire while charging",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "電動車充電站起火無人傷",
+    "title_original": "電動車充電站起火無人傷",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUVVsVmZhMlNqRnUyWmNjaHVQSURwOE03RHlqSFZsZ2dzc0pWWHc0MmVLVTJLeFc5djhJRkY1VUxlaEwxOFhvSzRyRHN2c0pIbi1SQXFWUU1sNHhYbjRqOW8yZ0pZQ1JNX3NvdlN2aU1yYVZUcVoxdDBlR2NheEhzaC1pRW51ZDhPOTM0a1hLTjBySzhkZzhlR1pmZk80bXNyVE5CZjFkNXN1bzJ0WHJoLW9RLXN6STFEM2x6cTBzSlhyRENmN0xBZjJUM3h3cFFFYV91ZnIzV1NHeVlWU1hPRUlB?oc=5",
+    "outlet": "metrohk.com.hk",
+    "lang": "zh",
+    "published": "2026-12-24T08:41:32Z"
+   },
+   {
+    "title": "粉嶺電動車充電期間起火",
+    "title_original": "粉嶺電動車充電期間起火",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPS0I2M3Y1T0c4Wk1lUmt5R0d4RWJfSmZpaGdfYUlLQWRCOFhHYjFudVhFOTBxZmtsc3hfdVRoNlQxYjFQSFY2V1Ixb0dicmg4NVJ3d2NreHVXWW5sLXVpdGwtaXJYYUxRbU81bVR3bFhRSGZLdUNtaVk5Tnd1aDAtR2Z3ZEQyWlBGelhvZUJqcFFiSjhXUFRVdjBuQVhtdXpUTmlKRURfYnJTSTVfSUtsYU9nNm1YVmxRMTAxTW5MeEtjVFl2YWV1SjNxSzBQYXNZSjRPMFQxT1NRbVE5ODhfd3JoTWR0dWFidFcwNElDeDBzVkdOZTR2amRYWQ?oc=5",
+    "outlet": "i-CABLE",
+    "lang": "zh",
+    "published": "2026-12-24T08:55:59Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-24T13:42:19Z",
+  "ingested": "2026-12-24T13:42:19Z"
+ },
+ {
+  "id": "e-377",
+  "title": "공영주차장 전기차 화재, AI가 감지한다",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZVEFma09NdFpOMmxNYzhaZ0dUM3l6UXc0M29xdHVjSHFIRk9oczlqUjhZa2FhSGdTOEt6YW5aQThrQkd5Q3BhRmtRX0lfQkhUNk1rQVI5bVU2UFZ6R1E?oc=5",
+  "date": "2026-12-24T07:36:38Z",
+  "last_update": "2026-12-24T07:36:38Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "fire while parked"
+  ],
+  "primary_type": "fire while parked",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "공영주차장 전기차 화재, AI가 감지한다",
+    "title_original": "공영주차장 전기차 화재, AI가 감지한다",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZVEFma09NdFpOMmxNYzhaZ0dUM3l6UXc0M29xdHVjSHFIRk9oczlqUjhZa2FhSGdTOEt6YW5aQThrQkd5Q3BhRmtRX0lfQkhUNk1rQVI5bVU2UFZ6R1E?oc=5",
+    "outlet": "시흥타임즈",
+    "lang": "ko",
+    "published": "2026-12-24T07:36:38Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-24T13:42:19Z",
+  "ingested": "2026-12-24T13:42:19Z"
  },
  {
   "id": "x-41bf77f8a4ec4a43",
@@ -211,6 +395,62 @@
   "ingested": "2026-12-24T11:29:04Z"
  },
  {
+  "id": "t-278",
+  "title": "Strong winds cause truck to overturn on N1 viaduct near Huguenot Tunnel",
+  "url": "https://novanews.co.za/strong-winds-cause-truck-to-overturn-on-n1-viaduct-near-huguenot-tunnel/",
+  "date": "2026-12-24T04:30:00Z",
+  "last_update": "2026-12-24T04:30:00Z",
+  "country": "United Kingdom",
+  "tunnel": "Huguenot Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Strong winds cause truck to overturn on N1 viaduct near Huguenot Tunnel",
+    "title_original": "Strong winds cause truck to overturn on N1 viaduct near Huguenot Tunnel",
+    "url": "https://novanews.co.za/strong-winds-cause-truck-to-overturn-on-n1-viaduct-near-huguenot-tunnel/",
+    "outlet": "novanews",
+    "lang": "en",
+    "published": "2026-12-24T04:30:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-24T13:42:19Z",
+  "ingested": "2026-12-24T13:42:19Z"
+ },
+ {
+  "id": "e-367",
+  "title": "Tesla driver struck two firefighters while fleeing crash, North Vancouver RCMP say",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcHlTaHRmOXU2SGVHQ1lZNGhnd0RxSTNWelBhbWdJMjdpTGhVS3ZyMTdzNHRTdFI4a05LMFI3VHV4ZDdTSEJrQjdWaFFONERjNGdwc29GdldiM2IzSzB6cDVKVm9aOEVRR3dsSnNpMEpXNFZHVmhDT1V0OE1ROVd0eHRGSl9uVU84TFBZYmw0cy1kQUhxNThXVjV0ZVdqeTUtTTJRLVJpWHNuc0lzQ1BqTHVnOU9OeVlaTE1Kb3Y2RWlOZw?oc=5",
+  "date": "2026-12-24T03:30:00Z",
+  "last_update": "2026-12-24T03:30:00Z",
+  "country": "Canada",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Tesla driver struck two firefighters while fleeing crash, North Vancouver RCMP say",
+    "title_original": "Tesla driver struck two firefighters while fleeing crash, North Vancouver RCMP say",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcHlTaHRmOXU2SGVHQ1lZNGhnd0RxSTNWelBhbWdJMjdpTGhVS3ZyMTdzNHRTdFI4a05LMFI3VHV4ZDdTSEJrQjdWaFFONERjNGdwc29GdldiM2IzSzB6cDVKVm9aOEVRR3dsSnNpMEpXNFZHVmhDT1V0OE1ROVd0eHRGSl9uVU84TFBZYmw0cy1kQUhxNThXVjV0ZVdqeTUtTTJRLVJpWHNuc0lzQ1BqTHVnOU9OeVlaTE1Kb3Y2RWlOZw?oc=5",
+    "outlet": "North Shore News",
+    "lang": "en",
+    "published": "2026-12-24T03:30:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-24T13:42:19Z",
+  "ingested": "2026-12-24T13:42:19Z"
+ },
+ {
   "id": "e-357",
   "title": "Electric Vehicle Fire in Schuylkill County Ruled Arson",
   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU3NPTlpTaHNROHJFdVB6VHk3NTYxS01JWnI3MkI3OV9oU2R1ejc5S2xrc2JOLWwzRTFfVjF1U2U4LXQ5cDl3NlUzekQzRkdLS055LWlaS0R2T3drNWRrcWtxOWdweUU0OGNWdFUtcHZFdFFsV0FMd0daUHVwTkRibkdwMl90ZjdYTDZ4VXc5SG9MWWlsTGJQUjlaWFctcWh6TnNuWHRVQktwMG9ZSmFKd0V5M1hwUQ?oc=5",
@@ -306,6 +546,50 @@
   "ingested": "2026-12-24T07:50:52Z"
  },
  {
+  "id": "t-277",
+  "title": "Six injured in collision in Ceuta Tunnel in Porto",
+  "title_original": "Seis feridos em colisão no Túnel de Ceuta no Porto",
+  "url": "https://www.ojogo.pt/extra/artigo/despiste-no-tunel-de-ceuta-no-porto-provoca-seis-feridos-dois-em-estado-grave/18162400",
+  "date": "2026-12-24T02:16:00Z",
+  "last_update": "2026-12-24T02:33:00Z",
+  "country": "Portugal",
+  "tunnel": "Ceuta Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "pt",
+  "sources": [
+   {
+    "title": "Crash in the Ceuta Tunnel in Porto leaves six injured, two in serious condition",
+    "title_original": "Despiste no Túnel de Ceuta, no Porto, provoca seis feridos, dois em estado grave",
+    "url": "https://www.ojogo.pt/extra/artigo/despiste-no-tunel-de-ceuta-no-porto-provoca-seis-feridos-dois-em-estado-grave/18162400",
+    "outlet": "O Jogo",
+    "lang": "pt",
+    "published": "2026-12-24T02:16:00Z"
+   },
+   {
+    "title": "Six injured in collision in Ceuta Tunnel in Porto",
+    "title_original": "Seis feridos em colisão no Túnel de Ceuta no Porto",
+    "url": "https://www.jn.pt/pais/artigo/seis-feridos-em-colisao-no-tunel-de-ceuta-no-porto/18162406",
+    "outlet": "Jornal de Notícias",
+    "lang": "pt",
+    "published": "2026-12-24T02:31:00Z"
+   },
+   {
+    "title": "Porto. Accident in the Ceuta Tunnel leaves eight injured and brings traffic to a standstill",
+    "title_original": "Porto. Acidente no Túnel de Ceuta deixa oito feridos e paralisa trânsito",
+    "url": "https://www.noticiasaominuto.com/pais/3104746/acidente-no-tunel-de-ceuta-deixa-oito-feridos-e-paralisa-transito-no-porto",
+    "outlet": "Notícias ao Minuto",
+    "lang": "pt",
+    "published": "2026-12-24T02:33:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-24T13:42:19Z",
+  "ingested": "2026-12-24T13:42:19Z"
+ },
+ {
   "id": "x-9188cd413143e30a",
   "title": "Trailer lorry driver trapped, 31 hurt in Skudai Highway crash",
   "summary": "Trailer lorry driver trapped, 31 hurt in Skudai Highway crash The Sun Malaysia",
@@ -391,6 +675,33 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-24T01:47:23Z",
   "ingested": "2026-12-24T01:47:23Z"
+ },
+ {
+  "id": "t-279",
+  "title": "ACCIDENT ON THE SS 36 AT THE EXIT OF THE S. MARTINO TUNNEL, 53-YEAR-OLD MAN INJURED",
+  "title_original": "INCIDENTE IN SS 36 ALL’USCITA DELLA GALLERIA S. MARTINO, FERITO UN 53ENNE",
+  "url": "https://www.lecconews.news/news/ss36-incidente-alluscita-della-galleria-san-martino-ferito-un-53enne-472058/",
+  "date": "2026-12-23T23:19:00Z",
+  "last_update": "2026-12-23T23:19:00Z",
+  "country": "Italy",
+  "types": [
+   "crash"
+  ],
+  "lang": "it",
+  "sources": [
+   {
+    "title": "ACCIDENT ON THE SS 36 AT THE EXIT OF THE S. MARTINO TUNNEL, 53-YEAR-OLD MAN INJURED",
+    "title_original": "INCIDENTE IN SS 36 ALL’USCITA DELLA GALLERIA S. MARTINO, FERITO UN 53ENNE",
+    "url": "https://www.lecconews.news/news/ss36-incidente-alluscita-della-galleria-san-martino-ferito-un-53enne-472058/",
+    "outlet": "Lecco News",
+    "lang": "it",
+    "published": "2026-12-23T23:19:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-24T13:42:19Z",
+  "ingested": "2026-12-24T13:42:19Z"
  },
  {
   "id": "x-e18fb0653246eb69",
@@ -967,6 +1278,14 @@
     "outlet": "Kyiv1",
     "lang": "pt",
     "published": "2026-12-23T13:30:22Z"
+   },
+   {
+    "title": "Kecelakaan lalu lintas terjadi di Boryspil: seorang penumpang Tesla dilarikan ke rumah sakit setelah bertabrakan dengan Denza N7.",
+    "title_original": "Kecelakaan lalu lintas terjadi di Boryspil: seorang penumpang Tesla dilarikan ke rumah sakit setelah bertabrakan dengan Denza N7.",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX1h4ZGVSd0c0NlJwM2g4b1lTdlJPNXFjUENTRHdFdXBYWVdFR3N0TkhwMENKbHd5Z0g5b3JiOFBSNWFVdmllZ0hnLUdKZjV6bjBHMlkxZ21mdTFrVnFGNnpoaUZoaXdBMlAwWXhIQmxESlRyWktIS2pvTnV5ZFR6a3U3b1JLYjJqMm5rYWVqRGdSMi1MUi1KakNYN2FDZjJRaU9Hb2lmdGVMVzNw?oc=5",
+    "outlet": "Kyiv1",
+    "lang": "id",
+    "published": "2026-12-23T13:30:22Z"
    }
   ],
   "feed": "ev",
@@ -1192,6 +1511,35 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-23T23:21:10Z"
+ },
+ {
+  "id": "e-373",
+  "title": "BYD, il rogo in Spagna riapre il dibattito sulla sicurezza di ibride ed elettriche",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX0xPUk1UM1dULXNyLUxoaTI5NVBSenhPT3ZnUmhmOWpoS3kzNS1qdlJ6dHlKSTVkc05qZEJTbjhWVW5VZWZwS1RoLUN4YlZhaWxqUk1YVmpQYW92Qi12elA4dEQ0Vml3WmF4TDAyNkpsNmYwWGlUSDhGek50bDFRUFlYWQ?oc=5",
+  "date": "2026-12-23T10:47:48Z",
+  "last_update": "2026-12-23T10:47:48Z",
+  "country": "Italy",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "it",
+  "sources": [
+   {
+    "title": "BYD, il rogo in Spagna riapre il dibattito sulla sicurezza di ibride ed elettriche",
+    "title_original": "BYD, il rogo in Spagna riapre il dibattito sulla sicurezza di ibride ed elettriche",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX0xPUk1UM1dULXNyLUxoaTI5NVBSenhPT3ZnUmhmOWpoS3kzNS1qdlJ6dHlKSTVkc05qZEJTbjhWVW5VZWZwS1RoLUN4YlZhaWxqUk1YVmpQYW92Qi12elA4dEQ0Vml3WmF4TDAyNkpsNmYwWGlUSDhGek50bDFRUFlYWQ?oc=5",
+    "outlet": "HDmotori",
+    "lang": "it",
+    "published": "2026-12-23T10:47:48Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-24T13:42:19Z",
+  "ingested": "2026-12-24T13:42:19Z"
  },
  {
   "id": "e-328",
@@ -6213,7 +6561,7 @@
   "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzlkWnVINTlFWTJMVTVlVHk5Y1Vtb0V4eHVKVTBwN1RsaGVUNUt0YUVHLWxOSEZkSEh4U05zRWswNzd3ZXNWQ0VtLVI0VmZaeHNQall0a2NZTjBkdUVNREhYZ1Zvd1B2OUNDX2Rkby1KSEJnUkRBUkJkT2NsbVlyWTVvUHJPYTJDVnVHOFNMZTZfRDlxdXY4anN3VWVmd0ZELTNOSmJ4YVFkUFJyUTV3NGlJRzhETzhrZUFz?oc=5",
   "date": "2026-12-21T19:10:31Z",
-  "last_update": "2026-12-23T19:55:00Z",
+  "last_update": "2026-12-24T06:52:29Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -6534,6 +6882,14 @@
     "outlet": "TechSpot",
     "lang": "en",
     "published": "2026-12-23T19:55:00Z"
+   },
+   {
+    "title": "Tesla Driver Killed in Crash Involving Two Semi-Trucks on Interstate 5 in San Joaquin County",
+    "title_original": "Tesla Driver Killed in Crash Involving Two Semi-Trucks on Interstate 5 in San Joaquin County",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX2JLdTBjOEUydFRRVHN4N1ppbGNRWE1TSWFwTkxiTDF0Y2lPQVJ3R3VrVHRsU203SEZfLThERHU5UUJZOU40UTlQVWlNX2w4ZzFwSjNZb3pSb2tMUmp3NVFiajZFa01MVTAxOXFEU3ZFWnhydWVNa0ppQU5GWVNpZndBN3hNa2dmRkFwYTlVMXRCb2tnQU9pbFR3a1JVZnpJbzNrcVVCSDRQYlNGdTRNM0s4QkVQYjlwVDgxbjh0UUw2LVJ3cHRNWE1ubTlZVlZrc0dGNFpR?oc=5",
+    "outlet": "sacramentoinjuryattorneysblog.com",
+    "lang": "en",
+    "published": "2026-12-24T06:52:29Z"
    }
   ],
   "feed": "ev",
@@ -6827,6 +7183,35 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-22T07:49:59Z",
   "ingested": "2026-12-22T07:49:59Z"
+ },
+ {
+  "id": "e-372",
+  "title": "Gijón : 255 voitures BYD en flammes après la tempête Diane",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRTZGdGo2aWp6TUFpTGU1eTN0QzlReXVOM0tiWU04Mjl1WldZdnozTFJ5cFpmTDlFcDEwVklZMzlRcFlFaHRVV0cwd3lBc3d4TDJxbmpWQVVKQXNxSlZacFlzY0QzWUk3T2ZuQlZhc1dJRU1jMTljaThwYU03RlVYcVRTNEV4RWFsOVc3TXcyQkhXOVZvU1ZKRzhIc0JFVUVkMElvY0N1VEFkUEhyR0Y0?oc=5",
+  "date": "2026-12-21T17:39:31Z",
+  "last_update": "2026-12-21T17:39:31Z",
+  "country": "France",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "fr",
+  "sources": [
+   {
+    "title": "Gijón : 255 voitures BYD en flammes après la tempête Diane",
+    "title_original": "Gijón : 255 voitures BYD en flammes après la tempête Diane",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRTZGdGo2aWp6TUFpTGU1eTN0QzlReXVOM0tiWU04Mjl1WldZdnozTFJ5cFpmTDlFcDEwVklZMzlRcFlFaHRVV0cwd3lBc3d4TDJxbmpWQVVKQXNxSlZacFlzY0QzWUk3T2ZuQlZhc1dJRU1jMTljaThwYU03RlVYcVRTNEV4RWFsOVc3TXcyQkhXOVZvU1ZKRzhIc0JFVUVkMElvY0N1VEFkUEhyR0Y0?oc=5",
+    "outlet": "20 Minuten",
+    "lang": "fr",
+    "published": "2026-12-21T17:39:31Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-24T13:42:19Z",
+  "ingested": "2026-12-24T13:42:19Z"
  },
  {
   "id": "x-b435cf41a3d36348",
@@ -11686,6 +12071,14 @@
     "outlet": "TribunWow.com",
     "lang": "id",
     "published": "2026-12-22T06:28:40Z"
+   },
+   {
+    "title": "Dihantam Ombak 12 Meter, Ratusan Mobil BYD di Spanyol Rusak dan Terbakar",
+    "title_original": "Dihantam Ombak 12 Meter, Ratusan Mobil BYD di Spanyol Rusak dan Terbakar",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ2lpcndfZXV4a0N6aFUzdGNGc2RLNWV6ZXhVbXZod1hDZlM0dnhDY3Z5X2VUNzdwTi0zNTRfMEtYSXV4X3IzY1pobnQ0ZlFTZHNiWk5IZmFaTjJlOVdIWU93MHAyVldyU01uQ3pSSmplNnRITGlwNThWUWpVSHJ6NEc4WjFLeWpfb0tmcWRrVlNaRnF6WjZrWDNlVS1uQ3Nza1E?oc=5",
+    "outlet": "Berita11.com",
+    "lang": "id",
+    "published": "2026-12-22T07:10:34Z"
    },
    {
     "title": "Diterjang Badai di Pelabuhan, Kok Bisa Ratusan Mobil BYD Terbakar?",
@@ -19907,7 +20300,7 @@
   "title": "Man Charged After I-80 Tunnel Crash Deaths Enters Not Guilty Pleas",
   "url": "https://www.msn.com/en-in/news/other/tunnel-experts-warn-of-2nd-blast-at-asansol-mine-cite-damaged-ventilation-system-fire-hazard/ar-AA2jMyIw",
   "date": "2026-12-17T07:05:25Z",
-  "last_update": "2026-12-22T08:17:29Z",
+  "last_update": "2026-12-24T03:01:32Z",
   "country": "United States",
   "types": [
    "fire",
@@ -19998,6 +20391,14 @@
     "outlet": "Bass Fishing Productions on MSN",
     "lang": "en",
     "published": "2026-12-22T08:17:29Z"
+   },
+   {
+    "title": "Chicago paved over a 1,890-foot tunnel in 1952 – watch what’s hidden beneath the streets 74 years later",
+    "title_original": "Chicago paved over a 1,890-foot tunnel in 1952 – watch what’s hidden beneath the streets 74 years later",
+    "url": "https://www.msn.com/en-us/travel/general/chicago-paved-over-a-1-890-foot-tunnel-in-1952-watch-what-s-hidden-beneath-the-streets-74-years-later/vi-AA2kgEBY",
+    "outlet": "IT'S HISTORY on MSN",
+    "lang": "en",
+    "published": "2026-12-24T03:01:32Z"
    }
   ],
   "feed": "tunnel",
@@ -22376,7 +22777,7 @@
   "title_original": "Incendio en túnel deja 26 muertos; pasajeros de autobús quedaron atrapados",
   "url": "https://www.sohu.com/a/1115971983_121106902",
   "date": "2026-12-16T09:20:00Z",
-  "last_update": "2026-12-23T08:19:01Z",
+  "last_update": "2026-12-24T03:17:19Z",
   "country": "China",
   "tunnel": "Jikeng Tunnel",
   "types": [
@@ -22450,6 +22851,14 @@
     "outlet": "Amazon S3 on MSN",
     "lang": "en",
     "published": "2026-12-23T08:19:01Z"
+   },
+   {
+    "title": "A man entered a treasure tunnel 1,300 years ago and never came out... his skeleton revealed it was no accident",
+    "title_original": "A man entered a treasure tunnel 1,300 years ago and never came out... his skeleton revealed it was no accident",
+    "url": "https://www.msn.com/en-us/news/other/a-man-entered-a-treasure-tunnel-1300-years-ago-and-never-came-out-his-skeleton-revealed-it-was-no-accident/vi-AA2kgpvP",
+    "outlet": "Origins Explained on MSN",
+    "lang": "en",
+    "published": "2026-12-24T03:17:19Z"
    }
   ],
   "feed": "tunnel",
@@ -32193,7 +32602,7 @@
   "title": "Tesla Model 3 Lawsuit — Family Sues After Fatal Fire Trapped Father and Son",
   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LXzk4eHNESF9MNHk2MXFCTXp3dEdJSkpuVVJRQnhncE8xUlVNSmg4cUlFa28zNVEtQlViSVQ5bWF6TjJSTDFBd1JkUVRTeHdnNEVaMmNWcHdFSGljSXhZb0FB?oc=5",
   "date": "2026-12-11T22:25:00Z",
-  "last_update": "2026-12-23T23:48:24Z",
+  "last_update": "2026-12-24T12:01:10Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -32693,6 +33102,30 @@
     "outlet": "tippinsights",
     "lang": "en",
     "published": "2026-12-23T23:48:24Z"
+   },
+   {
+    "title": "Tesla Sued Over Autopilot Crash That Killed Pakistani-Origin Doctor in US",
+    "title_original": "Tesla Sued Over Autopilot Crash That Killed Pakistani-Origin Doctor in US",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPajJLUjJkQnFrcTg5aDNsUW1zMkxfY3A2N1c2ODctNEJ4Q3dDY1I4T0xYbWFzOVkyMDZwa3dJVlZYRTBtM3JrNjNzVHJObFRxaldQSDYxZkcwMUR0N2Jwa2dWUHpGZzR3Qm1BemVHMnpXbFJwS1hqLTZGVjVPT1pvRTdsRFpWajRpOVJSOTZEdU54ZVRlZVBqQzZlR1dUY2pHTUpuUWM3SjBydGk5MWfSAbMBQVVfeXFMUGdHSVNlQ19WUnVtQzJvbzdsVU84aENldGRORE1CSHA4T0Iyc1N4VDVZZHl6dGRCZlVqaFV3aWJiR2pEZXRZUGxZTE5meU80Q0xzTXRMRFU2SmRxY3c0ekZiZEh2emM4cmNxSS0wYWJya3J5aXYxaU16YmNJazFMeHFjZnZ6X1I4ZEx0aHIybkFpRmRZbXBzbEhCRHRhUFBlTU1wOVoxZ3VOaHRKclRvZ0pUTzA?oc=5",
+    "outlet": "ProPakistani",
+    "lang": "en",
+    "published": "2026-12-24T07:55:29Z"
+   },
+   {
+    "title": "Tesla (TSLA) Faces Autopilot Lawsuit Over Fatal 2025 Crash",
+    "title_original": "Tesla (TSLA) Faces Autopilot Lawsuit Over Fatal 2025 Crash",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV1gzYWhUOXJqYnliUnRsQjZQdGRyZGt3TUxweTA2a0VrLUdPS3ZZUzB3Zkd1Yk9ObXVhbmhvV2JYWmZzSWktdWlkRERVeEtMLV91eU1yZ0pDbDdmV2RnLUVVdFNSdGVQamN2SzBlMjZxX1FXWFhNOE5lbUZNdEpNMnk3X1RjUTlnNEZ2cnpR?oc=5",
+    "outlet": "Gotrade",
+    "lang": "en",
+    "published": "2026-12-24T10:00:00Z"
+   },
+   {
+    "title": "Pakistani-American Doctor Syed Imam Killed in Tesla Autopilot Crash; Wife Sues Company",
+    "title_original": "Pakistani-American Doctor Syed Imam Killed in Tesla Autopilot Crash; Wife Sues Company",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWDBEWjFINm10ZGRQLVMtRnNESFkyajhOb1NVTmY5U2dhVlVGZEk4Zm03OGxzNktSS09Cb2VNZTBrUTFxVnVzeTlUQXlkYlE3MmRobmVvNVpNWVJYYTNvTTVIVHlHek5uWHlSZEJlV2JsTEwwcFBHbUNINDMzVXRQeUIzWGJhekRTMXR5bHd1NHBMaDQ?oc=5",
+    "outlet": "UrduPoint",
+    "lang": "en",
+    "published": "2026-12-24T12:01:10Z"
    }
   ],
   "feed": "ev",
