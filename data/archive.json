@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-d397f95228cb4a33",
+  "title": "Cessalto, collision between car and van: a driver remains stuck in the passenger compartment",
+  "summary": "Cessalto, collision between car and van: a driver remains stuck in the passenger compartment La Piazza Web",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVEs0LXR0ZGJienc0ajZBNW8wdGp6SnhNc3lRU040VXJGWXhYN05teG1sTlg5VzkzZDNsbGVtMkpvMHRjS3I3RFFndjQxVXVMMUhoNEE2LWxJWTZWaUFlbHdsSG54X3RWMW1qZEN4dGpMVHVweVNEQkMtcHlDWVc3NXdTVkpad0lQU1RXZkVPNFdRVW5hV2lQc3NqcDZKWjZWQWdGcEhsbUIxU0hob1J3WEtyWjlKMzVneTdfUnpMR3J1OHM2QnFwc2QtMmQ?oc=5",
+  "date": "2026-12-24T10:50:13Z",
+  "first_seen": "2026-12-24T10:57:35Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat"
+  ],
+  "lang": "it",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Cessalto, collision between car and van: a driver remains stuck in the passenger compartment",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVEs0LXR0ZGJienc0ajZBNW8wdGp6SnhNc3lRU040VXJGWXhYN05teG1sTlg5VzkzZDNsbGVtMkpvMHRjS3I3RFFndjQxVXVMMUhoNEE2LWxJWTZWaUFlbHdsSG54X3RWMW1qZEN4dGpMVHVweVNEQkMtcHlDWVc3NXdTVkpad0lQU1RXZkVPNFdRVW5hV2lQc3NqcDZKWjZWQWdGcEhsbUIxU0hob1J3WEtyWjlKMzVneTdfUnpMR3J1OHM2QnFwc2QtMmQ?oc=5",
+    "outlet": "La Piazza Web",
+    "lang": "it",
+    "published": "2026-12-24T10:50:13Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-24T11:29:04Z"
+ },
+ {
   "id": "x-f227c234fc7b97a0",
   "title": "Tulare County, CA – Injuries Reported in 2-Vehicle Collision on Highway 190The two-vehicle collision occurred on December 23 on Highway 190 near…",
   "summary": "Tulare County, CA – Injuries Reported in 2-Vehicle Collision on Highway 190The two-vehicle collision occurred on December 23 on Highway 190 near Pierpoint Springs. Tulare County, CA – Injuries were reported in a traffic collision that happened Wednesday in Tulare County, authorities reported. The two-vehicle collision occurred on December 23 on Highway 190 near Pierpoint Springs. According to the Tulare County Fire Department (https://tularecounty.ca.gov/fire), a Ford truck and a Chevrolet Equinox were involved in the crash. Responding firefighters found the truck off the roadway and over an e",
@@ -119,6 +149,36 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-24T07:50:52Z",
   "ingested": "2026-12-24T07:50:52Z"
+ },
+ {
+  "id": "x-b651cdf094c03d41",
+  "title": "Vehicle crash with person trapped at Lexi Lane, Columbus OH",
+  "summary": "Vehicle crash with person trapped at Lexi Lane, Columbus OH NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU1dHLXAwYkg1LTVrNDkxQ2ZjaWRXcWZIaWdlUlI3eFFZR25KSkVYR3NsQklGdEdSQlZXUk5xOGhETDA1RGJIUXJ5RF9iXzBYaDZpTmhrd1M0ZnlHUzFrX2IzbElnRzU0XzE2cndwaUo2UUFlQWdHTFJ3ZUNhcGlxZnY3RlJZeFBZV0oyZkJ5MlFOLVJxZ283TkdoZHhUU1pyYWs2VzFPdDRCUGRGSHMtUzE4Q0JZZnM?oc=5",
+  "date": "2026-12-24T04:41:19Z",
+  "first_seen": "2026-12-24T10:57:16Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Vehicle crash with person trapped at Lexi Lane, Columbus OH",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU1dHLXAwYkg1LTVrNDkxQ2ZjaWRXcWZIaWdlUlI3eFFZR25KSkVYR3NsQklGdEdSQlZXUk5xOGhETDA1RGJIUXJ5RF9iXzBYaDZpTmhrd1M0ZnlHUzFrX2IzbElnRzU0XzE2cndwaUo2UUFlQWdHTFJ3ZUNhcGlxZnY3RlJZeFBZV0oyZkJ5MlFOLVJxZ283TkdoZHhUU1pyYWs2VzFPdDRCUGRGSHMtUzE4Q0JZZnM?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-24T04:41:19Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-24T11:29:04Z"
  },
  {
   "id": "e-357",
@@ -451,6 +511,37 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-23T19:31:29Z",
   "ingested": "2026-12-23T19:31:29Z"
+ },
+ {
+  "id": "x-56fe517c518c24f8",
+  "title": "TREVISO | Cessalto, collision between car and van: driver stuck between the sheets of metal",
+  "summary": "Road accident this morning, December 24, in via Callunga, in Cessalto, in the Treviso area. To collide...",
+  "url": "https://tgpadova.telenuovo.it/cronaca/2026/12/24/treviso-cessalto-scontro-tra-auto-e-furgone-conducente-incastrato-tra-le-lamiere",
+  "date": "2026-12-23T18:07:00Z",
+  "first_seen": "2026-12-24T10:57:36Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat"
+  ],
+  "image": "https://cdnimage.telenuovo.it/images/2026/12/24/3af29d40-5a03-48a0-8089-ed1050ccc6d9/1200x620.png",
+  "lang": "it",
+  "score": 7,
+  "sources": [
+   {
+    "title": "TREVISO | Cessalto, collision between car and van: driver stuck between the sheets of metal",
+    "url": "https://tgpadova.telenuovo.it/cronaca/2026/12/24/treviso-cessalto-scontro-tra-auto-e-furgone-conducente-incastrato-tra-le-lamiere",
+    "outlet": "tgpadova.telenuovo",
+    "lang": "it",
+    "published": "2026-12-23T18:07:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-24T11:29:04Z"
  },
  {
   "id": "x-d63d404a8a7614da",
@@ -3362,6 +3453,37 @@
   "ingested": "2026-12-22T19:33:29Z"
  },
  {
+  "id": "x-854bfac0034cdbbb",
+  "title": "Collision on the motorway: driver of a truck stuck in the passenger compartment",
+  "summary": "PRATO - The firefighters of the Prato Command intervened this afternoon around 6.30 pm on the A11 Firenze Mare motorway, in the stretch that goes from ...",
+  "url": "https://www.piananotizie.it/tamponamento-sullautostrada-autista-di-un-camion-incastrato-nellabitacolo/",
+  "date": "2026-12-22T13:02:00Z",
+  "first_seen": "2026-12-24T10:57:36Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "lang": "it",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Collision on the motorway: driver of a truck stuck in the passenger compartment",
+    "url": "https://www.piananotizie.it/tamponamento-sullautostrada-autista-di-un-camion-incastrato-nellabitacolo/",
+    "outlet": "Piana Notizie",
+    "lang": "it",
+    "published": "2026-12-22T13:02:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-24T11:29:04Z"
+ },
+ {
   "id": "x-fe7a68874f9d1e30",
   "title": "Car comes off the road in Cottbus-Döbbrick, driver freed",
   "summary": "Car comes off the road in Cottbus-Döbbrick, driver frees NIEDERLAUSITZ currently",
@@ -3744,6 +3866,37 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-23T04:34:15Z",
   "ingested": "2026-12-23T04:34:15Z"
+ },
+ {
+  "id": "x-1c81c5f143a6ae1b",
+  "title": "Trapped under truck tires: 22-year-old woman has to be freed with special tools",
+  "summary": "Trapped under truck tires: 22-year-old woman has to be freed with special tools SWR",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
+  "date": "2026-12-22T11:00:00Z",
+  "first_seen": "2026-12-13T00:12:46Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Trapped under truck tires: 22-year-old woman has to be freed with special tools",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
+    "outlet": "SWR",
+    "lang": "de",
+    "published": "2026-12-22T11:00:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-16T12:14:30Z"
  },
  {
   "id": "x-c5797e0aefdfa497",
@@ -20014,37 +20167,6 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-17T16:22:06Z",
   "ingested": "2026-12-17T16:22:06Z"
- },
- {
-  "id": "x-1c81c5f143a6ae1b",
-  "title": "Trapped under truck tires: 22-year-old woman has to be freed with special tools",
-  "summary": "Trapped under truck tires: 22-year-old woman has to be freed with special tools SWR",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
-  "date": "2026-12-17T05:00:00Z",
-  "first_seen": "2026-12-13T00:12:46Z",
-  "country": "Germany",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "befreit",
-   "eingeklemmt"
-  ],
-  "lang": "de",
-  "score": 9,
-  "sources": [
-   {
-    "title": "Trapped under truck tires: 22-year-old woman has to be freed with special tools",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
-    "outlet": "SWR",
-    "lang": "de",
-    "published": "2026-12-17T05:00:00Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-16T12:14:30Z"
  },
  {
   "id": "x-3965b5b2551903d3",
