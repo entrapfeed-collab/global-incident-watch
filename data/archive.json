@@ -1,5 +1,62 @@
 [
  {
+  "id": "e-356",
+  "title": "Two Injured After Tesla Strikes Tree on Mission Canyon Road; EV Battery Catches Fire",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbHBhY0lkU2FZeXJrOF9nWU1mZUFjc1pNSDBhSkJ3QUlFYllyLU1wNVdCNjZodlpSTHhGMThaaHNmQ1lBelgtSFYyckNvQUNDTUNBbWF4ZHVuQ2Y5Ykl0Q19hdHVtUFllTlhfcFZ6RW1lcTBJZFA0Q3FCdUg5SzRqamhDam1lUnVETl9FMWE4LXg1ajNhc2R2NnZNOWJUWDUtbHBmdzhaTnhCNmVQSXpyeg?oc=5",
+  "date": "2026-12-24T05:14:23Z",
+  "last_update": "2026-12-24T05:14:23Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Two Injured After Tesla Strikes Tree on Mission Canyon Road; EV Battery Catches Fire",
+    "title_original": "Two Injured After Tesla Strikes Tree on Mission Canyon Road; EV Battery Catches Fire",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbHBhY0lkU2FZeXJrOF9nWU1mZUFjc1pNSDBhSkJ3QUlFYllyLU1wNVdCNjZodlpSTHhGMThaaHNmQ1lBelgtSFYyckNvQUNDTUNBbWF4ZHVuQ2Y5Ykl0Q19hdHVtUFllTlhfcFZ6RW1lcTBJZFA0Q3FCdUg5SzRqamhDam1lUnVETl9FMWE4LXg1ajNhc2R2NnZNOWJUWDUtbHBmdzhaTnhCNmVQSXpyeg?oc=5",
+    "outlet": "edhat",
+    "lang": "en",
+    "published": "2026-12-24T05:14:23Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-24T07:50:52Z",
+  "ingested": "2026-12-24T07:50:52Z"
+ },
+ {
+  "id": "e-357",
+  "title": "Electric Vehicle Fire in Schuylkill County Ruled Arson",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU3NPTlpTaHNROHJFdVB6VHk3NTYxS01JWnI3MkI3OV9oU2R1ejc5S2xrc2JOLWwzRTFfVjF1U2U4LXQ5cDl3NlUzekQzRkdLS055LWlaS0R2T3drNWRrcWtxOWdweUU0OGNWdFUtcHZFdFFsV0FMd0daUHVwTkRibkdwMl90ZjdYTDZ4VXc5SG9MWWlsTGJQUjlaWFctcWh6TnNuWHRVQktwMG9ZSmFKd0V5M1hwUQ?oc=5",
+  "date": "2026-12-24T02:43:28Z",
+  "last_update": "2026-12-24T02:43:28Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Electric Vehicle Fire in Schuylkill County Ruled Arson",
+    "title_original": "Electric Vehicle Fire in Schuylkill County Ruled Arson",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU3NPTlpTaHNROHJFdVB6VHk3NTYxS01JWnI3MkI3OV9oU2R1ejc5S2xrc2JOLWwzRTFfVjF1U2U4LXQ5cDl3NlUzekQzRkdLS055LWlaS0R2T3drNWRrcWtxOWdweUU0OGNWdFUtcHZFdFFsV0FMd0daUHVwTkRibkdwMl90ZjdYTDZ4VXc5SG9MWWlsTGJQUjlaWFctcWh6TnNuWHRVQktwMG9ZSmFKd0V5M1hwUQ?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-24T02:43:28Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-24T07:50:52Z",
+  "ingested": "2026-12-24T07:50:52Z"
+ },
+ {
   "id": "x-d44f080c10c29639",
   "title": "Trapped driver rescued after 2-vehicle crash sends truck off road in Tulare, officials say",
   "summary": "Trapped driver rescued after 2-vehicle crash sends truck off road in Tulare, officials say YourCentralValley.com",
@@ -28,6 +85,43 @@
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-24T05:33:23Z",
   "lang": "en"
+ },
+ {
+  "id": "e-355",
+  "title": "Two Transported With Minor Injuries After Tesla Crashes and Catches Fire Wednesday",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVV9yNDk3V0lwMUhSdTZIbDNvdWVqR3pQNVExNnpUc25jMUlITEczQ2NwVzU3RW5za0VkWnJ5bE0zOGdxd3E4bWNlaVdEQUVsU01XVnpvSDdZTHpRZk5HWGZ5a1Z2M1hkTnlDSm9CZFd4WThvZ2puOTFIUXRDanVpUXNWUVNWMXFCUlVCa29zcWRNMjZNclpxYk9TbnQxWE5YQTRBRHNVMzhTZXdBTTNXQWVHOEZINVVaWU5rRTNGYzdHbGNVX3h2cktjZXQ0cmhLdEFqMUhR?oc=5",
+  "date": "2026-12-24T02:25:21Z",
+  "last_update": "2026-12-24T02:37:11Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "post-crash fire"
+  ],
+  "primary_type": "post-crash fire",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Two Transported With Minor Injuries After Tesla Crashes and Catches Fire Wednesday",
+    "title_original": "Two Transported With Minor Injuries After Tesla Crashes and Catches Fire Wednesday",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVV9yNDk3V0lwMUhSdTZIbDNvdWVqR3pQNVExNnpUc25jMUlITEczQ2NwVzU3RW5za0VkWnJ5bE0zOGdxd3E4bWNlaVdEQUVsU01XVnpvSDdZTHpRZk5HWGZ5a1Z2M1hkTnlDSm9CZFd4WThvZ2puOTFIUXRDanVpUXNWUVNWMXFCUlVCa29zcWRNMjZNclpxYk9TbnQxWE5YQTRBRHNVMzhTZXdBTTNXQWVHOEZINVVaWU5rRTNGYzdHbGNVX3h2cktjZXQ0cmhLdEFqMUhR?oc=5",
+    "outlet": "News Channel 3-12",
+    "lang": "en",
+    "published": "2026-12-24T02:25:21Z"
+   },
+   {
+    "title": "Tesla Catches Fire After Crash Near Santa Barbara That Injured 2 People",
+    "title_original": "Tesla Catches Fire After Crash Near Santa Barbara That Injured 2 People",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdWo2cmgyRGpvQzE3Q3FQTUxzT3A3NlNaUzQ2bHo4a0N6SUJmM0tueTFqckhCUm5sazRmNlYtNEFPUnhzcUQtNXJOUkJXY1NxbU1GbjlHVVVBZmd1QVdra0R3U29LN1RWa3NGNVdxa3EtQmtmV21KZFR5ZElOS1Y2OXBsQ2pSdHdCVFRpNnFsazBFU1dMdU1leGRua0pVdw?oc=5",
+    "outlet": "Noozhawk",
+    "lang": "en",
+    "published": "2026-12-24T02:37:11Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-24T07:50:52Z",
+  "ingested": "2026-12-24T07:50:52Z"
  },
  {
   "id": "x-9188cd413143e30a",
@@ -115,6 +209,35 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-24T01:47:23Z",
   "ingested": "2026-12-24T01:47:23Z"
+ },
+ {
+  "id": "x-e18fb0653246eb69",
+  "title": "The driver trapped in the overturned truck smoked a cigarette while waiting to be rescued.",
+  "summary": "The driver trapped in the overturned truck smoked a cigarette while waiting to be rescued. Haberler.com",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaXp4aVpncEVaSXZLSGxRS2hfRXBxNlVFRWljdDNld0ZsVTFTTVhnajNZc1pudXZpM3A5OWNWTmUzRWpZREFadXRBUDFBSUpMOWVGd2thQzVQV3dFWk1lc0xVY09BcUE3QUZkVlRLU3ZNVEw3U3YweWRLTUFYWUlpRHlFM0czS1Ax?oc=5",
+  "date": "2026-12-23T21:26:26Z",
+  "first_seen": "2026-12-24T07:10:57Z",
+  "country": "Australia",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "score": 6,
+  "sources": [
+   {
+    "title": "The driver trapped in the overturned truck smoked a cigarette while waiting to be rescued.",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaXp4aVpncEVaSXZLSGxRS2hfRXBxNlVFRWljdDNld0ZsVTFTTVhnajNZc1pudXZpM3A5OWNWTmUzRWpZREFadXRBUDFBSUpMOWVGd2thQzVQV3dFWk1lc0xVY09BcUE3QUZkVlRLU3ZNVEw3U3YweWRLTUFYWUlpRHlFM0czS1Ax?oc=5",
+    "outlet": "Haberler.com",
+    "lang": null,
+    "published": "2026-12-23T21:26:26Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-24T07:50:52Z"
  },
  {
   "id": "x-833c933f1cb15726",
@@ -563,7 +686,7 @@
   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY21ENE02cEhMQTAxWXpoX29mQkxWd2VkMEpKd1FoQlhfTVB4aC15RW0tN0RTczBzSlR2SVpCejhXd1NRcHJZbzF5dDhidDlYNVpZc3BoQXJFRVVUYzNvaTJtcGJTakwtTWx0eThfUUMzZXFWY0VBQUFqMl8wZDlfbEIwcWtyMS1HZlZnQmZVRjh1TG5lcmpkM3c4ZmlKMGNLb0o5NFE2NjNySU4z?oc=5",
   "date": "2026-12-23T13:30:22Z",
   "last_update": "2026-12-23T13:30:22Z",
-  "country": "France",
+  "country": "Mexico",
   "category": "passenger EV",
   "types": [
    "crash (no fire reported)"
@@ -586,6 +709,22 @@
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNWFnRGdsUXhEVlVYMEZrUFZEVTFMZnBZdWxMSVprYmxGZmVNZm1tODZYcG9BSG00NDY1TmUtR0xHZ2JPOWxBNjl4RzNtNXV4bEZGRFpKMjVWeFdwV1J4Z1llSDVqbzkxVVMwSDVEeklUVE5JVGhUSnVLZWd0ZEZVODFfRThSSXd1WGVfMTJlSjhqdDhUX1Z1OFQ3RVdNaHhSbHRteXd4ZDd2ZUJj?oc=5",
     "outlet": "Kyiv1",
     "lang": "it",
+    "published": "2026-12-23T13:30:22Z"
+   },
+   {
+    "title": "Se produjo un accidente de tráfico en Boryspil: un pasajero de un Tesla fue hospitalizado tras una colisión con un Denza N7.",
+    "title_original": "Se produjo un accidente de tráfico en Boryspil: un pasajero de un Tesla fue hospitalizado tras una colisión con un Denza N7.",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUZOS3kydnpIbDM4bU4ycDR5TXdQa0Vka3BCUFhpQkRlcHFtU2pTUkdhd3ZYZTNlOGZqWGN2MnZFbHR0OEpsM0Q0VHJZQUtLaVQxT2Q1YmtodC1oSnZieHRDdFJOdHFCWTBEODgtMnpEQmNWOXNxZW5NcWYwWk5ZYWJRNUZ4QzdJZkItR0JtZ1N2V0pZbGVQZWF6NWtHRjdMY2dHOXlTYXN6cmtt?oc=5",
+    "outlet": "Kyiv1",
+    "lang": "es",
+    "published": "2026-12-23T13:30:22Z"
+   },
+   {
+    "title": "Um acidente de trânsito ocorreu em Boryspil: um passageiro de um Tesla foi hospitalizado após uma colisão com um Denza N7.",
+    "title_original": "Um acidente de trânsito ocorreu em Boryspil: um passageiro de um Tesla foi hospitalizado após uma colisão com um Denza N7.",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcl8xX2Yzam5Wd2tWUmVMcFNZWUZXTXFFVUpVT2NmZGZjZ0VFT2JTdUhSSXdwVTlES3NlQlBVODVJT1NSXzBNaDNCMUd6TVFtVzhyVHlKeTZEbXpmV2tQZDZDUmg0N3o5OWQwSHFJdlJfN1lXdzY5ZU5RUzd4MUcwbWNjaTVidVN0QTQ3bUM2RHBDbmc0c2ZKaUR6ckdydlE1NGszbVQ3SzdqcW9t?oc=5",
+    "outlet": "Kyiv1",
+    "lang": "pt",
     "published": "2026-12-23T13:30:22Z"
    }
   ],
@@ -639,6 +778,14 @@
    {
     "title": "Família de médico processa Tesla por acidente com Autopilot",
     "title_original": "Família de médico processa Tesla por acidente com Autopilot",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTUFJMDdZa3VSNEZaN044eVp5LW1RS2pScExPQUxMaXFNbllLeTRIazI3LWNPZGI5OTBTZFlqZ3hZS0I5RkZISjRfdTNBbjB6eFhVeWt2aW5BVEIxR1o1dXk2d2YzaktIMkRhOUE1eWxIQUxoZVpzY0ItdEpfakVSSHBBZ0RhT1FNMmY4SWFPazZRNGRicDRaSVhpajFXb1VNdGc?oc=5",
+    "outlet": "Jornal Diário do Povo",
+    "lang": "pt",
+    "published": "2026-12-23T12:01:00Z"
+   },
+   {
+    "title": "Família de médico processa Tesla após acidente com Autopilot",
+    "title_original": "Família de médico processa Tesla após acidente com Autopilot",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTUFJMDdZa3VSNEZaN044eVp5LW1RS2pScExPQUxMaXFNbllLeTRIazI3LWNPZGI5OTBTZFlqZ3hZS0I5RkZISjRfdTNBbjB6eFhVeWt2aW5BVEIxR1o1dXk2d2YzaktIMkRhOUE1eWxIQUxoZVpzY0ItdEpfakVSSHBBZ0RhT1FNMmY4SWFPazZRNGRicDRaSVhpajFXb1VNdGc?oc=5",
     "outlet": "Jornal Diário do Povo",
     "lang": "pt",
@@ -1068,7 +1215,7 @@
   "title_original": "“トンネル内で脱線”何が？座席が外れ重傷者も…京成線“脱線 ...",
   "url": "https://news.yahoo.co.jp/articles/f3f92f733b11c479586577e92d7a56c2819f2be6",
   "date": "2026-12-23T06:57:00Z",
-  "last_update": "2026-12-23T06:57:00Z",
+  "last_update": "2026-12-23T21:55:00Z",
   "country": "Japan",
   "types": [
    "crash",
@@ -1083,12 +1230,29 @@
     "outlet": "Yahoo!ニュース",
     "lang": "ja",
     "published": "2026-12-23T06:57:00Z"
+   },
+   {
+    "title": "[Ken-O Expressway] Accident in the Sagamihara-Hachioji Tunnel. Outer lane restrictions continue (24...",
+    "title_original": "【圏央道】相模原八王子トンネル内で事故 外回り車線規制続く（24 ...",
+    "url": "https://www.chiba-tv.com/plus/detail/2026122352267",
+    "outlet": "チバテレ｜千葉テレビ放送株式会社",
+    "lang": "ja",
+    "published": "2026-12-23T09:44:00Z"
+   },
+   {
+    "title": "Keisei Oshiage Line derailment accident: \"The derailment began in the tunnel\" Sleepers...",
+    "title_original": "京成押上線の脱線事故「トンネルの中で脱線が始まっていた」 枕木 ...",
+    "url": "https://news.yahoo.co.jp/articles/3444a52f1a5cda88b9cf6b0a545e8fa523f8e0c7",
+    "outlet": "Yahoo!ニュース",
+    "lang": "ja",
+    "published": "2026-12-23T21:55:00Z"
    }
   ],
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-23T16:29:39Z",
-  "ingested": "2026-12-23T16:29:39Z"
+  "ingested": "2026-12-23T16:29:39Z",
+  "tunnel": "Sagamihara-Hachioji Tunnel"
  },
  {
   "id": "x-b5f9d8b91c962af0",
@@ -3275,6 +3439,34 @@
   "ingested": "2026-12-22T13:44:23Z"
  },
  {
+  "id": "e-365",
+  "title": "Kayseri'de müstakil ev yangını: Ekmek yaparken ev yandı",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZkJqVThOQS1rZzRJamJ6YVpQTU5UM0RHSzZFQU5wV2Y4U0hmRUxNSTFOT3MtWkEyVVd0TDJKTWJoZ1cxT2xzRURmWlRmWmN6NXhjUFptZ1ZxYkJOdGtIR1pncTF1aXpMcV82X0lLQUZETVlmdjF1cXlLMWtVS0tGYlY0QlZYZ0k?oc=5",
+  "date": "2026-12-22T11:48:00Z",
+  "last_update": "2026-12-22T11:48:00Z",
+  "country": "Turkey",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Kayseri'de müstakil ev yangını: Ekmek yaparken ev yandı",
+    "title_original": "Kayseri'de müstakil ev yangını: Ekmek yaparken ev yandı",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZkJqVThOQS1rZzRJamJ6YVpQTU5UM0RHSzZFQU5wV2Y4U0hmRUxNSTFOT3MtWkEyVVd0TDJKTWJoZ1cxT2xzRURmWlRmWmN6NXhjUFptZ1ZxYkJOdGtIR1pncTF1aXpMcV82X0lLQUZETVlmdjF1cXlLMWtVS0tGYlY0QlZYZ0k?oc=5",
+    "outlet": "İşin Detayı Haber",
+    "lang": "tr",
+    "published": "2026-12-22T11:48:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-24T07:50:52Z",
+  "ingested": "2026-12-24T07:50:52Z"
+ },
+ {
   "id": "x-42266396e09d0a02",
   "title": "🚨Crashed into a mound of earth at high speed: Fire brigade frees driver from wreckage Serious accident on the A6 in the direction of Heilbronn: A...",
   "summary": "🚨Crashed into a mound of earth at high speed: Fire brigade frees driver from wreckage Serious accident on the A6 in the direction of Heilbronn: A Mercedes C63 AMG came off the road on Tuesday in the area of ​​the B2 exit in the direction of Roth. The W Instagram",
@@ -4431,6 +4623,35 @@
   "ingested": "2026-12-22T07:49:59Z"
  },
  {
+  "id": "e-360",
+  "title": "Tesla car of Bishal Malla catches fire in America; Company says: Bring the ashes to the service center!",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR1hxZkppSDBEM2NtMERIdGQ1T1FiTk9PM2V5NnZ0SUx1QmNiWWxRa3hrOVB1T0RrVkp3NThvSnlBcjgyRU1Wb1dPa25KR0ZvWU1aU1Foa2hoSjQ5dUtjb09tc2NHeWpnN3oxMmpId2FKOUVaVDY1WnQyWUtsdG8tTy1NUG12VEs3Z1dQSjctVmFVTHlRYk8zclpHVzhjSTF4LU1lcmxB?oc=5",
+  "date": "2026-12-22T05:11:10Z",
+  "last_update": "2026-12-22T05:11:10Z",
+  "country": "New Zealand",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Tesla car of Bishal Malla catches fire in America; Company says: Bring the ashes to the service center!",
+    "title_original": "Tesla car of Bishal Malla catches fire in America; Company says: Bring the ashes to the service center!",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR1hxZkppSDBEM2NtMERIdGQ1T1FiTk9PM2V5NnZ0SUx1QmNiWWxRa3hrOVB1T0RrVkp3NThvSnlBcjgyRU1Wb1dPa25KR0ZvWU1aU1Foa2hoSjQ5dUtjb09tc2NHeWpnN3oxMmpId2FKOUVaVDY1WnQyWUtsdG8tTy1NUG12VEs3Z1dQSjctVmFVTHlRYk8zclpHVzhjSTF4LU1lcmxB?oc=5",
+    "outlet": "TechPana",
+    "lang": "en",
+    "published": "2026-12-22T05:11:10Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-24T07:50:52Z",
+  "ingested": "2026-12-24T07:50:52Z"
+ },
+ {
   "id": "x-964e7b8248b45a5e",
   "title": "Valencia firefighters incorporate 22 release teams for 1.1 million",
   "summary": "The Provincial Fire Consortium has already received four battery-powered rescue teams and will add another ten in 2027 to improve care for people trapped in traffic accidents...",
@@ -4658,51 +4879,6 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-22T13:44:23Z",
   "ingested": "2026-12-22T13:44:23Z"
- },
- {
-  "id": "e-302",
-  "title": "Lebih dari 300 Mobil BYD Terbakar dan Hancur di Pelabuhan Spanyol",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ0JqUnk1MzhicUFCS0ViNUZBNVFibzRhZmdvMHNxNmxZdzd4UEFmcGhWWnM3RVlRZVM3SjJnbzdDeGRYVjhfMHdCenFkX2FSUGQ0Y3VMVVdKSXdvdWRTbnJQcnRGeHRjVm11YmRWUmNHSUMzNG5nTUdLNUlzSXpPSktPUjRIa1dzU0wwUXhnRUN5dFBFdjJOSTFGZFlWNGN4V28zNEJsWnNfQWFH?oc=5",
-  "date": "2026-12-22T03:11:01Z",
-  "last_update": "2026-12-23T12:03:52Z",
-  "country": "Indonesia",
-  "category": "passenger EV",
-  "types": [
-   "fire (unspecified)"
-  ],
-  "primary_type": "fire (unspecified)",
-  "vehicle": "BYD",
-  "lang": "id",
-  "sources": [
-   {
-    "title": "Lebih dari 300 Mobil BYD Terbakar dan Hancur di Pelabuhan Spanyol",
-    "title_original": "Lebih dari 300 Mobil BYD Terbakar dan Hancur di Pelabuhan Spanyol",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ0JqUnk1MzhicUFCS0ViNUZBNVFibzRhZmdvMHNxNmxZdzd4UEFmcGhWWnM3RVlRZVM3SjJnbzdDeGRYVjhfMHdCenFkX2FSUGQ0Y3VMVVdKSXdvdWRTbnJQcnRGeHRjVm11YmRWUmNHSUMzNG5nTUdLNUlzSXpPSktPUjRIa1dzU0wwUXhnRUN5dFBFdjJOSTFGZFlWNGN4V28zNEJsWnNfQWFH?oc=5",
-    "outlet": "OWRITE",
-    "lang": "id",
-    "published": "2026-12-22T03:11:01Z"
-   },
-   {
-    "title": "320 Mobil BYD Rusak dan Sebagian Besar Terbakar di Pelabuhan Spanyol Akibat Badai",
-    "title_original": "320 Mobil BYD Rusak dan Sebagian Besar Terbakar di Pelabuhan Spanyol Akibat Badai",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWFZlMzJWcGF0bnBlRElEN2oyM1ZKbjh1RWJ4UTNqVm5MazBRRGNYeXBSOHlzbXh6U0VsRmtKdXpjTGRpVVJpeEg0X3BKb3QtY0c0cUJBZUFkMl9Dd1l5aW55MklNU1k3a0swaWxYWUpidE5kbjBRaXRoSmp6dW5HVXJmaXhBanhENkFBcjlOMGd5bTh3WFVmR1pJUW56V1czOTJzQ0FTRUhBR3loUnBQVWUwWTFDQkdCRlJvUWFPdU9pbzBROWfSAcsBQVVfeXFMUEFtMkI1dWRqRjJodjgxVG9LdE54OWNBb19oWlJRSVRtcjZNYmtReWpxMWk5NnR5NzZmeWlhZ25RTWc4U191MHl4LVpoZGliWnkxOXpTLW0xSUt5OWstaEQ2bV8yU2hKc3BhMldSOUpoRjdJT09UaHN3NGJHazJzc2gzS3lkRk9GcWw3V2tSU2pQR1FpSWRDNnU5NUdGQUhpV3FPOFFVT20zclYxRXlHa1llT2t3a2RweWpBTXRJa21sNWZqOVoyR2xjTWM?oc=5",
-    "outlet": "OtoDriver",
-    "lang": "id",
-    "published": "2026-12-23T00:00:00Z"
-   },
-   {
-    "title": "Ratusan Mobil BYD Hangus Terbakar di Pelabuhan Spanyol",
-    "title_original": "Ratusan Mobil BYD Hangus Terbakar di Pelabuhan Spanyol",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdlZIU2RiMnNNWDRpdlNtZ0tIOWI3bVRoRkliSTlydHNOWV9nQ2NBdHNZa0wydkxMazZ2MXZXUE5RSlBEbzN2b3ZKN2d3SXI5amlOTzFuVXdSeXhHU2RsLWNwendlN2R2bmpQcnI1ektoVVdFREZFM0VpRTF2cnFIenVsa09VbkU5NGRURDZRdzhNdktfNlJNZFRYTEw4TG1aS0JHODg3UUcyWGRwWURkeXF0djdyZlVsWDZn?oc=5",
-    "outlet": "CNN Indonesia",
-    "lang": "id",
-    "published": "2026-12-23T12:03:52Z"
-   }
-  ],
-  "feed": "ev",
-  "source_name": "EV Incident Monitor",
-  "first_seen": "2026-12-22T19:33:29Z",
-  "ingested": "2026-12-22T19:33:29Z"
  },
  {
   "id": "x-ed6a331b04a25cb4",
@@ -5081,6 +5257,59 @@
   "ingested": "2026-12-22T16:30:24Z"
  },
  {
+  "id": "e-302",
+  "title": "Lebih dari 300 Mobil BYD Terbakar dan Hancur di Pelabuhan Spanyol",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVdhNTdzM3J2Ti1LTFpIeWQtQ3hhVkp2QmdMalBneWs5RmN6X3ZpMlNOSzB2Wm5QLVRzeE1NNmdncU5HSTlNX1JiYk5FaERRNVdLUlJic1dLYS1haDNjNl9fR25vTDFjSDRGS2pOSVRPTlR2aXU2MTlUbzNxaWVMcjVRQnczVHZVbk5TMHNYTWdHbXdJR0pVQ01wWGtXN2dlaWlKT01BN1VzaTUtSnfSAawBQVVfeXFMTUthQlRqb2VLYnpSM2FSYkxYSWZRbFR6ZHBqc010Wm81SjZDOHNoRGVwZzcxT2t5b1dGcUdpVGVFUmtsQ3ZIZVBnMksxWWVhM3gzM2hET1dfMFQ4UUNsa3YtNWFUNUZqVXlMZzJzc2h5Y0QteUdHQ0RaVXpzUVVjWXNIRTFsX29YQmNZNWdENkJwc0FwZUdTeUItaklQeTFlRzNaSHA3eEE1Y0NsMQ?oc=5",
+  "date": "2026-12-22T00:11:00Z",
+  "last_update": "2026-12-23T12:03:52Z",
+  "country": "Indonesia",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "id",
+  "sources": [
+   {
+    "title": "255 Mobil BYD Dilaporkan Terbakar di Spanyol, Ini Penyebab dan Fakta di Baliknya - disway.id",
+    "title_original": "255 Mobil BYD Dilaporkan Terbakar di Spanyol, Ini Penyebab dan Fakta di Baliknya - disway.id",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVdhNTdzM3J2Ti1LTFpIeWQtQ3hhVkp2QmdMalBneWs5RmN6X3ZpMlNOSzB2Wm5QLVRzeE1NNmdncU5HSTlNX1JiYk5FaERRNVdLUlJic1dLYS1haDNjNl9fR25vTDFjSDRGS2pOSVRPTlR2aXU2MTlUbzNxaWVMcjVRQnczVHZVbk5TMHNYTWdHbXdJR0pVQ01wWGtXN2dlaWlKT01BN1VzaTUtSnfSAawBQVVfeXFMTUthQlRqb2VLYnpSM2FSYkxYSWZRbFR6ZHBqc010Wm81SjZDOHNoRGVwZzcxT2t5b1dGcUdpVGVFUmtsQ3ZIZVBnMksxWWVhM3gzM2hET1dfMFQ4UUNsa3YtNWFUNUZqVXlMZzJzc2h5Y0QteUdHQ0RaVXpzUVVjWXNIRTFsX29YQmNZNWdENkJwc0FwZUdTeUItaklQeTFlRzNaSHA3eEE1Y0NsMQ?oc=5",
+    "outlet": "Disway",
+    "lang": "id",
+    "published": "2026-12-22T00:11:00Z"
+   },
+   {
+    "title": "Lebih dari 300 Mobil BYD Terbakar dan Hancur di Pelabuhan Spanyol",
+    "title_original": "Lebih dari 300 Mobil BYD Terbakar dan Hancur di Pelabuhan Spanyol",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ0JqUnk1MzhicUFCS0ViNUZBNVFibzRhZmdvMHNxNmxZdzd4UEFmcGhWWnM3RVlRZVM3SjJnbzdDeGRYVjhfMHdCenFkX2FSUGQ0Y3VMVVdKSXdvdWRTbnJQcnRGeHRjVm11YmRWUmNHSUMzNG5nTUdLNUlzSXpPSktPUjRIa1dzU0wwUXhnRUN5dFBFdjJOSTFGZFlWNGN4V28zNEJsWnNfQWFH?oc=5",
+    "outlet": "OWRITE",
+    "lang": "id",
+    "published": "2026-12-22T03:11:01Z"
+   },
+   {
+    "title": "320 Mobil BYD Rusak dan Sebagian Besar Terbakar di Pelabuhan Spanyol Akibat Badai",
+    "title_original": "320 Mobil BYD Rusak dan Sebagian Besar Terbakar di Pelabuhan Spanyol Akibat Badai",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWFZlMzJWcGF0bnBlRElEN2oyM1ZKbjh1RWJ4UTNqVm5MazBRRGNYeXBSOHlzbXh6U0VsRmtKdXpjTGRpVVJpeEg0X3BKb3QtY0c0cUJBZUFkMl9Dd1l5aW55MklNU1k3a0swaWxYWUpidE5kbjBRaXRoSmp6dW5HVXJmaXhBanhENkFBcjlOMGd5bTh3WFVmR1pJUW56V1czOTJzQ0FTRUhBR3loUnBQVWUwWTFDQkdCRlJvUWFPdU9pbzBROWfSAcsBQVVfeXFMUEFtMkI1dWRqRjJodjgxVG9LdE54OWNBb19oWlJRSVRtcjZNYmtReWpxMWk5NnR5NzZmeWlhZ25RTWc4U191MHl4LVpoZGliWnkxOXpTLW0xSUt5OWstaEQ2bV8yU2hKc3BhMldSOUpoRjdJT09UaHN3NGJHazJzc2gzS3lkRk9GcWw3V2tSU2pQR1FpSWRDNnU5NUdGQUhpV3FPOFFVT20zclYxRXlHa1llT2t3a2RweWpBTXRJa21sNWZqOVoyR2xjTWM?oc=5",
+    "outlet": "OtoDriver",
+    "lang": "id",
+    "published": "2026-12-23T00:00:00Z"
+   },
+   {
+    "title": "Ratusan Mobil BYD Hangus Terbakar di Pelabuhan Spanyol",
+    "title_original": "Ratusan Mobil BYD Hangus Terbakar di Pelabuhan Spanyol",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdlZIU2RiMnNNWDRpdlNtZ0tIOWI3bVRoRkliSTlydHNOWV9nQ2NBdHNZa0wydkxMazZ2MXZXUE5RSlBEbzN2b3ZKN2d3SXI5amlOTzFuVXdSeXhHU2RsLWNwendlN2R2bmpQcnI1ektoVVdFREZFM0VpRTF2cnFIenVsa09VbkU5NGRURDZRdzhNdktfNlJNZFRYTEw4TG1aS0JHODg3UUcyWGRwWURkeXF0djdyZlVsWDZn?oc=5",
+    "outlet": "CNN Indonesia",
+    "lang": "id",
+    "published": "2026-12-23T12:03:52Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-22T19:33:29Z",
+  "ingested": "2026-12-22T19:33:29Z"
+ },
+ {
   "id": "e-272",
   "title": "半山羅便臣道電動車撞冧停車場圍牆 翻墮馬路起火 男司機當場亡",
   "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxONVoxdVZnWmdmY1AyZGdvSmJkUkc4VFYtUUpNNTFrNGpOTWdYLVA0TUZleEtIcXRDNENfWFQ3bnc4b3FkY2FGRjFQcmIzVFg4NDFXeVMtWElZSjRaenFCWHl6V19HWGVaSDB2TUlldzNJT0tpYU9CVGlJTk84dHNPRVhVbC1SMHRQSUJGMG5nLTlLODRLbGVBbFoxS1JhREgtUmpvYnFTOGVqOS14U0hTcEs4NjJubUs1SDlfUEpqcGdGT3dUUUJXdUFWa05wRWRWelpBSkNBeEJvTFdGcGxiamphMGtjZ244QnAyRDRCeFFYanNaQTJ3MlNWcUlNZEk4dXo1Z0laVnBWTHZnT1BXd0NhZWFTbl9nZjltZlRaV2FPZDk5eTZfSUZ6SlkwX0ozWTFQM2NZMk1JYl9CVVB2V1RUV1p2Z0FuT0xNRzJmSFBOcVJUNkhNM2oxOXdpZUZ2NDBXRndQV0dqUjJDdXhsWUJnRmZqZzM4TFAweEN2RWw1SXJLZ1MwZ2VpYnRLbXc3QnNGNkhuSVpIWFpxTFUtMl9ib3lna2pnZy1VQnc1MWQ?oc=5",
@@ -5174,6 +5403,35 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-22T07:49:59Z",
   "ingested": "2026-12-22T07:49:59Z"
+ },
+ {
+  "id": "e-364",
+  "title": "Guardia Civil Selidiki Kebakaran Mobil BYD di Gijón Setelah Status Darurat Diturunkan",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPT2VwRTNpazNGaGNWQ1I3NzMtTlJoNW9yZUVPa0VHZXFJMGxoVUZGb3lxYTV2VkZ4V3p5NWR6c0djdTRsX25mQ1BwMmZDU3hCdHVzZ0NUOWhwUC1qdE9GZEpsT0tVQ0FKbm1YZHYwRnVIU3M2Z1JGc1VVejVPS1ZMbmNjdVZCQVRyYWVGdGJra0V2Qzd1akFEVHhsSWpqQzE0OGVvYzA1SFJQaVdqakNLakRYR2gwbVF0QThrV3lhZmVnVjlx?oc=5",
+  "date": "2026-12-21T23:51:14Z",
+  "last_update": "2026-12-21T23:51:14Z",
+  "country": "Indonesia",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "id",
+  "sources": [
+   {
+    "title": "Guardia Civil Selidiki Kebakaran Mobil BYD di Gijón Setelah Status Darurat Diturunkan",
+    "title_original": "Guardia Civil Selidiki Kebakaran Mobil BYD di Gijón Setelah Status Darurat Diturunkan",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPT2VwRTNpazNGaGNWQ1I3NzMtTlJoNW9yZUVPa0VHZXFJMGxoVUZGb3lxYTV2VkZ4V3p5NWR6c0djdTRsX25mQ1BwMmZDU3hCdHVzZ0NUOWhwUC1qdE9GZEpsT0tVQ0FKbm1YZHYwRnVIU3M2Z1JGc1VVejVPS1ZMbmNjdVZCQVRyYWVGdGJra0V2Qzd1akFEVHhsSWpqQzE0OGVvYzA1SFJQaVdqakNLakRYR2gwbVF0QThrV3lhZmVnVjlx?oc=5",
+    "outlet": "gadget.qoo10.co.id",
+    "lang": "id",
+    "published": "2026-12-21T23:51:14Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-24T07:50:52Z",
+  "ingested": "2026-12-24T07:50:52Z"
  },
  {
   "id": "e-268",
@@ -5776,6 +6034,14 @@
     "outlet": "뉴스핌",
     "lang": "ko",
     "published": "2026-12-23T04:35:00Z"
+   },
+   {
+    "title": "Tesla lawsuit: Family of Dr. Syed Imam files wrongful death lawsuit over 2025 Tesla Model 3 crash on Route 67 near Monmouth, IL",
+    "title_original": "Tesla lawsuit: Family of Dr. Syed Imam files wrongful death lawsuit over 2025 Tesla Model 3 crash on Route 67 near Monmouth, IL",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMkhsck9XZmZZVUJQUXZNaVlmTHA3ZG96cFdWV2tBTEtoZ3dZcDdZU3Jzd3I0WE5rOHdzeHFvVEdweGw0TURCQzJKcW5KbExacGF0TGJXRTgxYk5fTzN6T3JpMEdfYl8yU2lEaERUd1hkVTRvelI1LV9oMnNqR3NvNGpwT0xmb2FZeVN5cno5ZElhbmlpTG5WTVd1Z3ozM2ZvQ3RHQ2tOYldROHNfanhlNGF2eXBkUXBQOVI4TGtpUVVDbjlaQ0V5WmE0d25WZ9IB0wFBVV95cUxQaGRfQ3o5ZGdWQjAtNThMc2pJVm4xN01ScURnd2lLY2xER0J1UDhzbkRsMllYWG93S0IyR3BrU1dHbE80YW8ySnQ4RWhLbHNrOEJQX2s3TE9kdTBWY2VlQS1ncENlZGR1Wll6UWRqOWJ2WmZwVmtQTTJ3TlJiRlY4Q0RvUTJheTlQcTV6TlcxdUVVMXBJcDFMWkpiem9fcWlNYjJoLTZobzQ5Yk9LaGM5YjRUN29NV29HSEh1OFFTSWNsbDZVWHZwR21rTFIwUTI5LWZZ?oc=5",
+    "outlet": "ABC7 Chicago",
+    "lang": "en",
+    "published": "2026-12-23T04:37:25Z"
    },
    {
     "title": "테슬라, '오토파일럿 사고'로 피소…안전성 논란 재점화",
@@ -9240,7 +9506,7 @@
  },
  {
   "id": "t-216",
-  "title": "Tunnel collapses at Sudan's Al-Wahsh gold mine, killing 43 workers; 47 injured",
+  "title": "Defilade Patch v0.1.261 Adds Tank Direct Fire and Tunnel Barracks",
   "title_original": "सूडान की अल-वहश सोना खदान में सुरंग ढही, 43 मजदूरों की मौत; 47 घायल",
   "url": "https://peoplesupdate.com/sudan-gold-mine-accident-202136",
   "date": "2026-12-20T22:33:00Z",
@@ -9255,7 +9521,7 @@
   ],
   "dead": 43,
   "injured": 47,
-  "lang": "fr",
+  "lang": "en",
   "sources": [
    {
     "title": "Tunnel collapses at Sudan's Al-Wahsh gold mine, killing 43 workers; 47 injured",
@@ -9264,6 +9530,14 @@
     "outlet": "पीपुल्स अपडेट",
     "lang": "hi",
     "published": "2026-12-20T22:33:00Z"
+   },
+   {
+    "title": "Defilade Patch v0.1.261 Adds Tank Direct Fire and Tunnel Barracks",
+    "title_original": "Defilade Patch v0.1.261 Adds Tank Direct Fire and Tunnel Barracks",
+    "url": "https://happygamer.com/defilade-v0-1-261-patch-notes-tunnel-barracks-direct-fire-199611/",
+    "outlet": "HappyGamer",
+    "lang": "en",
+    "published": "2026-12-21T13:34:00Z"
    },
    {
     "title": "Amasya'da tünelde iki otomobil kafa kafaya çarptı! 3 kişi yaralandı, anlar kamerada",
@@ -9402,7 +9676,7 @@
   "title": "İspanya'da şiddetli fırtına. Limanda bekletilen yüzlerce elektrikli araç yandı",
   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUmxRVXozOTBjSmJuQ0ZrS1NlOHpQVlFZY0g2ZDlLNGFhbUdpZ0tTTFZwZkNySFRGcG0xSUgxNC1uaXVDWllrem1TdVVYdDJKQjhEVjRMMVNPcXBkcmJBNVRCUTFMU2tOOWlqNzlNZW9TQ0ZNOG1tOXc3dVlja19seDVoTG1uaEMtbmJZUEpvVWdJaWNWR1NCN3dMZHpZcVA1NFJxZy04QUdORHZr?oc=5",
   "date": "2026-12-20T21:59:48Z",
-  "last_update": "2026-12-21T07:28:00Z",
+  "last_update": "2026-12-21T21:50:40Z",
   "country": "Turkey",
   "category": "passenger EV",
   "types": [
@@ -9434,6 +9708,14 @@
     "outlet": "Manşet Haber",
     "lang": "tr",
     "published": "2026-12-21T07:28:00Z"
+   },
+   {
+    "title": "Haberler Dünya 21 Aralık 2026 – 08:59 İspanya’da fırtına limanı vurdu: 255 elektrikli araç yandı",
+    "title_original": "Haberler Dünya 21 Aralık 2026 – 08:59 İspanya’da fırtına limanı vurdu: 255 elektrikli araç yandı",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSnlCWkZXYnBfamxGSl9saTNkZlRMaTk1cldkYkpwY3oyOWNnWU40VHA3Y1o2cmJmNkc1UzVQLUtjX3RSdERUUEVfOV9QR1Vsb2VMSlZDVERObWpWR0xxbkNtQTJRakZyUVhmUzJwWnYxdGpxV0ZfNDVqd1pHeFFvX1BSeGxWX1hraTVJNXU3REhDMnV3Ukt2VkdNTDU2cHB4bmhFN1VUbEFmV0RHZHZUTEQ2aGxSUk12eEdPTkliYXo1TVNTQlZ3Rg?oc=5",
+    "outlet": "Güven Gazetesi",
+    "lang": "tr",
+    "published": "2026-12-21T21:50:40Z"
    }
   ],
   "feed": "ev",
@@ -31602,7 +31884,7 @@
   "title": "Tesla Model 3 Lawsuit — Family Sues After Fatal Fire Trapped Father and Son",
   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LXzk4eHNESF9MNHk2MXFCTXp3dEdJSkpuVVJRQnhncE8xUlVNSmg4cUlFa28zNVEtQlViSVQ5bWF6TjJSTDFBd1JkUVRTeHdnNEVaMmNWcHdFSGljSXhZb0FB?oc=5",
   "date": "2026-12-11T22:25:00Z",
-  "last_update": "2026-12-23T18:08:48Z",
+  "last_update": "2026-12-23T23:48:24Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -32008,6 +32290,14 @@
     "published": "2026-12-23T04:56:00Z"
    },
    {
+    "title": "Achilles' Heel: Tesla Faces Lawsuit Over Fatal Crash Involving Autopilot",
+    "title_original": "Achilles' Heel: Tesla Faces Lawsuit Over Fatal Crash Involving Autopilot",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdktkTVFRSy0wWUpIa1VCSGNNYXZ0MGpwSXlvOWt0Yk1tZkdQNkZZQXItdU0wWjg5OWtuMHZfb1RYS29FUXVlRWJuTk1sbmpoTUU5b1NpY2tmZ1FzS0VsZk1oLTRIb2gtUGlvVE9mek9kcTdMMldGWV9YZDBPcG1SVGZURkhMQjZoX3F1UllndTlzcUFtSTFJNzM4YU1NLTBoV1hqRQ?oc=5",
+    "outlet": "Oninvest",
+    "lang": "en",
+    "published": "2026-12-23T05:00:00Z"
+   },
+   {
     "title": "테슬라, ’오토파일럿’ 운전자 사망 사고로 피소",
     "title_original": "테슬라, ’오토파일럿’ 운전자 사망 사고로 피소",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DNGRpbElYZUJpMTVCZGd0TC04SGFISk40LWViQlFyT3g4VWUwQkFHMDF1MlhmaWdleXF3V0M1ZDYwX0p5eWh1TnY1UmV4S0M5UjVqOHduOFNXOFNralFXejRjOElsaTg?oc=5",
@@ -32064,12 +32354,36 @@
     "published": "2026-12-23T11:15:30Z"
    },
    {
+    "title": "테슬라, 운전자 보조 기술 관련 2025년 사망 사고로 피소",
+    "title_original": "테슬라, 운전자 보조 기술 관련 2025년 사망 사고로 피소",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51Q3pKVzZwT3l1NVN5dENsYkYzM0lXNWV5N09PQ1UyTVdrYjEzeXo1ZkkwREdwWmFOSWg1aVRzRFlneG85VlRsU2xCQV83MllnUFcybE45UnZOYmRieWxzeld2bk1Wc0lhUmFHWDVWb1did2tWdXNv?oc=5",
+    "outlet": "TradingView",
+    "lang": "ko",
+    "published": "2026-12-23T17:00:04Z"
+   },
+   {
     "title": "교통사고로 숨진 일리노이 의사 유족, 테슬라 상대 손해배상 소송",
     "title_original": "교통사고로 숨진 일리노이 의사 유족, 테슬라 상대 손해배상 소송",
     "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNUnVsd3p2UHc1a2NjVDQwN2lkbEg0dWwzME5kSVU1LVVrSkd1dE9LeXFJd29QZkJ3SUpPYmJoWjZHdWN2VjlDN04yUDFkeWx1Z21LcVloeDI3Z0YyYTNUVjZka25tREtsZFJQbHFVTlJrSnFmVEhnMTRHWXVHWk1WX2VMbG1mdjI5QVpHc0h3UWN2dGt6TzJ2ZnFYdlp5X3dfR3RuWnlncm55MzBPbzVZY3FQdkhRbmVTN2ZzOVF3UEVDcTl0dVNMRXctSHZTYU5DX2NHbE1tYkpFNTVRZUJCSHJ6RXc2amhOU3NFMlplaEJJTi1DMHZPVUNpMjJDcHBhbklINXhMY0hWYmNtVXExZUJvWVdxaWo2RWdRTl9ldHYxbXRJLTRFQjBXRWZIUDJlN3MwX0JGYXpFQ010bzh5YXYwZmRjdTZ5YUJ6a2FvZnNYZWo0OHJubHczMmRLZGp1QnhlbWJMRW52QUMzVHg0WWVDNUlzZC1wYXkxWXQ3cUhlT2EtdVdGeG1DMmstQUg2V1BJWTNqLWp5a1hUeWxvV0RucDZIWUxxdHhUM0J5VmhMZE93ZW5J?oc=5",
     "outlet": "Korea Times Chicago",
     "lang": "ko",
     "published": "2026-12-23T18:08:48Z"
+   },
+   {
+    "title": "테슬라, 2025년 오토파일럿 사망 사고로 피소",
+    "title_original": "테슬라, 2025년 오토파일럿 사망 사고로 피소",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BdnRXM240cGc2bFB0TUgwbm1rWmhQZUVPVnYtTWZ3X3BkSDN1dk5TNjhwa01hOU91TUoxZnBlOXp1bmNTUzBNbzNaTkpuV3AzS3BhYkdKWVQ3bVlfTlh0ZHd0Z2xGdHZxOTZxX0p2Q0Q5Ym_SAXdBVV95cUxPQkxGWWZQa241VW1aelhPRUQ1UElhMFpnT2NoMEEyNWJndk9qWDlDMlRmZ0ZQOVZxcjlvQnlvcGVTQ0tiQXdaR3VPYWpIaGl2RFZpTU9ab2p6VUZXdEV6UERNb2VGSW9ac0tPM2Q2MVFBWGZZRjZWWQ?oc=5",
+    "outlet": "머니네버슬립",
+    "lang": "ko",
+    "published": "2026-12-23T23:40:00Z"
+   },
+   {
+    "title": "Tesla Faces Wrongful-Death Lawsuit Over Fatal 2025 Autopilot Crash",
+    "title_original": "Tesla Faces Wrongful-Death Lawsuit Over Fatal 2025 Autopilot Crash",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUjZPU21IamJXamlZbWpuc19vZkh0Wlp3WDZyaXRSbWJ3UjlRZk1fc3NJek13a19ORDJtVDVYX1lNOG92QXZIVjF4X3ZuNFNhVU9PeWhERHZObENsckVfTkI1MGw5TXp1anhuMUhtbGFYWEZjbklMUFRLaEQ4aVdHRVc4aWxORHBTcmo5T0RPeXBVVWxEMkFz?oc=5",
+    "outlet": "tippinsights",
+    "lang": "en",
+    "published": "2026-12-23T23:48:24Z"
    }
   ],
   "feed": "ev",
