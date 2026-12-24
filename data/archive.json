@@ -1,5 +1,36 @@
 [
  {
+  "id": "x-9cf937b5cca7cf64",
+  "title": "Firefighters extricate 2 people after vehicle goes down 12-foot embankment, lands on its side in creek in Huntley",
+  "summary": "Firefighters extricate 2 people after vehicle goes down 12-foot embankment, lands on its side in creek in Huntley Lake and McHenry County Scanner",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSGQxajg3c09jQTNKamx6RWNCXzlCUTJ5UnVwd3dGQ1U1bEVEbEJqcDB3N0o1alFWUHVGU2ZnNDBsY1JiaTJVeW9QWF9KMFROeFdVRVFZdFUtVGZtVVZZX1h1aVd1Z3FBTFptRWxwRzhTUi15THlYemtYRkVSYk5XbWlOcF9XaEtibGZWTnliRXZnWEpieDl6eUxtN1BzTGFjcUhidnp6TWducThUT01RYVZqRnZqUGRGV1llLWR5RHFwTENnN2t4T3E4cW1kUWNHdWgtQmhBRnBmdExqMEJSc2xaSjhub2dfZllkcWwtemU?oc=5",
+  "date": "2026-12-24T17:37:47Z",
+  "first_seen": "2026-12-24T17:47:33Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "firefighters"
+  ],
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Firefighters extricate 2 people after vehicle goes down 12-foot embankment, lands on its side in creek in Huntley",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSGQxajg3c09jQTNKamx6RWNCXzlCUTJ5UnVwd3dGQ1U1bEVEbEJqcDB3N0o1alFWUHVGU2ZnNDBsY1JiaTJVeW9QWF9KMFROeFdVRVFZdFUtVGZtVVZZX1h1aVd1Z3FBTFptRWxwRzhTUi15THlYemtYRkVSYk5XbWlOcF9XaEtibGZWTnliRXZnWEpieDl6eUxtN1BzTGFjcUhidnp6TWducThUT01RYVZqRnZqUGRGV1llLWR5RHFwTENnN2t4T3E4cW1kUWNHdWgtQmhBRnBmdExqMEJSc2xaSjhub2dfZllkcWwtemU?oc=5",
+    "outlet": "Lake and McHenry County Scanner",
+    "lang": "en",
+    "published": "2026-12-24T17:37:47Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-24T18:18:26Z"
+ },
+ {
   "id": "e-368",
   "title": "Hong Kong Horror: Electric Vehicle Plunges 20m From Car Park, Driver Dies After Catching Fire (WATCH)",
   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQ2FZdUc4Q0FOUU9pbXc1QUdBb1JHZmdzSnk1bVY3OHNpOVRFRG1rOUNLLVI1WGkwcDBrZ0YwZGNwMU5rY2I3YVJvVEhFd05EMjZ3THpuTnhHaUFpdzZzR3c3N250ZUh5eDdSUHpUUzVvWGs0ak5sbGpHMW9MS1VxVWh2SlRnV21Bc2lublhxRmJreXNtSjl6RlRRdjMyZlBuSGtFaV8tMExkcU00R3N2YWozTkhrN3hxQ1JuRDJlREhSZ2daVDludTYwdl9Ha2RsX2JkcEVRTnhmT2MweXFSZ0FlazU1eHpGZ0REddIB8gFBVV95cUxQN3ozeUZWUHAxYmhETkRJX1l3b05RbFFqcnB4WUxFcG9RdE1zVlZYcDIxb1p0ZXVlakEyXzVPck1QLTJfYzNmbWt2RTJIeU9YSWVpNEdmUXJVaWd2cjg0NGh1d3lCa2RPZ250YnJlcGZtR0x4ZUpwNm5nY0ctZ2JaUUtpSHFnMHVMQzhjX1FWbDQ5dUJlbkVUU3k1ODFWVVZYekctbW9SSk1MaGtVUk1OMVBHUVNRdmotbjlKQXBNbjdZRlphc3dsYTZ1ZnlFNXd3UGNiYmZ3T1d5R1htT2lXNXRTNnhHYXpzcjh5S0ZOM0tNUQ?oc=5",
@@ -245,6 +276,38 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-24T13:42:19Z",
   "ingested": "2026-12-24T13:42:19Z"
+ },
+ {
+  "id": "x-b57b5464933faf10",
+  "title": "Huntley Car Plunges Into Creek Near Rail Tracks, Trapping Two Inside",
+  "summary": "Two people were trapped inside a vehicle Wednesday night after it went down an embankment and landed in a creek near Kreutzer Road and the railroad tracks in Huntley. Firefighters freed both occupants ...",
+  "url": "https://hoodline.com/2026/12/huntley-car-plunges-into-creek-near-rail-tracks-trapping-two-inside/",
+  "date": "2026-12-24T08:10:00Z",
+  "first_seen": "2026-12-24T17:47:32Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "image": "https://img.hoodline.com/2026/12/huntley-car-plunges-into-creek-near-rail-tracks-trapping-two-inside.webp",
+  "lang": "en",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Huntley Car Plunges Into Creek Near Rail Tracks, Trapping Two Inside",
+    "url": "https://hoodline.com/2026/12/huntley-car-plunges-into-creek-near-rail-tracks-trapping-two-inside/",
+    "outlet": "Hoodline",
+    "lang": "en",
+    "published": "2026-12-24T08:10:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-24T18:18:26Z"
  },
  {
   "id": "e-377",
