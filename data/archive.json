@@ -365,6 +365,32 @@
   "ingested": "2026-12-24T07:50:52Z"
  },
  {
+  "id": "t-282",
+  "title": "Un tunnel sous-marin de 26 mètres est devenu un piège mortel pour les plongeurs en mer Rouge",
+  "url": "https://www.msn.com/fr-ca/actualites/other/un-tunnel-sous-marin-de-26-m%C3%A8tres-est-devenu-un-pi%C3%A8ge-mortel-pour-les-plongeurs-en-mer-rouge/vi-AA2kh78O",
+  "date": "2026-12-24T05:04:14Z",
+  "last_update": "2026-12-24T05:04:14Z",
+  "country": "Belgium",
+  "types": [
+   "other"
+  ],
+  "lang": "fr",
+  "sources": [
+   {
+    "title": "Un tunnel sous-marin de 26 mètres est devenu un piège mortel pour les plongeurs en mer Rouge",
+    "title_original": "Un tunnel sous-marin de 26 mètres est devenu un piège mortel pour les plongeurs en mer Rouge",
+    "url": "https://www.msn.com/fr-ca/actualites/other/un-tunnel-sous-marin-de-26-m%C3%A8tres-est-devenu-un-pi%C3%A8ge-mortel-pour-les-plongeurs-en-mer-rouge/vi-AA2kh78O",
+    "outlet": "Comment Survivre via MSN",
+    "lang": "fr",
+    "published": "2026-12-24T05:04:14Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-24T16:28:39Z",
+  "ingested": "2026-12-24T16:28:39Z"
+ },
+ {
   "id": "x-b651cdf094c03d41",
   "title": "Vehicle crash with person trapped at Lexi Lane, Columbus OH",
   "summary": "Vehicle crash with person trapped at Lexi Lane, Columbus OH NewsBreak: Local News & Alerts",
@@ -551,11 +577,12 @@
   "title_original": "Seis feridos em colisão no Túnel de Ceuta no Porto",
   "url": "https://www.ojogo.pt/extra/artigo/despiste-no-tunel-de-ceuta-no-porto-provoca-seis-feridos-dois-em-estado-grave/18162400",
   "date": "2026-12-24T02:16:00Z",
-  "last_update": "2026-12-24T02:33:00Z",
+  "last_update": "2026-12-24T05:03:00Z",
   "country": "Portugal",
   "tunnel": "Ceuta Tunnel",
   "types": [
-   "crash"
+   "crash",
+   "other"
   ],
   "lang": "pt",
   "sources": [
@@ -582,6 +609,22 @@
     "outlet": "Notícias ao Minuto",
     "lang": "pt",
     "published": "2026-12-24T02:33:00Z"
+   },
+   {
+    "title": "Seis feridos em despiste no Túnel de Ceuta, no Porto",
+    "title_original": "Seis feridos em despiste no Túnel de Ceuta, no Porto",
+    "url": "https://www.nowcanal.pt/portugal/detalhe/seis-feridos-em-despiste-no-tunel-de-ceuta-no-porto",
+    "outlet": "nowcanal",
+    "lang": "pt",
+    "published": "2026-12-24T04:49:00Z"
+   },
+   {
+    "title": "Trânsito retomado no Túnel de Ceuta após acidente com seis feridos",
+    "title_original": "Trânsito retomado no Túnel de Ceuta após acidente com seis feridos",
+    "url": "https://www.noticiasaominuto.com/pais/3104798/transito-retomado-no-tunel-de-ceuta-apos-acidente-com-seis-feridos",
+    "outlet": "Notícias ao Minuto",
+    "lang": "pt",
+    "published": "2026-12-24T05:03:00Z"
    }
   ],
   "feed": "tunnel",
@@ -792,6 +835,32 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-23T20:20:22Z"
+ },
+ {
+  "id": "t-281",
+  "title": "Paurosa carambola in galleria: l'auto perde una ruota, sbatte contro le pareti e danneggia il sistema antincendio del tunnel (FOTO)",
+  "url": "https://www.ildolomiti.it/cronaca/2026/paurosa-carambola-in-galleria-lauto-perde-una-ruota-sbatte-contro-le-pareti-e-danneggia-il-sistema-antincendio-del-tunnel-foto",
+  "date": "2026-12-23T18:30:00Z",
+  "last_update": "2026-12-23T18:30:00Z",
+  "country": "Italy",
+  "types": [
+   "fire"
+  ],
+  "lang": "it",
+  "sources": [
+   {
+    "title": "Paurosa carambola in galleria: l'auto perde una ruota, sbatte contro le pareti e danneggia il sistema antincendio del tunnel (FOTO)",
+    "title_original": "Paurosa carambola in galleria: l'auto perde una ruota, sbatte contro le pareti e danneggia il sistema antincendio del tunnel (FOTO)",
+    "url": "https://www.ildolomiti.it/cronaca/2026/paurosa-carambola-in-galleria-lauto-perde-una-ruota-sbatte-contro-le-pareti-e-danneggia-il-sistema-antincendio-del-tunnel-foto",
+    "outlet": "il Dolomiti",
+    "lang": "it",
+    "published": "2026-12-23T18:30:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-24T16:28:39Z",
+  "ingested": "2026-12-24T16:28:39Z"
  },
  {
   "id": "x-0e683f68f61e5454",
@@ -1116,6 +1185,32 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-23T16:29:39Z"
+ },
+ {
+  "id": "t-280",
+  "title": "Basingstoke’s collapsed canal tunnel: Can boats and bats coexist?",
+  "url": "https://www.msn.com/en-gb/news/other/basingstoke-s-collapsed-canal-tunnel-can-boats-and-bats-coexist/vi-AA2keqJR",
+  "date": "2026-12-23T14:48:04Z",
+  "last_update": "2026-12-23T14:48:04Z",
+  "country": "Sweden",
+  "types": [
+   "collapse"
+  ],
+  "lang": "sv",
+  "sources": [
+   {
+    "title": "Basingstoke’s collapsed canal tunnel: Can boats and bats coexist?",
+    "title_original": "Basingstoke’s collapsed canal tunnel: Can boats and bats coexist?",
+    "url": "https://www.msn.com/en-gb/news/other/basingstoke-s-collapsed-canal-tunnel-can-boats-and-bats-coexist/vi-AA2keqJR",
+    "outlet": "Paul Whitewick on MSN",
+    "lang": "sv",
+    "published": "2026-12-23T14:48:04Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-24T16:28:39Z",
+  "ingested": "2026-12-24T16:28:39Z"
  },
  {
   "id": "x-046864eb62a5e775",
@@ -1813,7 +1908,7 @@
   "title_original": "“トンネル内で脱線”何が？座席が外れ重傷者も…京成線“脱線 ...",
   "url": "https://news.yahoo.co.jp/articles/f3f92f733b11c479586577e92d7a56c2819f2be6",
   "date": "2026-12-23T06:57:00Z",
-  "last_update": "2026-12-23T21:55:00Z",
+  "last_update": "2026-12-24T02:00:00Z",
   "country": "Japan",
   "types": [
    "crash",
@@ -1844,6 +1939,14 @@
     "outlet": "Yahoo!ニュース",
     "lang": "ja",
     "published": "2026-12-23T21:55:00Z"
+   },
+   {
+    "title": "25日か26日の運行再開目指す 京成押上線トンネルで脱線か",
+    "title_original": "25日か26日の運行再開目指す 京成押上線トンネルで脱線か",
+    "url": "https://www.fnn.jp/articles/-/1178446",
+    "outlet": "FNNプライムオンライン",
+    "lang": "ja",
+    "published": "2026-12-24T02:00:00Z"
    }
   ],
   "feed": "tunnel",
@@ -10235,7 +10338,7 @@
   "title_original": "सूडान की अल-वहश सोना खदान में सुरंग ढही, 43 मजदूरों की मौत; 47 घायल",
   "url": "https://peoplesupdate.com/sudan-gold-mine-accident-202136",
   "date": "2026-12-20T22:33:00Z",
-  "last_update": "2026-12-23T06:05:00Z",
+  "last_update": "2026-12-24T01:27:00Z",
   "country": "India",
   "types": [
    "fire",
@@ -10319,12 +10422,21 @@
     "outlet": "AsiaOne",
     "lang": "fr",
     "published": "2026-12-23T06:05:00Z"
+   },
+   {
+    "title": "'Flung 10-15 Feet, Crawled To Exit': Bengal Mine Survivors Recall Moment Explosion Rocked Chinakuri Tunnel",
+    "title_original": "'Flung 10-15 Feet, Crawled To Exit': Bengal Mine Survivors Recall Moment Explosion Rocked Chinakuri Tunnel",
+    "url": "https://www.thedailyjagran.com/india/news/bengal-mine-survivors-recall-moment-when-explosion-hit-them-somehow-escaped-by-crawling-to-exit-gate-10341112",
+    "outlet": "thedailyjagran.com",
+    "lang": "en",
+    "published": "2026-12-24T01:27:00Z"
    }
   ],
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-21T16:27:58Z",
-  "ingested": "2026-12-21T16:27:58Z"
+  "ingested": "2026-12-21T16:27:58Z",
+  "tunnel": "Moment Explosion Rocked Chinakuri Tunnel"
  },
  {
   "id": "e-208",
