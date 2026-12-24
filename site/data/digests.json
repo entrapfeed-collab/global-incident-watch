@@ -1,5 +1,17 @@
 [
  {
+  "day": "2026-12-24",
+  "subject": "GIW Daily · Dec 24: 75 new incidents (34 extrication, 17 tunnel, 24 EV/battery)",
+  "total": 75,
+  "counts": {
+   "extrication": 34,
+   "tunnel": 17,
+   "ev": 24
+  },
+  "articles": 1,
+  "url": "digest/2026-12-24.html"
+ },
+ {
   "day": "2026-12-23",
   "subject": "GIW Daily · Dec 23: 112 new incidents (54 extrication, 21 tunnel, 37 EV/battery)",
   "total": 112,
