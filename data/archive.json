@@ -1,5 +1,62 @@
 [
  {
+  "id": "e-353",
+  "title": "[제18회 소방산업대상/소방청장상] 버스 지붕 뚫고 직접 냉각… 탱크테크(주), 전기버스 화재 진압장치",
+  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1GRThjNE4zNVBSNG5pMWZ1UHFZbG9pV3hJUjg2bnhnbTJybFBVdV9GSXk4RWVoZmdHV3VOdzZfSWpkbGVs?oc=5",
+  "date": "2026-12-24T00:46:00Z",
+  "last_update": "2026-12-24T00:46:00Z",
+  "country": "South Korea",
+  "category": "bus",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "[제18회 소방산업대상/소방청장상] 버스 지붕 뚫고 직접 냉각… 탱크테크(주), 전기버스 화재 진압장치",
+    "title_original": "[제18회 소방산업대상/소방청장상] 버스 지붕 뚫고 직접 냉각… 탱크테크(주), 전기버스 화재 진압장치",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1GRThjNE4zNVBSNG5pMWZ1UHFZbG9pV3hJUjg2bnhnbTJybFBVdV9GSXk4RWVoZmdHV3VOdzZfSWpkbGVs?oc=5",
+    "outlet": "소방방재신문",
+    "lang": "ko",
+    "published": "2026-12-24T00:46:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-24T01:47:23Z",
+  "ingested": "2026-12-24T01:47:23Z"
+ },
+ {
+  "id": "e-350",
+  "title": "44歲醫生開特斯拉Autopilot慘死！撞擊前11.2秒就偵測到貨車，竟然完全沒反應？",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPU3hObXBYZlhaNFlBVkVjbDVOczV1em5jUkZtUUhSMklTSWNrLXIyRUEtVkV4NElTSWJqODBicEd0UWxzSHhtbkR6R0lrZjQwNVV0aFRqR0tQQ1pvS2xLQlJyMDZ0TTRCU2sxYk43NE1ySkFNMVRsaGlfTUtGMWNyU29pLXd2TmVWQWkxWE9FclhvTzR1S2tSVUo2WC1WVUhBQXk5Si1Qd2ZVVDhZRDFXeDVTY2tGMkhjTjlybElZNUJQbHJ3Q2tMR0o0RnRiLTQ?oc=5",
+  "date": "2026-12-24T00:27:58Z",
+  "last_update": "2026-12-24T00:27:58Z",
+  "country": "Taiwan",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "44歲醫生開特斯拉Autopilot慘死！撞擊前11.2秒就偵測到貨車，竟然完全沒反應？",
+    "title_original": "44歲醫生開特斯拉Autopilot慘死！撞擊前11.2秒就偵測到貨車，竟然完全沒反應？",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPU3hObXBYZlhaNFlBVkVjbDVOczV1em5jUkZtUUhSMklTSWNrLXIyRUEtVkV4NElTSWJqODBicEd0UWxzSHhtbkR6R0lrZjQwNVV0aFRqR0tQQ1pvS2xLQlJyMDZ0TTRCU2sxYk43NE1ySkFNMVRsaGlfTUtGMWNyU29pLXd2TmVWQWkxWE9FclhvTzR1S2tSVUo2WC1WVUhBQXk5Si1Qd2ZVVDhZRDFXeDVTY2tGMkhjTjlybElZNUJQbHJ3Q2tMR0o0RnRiLTQ?oc=5",
+    "outlet": "Singtaousa",
+    "lang": "zh",
+    "published": "2026-12-24T00:27:58Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-24T01:47:23Z",
+  "ingested": "2026-12-24T01:47:23Z"
+ },
+ {
   "id": "x-62b421028deaf5d0",
   "title": "Casualty cut free after crash on Carlyon Road in St Austell",
   "summary": "Casualty cut free after crash on Carlyon Road in St Austell CornishStuff",
@@ -246,6 +303,14 @@
     "outlet": "Hoodline",
     "lang": "en",
     "published": "2026-12-23T16:01:56Z"
+   },
+   {
+    "title": "EV Fire At Westfield Montgomery Mall Garage In Bethesda",
+    "title_original": "EV Fire At Westfield Montgomery Mall Garage In Bethesda",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVjRMSl9HME1PbDVQaHl2enYwNzFOQkZ5c0tzZjA1aWUtOUVSOExTT2Z2RDlTTUVSaXZlX0xhM0FldzNTUDVBZHhiZmRCRk1DLUZxeU4yUDJlT0ZQamZVN2NuUHlnX1AxZmlYcGRwZ3JGX3FoRHZ5RUhweGFDT1I3Yll3UnB3dGxhd2RaYmNEcU9XM1hrSU1BRWstYzViTkMyUUZIUg?oc=5",
+    "outlet": "Hoodline",
+    "lang": "en",
+    "published": "2026-12-23T16:01:56Z"
    }
   ],
   "feed": "ev",
@@ -437,6 +502,33 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-23T13:43:48Z",
   "ingested": "2026-12-23T13:43:48Z"
+ },
+ {
+  "id": "t-272",
+  "title": "POLICE AND FIREFIGHTERS MOBILIZED DUE TO FIRE IN UNDERGROUND TUNNEL ON AVENIDA COLÓN",
+  "title_original": "MOVILIZA A POLICÍAS Y BOMBEROS INCENDIO EN TÚNEL SUBTERRÁNEO DE LA AVENIDA COLÓN",
+  "url": "https://enblancoynegro.com.mx/2026/12/23/moviliza-a-policias-y-bomberos-incendio-en-tunel-subterraneo-de-la-avenida-colon/",
+  "date": "2026-12-23T11:15:00Z",
+  "last_update": "2026-12-23T11:15:00Z",
+  "country": "Spain",
+  "types": [
+   "fire"
+  ],
+  "lang": "es",
+  "sources": [
+   {
+    "title": "POLICE AND FIREFIGHTERS MOBILIZED DUE TO FIRE IN UNDERGROUND TUNNEL ON AVENIDA COLÓN",
+    "title_original": "MOVILIZA A POLICÍAS Y BOMBEROS INCENDIO EN TÚNEL SUBTERRÁNEO DE LA AVENIDA COLÓN",
+    "url": "https://enblancoynegro.com.mx/2026/12/23/moviliza-a-policias-y-bomberos-incendio-en-tunel-subterraneo-de-la-avenida-colon/",
+    "outlet": "enblancoynegro",
+    "lang": "es",
+    "published": "2026-12-23T11:15:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-24T01:47:23Z",
+  "ingested": "2026-12-24T01:47:23Z"
  },
  {
   "id": "x-94798338f742a03d",
@@ -998,6 +1090,35 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-23T13:43:48Z",
   "ingested": "2026-12-23T13:43:48Z"
+ },
+ {
+  "id": "e-351",
+  "title": "경찰, ‘한남동 테슬라 화재’ 운전자 과실 결론…\"충돌 직전까지 브레이크등 꺼져있었다\"",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TSEpweFJRZHFBa1RjNFVwaDFfWHUzd0lCYW9oQ201SXowTTRmUmdyZlBXQTFzY3lHcXlXVUNwWHc1Z1VSSnhXY3RoeUp4RkVZbXVQNQ?oc=5",
+  "date": "2026-12-23T03:45:58Z",
+  "last_update": "2026-12-23T03:45:58Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "post-crash fire"
+  ],
+  "primary_type": "post-crash fire",
+  "vehicle": "Tesla",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "경찰, ‘한남동 테슬라 화재’ 운전자 과실 결론…\"충돌 직전까지 브레이크등 꺼져있었다\"",
+    "title_original": "경찰, ‘한남동 테슬라 화재’ 운전자 과실 결론…\"충돌 직전까지 브레이크등 꺼져있었다\"",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TSEpweFJRZHFBa1RjNFVwaDFfWHUzd0lCYW9oQ201SXowTTRmUmdyZlBXQTFzY3lHcXlXVUNwWHc1Z1VSSnhXY3RoeUp4RkVZbXVQNQ?oc=5",
+    "outlet": "JTBC",
+    "lang": "ko",
+    "published": "2026-12-23T03:45:58Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-24T01:47:23Z",
+  "ingested": "2026-12-24T01:47:23Z"
  },
  {
   "id": "e-323",
@@ -5294,7 +5415,7 @@
   "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzlkWnVINTlFWTJMVTVlVHk5Y1Vtb0V4eHVKVTBwN1RsaGVUNUt0YUVHLWxOSEZkSEh4U05zRWswNzd3ZXNWQ0VtLVI0VmZaeHNQall0a2NZTjBkdUVNREhYZ1Zvd1B2OUNDX2Rkby1KSEJnUkRBUkJkT2NsbVlyWTVvUHJPYTJDVnVHOFNMZTZfRDlxdXY4anN3VWVmd0ZELTNOSmJ4YVFkUFJyUTV3NGlJRzhETzhrZUFz?oc=5",
   "date": "2026-12-21T19:10:31Z",
-  "last_update": "2026-12-23T12:12:00Z",
+  "last_update": "2026-12-23T19:55:00Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -5585,12 +5706,28 @@
     "published": "2026-12-23T10:20:21Z"
    },
    {
+    "title": "Tesla faces wrongful death lawsuit over fatal Illinois crash involving Autopilot",
+    "title_original": "Tesla faces wrongful death lawsuit over fatal Illinois crash involving Autopilot",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GRG01WW1JU2gxOGpQOUhZMEVvNXJJNWtjWXNIaWhBWkprdDh1Q200ajJ3WkJSYzhXRHZzRGNVUTA5NU96NXFPMm1kZzBSaUtZM3JzMmYwMU0wWGZiUkFkVDNDa0JCZTlMbEg2QmF1aGs?oc=5",
+    "outlet": "CBT News",
+    "lang": "en",
+    "published": "2026-12-23T11:08:16Z"
+   },
+   {
     "title": "Family of Peoria doctor sues Tesla after deadly crash",
     "title_original": "Family of Peoria doctor sues Tesla after deadly crash",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMFNRRXNCb2J2dkp1UHZTd242d0VCY09LSXAzendhNWU1NFU4RVZEOVFTQmlMZDhDbi1aby1SUEdqTkppVG14cG1PeUowMG5nZDVsU0tpMkxJcjVOcFVuMHN3RG96cUJTNkw0eFBoeEhfVk9jSl9NVDF5VS1jZWwxN295aFBVZkZyQ3V5UHJyUUhld9IBpgFBVV95cUxNc0ZGamNqeHMzcXdRS1BDc0t0eEExNTZnNk1UQThacUhNRDk2VjBzekJCUnI2VkNVWTBkdk56eWo3LTZHSXlXc05PbUNRbGZ3OXlLenZ3VjN4andyaTVma3Q3bDFzeHE0RU1xWUdiZnVBd1BsdHAxNmJ6d29CSF8wTnZUeEU2eC1CSDFSY1RhRE5fckZsLWNweVA1bTloTS1ZblNDaVNn?oc=5",
     "outlet": "WEEK | 25 News Now",
     "lang": "en",
     "published": "2026-12-23T12:12:00Z"
+   },
+   {
+    "title": "Tesla sued over fatal Autopilot crash with a crossing semi truck",
+    "title_original": "Tesla sued over fatal Autopilot crash with a crossing semi truck",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaVBLN2JWZTdxaDdTZW1EN2VOeVNqbVlFVG51YkRmYTZnMmZMUExlUnlnT2psV2c3VGxnQnpGVUc4OE9EZURJdW5ZNGkyTWJtU2dwdXRXVjd6bkJtSXo1ZTZUaXFxZXcyWjdwTm9pWFE4YzNPU3JzX1lMaXBYYjc1blFNbURURGZaM25aOVJMdHdQQWw1MUs1ZA?oc=5",
+    "outlet": "TechSpot",
+    "lang": "en",
+    "published": "2026-12-23T19:55:00Z"
    }
   ],
   "feed": "ev",
@@ -6663,11 +6800,12 @@
   "title": "Tesla: Die Robotaxi-Offensive crasht Tesla Cybercab: Unfall überschattet Robotaxi-Offensive",
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OZ2hrZmtiMzdYZ0hhYktRUzNsaDVrdzYyTnNSX1Fnb3EtT05hS2E3aWhXVHhCTGdtMVd2Y2MtMjhQelRDek8xYlUzcVpROVMxei1Ya2JnNDlscFRwcG8yRUNXTzlnUjFIQldmOHZvbDgxMEt3?oc=5",
   "date": "2026-12-21T10:19:00Z",
-  "last_update": "2026-12-21T10:19:00Z",
+  "last_update": "2026-12-23T21:18:00Z",
   "country": "Germany",
   "category": "passenger EV",
   "types": [
-   "crash (no fire reported)"
+   "crash (no fire reported)",
+   "follow-up: lawsuit/legal"
   ],
   "primary_type": "crash (no fire reported)",
   "vehicle": "Tesla",
@@ -6680,6 +6818,22 @@
     "outlet": "Business Punk",
     "lang": "de",
     "published": "2026-12-21T10:19:00Z"
+   },
+   {
+    "title": "Tödlicher Unfall: Klage gegen Tesla",
+    "title_original": "Tödlicher Unfall: Klage gegen Tesla",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMHhCQW81SG9NeTRLVlEwaHphVnJiOXk5T1g2TmczS3pCWEM0ZVRNU1p1ZU1Db29DdHBvbjRsT19NSkhEQV94ZUFsUTNmUG50bERwU3JrTW9yOXZpajNUWEMyZmV3SWVPS0h4ek1nak5zWWNMaUZxT3B3dE1YVUZQZg?oc=5",
+    "outlet": "heise online",
+    "lang": "de",
+    "published": "2026-12-23T20:14:00Z"
+   },
+   {
+    "title": "Tödlicher Autopilot-Unfall: Klage gegen Tesla in Illinois eingereicht",
+    "title_original": "Tödlicher Autopilot-Unfall: Klage gegen Tesla in Illinois eingereicht",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR1FfN1RUejlaUUhyXzNzVFQ1OTlOVkdTREZjMVNXT3lHbWtuNkRlMVRvb3ViV1gxWWFnYzRNd2tHOXRRT2YyN3NIdlVtOXdLeTl0LW1XSlF4aE5RREVteXpkSnh2ZDFkRW9xVGxpZDVicWpraUxfMDJuUzBhT2J3NnljNkFENXpiQUsxenBIS1ZHSkJTYUFaRlFTaW53ZGhoN0VzSDBsOXlzYmFUbU9abV93?oc=5",
+    "outlet": "Dosya Haber",
+    "lang": "de",
+    "published": "2026-12-23T21:18:00Z"
    }
   ],
   "feed": "ev",
@@ -7276,6 +7430,35 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-21T13:45:00Z",
   "ingested": "2026-12-21T13:45:00Z"
+ },
+ {
+  "id": "e-354",
+  "title": "İspanya'da elektrikli araç yangını: 255 BYD zarar gördü",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc00wVEdFZXhUdlc4WWUzbjhhZThEalNzVnAwQlZYdHZRRjdRSUo3MWZ4Sk9wSDlsQXBFRU9Od0ludU9WcklvVmIxT0pnUG15MTJVYjZfWTlOTFJpbE5BTEFJVjJvU2pVdEtJM25veWtLaDR6TnE1SVJoOGwzSXNrRDA2SVhucmlyNHBoY0tLTkx2cUhkREE?oc=5",
+  "date": "2026-12-21T08:20:00Z",
+  "last_update": "2026-12-21T08:20:00Z",
+  "country": "Turkey",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "İspanya'da elektrikli araç yangını: 255 BYD zarar gördü",
+    "title_original": "İspanya'da elektrikli araç yangını: 255 BYD zarar gördü",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc00wVEdFZXhUdlc4WWUzbjhhZThEalNzVnAwQlZYdHZRRjdRSUo3MWZ4Sk9wSDlsQXBFRU9Od0ludU9WcklvVmIxT0pnUG15MTJVYjZfWTlOTFJpbE5BTEFJVjJvU2pVdEtJM25veWtLaDR6TnE1SVJoOGwzSXNrRDA2SVhucmlyNHBoY0tLTkx2cUhkREE?oc=5",
+    "outlet": "DonanımHaber",
+    "lang": "tr",
+    "published": "2026-12-21T08:20:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-24T01:47:23Z",
+  "ingested": "2026-12-24T01:47:23Z"
  },
  {
   "id": "e-233",
@@ -8397,11 +8580,12 @@
   "title": "테슬라 사이버캡, 美오스틴 교외 충돌 사고...경찰, 회피 기동 경위 조사",
   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mbDdTMFdVNzdWaXZ3N3VuRFFlUlRpdWhsRTZabVhmVXdYSW5pLUZCS1hra3Uxak9NMUE3LVZnSnA1ODR5MGJmb3o2OW1VNkVTaVpfT3hVQV9FcFg2RXV4VVFPMA?oc=5",
   "date": "2026-12-21T01:44:42Z",
-  "last_update": "2026-12-21T01:44:42Z",
+  "last_update": "2026-12-23T23:59:21Z",
   "country": "South Korea",
   "category": "passenger EV",
   "types": [
-   "crash (no fire reported)"
+   "crash (no fire reported)",
+   "follow-up: lawsuit/legal"
   ],
   "primary_type": "crash (no fire reported)",
   "vehicle": "Tesla",
@@ -8414,6 +8598,14 @@
     "outlet": "더구루",
     "lang": "ko",
     "published": "2026-12-21T01:44:42Z"
+   },
+   {
+    "title": "[이슈&논란] ‘충돌 11.2초 전 트럭 감지’ 주장에 또 피소된 테슬라…핸들 없는 사이버캡은 고객 인도 시작",
+    "title_original": "[이슈&논란] ‘충돌 11.2초 전 트럭 감지’ 주장에 또 피소된 테슬라…핸들 없는 사이버캡은 고객 인도 시작",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fX3c2NWpxa091V25mS2RLcjQ3TE1nT3I4VFY3Z00tNklUV28yUTdXeDBHMF9QaWxCbVNzdnNiWl9jZ1VUSF9EekpuWWRKbkhUNl9SV2gwZ2N0MXQzOUtfZQ?oc=5",
+    "outlet": "뉴스스페이스",
+    "lang": "ko",
+    "published": "2026-12-23T23:59:21Z"
    }
   ],
   "feed": "ev",
@@ -8906,6 +9098,14 @@
     "published": "2026-12-23T04:04:00Z"
    },
    {
+    "title": "Flooded tunnels prolong the suffering of families following a fatal mine explosion in India",
+    "title_original": "Ondergelopen tunnels verlengen het leed van families na dodelijke mijnexplosie in India",
+    "url": "https://nl.marketscreener.com/beursnieuws/ondergelopen-tunnels-verlengen-het-leed-van-families-na-dodelijke-mijnexplosie-in-india-ce7959dadc8bf62d",
+    "outlet": "MarketScreener",
+    "lang": "nl",
+    "published": "2026-12-23T04:04:00Z"
+   },
+   {
     "title": "Tensions in West Asia: Two ships hit mines in the Strait of Hormuz...",
     "title_original": "पश्चिम एशिया तनाव: होर्मुज स्ट्रेट में बारूदी सुरंगों से टकराए दो ...",
     "url": "https://www.amarujala.com/world/two-oil-tankers-hit-sea-mines-in-strait-of-hormuz-catch-fire-after-explosions-2026-12-23",
@@ -8932,7 +9132,7 @@
   "title": "Haberi Yapay Zeka ile Özetinden Okuyun - Erzincan'da Elektrikli Araç Alev Alev Yandı",
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY1EzQmh5ankwbm5yWlhUY1NEMUMyOHBTMDBPMlNOMmF3anVZQ3NGYmpWTHktYzF5RG1OQTZIcDkyRmFld2l3YVBtQi1MYlBKY2Nzal9PVHNqenlmUUlUeEVUMHhadlFDMW1SMHBvM1RxRHVFOXJNUXRVc3hKU3dBaWsyS25Kb0Y0dHRr?oc=5",
   "date": "2026-12-20T22:12:58Z",
-  "last_update": "2026-12-21T02:32:59Z",
+  "last_update": "2026-12-21T09:30:00Z",
   "country": "Turkey",
   "category": "passenger EV",
   "types": [
@@ -8956,6 +9156,14 @@
     "outlet": "Habokado",
     "lang": "tr",
     "published": "2026-12-21T02:32:59Z"
+   },
+   {
+    "title": "Erzincan’da elektrikli araç alev alev yandı",
+    "title_original": "Erzincan’da elektrikli araç alev alev yandı",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMjZvTmdzQ2FIMUlZN2lTbXFkRE80NEU4QXA5U0lsRlY2V0tNVWs2YlVPVXpQSkdxSFJpcGhvc2FYQWwxVVY1czV3MGRnejdpdzJrMDRJOVB6TWFRUVVsQTc5a0RmU1V2Vktpcm1HSndVQnJLUkNwSmNFcDFyb1Fidk55R0hSZWhIUDBZ0gGQAUFVX3lxTFBmeE1nbUh4ZDJxb2VaZkNQZjdjaWlEM2hlMlhyZ1BpVl9UQ1R4Z0VSS010YXJLTWJuQU9RQmxoOEVDY2lOQVpwMzFmOC01a1N1ZXdqT3FMRzlhZVQ3dmlTcGYtbGs5eFBUamNNcG1maXNSMzZ6a21PN2lBb0JUcks0SG52a012LVQ1Z3pSSWU1Ng?oc=5",
+    "outlet": "SacitAslan.com",
+    "lang": "tr",
+    "published": "2026-12-21T09:30:00Z"
    }
   ],
   "feed": "ev",
@@ -31613,6 +31821,14 @@
     "title_original": "[美특징주]테슬라, 오토파일럿 사망사고로 유족측 소송…개장전 '약보합'",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMl9uTkZPdVFNTThYN21IR2JUMlVpUlUyYXk3UjNKOFMyRmVka1k5UDlDYzZuclJrVzBMRXlPMGZ6aFV5dEhWRG9tRmlHVHhjNF80UlZvcXR2UTRhWUh4aElHdUd2U0xNRnFLTWp4QWt6SERRM0JBTnhIemVKNk9VYg?oc=5",
     "outlet": "이데일리",
+    "lang": "ko",
+    "published": "2026-12-23T11:15:30Z"
+   },
+   {
+    "title": "테슬라, 오토파일럿 사망사고로 유족측 소송…개장전 '약보합'",
+    "title_original": "테슬라, 오토파일럿 사망사고로 유족측 소송…개장전 '약보합'",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHb2c4bDM5QWluenF5QnVGdUhaYVVYTWFnZEZsWlN3dllRNUlyb19IN2ZoWUtQNGNZaFhGVldIQkJpamx0dUpST1kxdzRTeHhxcGhYN1ZzM3M0Sm9XLUo1X1FZT2paTHh3X1NMZFFxSmNhdVk?oc=5",
+    "outlet": "마켓인",
     "lang": "ko",
     "published": "2026-12-23T11:15:30Z"
    },
