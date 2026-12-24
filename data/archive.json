@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-9188cd413143e30a",
+  "title": "Trailer lorry driver trapped, 31 hurt in Skudai Highway crash",
+  "summary": "Trailer lorry driver trapped, 31 hurt in Skudai Highway crash The Sun Malaysia",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YUmNVWXMtNzlYQ0VUMEcyc21tQWN6M0k2QjdXWWF0ODdNYXJsSzdxTHFMZmV3elY4dkc0T2dtclFud2hqdXl1V3hSekNRZU9WN1Rwci1VNTB1S2lGb3VYU1lhQ1lmQ3k4OTVQYzFkdlM1cEpzek5CNnZKNWdBUQ?oc=5",
+  "date": "2026-12-24T00:56:53Z",
+  "first_seen": "2026-12-24T02:09:12Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Trailer lorry driver trapped, 31 hurt in Skudai Highway crash",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YUmNVWXMtNzlYQ0VUMEcyc21tQWN6M0k2QjdXWWF0ODdNYXJsSzdxTHFMZmV3elY4dkc0T2dtclFud2hqdXl1V3hSekNRZU9WN1Rwci1VNTB1S2lGb3VYU1lhQ1lmQ3k4OTVQYzFkdlM1cEpzek5CNnZKNWdBUQ?oc=5",
+    "outlet": "The Sun Malaysia",
+    "lang": "en",
+    "published": "2026-12-24T00:56:53Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-24T03:31:55Z"
+ },
+ {
   "id": "e-353",
   "title": "[제18회 소방산업대상/소방청장상] 버스 지붕 뚫고 직접 냉각… 탱크테크(주), 전기버스 화재 진압장치",
   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1GRThjNE4zNVBSNG5pMWZ1UHFZbG9pV3hJUjg2bnhnbTJybFBVdV9GSXk4RWVoZmdHV3VOdzZfSWpkbGVs?oc=5",
@@ -55,6 +85,36 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-24T01:47:23Z",
   "ingested": "2026-12-24T01:47:23Z"
+ },
+ {
+  "id": "x-833c933f1cb15726",
+  "title": "Freiburg Police: Freiburg: Cyclist injured and trapped after traffic accident - witnesses reported... - nachrichten-heute.net",
+  "summary": "Freiburg Police: Freiburg: Cyclist injured and trapped after traffic accident - witnesses reported... nachrichten-heute.net",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMm5GQkpLYVdKV0E5bDZJV1RxWjltU21qa1lSRkFpSDgyaTl1ZkVWRTNGbUM1c3Q4THlLQmREZENYSjRYSzNoVlplV1F1OVlPcmdISnZMc0ZxWnRPSE1tYVpsOUg3QWNUOF9XNDVrTnRjQldROUJnLU0zcmdLazBNb1hTcExsYVpsYmx6OUFGbndGdGszVjVzZ0hRSURLdExhQjVhRTlhOG5IVVZQLTY3eVdPWmlCNGh0RE9Hb3JxQy1DZmVGN2NCQmVEZWVIUlQzOXlqVThsdUpQZw?oc=5",
+  "date": "2026-12-23T20:02:04Z",
+  "first_seen": "2026-12-24T02:09:26Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Freiburg Police: Freiburg: Cyclist injured and trapped after traffic accident - witnesses reported... - nachrichten-heute.net",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMm5GQkpLYVdKV0E5bDZJV1RxWjltU21qa1lSRkFpSDgyaTl1ZkVWRTNGbUM1c3Q4THlLQmREZENYSjRYSzNoVlplV1F1OVlPcmdISnZMc0ZxWnRPSE1tYVpsOUg3QWNUOF9XNDVrTnRjQldROUJnLU0zcmdLazBNb1hTcExsYVpsYmx6OUFGbndGdGszVjVzZ0hRSURLdExhQjVhRTlhOG5IVVZQLTY3eVdPWmlCNGh0RE9Hb3JxQy1DZmVGN2NCQmVEZWVIUlQzOXlqVThsdUpQZw?oc=5",
+    "outlet": "nachrichten-heute.net",
+    "lang": "de",
+    "published": "2026-12-23T20:02:04Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-24T03:31:55Z"
  },
  {
   "id": "x-62b421028deaf5d0",
