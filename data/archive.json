@@ -1,5 +1,94 @@
 [
  {
+  "id": "x-60d138e06833ac9b",
+  "title": "Head-on collision in Ponte dell'Olio: two injured, one stuck in the car",
+  "summary": "Head-on collision in Ponte dell'Olio: two injured, one stuck in the Libertà car",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaEZDdWxhSFNDYkc3YUZPMDllNEtrVFA0cGZEMTZfQnRFTTltWHdTRHgxNFE5bDFLUkZUUDI0eG96cXpnTDFod0VocTkzeUdZYVhjMDhxbzFCRkMxYXZKQkIxWmlQaHBsYWU1SHl6RFlEODVLMElKSVlkNzlwbEEwaGRueFduQVhZRXhCc1ZESDgtX04xVzRYRGVKZmN4S3pTd1hCN0tBOEpWUDNpOFp5R2RJUlFqclRGVVFHaFd4SXRLckthVXVnQmN3?oc=5",
+  "date": "2026-12-25T01:00:00Z",
+  "first_seen": "2026-12-25T01:08:10Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat"
+  ],
+  "lang": "it",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Head-on collision in Ponte dell'Olio: two injured, one stuck in the car",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaEZDdWxhSFNDYkc3YUZPMDllNEtrVFA0cGZEMTZfQnRFTTltWHdTRHgxNFE5bDFLUkZUUDI0eG96cXpnTDFod0VocTkzeUdZYVhjMDhxbzFCRkMxYXZKQkIxWmlQaHBsYWU1SHl6RFlEODVLMElKSVlkNzlwbEEwaGRueFduQVhZRXhCc1ZESDgtX04xVzRYRGVKZmN4S3pTd1hCN0tBOEpWUDNpOFp5R2RJUlFqclRGVVFHaFd4SXRLckthVXVnQmN3?oc=5",
+    "outlet": "Libertà",
+    "lang": "it",
+    "published": "2026-12-25T01:00:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-25T01:46:43Z"
+ },
+ {
+  "id": "x-9c23c2d2178d6475",
+  "title": "Accident near Bad Nauheim: After crash: passenger trapped, car catches fire",
+  "summary": "Accident near Bad Nauheim: After crash: passenger trapped, car catches fire STERN.de",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNamxZaVRINkJmcXJNNVpLYTRYYVJxR2kxUkYtTTlXN1ZTT1dJLTVNbnc1c1lWYnBQdGFKaS1tNkQ2c18yUVNuUnljNWxWQ3ZvclhaV3FTTjFNZmtwYVZQYXA1WUtKcm5aMkpSUmd1eGEyeGRIOGI5RDhGd1pHLTdua1ZaQkg5OTUzVTN2QnBoTWE4X1EtblNlZ2xEZXhYQklTdW10OTdMMzBGdThnOGJPZzJrY2EwN2trb3J6a1hXenV0Y015NmJyVHZ6T1hiV2hWVFE0anQ4WQ?oc=5",
+  "date": "2026-12-25T00:53:13Z",
+  "first_seen": "2026-12-25T01:08:05Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Accident near Bad Nauheim: After crash: passenger trapped, car catches fire",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNamxZaVRINkJmcXJNNVpLYTRYYVJxR2kxUkYtTTlXN1ZTT1dJLTVNbnc1c1lWYnBQdGFKaS1tNkQ2c18yUVNuUnljNWxWQ3ZvclhaV3FTTjFNZmtwYVZQYXA1WUtKcm5aMkpSUmd1eGEyeGRIOGI5RDhGd1pHLTdua1ZaQkg5OTUzVTN2QnBoTWE4X1EtblNlZ2xEZXhYQklTdW10OTdMMzBGdThnOGJPZzJrY2EwN2trb3J6a1hXenV0Y015NmJyVHZ6T1hiV2hWVFE0anQ4WQ?oc=5",
+    "outlet": "STERN.de",
+    "lang": "de",
+    "published": "2026-12-25T00:53:13Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-25T01:46:43Z"
+ },
+ {
+  "id": "e-386",
+  "title": "Capacete se solta após batida violenta entre moto e BYD e motociclista morre na hora na Rodovia do Xisto, em Araucária",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN21DWG4zSjFCcXVDZ2JGQVBnd3ZlRENGN1Y0ZzloVVJGdDdBcnhmNnFNaGUzbWlveXdENUY3b1ZmWjlXVEtJNzFieGlMNjlaWnVpdHdYLW5QSGt6VmpHOEY3Y1VvYVR6aFREdE9qQzhQWENiSDVJX0dvekV3blM1M1ppYzE2MXhPY1hhVXA0Q1U5Z0hLS2hyeEVnNWtIOG4xSVkwU3lPaHVsbVgzMWJoaUxJc9IBuAFBVV95cUxNa3FqVzVGdU5jR1BRWWNBaTE2X0I5UnZaS1E5WndmcFE2OTFXUHNLZ0dXSmdTcnNfRVR3dDU0TEpwWGZIZzlmZi1BSXdsd1dIUHpvTE5HQUVPV3Mza1N3Yjd6QlBydEQwb3dTNl9YVWwyUzZ6cExZeF82dkRlY3B5cktqZmhzV2w0aGZXVGpoOFp6djQ0OGIwdnN4YndNaXhOSUd5b1l4amxnekVpTDBnTEE3WWt4Y29v?oc=5",
+  "date": "2026-12-24T20:59:00Z",
+  "last_update": "2026-12-24T20:59:00Z",
+  "country": "Brazil",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "BYD",
+  "lang": "pt",
+  "sources": [
+   {
+    "title": "Capacete se solta após batida violenta entre moto e BYD e motociclista morre na hora na Rodovia do Xisto, em Araucária",
+    "title_original": "Capacete se solta após batida violenta entre moto e BYD e motociclista morre na hora na Rodovia do Xisto, em Araucária",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN21DWG4zSjFCcXVDZ2JGQVBnd3ZlRENGN1Y0ZzloVVJGdDdBcnhmNnFNaGUzbWlveXdENUY3b1ZmWjlXVEtJNzFieGlMNjlaWnVpdHdYLW5QSGt6VmpHOEY3Y1VvYVR6aFREdE9qQzhQWENiSDVJX0dvekV3blM1M1ppYzE2MXhPY1hhVXA0Q1U5Z0hLS2hyeEVnNWtIOG4xSVkwU3lPaHVsbVgzMWJoaUxJc9IBuAFBVV95cUxNa3FqVzVGdU5jR1BRWWNBaTE2X0I5UnZaS1E5WndmcFE2OTFXUHNLZ0dXSmdTcnNfRVR3dDU0TEpwWGZIZzlmZi1BSXdsd1dIUHpvTE5HQUVPV3Mza1N3Yjd6QlBydEQwb3dTNl9YVWwyUzZ6cExZeF82dkRlY3B5cktqZmhzV2w0aGZXVGpoOFp6djQ0OGIwdnN4YndNaXhOSUd5b1l4amxnekVpTDBnTEE3WWt4Y29v?oc=5",
+    "outlet": "Banda B",
+    "lang": "pt",
+    "published": "2026-12-24T20:59:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-25T01:46:43Z",
+  "ingested": "2026-12-25T01:46:43Z"
+ },
+ {
   "id": "e-380",
   "title": "Electric Jaguar Fire Destroys Grandmother's Harrogate Home",
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mYjZJUENHbGlKVmk2UExwQ1Y2dU1vaHhsTUlGdkE4MHJGbHRuVVEySUJ1aHBxZXFCaldlTm9KQ1VMcC00a1RkekY0REFLNVNKNW1TcEljWXF0OWNQS0FoMUc0cm9kcDVFU3c?oc=5",
@@ -58,6 +147,37 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-24T18:18:26Z"
+ },
+ {
+  "id": "x-e65497e53096cb8f",
+  "title": "After crash: passenger trapped, car catches fire",
+  "summary": "Two cars collide on the B3, a passenger is trapped - then the car catches fire. The police and fire department are able to free the young man.",
+  "url": "https://www.welt.de/regionales/hessen/article6b2dbf0ea11b8fcd31848467/nach-crash-beifahrer-eingeklemmt-auto-faengt-feuer.html",
+  "date": "2026-12-24T16:55:00Z",
+  "first_seen": "2026-12-25T01:08:03Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "image": "https://images.welt.de/6b2dbf0ea11b8fcd31848467/e33e6d78944e0f0ca5fb8768346777f1-master/ci16x9-w1200/feuerwehr",
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "After crash: passenger trapped, car catches fire",
+    "url": "https://www.welt.de/regionales/hessen/article6b2dbf0ea11b8fcd31848467/nach-crash-beifahrer-eingeklemmt-auto-faengt-feuer.html",
+    "outlet": "DIE WELT",
+    "lang": "de",
+    "published": "2026-12-24T16:55:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-25T01:46:43Z"
  },
  {
   "id": "e-379",
@@ -327,7 +447,7 @@
   "title": "粉嶺安居街工貿廣場電動車充電站冒煙起火 消防開喉救熄 初步無人受傷",
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY0Jma2lZd0tPY01DdVU1NThsWnB0ZG00VjBBSU5jalRIT2xMM25qMHpLNlUtdTVKTkxWYnhSRGlLUDJVLXl5MkZ2aVBjX2o1eVQzSGxMaHJmVEpkQlpNZy10bDVpankyM3I2SVdoX2l6aTk4MDJaNzFRTzlIVGRPWnRLYlZHMWhHU3hV?oc=5",
   "date": "2026-12-24T09:04:20Z",
-  "last_update": "2026-12-24T09:44:33Z",
+  "last_update": "2026-12-24T23:14:33Z",
   "country": "Taiwan",
   "category": "micromobility",
   "types": [
@@ -351,6 +471,14 @@
     "outlet": "全民新聞",
     "lang": "zh",
     "published": "2026-12-24T09:44:33Z"
+   },
+   {
+    "title": "《全民新聞台》［港聞］粉嶺安居街工貿廣場電動車充電站冒煙起火 消防開喉救熄 初步無人受傷",
+    "title_original": "《全民新聞台》［港聞］粉嶺安居街工貿廣場電動車充電站冒煙起火 消防開喉救熄 初步無人受傷",
+    "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxQbmwtSzdqTjljU0tzMDNRVWRTbi1TbE0wMGVDTnpGNXVheGtUbllJRWpSQnkydTd3TTNzd0xyMFBEeE1WZ2ZKUW9lMkdWTUJhbFJOdFJSemtPbm0yeDJqWmhmRFNXWHRJSmdvZjJWdVZRTmttQjRBSEZ0a2VoVm5OZDdEOFNBVjFNeFl5bFNlVW9oMTl3WDlOaUFkUmRjZUpYTTZheS05UEY1MWxGR1NuZVZUSlhMWmpvd0ptMzdqV256MUN1REFkSW82aHpyRVdkUmExakdmdWxvRkZZRGt1TFZ5WGRWOTlWdkxJdVN1dUhHMzlzOTBkOXlTaVkwVkZaUXdyUTk4OVhBcGRkS1N3aHFwV0xUOGRKZ2h0Y19lNXU3UlZZZzZ0ZFZlZ0hXWU5EbGxidE1lakpnSDJwNTlCdHdFaEhpaWpOYkpLT2ZTdVpVc00zVFhrMW4yRldRME42enlqNTIxaUw5dUpNRVl6QjJkS3FKdXZQb282bmk4VG8xcjNjMU9YQ0ZVdUlVR2ZpYkp1NzVGTGFwd016WmlOOGliSmNEZGV0bDQwR2ZkQVFGRTI4azF0SFVKVFo0c3U2NFIwanBKWEpMLWljb0x0dC1wZE9kUExYQ284WUdia2tTZm13Y19xRGFqRnB5S3VlaGo5Z1VQeDlVS0hzLXljd3BHOTF1Q3NibHlxelBR?oc=5",
+    "outlet": "全民新聞",
+    "lang": "zh",
+    "published": "2026-12-24T23:14:33Z"
    }
   ],
   "feed": "ev",
@@ -712,6 +840,37 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-24T13:42:19Z",
   "ingested": "2026-12-24T13:42:19Z"
+ },
+ {
+  "id": "x-dde2c828b620c728",
+  "title": "Accident near Bad Nauheim",
+  "summary": "Bad Nauheim/Friedberg (dpa/lhe) - Two men were seriously injured in a collision between two cars on the B3 between Bad Nauheim and Friedberg. According to police, the 44-year-old and the...",
+  "url": "https://www.sueddeutsche.de/panorama/unfall-bei-bad-nauheim-nach-crash-beifahrer-eingeklemmt-auto-faengt-feuer-dpa.urn-newsml-dpa-com-20090101-261225-930-198355",
+  "date": "2026-12-24T03:53:00Z",
+  "first_seen": "2026-12-25T01:08:03Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "image": "https://www.sueddeutsche.de/2026/12/25/4b041130-5f85-4ed1-a841-033ab456a8d9.jpg?q=60&fm=webp&width=1200&rect=undefined%2Cundefined%2Cundefined%2Cundefined",
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Accident near Bad Nauheim",
+    "url": "https://www.sueddeutsche.de/panorama/unfall-bei-bad-nauheim-nach-crash-beifahrer-eingeklemmt-auto-faengt-feuer-dpa.urn-newsml-dpa-com-20090101-261225-930-198355",
+    "outlet": "Süddeutsche.de",
+    "lang": "de",
+    "published": "2026-12-24T03:53:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-25T01:46:43Z"
  },
  {
   "id": "e-367",
@@ -1680,11 +1839,11 @@
  },
  {
   "id": "t-273",
-  "title": "Volunteer firefighter who has served 12,500 hours and fought tunnel fires rings the \"New Year's Eve Bell.\"",
-  "title_original": "1만2500시간 봉사자, 터널 화재 진압 의용소방대원 ‘제야의 종’ 울린다",
+  "title": "A single-vehicle bus accident in the Deokneung Tunnel, Namyangju… three people seriously injured",
+  "title_original": "남양주 덕릉터널서 버스 단독 사고…3명 중상",
   "url": "https://www.khan.co.kr/article/202612241115001",
   "date": "2026-12-23T13:15:00Z",
-  "last_update": "2026-12-23T18:20:00Z",
+  "last_update": "2026-12-24T12:24:00Z",
   "country": "South Korea",
   "types": [
    "fire",
@@ -1707,12 +1866,29 @@
     "outlet": "내외뉴스통신",
     "lang": "ko",
     "published": "2026-12-23T18:20:00Z"
+   },
+   {
+    "title": "Traffic accident at the entrance of Deokneung Tunnel in Namyangju, heading towards Seoul… Vehicle movement and access restricted",
+    "title_original": "남양주 덕릉터널 서울방향 초입 교통사고…차량 이동·접근 제한",
+    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3792870",
+    "outlet": "국제뉴스",
+    "lang": "ko",
+    "published": "2026-12-24T11:43:00Z"
+   },
+   {
+    "title": "A single-vehicle bus accident in the Deokneung Tunnel, Namyangju… three people seriously injured",
+    "title_original": "남양주 덕릉터널서 버스 단독 사고…3명 중상",
+    "url": "https://www.yna.co.kr/view/AKR20261225024400060",
+    "outlet": "연합뉴스",
+    "lang": "ko",
+    "published": "2026-12-24T12:24:00Z"
    }
   ],
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-24T04:35:04Z",
-  "ingested": "2026-12-24T04:35:04Z"
+  "ingested": "2026-12-24T04:35:04Z",
+  "tunnel": "Deokneung Tunnel"
  },
  {
   "id": "t-284",
@@ -2012,6 +2188,33 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-23T19:31:29Z",
   "ingested": "2026-12-23T19:31:29Z"
+ },
+ {
+  "id": "t-286",
+  "title": "Accident on the SS 85 Venafrana near the tunnel, two cars involved and two people injured",
+  "title_original": "Incidente sulla SS 85 Venafrana nei pressi della galleria, due auto coinvolte e due feriti",
+  "url": "https://www.molisenetwork.net/2026/12/23/incidente-ss-85-venafrana-galleria-auto-feriti/",
+  "date": "2026-12-23T09:10:00Z",
+  "last_update": "2026-12-23T09:10:00Z",
+  "country": "Italy",
+  "types": [
+   "crash"
+  ],
+  "lang": "it",
+  "sources": [
+   {
+    "title": "Accident on the SS 85 Venafrana near the tunnel, two cars involved and two people injured",
+    "title_original": "Incidente sulla SS 85 Venafrana nei pressi della galleria, due auto coinvolte e due feriti",
+    "url": "https://www.molisenetwork.net/2026/12/23/incidente-ss-85-venafrana-galleria-auto-feriti/",
+    "outlet": "Molise Network",
+    "lang": "it",
+    "published": "2026-12-23T09:10:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-25T01:46:43Z",
+  "ingested": "2026-12-25T01:46:43Z"
  },
  {
   "id": "x-77d03f0ff702eee0",
@@ -7025,6 +7228,14 @@
     "outlet": "TradingView",
     "lang": "fr",
     "published": "2026-12-22T18:08:00Z"
+   },
+   {
+    "title": "Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks",
+    "title_original": "Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16NzdrMER6OUxOSE03b3YyaEl5UGdxbUtkeDNpVndmM3cydUFUamd5TjhrMDRydUpZSXN4eHdxTXdvcmwtRnU0NzZHaTloZy1NUEpHcXBROHpBbFIxcnhzZGVxOVRMazQ1RW9qYzRuS1g?oc=5",
+    "outlet": "Bloomberg.com",
+    "lang": "en",
+    "published": "2026-12-22T19:00:00Z"
    },
    {
     "title": "La veuve d'un médecin de l'Illinois poursuit Tesla après un accident mortel en Autopilot avec un semi-remorque.",
@@ -14832,12 +15043,13 @@
   "title": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY1NESWxXRndkX3pUMWdwaGFIcHR5YmdlWmxoYndCdWMzZF80YnY4MVZOZGE3ek9wenU4WE1ZeEYtZXc5dmNnR2lmS3NvbWNwbkE4TGhzT0F3Sm1Xc1dWTnFZNDBJS2hCT0s5cnJyZFF4c1lMeEdWcmZLVV9yMXBMLUZ5Q0VrZndEWUxQMWV0WUY5TjNOdml0ZlJPNG9vVTZ1U0c5M0t5U0NRQQ?oc=5",
   "date": "2026-12-19T06:00:00Z",
-  "last_update": "2026-12-22T07:13:31Z",
+  "last_update": "2026-12-24T18:14:00Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
    "fire while charging",
-   "fire (unspecified)"
+   "fire (unspecified)",
+   "fire in structure/garage"
   ],
   "primary_type": "fire while charging",
   "vehicle": "Jaguar I-Pace",
@@ -14930,6 +15142,22 @@
     "outlet": "Vietnam.vn",
     "lang": "tr",
     "published": "2026-12-22T07:13:31Z"
+   },
+   {
+    "title": "Electric Jaguar explosion covers home in ‘molten car’",
+    "title_original": "Electric Jaguar explosion covers home in ‘molten car’",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNmFka0YwT0RaRS1NSnBXNnRLRVV0LUJ1a0w3T1YwZnBSQ2tNYTlycHdqVU5oZEdWMDhLUDdENE1mTF80M0NlSkV6YU5CeFQzX091V2V4a0tMMjJFN01FZWY0SUxCQV9tb0pFWFBDeGlvOWpLanp5ZlM1WTZwUzBLMlBEbmlvQQ?oc=5",
+    "outlet": "The Telegraph",
+    "lang": "en",
+    "published": "2026-12-24T16:55:00Z"
+   },
+   {
+    "title": "Electric Jaguar Fire Destroys Grandmother's Harrogate Home",
+    "title_original": "Electric Jaguar Fire Destroys Grandmother's Harrogate Home",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mYjZJUENHbGlKVmk2UExwQ1Y2dU1vaHhsTUlGdkE4MHJGbHRuVVEySUJ1aHBxZXFCaldlTm9KQ1VMcC00a1RkekY0REFLNVNKNW1TcEljWXF0OWNQS0FoMUc0cm9kcDVFU3c?oc=5",
+    "outlet": "cwibc.co.id",
+    "lang": "en",
+    "published": "2026-12-24T18:14:00Z"
    }
   ],
   "feed": "ev",
@@ -23247,7 +23475,7 @@
   "title_original": "Incendio en túnel deja 26 muertos; pasajeros de autobús quedaron atrapados",
   "url": "https://www.sohu.com/a/1115971983_121106902",
   "date": "2026-12-16T09:20:00Z",
-  "last_update": "2026-12-24T03:17:19Z",
+  "last_update": "2026-12-24T10:44:00Z",
   "country": "China",
   "tunnel": "Jikeng Tunnel",
   "types": [
@@ -23329,6 +23557,14 @@
     "outlet": "Origins Explained on MSN",
     "lang": "en",
     "published": "2026-12-24T03:17:19Z"
+   },
+   {
+    "title": "Following the tragic loss of 26 lives, emergency measures have been implemented across multiple regions nationwide! Comprehensive Strengthening of Tunnel Fire Emergency Response Training",
+    "title_original": "26人遇难后，全国多地紧急行动！隧道火灾应急培训全面加强",
+    "url": "https://www.sohu.com/a/1119077470_122997278",
+    "outlet": "搜狐",
+    "lang": "zh",
+    "published": "2026-12-24T10:44:00Z"
    }
   ],
   "feed": "tunnel",
@@ -28068,11 +28304,12 @@
   "title_original": "隧道火灾联合应急演练",
   "url": "https://www.sohu.com/a/1114989283_122475294",
   "date": "2026-12-14T13:15:00Z",
-  "last_update": "2026-12-23T00:45:00Z",
+  "last_update": "2026-12-24T10:51:00Z",
   "country": "Taiwan",
   "tunnel": "Fenghuangling Tunnel",
   "types": [
    "fire",
+   "hazmat",
    "crash",
    "drill"
   ],
@@ -28230,6 +28467,14 @@
     "outlet": "feng.ifeng.com",
     "lang": "zh",
     "published": "2026-12-23T00:45:00Z"
+   },
+   {
+    "title": "Longyan City Holds Emergency Drill for Hazardous Chemical Transport Vehicle Accidents in Highway Tunnels",
+    "title_original": "龙岩市举行高速公路隧道危化品运输车辆事故应急演练",
+    "url": "https://www.sohu.com/a/1119549343_121123851",
+    "outlet": "搜狐",
+    "lang": "zh",
+    "published": "2026-12-24T10:51:00Z"
    }
   ],
   "feed": "tunnel",
@@ -33526,6 +33771,14 @@
     "published": "2026-12-23T10:20:00Z"
    },
    {
+    "title": "Tesla faces new lawsuit following fatal Autopilot crash",
+    "title_original": "Tesla faces new lawsuit following fatal Autopilot crash",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT3VoUEtKcUozS2czSGNDMm8zR0xUZlF2SE9BVmp1VzN0RnlsOHdUbzRkZFBwNTZxTWRiR095NnA1UDRwdXpkZHdzSDA5bUYtcDNRcDBNS3NHV0N3ajJHcFFjcjVpZ0tQRjZ0TzVkX0huc1BLRzdoUnV1M3dwN09oZjhiZjBvVWpJdlRzSGJuc1dkaU5hOGxHNHNjOWw?oc=5",
+    "outlet": "IDNFinancials",
+    "lang": "en",
+    "published": "2026-12-23T10:20:00Z"
+   },
+   {
     "title": "[美특징주]테슬라, 오토파일럿 사망사고로 유족측 소송…개장전 '약보합'",
     "title_original": "[美특징주]테슬라, 오토파일럿 사망사고로 유족측 소송…개장전 '약보합'",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMl9uTkZPdVFNTThYN21IR2JUMlVpUlUyYXk3UjNKOFMyRmVka1k5UDlDYzZuclJrVzBMRXlPMGZ6aFV5dEhWRG9tRmlHVHhjNF80UlZvcXR2UTRhWUh4aElHdUd2U0xNRnFLTWp4QWt6SERRM0JBTnhIemVKNk9VYg?oc=5",
@@ -33556,6 +33809,14 @@
     "outlet": "Korea Times Chicago",
     "lang": "ko",
     "published": "2026-12-23T18:08:48Z"
+   },
+   {
+    "title": "Tesla faces lawsuit over fatal crash involving driver-assistance technology",
+    "title_original": "Tesla faces lawsuit over fatal crash involving driver-assistance technology",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeDF5NEtLRzkyNFRwbHlSU3lwTkxCNmU4SHpDbHdLZ29oUlRGX0RkRzBZNXoxN21OWTNNaDVTcmUyUGdoWmpZREduUFlFMHIzeGVQd3Q5TFdpcWFhT1VjNW5RZEIzVFNSaFVYd3pOSjZxbktSdkZTbE4yZzhsRGVOekl1SkF2NVkwV3fSAY8BQVVfeXFMUHNoTWp0VXBCT0V2cWNqeTVqRnNUZEZON3RHMjZEWl9henYwX21sSENuTVh4QmxqcV82OXhjaWM0OExWeV95SnZZamx3Vi11Rjk2a0pXeHNmMjBITUllUXU4OF8tLU1KQTVScFFOZjFXX29ubXd4Sk1iOUZnN3RBcDM0NmJ1VEdCV1BrVjBlWmc?oc=5",
+    "outlet": "The Hill",
+    "lang": "en",
+    "published": "2026-12-23T21:25:00Z"
    },
    {
     "title": "테슬라, 2025년 오토파일럿 사망 사고로 피소",
