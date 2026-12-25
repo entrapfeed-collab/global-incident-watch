@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-25T12:20:28Z",
- "added": 0,
- "updated": 200,
- "archive_total": 1088,
+ "generated": "2026-12-25T13:38:03Z",
+ "added": 9,
+ "updated": 205,
+ "archive_total": 1097,
  "sources": [
   {
    "name": "GVEI - Global MVC Entrapment Feed",
@@ -11,14 +11,14 @@
    "records": 200,
    "scraper_generated": null,
    "repo": "https://github.com/entrapfeed-collab/entrapment-feed",
-   "from": "https://entrapfeed-collab.github.io/entrapment-feed/feed.json"
+   "from": "https://raw.githubusercontent.com/entrapfeed-collab/entrapment-feed/main/data/items.json"
   },
   {
    "name": "Tunnel Incident Monitor",
    "feed": "tunnel",
    "ok": true,
-   "records": 286,
-   "scraper_generated": "2026-12-25T10:04:53Z",
+   "records": 289,
+   "scraper_generated": "2026-12-25T13:17:44Z",
    "repo": "https://github.com/entrapfeed-collab/tunnel-incident-monitor",
    "from": "https://raw.githubusercontent.com/entrapfeed-collab/tunnel-incident-monitor/main/docs/incidents.json"
   },
@@ -26,10 +26,10 @@
    "name": "EV Incident Monitor",
    "feed": "ev",
    "ok": true,
-   "records": 261,
-   "scraper_generated": "2026-12-25T07:28:10Z",
+   "records": 264,
+   "scraper_generated": "2026-12-25T13:08:19Z",
    "repo": "https://github.com/entrapfeed-collab/ev-incident-monitor",
-   "from": "https://entrapfeed-collab.github.io/ev-incident-monitor/incidents.json"
+   "from": "https://raw.githubusercontent.com/entrapfeed-collab/ev-incident-monitor/main/docs/incidents.json"
   }
  ]
 }
