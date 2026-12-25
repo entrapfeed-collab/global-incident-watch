@@ -60,6 +60,36 @@
   "ingested": "2026-12-25T01:46:43Z"
  },
  {
+  "id": "x-c214fc743bb9ec87",
+  "title": "Accident near Bad Nauheim: After crash: passenger trapped, car catches fire - Main-Post",
+  "summary": "Accident near Bad Nauheim: After crash: passenger trapped, car catches fire Main-Post",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVFo4R0ZDOEJNcHc2aEJfeThqbjkySHRaNzR0aEpaLWlvODFnWFZUTXdKZWg1ZkZHaDJXUXl2cUhJN09WTWlfSWNGOXZ0bnliSms4TkpPWXlCVkhTZ1dkOGZ3RGVnaDd3bmZIQW8tSTZ6WHdwUUdsbGdTaGtGOEVGeGF0amZGcWxfemRlRDJLeFEwSVJGR0FNZWRLYTFoNTBZb1JueGkxcl81c0ZieHo2VmhMOURSYnM?oc=5",
+  "date": "2026-12-25T00:53:13Z",
+  "first_seen": "2026-12-25T02:56:16Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Accident near Bad Nauheim: After crash: passenger trapped, car catches fire - Main-Post",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVFo4R0ZDOEJNcHc2aEJfeThqbjkySHRaNzR0aEpaLWlvODFnWFZUTXdKZWg1ZkZHaDJXUXl2cUhJN09WTWlfSWNGOXZ0bnliSms4TkpPWXlCVkhTZ1dkOGZ3RGVnaDd3bmZIQW8tSTZ6WHdwUUdsbGdTaGtGOEVGeGF0amZGcWxfemRlRDJLeFEwSVJGR0FNZWRLYTFoNTBZb1JueGkxcl81c0ZieHo2VmhMOURSYnM?oc=5",
+    "outlet": "Main-Post",
+    "lang": "de",
+    "published": "2026-12-25T00:53:13Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-25T03:31:04Z"
+ },
+ {
   "id": "e-386",
   "title": "Capacete se solta após batida violenta entre moto e BYD e motociclista morre na hora na Rodovia do Xisto, em Araucária",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN21DWG4zSjFCcXVDZ2JGQVBnd3ZlRENGN1Y0ZzloVVJGdDdBcnhmNnFNaGUzbWlveXdENUY3b1ZmWjlXVEtJNzFieGlMNjlaWnVpdHdYLW5QSGt6VmpHOEY3Y1VvYVR6aFREdE9qQzhQWENiSDVJX0dvekV3blM1M1ppYzE2MXhPY1hhVXA0Q1U5Z0hLS2hyeEVnNWtIOG4xSVkwU3lPaHVsbVgzMWJoaUxJc9IBuAFBVV95cUxNa3FqVzVGdU5jR1BRWWNBaTE2X0I5UnZaS1E5WndmcFE2OTFXUHNLZ0dXSmdTcnNfRVR3dDU0TEpwWGZIZzlmZi1BSXdsd1dIUHpvTE5HQUVPV3Mza1N3Yjd6QlBydEQwb3dTNl9YVWwyUzZ6cExZeF82dkRlY3B5cktqZmhzV2w0aGZXVGpoOFp6djQ0OGIwdnN4YndNaXhOSUd5b1l4amxnekVpTDBnTEE3WWt4Y29v?oc=5",
