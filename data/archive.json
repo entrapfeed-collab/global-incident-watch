@@ -118,6 +118,38 @@
   "ingested": "2026-12-24T13:42:19Z"
  },
  {
+  "id": "x-0990eb844de07dc5",
+  "title": "Accident between two cars leaves driver trapped in wreckage in Pancas",
+  "summary": "Collision occurred on Rodovia ES 341 this Thursday and mobilized rescue teams from the Fire Department in the Northwest of Espírito Santo.",
+  "url": "https://perolacapixaba.com.br/motorista-fica-preso-as-ferragens-apos-batida-entre-dois-carros-em-pancas/",
+  "date": "2026-12-24T12:13:00Z",
+  "first_seen": "2026-12-24T23:44:44Z",
+  "country": "Brazil",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "bombeiros",
+   "preso às ferragens"
+  ],
+  "image": "https://perolacapixaba.com.br/wp-content/uploads/2026/12/motorista-fica-preso-as-ferragens-apos-batida-entre-dois-carros-em-pancas-1798153769-1000x600.jpg",
+  "lang": "pt",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Accident between two cars leaves driver trapped in wreckage in Pancas",
+    "url": "https://perolacapixaba.com.br/motorista-fica-preso-as-ferragens-apos-batida-entre-dois-carros-em-pancas/",
+    "outlet": "Pérola Capixaba",
+    "lang": "pt",
+    "published": "2026-12-24T12:13:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-25T00:18:03Z"
+ },
+ {
   "id": "x-7fa848b7188bbf38",
   "title": "Veneto - Collision between car and van, both end up in the ditch: driver stuck in the passenger compartment",
   "summary": "Veneto - Collision between car and van, both end up in the ditch: driver stuck in the passenger compartment TViWeb",
