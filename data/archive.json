@@ -240,6 +240,34 @@
   "ingested": "2026-12-24T19:28:14Z"
  },
  {
+  "id": "t-287",
+  "title": "Bus crash in Namyangju Tunnel on Christmas morning… All 19 passengers injured",
+  "title_original": "성탄절 아침 남양주 터널서 버스 충돌 사고…탑승자 19명 전원 부상",
+  "url": "https://www.wikitree.co.kr/articles/1186363",
+  "date": "2026-12-24T13:20:00Z",
+  "last_update": "2026-12-24T13:20:00Z",
+  "country": "South Korea",
+  "tunnel": "Namyangju Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "Bus crash in Namyangju Tunnel on Christmas morning… All 19 passengers injured",
+    "title_original": "성탄절 아침 남양주 터널서 버스 충돌 사고…탑승자 19명 전원 부상",
+    "url": "https://www.wikitree.co.kr/articles/1186363",
+    "outlet": "위키트리",
+    "lang": "ko",
+    "published": "2026-12-24T13:20:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-25T04:37:35Z",
+  "ingested": "2026-12-25T04:37:35Z"
+ },
+ {
   "id": "e-368",
   "title": "Hong Kong Horror: Electric Vehicle Plunges 20m From Car Park, Driver Dies After Catching Fire (WATCH)",
   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQ2FZdUc4Q0FOUU9pbXc1QUdBb1JHZmdzSnk1bVY3OHNpOVRFRG1rOUNLLVI1WGkwcDBrZ0YwZGNwMU5rY2I3YVJvVEhFd05EMjZ3THpuTnhHaUFpdzZzR3c3N250ZUh5eDdSUHpUUzVvWGs0ak5sbGpHMW9MS1VxVWh2SlRnV21Bc2lublhxRmJreXNtSjl6RlRRdjMyZlBuSGtFaV8tMExkcU00R3N2YWozTkhrN3hxQ1JuRDJlREhSZ2daVDludTYwdl9Ha2RsX2JkcEVRTnhmT2MweXFSZ0FlazU1eHpGZ0REddIB8gFBVV95cUxQN3ozeUZWUHAxYmhETkRJX1l3b05RbFFqcnB4WUxFcG9RdE1zVlZYcDIxb1p0ZXVlakEyXzVPck1QLTJfYzNmbWt2RTJIeU9YSWVpNEdmUXJVaWd2cjg0NGh1d3lCa2RPZ250YnJlcGZtR0x4ZUpwNm5nY0ctZ2JaUUtpSHFnMHVMQzhjX1FWbDQ5dUJlbkVUU3k1ODFWVVZYekctbW9SSk1MaGtVUk1OMVBHUVNRdmotbjlKQXBNbjdZRlphc3dsYTZ1ZnlFNXd3UGNiYmZ3T1d5R1htT2lXNXRTNnhHYXpzcjh5S0ZOM0tNUQ?oc=5",
@@ -1869,17 +1897,17 @@
  },
  {
   "id": "t-273",
-  "title": "A single-vehicle bus accident in the Deokneung Tunnel, Namyangju… three people seriously injured",
+  "title": "City Bus Crashes at Deokneung Tunnel in Namyangju, Injuring 19",
   "title_original": "남양주 덕릉터널서 버스 단독 사고…3명 중상",
   "url": "https://www.khan.co.kr/article/202612241115001",
   "date": "2026-12-23T13:15:00Z",
-  "last_update": "2026-12-24T12:24:00Z",
+  "last_update": "2026-12-24T16:00:00Z",
   "country": "South Korea",
   "types": [
    "fire",
    "crash"
   ],
-  "lang": "ko",
+  "lang": "en",
   "sources": [
    {
     "title": "Volunteer firefighter who has served 12,500 hours and fought tunnel fires rings the \"New Year's Eve Bell.\"",
@@ -1898,6 +1926,14 @@
     "published": "2026-12-23T18:20:00Z"
    },
    {
+    "title": "A volunteer with 12,500 hours of service, a volunteer firefighter who fought a tunnel fire, rings the New Year's Eve bell.",
+    "title_original": "1만2500시간 봉사자, 터널 화재 진압 의용소방대원 제야의 종 울린다",
+    "url": "https://www.msn.com/ko-kr/news/other/1%EB%A7%8C2500%EC%8B%9C%EA%B0%84-%EB%B4%89%EC%82%AC%EC%9E%90-%ED%84%B0%EB%84%90-%ED%99%94%EC%9E%AC-%EC%A7%84%EC%95%95-%EC%9D%98%EC%9A%A9%EC%86%8C%EB%B0%A9%EB%8C%80%EC%9B%90-%EC%A0%9C%EC%95%BC%EC%9D%98-%EC%A2%85-%EC%9A%B8%EB%A6%B0%EB%8B%A4/ar-AA2kezGm",
+    "outlet": "경향신문 on MSN",
+    "lang": "ko",
+    "published": "2026-12-23T22:46:41Z"
+   },
+   {
     "title": "Traffic accident at the entrance of Deokneung Tunnel in Namyangju, heading towards Seoul… Vehicle movement and access restricted",
     "title_original": "남양주 덕릉터널 서울방향 초입 교통사고…차량 이동·접근 제한",
     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3792870",
@@ -1912,13 +1948,86 @@
     "outlet": "연합뉴스",
     "lang": "ko",
     "published": "2026-12-24T12:24:00Z"
+   },
+   {
+    "title": "Three bus passengers seriously injured in Deokneung Tunnel accident",
+    "title_original": "덕릉터널 사고로 버스 승객 3명 크게 다쳐",
+    "url": "https://news.jkn.co.kr/post/1195324",
+    "outlet": "재경일보",
+    "lang": "ko",
+    "published": "2026-12-24T12:36:00Z"
+   },
+   {
+    "title": "City bus accident in Deokneung Tunnel, Namyangju… 19 people seriously injured (Comprehensive)",
+    "title_original": "남양주 덕릉터널서 시내버스 사고…19명 중경상(종합)",
+    "url": "https://www.fnnews.com/news/202612251101069037",
+    "outlet": "파이낸셜뉴스",
+    "lang": "ko",
+    "published": "2026-12-24T13:01:00Z"
+   },
+   {
+    "title": "City bus accident in Deokneung Tunnel, Namyangju, Gyeonggi Province… 19 people seriously injured",
+    "title_original": "경기 남양주 덕릉터널서 시내버스 사고…19명 중경상",
+    "url": "https://www.dt.co.kr/article/12102386",
+    "outlet": "디지털타임스",
+    "lang": "ko",
+    "published": "2026-12-24T13:04:00Z"
+   },
+   {
+    "title": "Bus crashes into guardrail and tunnel wall in Deokneung Tunnel, Namyangju... 19 people seriously injured",
+    "title_original": "남양주 덕릉터널서 버스 가드레일·터널 벽 추돌...19명 중경상",
+    "url": "https://www.kyeonggi.com/article/20261225580049",
+    "outlet": "경기일보",
+    "lang": "ko",
+    "published": "2026-12-24T13:23:00Z"
+   },
+   {
+    "title": "Bus No. 33-1 accident in Deokneung Tunnel, Namyangju… 19 people injured",
+    "title_original": "남양주 덕릉터널서 33-1번 버스 사고…19명 부상",
+    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3792942",
+    "outlet": "국제뉴스",
+    "lang": "ko",
+    "published": "2026-12-24T14:03:00Z"
+   },
+   {
+    "title": "City Bus Crashes at Deokneung Tunnel in Namyangju, Injuring 19",
+    "title_original": "City Bus Crashes at Deokneung Tunnel in Namyangju, Injuring 19",
+    "url": "https://www.kmib.co.kr/en/article/20261225500123",
+    "outlet": "KMIB",
+    "lang": "en",
+    "published": "2026-12-24T14:29:00Z"
+   },
+   {
+    "title": "City bus accident in Deokneung Tunnel, Namyangju… 19 people suffer minor to moderate injuries",
+    "title_original": "남양주 덕릉터널서 시내버스 사고…19명 중·경상",
+    "url": "https://www.kmib.co.kr/article/20261225500123",
+    "outlet": "국민일보",
+    "lang": "ko",
+    "published": "2026-12-24T14:29:00Z"
+   },
+   {
+    "title": "Traffic accident occurred at the entrance of Deokneung Tunnel (Seoul-bound) in Byeolnae-dong, Namyangju-si, Gyeonggi-do, on December 25 at 07:49.",
+    "title_original": "경기도 남양주시 별내동 12월 25일 07:49 덕릉터널(서울방향)내 초입 교통사고 발생",
+    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=502376",
+    "outlet": "스페셜타임스",
+    "lang": "ko",
+    "published": "2026-12-24T14:40:00Z"
+   },
+   {
+    "title": "In Namyangju, Gyeonggi Province, a bus crashed into a tunnel wall... 19 people seriously injured.",
+    "title_original": "경기 남양주에서 버스가 터널 벽 들이받아...19명 중경상",
+    "url": "https://www.ytn.co.kr/_ln/0103_202612251222127213",
+    "outlet": "YTN",
+    "lang": "ko",
+    "published": "2026-12-24T16:00:00Z"
    }
   ],
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-24T04:35:04Z",
   "ingested": "2026-12-24T04:35:04Z",
-  "tunnel": "Deokneung Tunnel"
+  "tunnel": "Deokneung Tunnel",
+  "injured": 19
  },
  {
   "id": "t-284",
@@ -12889,6 +12998,35 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-22T03:30:30Z"
+ },
+ {
+  "id": "x-a7be373324205a18",
+  "title": "Two-car crash with reported entrapment at Howe and Fair Oaks, Sacramento CA",
+  "summary": "Two-car crash with reported entrapment at Howe and Fair Oaks, Sacramento CA NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNazY1Qzc4OEFydzlYX1A0Wks3Y0RCZmNKdXc2X3ZTZ2FDU3duWExiUlBtdF9RQVFyRVQ2azJZVzJZb0dibldLaXR6aGtFLXRUamZhQjZZT2RRXzEwZ29mUWdJSnhIY1IyaVE3TlBseEsyMnZJZDRZaXNZU3BwcEQ4bTJFdFgwTzFldEtmSXFzRDkyRTNJRW9fZHRXMjd6bEZIQnVHOXY5TmFGeEhJUS1YUkxtekVJVHJsdTFvNjBIdWhEcGtPazh3aTNCc2tXdmV4c1E?oc=5",
+  "date": "2026-12-20T06:57:35Z",
+  "first_seen": "2026-12-25T03:57:33Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "entrapment"
+  ],
+  "score": 6,
+  "sources": [
+   {
+    "title": "Two-car crash with reported entrapment at Howe and Fair Oaks, Sacramento CA",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNazY1Qzc4OEFydzlYX1A0Wks3Y0RCZmNKdXc2X3ZTZ2FDU3duWExiUlBtdF9RQVFyRVQ2azJZVzJZb0dibldLaXR6aGtFLXRUamZhQjZZT2RRXzEwZ29mUWdJSnhIY1IyaVE3TlBseEsyMnZJZDRZaXNZU3BwcEQ4bTJFdFgwTzFldEtmSXFzRDkyRTNJRW9fZHRXMjd6bEZIQnVHOXY5TmFGeEhJUS1YUkxtekVJVHJsdTFvNjBIdWhEcGtPazh3aTNCc2tXdmV4c1E?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": null,
+    "published": "2026-12-20T06:57:35Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-25T04:37:35Z"
  },
  {
   "id": "x-5156ac4921aff571",
