@@ -60,6 +60,97 @@
   "ingested": "2026-12-25T07:52:08Z"
  },
  {
+  "id": "x-6645228cdd64ea92",
+  "title": "Stolen extrication pliers: a Tarn-et-Garonne fire station burglarized for loot of 40,000 euros",
+  "summary": "Stolen extrication pliers: a Tarn-et-Garonne fire station burglarized for loot of 40,000 euros ladepeche.fr",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQcHZySWpGUFF6VXhLZHlzTjhVQUREajdEcWczQ3poZVZycVF3UV9abzZJV012ODlPb0VTXy1lQmZjRXRiVDd0WkJacHRNY1hHaG9BR0Y4RkZWMXdUQ1dCMWlrQ3lRWkN3OGFvMDU1OEJ2c3JOcm16bEIwVEdZeEFYaGp2V2gzbGVEZjlsRk1PRno5aDZOd2xtaW50enlUZ1pzMktWeTNSYUtEZWdXNGNMQjBrLWZ5NVlWQ0ZUTl9Zb1IwaE9EWVVwOXBfaTlwb0RqOTRfRU16VHJKZDJHRFZHMzNMSlc5SkN3MkVwMEx6eG1KV3YyR1RTdlJhR09qR1VZ?oc=5",
+  "date": "2026-12-25T06:02:00Z",
+  "first_seen": "2026-12-25T09:52:49Z",
+  "country": "France",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "désincarcér",
+   "pompiers"
+  ],
+  "lang": "fr",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Stolen extrication pliers: a Tarn-et-Garonne fire station burglarized for loot of 40,000 euros",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQcHZySWpGUFF6VXhLZHlzTjhVQUREajdEcWczQ3poZVZycVF3UV9abzZJV012ODlPb0VTXy1lQmZjRXRiVDd0WkJacHRNY1hHaG9BR0Y4RkZWMXdUQ1dCMWlrQ3lRWkN3OGFvMDU1OEJ2c3JOcm16bEIwVEdZeEFYaGp2V2gzbGVEZjlsRk1PRno5aDZOd2xtaW50enlUZ1pzMktWeTNSYUtEZWdXNGNMQjBrLWZ5NVlWQ0ZUTl9Zb1IwaE9EWVVwOXBfaTlwb0RqOTRfRU16VHJKZDJHRFZHMzNMSlc5SkN3MkVwMEx6eG1KV3YyR1RTdlJhR09qR1VZ?oc=5",
+    "outlet": "ladepeche.fr",
+    "lang": "fr",
+    "published": "2026-12-25T06:02:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-25T10:27:41Z"
+ },
+ {
+  "id": "x-2fb86ff453ac2560",
+  "title": "Vehicle crashes into house, person trapped underneath, Ellenwood GA",
+  "summary": "Vehicle crashes into house, person trapped underneath, Ellenwood GA NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMXpCUHFKVnlvT3dBV2J5aEJkS0Y4M0dtS2U5WDRLV0s4bEtJY2tWRnBiRXlZc0ZNZEFFVTdTUHp5UHNNTVRaeGpQREtMNVlGdU1lQTBFelZXUGN6d3ZOTks3NjVKQVdsQ0JSVllHWkFnUUlZZG9YYzlqcXdmbnhDTENDWVRxR0NLU05DMnh0RUJBVU4yNUdBdEYzaFl5U3IzY19SVXlDa1ptR0UxQ19GaEkxdkd0NzNCSHhKZVVDeWU?oc=5",
+  "date": "2026-12-25T02:50:09Z",
+  "first_seen": "2026-12-25T09:52:34Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Vehicle crashes into house, person trapped underneath, Ellenwood GA",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMXpCUHFKVnlvT3dBV2J5aEJkS0Y4M0dtS2U5WDRLV0s4bEtJY2tWRnBiRXlZc0ZNZEFFVTdTUHp5UHNNTVRaeGpQREtMNVlGdU1lQTBFelZXUGN6d3ZOTks3NjVKQVdsQ0JSVllHWkFnUUlZZG9YYzlqcXdmbnhDTENDWVRxR0NLU05DMnh0RUJBVU4yNUdBdEYzaFl5U3IzY19SVXlDa1ptR0UxQ19GaEkxdkd0NzNCSHhKZVVDeWU?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-25T02:50:09Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-25T10:27:41Z"
+ },
+ {
+  "id": "x-c2717387c2d1de9a",
+  "title": "Vehicle crash with trapped person on River Ridge Rd, Ellenwood GA",
+  "summary": "Vehicle crash with trapped person on River Ridge Rd, Ellenwood GA NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWnVPRHR6elBvNVhScXYxLWs4ZDJXYmpDYTZNUmU3V0s2bW1UczBHUlVLa1AwMmM5Y1F6WFhXQ3FoNzhEbkFZdGxMSVZyQmZOSGI0ZTZCeGJ3R1AxcFRmRlRCUFowRmtTTWoxZlBKVHNtMnBkWDZUNEVZVWhkbm9iN0E0eXZHakJZT3dhMU9SSEFOSk1tOVJGZ19udHdqeUdkaVQzWU1VMTFzNFlqOGVCRVlKWVJhMHJFZWxzUXN1eUlxdGN6?oc=5",
+  "date": "2026-12-25T02:50:06Z",
+  "first_seen": "2026-12-25T09:52:34Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Vehicle crash with trapped person on River Ridge Rd, Ellenwood GA",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWnVPRHR6elBvNVhScXYxLWs4ZDJXYmpDYTZNUmU3V0s2bW1UczBHUlVLa1AwMmM5Y1F6WFhXQ3FoNzhEbkFZdGxMSVZyQmZOSGI0ZTZCeGJ3R1AxcFRmRlRCUFowRmtTTWoxZlBKVHNtMnBkWDZUNEVZVWhkbm9iN0E0eXZHakJZT3dhMU9SSEFOSk1tOVJGZ19udHdqeUdkaVQzWU1VMTFzNFlqOGVCRVlKWVJhMHJFZWxzUXN1eUlxdGN6?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-25T02:50:06Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-25T10:27:41Z"
+ },
+ {
   "id": "e-390",
   "title": "Tesla Driver Killed in Crash With Two Big Rigs on I-5 Near Peltier Road in San Joaquin County",
   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUUw5eE5NaVZZZDRTa2ctX25Ha24telZQbkJTOXBNWHQ3NExFaS05RHlBczJEaHgtVEtrZERCUVRfY2RFU3BpZ2tBMGdTTDhkS19Gd2ZLNEs2UzFtR2thZXZNQW1BLXZfWDUwalplbmxLMkpPcVZiWjlJd28xM0c4N0xHLVM2SGItcWRCNmRMNVJRYUtRMzU2ZDFpRXN2b21CM1RVblBXS3V3NWs?oc=5",
@@ -87,6 +178,38 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-25T07:52:08Z",
   "ingested": "2026-12-25T07:52:08Z"
+ },
+ {
+  "id": "x-8ce3dcf4b60c7e30",
+  "title": "Person freed by firefighters after four-vehicle A63 crash",
+  "summary": "A person was trapped and had to be freed by firefighters when four vehicles were involved in a collision late on Christmas Eve.",
+  "url": "https://www.gazetteherald.co.uk/news/26847354.person-freed-firefighters-four-vehicle-a63-crash/",
+  "date": "2026-12-25T01:13:00Z",
+  "first_seen": "2026-12-25T09:52:44Z",
+  "country": "United Kingdom",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "image": "https://www.gazetteherald.co.uk/resources/images/20500179.jpg?type=og-image",
+  "lang": "en",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Person freed by firefighters after four-vehicle A63 crash",
+    "url": "https://www.gazetteherald.co.uk/news/26847354.person-freed-firefighters-four-vehicle-a63-crash/",
+    "outlet": "Gazette & Herald",
+    "lang": "en",
+    "published": "2026-12-25T01:13:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-25T10:27:41Z"
  },
  {
   "id": "x-60d138e06833ac9b",
@@ -177,6 +300,33 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-25T03:31:04Z"
+ },
+ {
+  "id": "t-294",
+  "title": "Two-trailer crash near Menora Tunnel causes massive 20km crawl",
+  "url": "https://thesun.my/news/two-trailer-crash-near-menora-tunnel-causes-massive-20km-crawl/",
+  "date": "2026-12-24T23:42:00Z",
+  "last_update": "2026-12-24T23:42:00Z",
+  "country": "United States",
+  "tunnel": "Menora Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Two-trailer crash near Menora Tunnel causes massive 20km crawl",
+    "title_original": "Two-trailer crash near Menora Tunnel causes massive 20km crawl",
+    "url": "https://thesun.my/news/two-trailer-crash-near-menora-tunnel-causes-massive-20km-crawl/",
+    "outlet": "theSun",
+    "lang": "en",
+    "published": "2026-12-24T23:42:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-25T10:27:41Z",
+  "ingested": "2026-12-25T10:27:41Z"
  },
  {
   "id": "t-289",
@@ -439,6 +589,33 @@
   "ingested": "2026-12-25T07:52:08Z"
  },
  {
+  "id": "t-295",
+  "title": "Christmas Eve fire in the S3 tunnel. The fire stopped drivers.",
+  "title_original": "Wigilijny pożar w tunelu na S3. Ogień zatrzymał kierowców",
+  "url": "https://pulslegnicy.pl/wigilijny-pozar-w-tunelu-na-s3-ogien-zatrzymal-kierowcow/60876/",
+  "date": "2026-12-24T16:00:00Z",
+  "last_update": "2026-12-24T16:00:00Z",
+  "country": "Poland",
+  "types": [
+   "fire"
+  ],
+  "lang": "pl",
+  "sources": [
+   {
+    "title": "Christmas Eve fire in the S3 tunnel. The fire stopped drivers.",
+    "title_original": "Wigilijny pożar w tunelu na S3. Ogień zatrzymał kierowców",
+    "url": "https://pulslegnicy.pl/wigilijny-pozar-w-tunelu-na-s3-ogien-zatrzymal-kierowcow/60876/",
+    "outlet": "pulslegnicy",
+    "lang": "pl",
+    "published": "2026-12-24T16:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-25T10:27:41Z",
+  "ingested": "2026-12-25T10:27:41Z"
+ },
+ {
   "id": "e-379",
   "title": "Mercedes-Benz hit with class-action lawsuit in U.S. over EQB battery fire risk",
   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX2VXZnBBdFAtUldnQ2l3NmptSHVFbE9qcWZ2M1VLSHZuUGRDdkg2QzZNZE1OaS1KTFpCWTNfZFB3MzRCUUZHNHQ1eFlybmtEZTZKbDRIaEhTYllwZVJSNFRuaDk1RVVjaUNmdTNGcG56VzFkN2hDQ1ptcF9kdUdWNUZxNXZ2czl2TjJndw?oc=5",
@@ -470,11 +647,11 @@
  },
  {
   "id": "t-287",
-  "title": "Bus crash in Namyangju Tunnel on Christmas morning… All 19 passengers injured",
-  "title_original": "성탄절 아침 남양주 터널서 버스 충돌 사고…탑승자 19명 전원 부상",
+  "title": "In Gyeonggi Province's Namyangju, a bus crashed into a tunnel wall... 19 people suffered serious injuries.",
+  "title_original": "경기 남양주에서 버스가 터널 벽 들이받아... 19명 중경상",
   "url": "https://www.wikitree.co.kr/articles/1186363",
   "date": "2026-12-24T13:20:00Z",
-  "last_update": "2026-12-24T13:20:00Z",
+  "last_update": "2026-12-24T19:22:00Z",
   "country": "South Korea",
   "tunnel": "Namyangju Tunnel",
   "types": [
@@ -489,6 +666,14 @@
     "outlet": "위키트리",
     "lang": "ko",
     "published": "2026-12-24T13:20:00Z"
+   },
+   {
+    "title": "In Gyeonggi Province's Namyangju, a bus crashed into a tunnel wall... 19 people suffered serious injuries.",
+    "title_original": "경기 남양주에서 버스가 터널 벽 들이받아... 19명 중경상",
+    "url": "https://www.msn.com/ko-kr/news/other/%EA%B2%BD%EA%B8%B0-%EB%82%A8%EC%96%91%EC%A3%BC%EC%97%90%EC%84%9C-%EB%B2%84%EC%8A%A4%EA%B0%80-%ED%84%B0%EB%84%90-%EB%B2%BD-%EB%93%A4%EC%9D%B4%EB%B0%9B%EC%95%8419%EB%AA%85-%EC%A4%91%EA%B2%BD%EC%83%81/ar-AA2kjQpp",
+    "outlet": "YTN on MSN",
+    "lang": "ko",
+    "published": "2026-12-24T19:22:00Z"
    }
   ],
   "feed": "tunnel",
@@ -11438,7 +11623,7 @@
   "title_original": "सूडान की अल-वहश सोना खदान में सुरंग ढही, 43 मजदूरों की मौत; 47 घायल",
   "url": "https://peoplesupdate.com/sudan-gold-mine-accident-202136",
   "date": "2026-12-20T22:33:00Z",
-  "last_update": "2026-12-24T01:27:00Z",
+  "last_update": "2026-12-25T00:37:00Z",
   "country": "India",
   "types": [
    "fire",
@@ -11530,6 +11715,22 @@
     "outlet": "thedailyjagran.com",
     "lang": "en",
     "published": "2026-12-24T01:27:00Z"
+   },
+   {
+    "title": "Tunnel accident, boundary dispute and landslides: Challenges for Sikkim...",
+    "title_original": "सुरंग हादसा, परिसीमन विवाद और भूस्खलन: सिक्किम के लिए चुनौतीपूर्ण ...",
+    "url": "https://hindi.theprint.in/india/tunnel-accident-delimitation-dispute-and-landslide-2026-will-be-a-challenging-year-for-sikkim/1105470/",
+    "outlet": "ThePrint हिंदी",
+    "lang": "hi",
+    "published": "2026-12-25T00:35:00Z"
+   },
+   {
+    "title": "Vinod had fallen into the tunnel due to the explosion, came back after brushing with death... Overtime...",
+    "title_original": "धमाके से सुरंग में दूर जा गिरा था विनोद, मौत को छूकर लौटा... ओवरटाइम ...",
+    "url": "https://www.indiatv.in/west-bengal/asansol-chinakuri-coal-mine-blast-survivor-vinod-bauri-trauma-2026-12-25-1261516",
+    "outlet": "इंडिया टीवी हिंदी",
+    "lang": "hi",
+    "published": "2026-12-25T00:37:00Z"
    }
   ],
   "feed": "tunnel",
