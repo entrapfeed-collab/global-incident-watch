@@ -7773,6 +7773,36 @@
   "ingested": "2026-12-22T12:24:52Z"
  },
  {
+  "id": "x-db5c2b18e404147b",
+  "title": "Driver pinned in serious 2-car crash on Outville Road SW, Pataskala OH",
+  "summary": "Driver pinned in serious 2-car crash on Outville Road SW, Pataskala OH NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVU9IU1J6d2RqSThjS1p5UUIyUW9Pek1hckNTbTNiMFkzMmxyYTVDTHYwRnRudnRmVXd4N3h4SVlIUDNnc3hrSEhOc1E0LWEweDFNMVZnT3ZMazVkYVlmNmRVR3p5RkpsRklxMTdCYWplc2ZNMjhXRVE2UVFzUkV3Y3ZNdE83eHdrNDE1VDh3RkJ4UGczbG5TRHZuYnVHNmVtNFI0VWk0SXN0Uk1PRTBtQUM1eEkxUmdFV0xlbVZhTWI?oc=5",
+  "date": "2026-12-22T02:44:08Z",
+  "first_seen": "2026-12-25T20:44:06Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "pinned"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Driver pinned in serious 2-car crash on Outville Road SW, Pataskala OH",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVU9IU1J6d2RqSThjS1p5UUIyUW9Pek1hckNTbTNiMFkzMmxyYTVDTHYwRnRudnRmVXd4N3h4SVlIUDNnc3hrSEhOc1E0LWEweDFNMVZnT3ZMazVkYVlmNmRVR3p5RkpsRklxMTdCYWplc2ZNMjhXRVE2UVFzUkV3Y3ZNdE83eHdrNDE1VDh3RkJ4UGczbG5TRHZuYnVHNmVtNFI0VWk0SXN0Uk1PRTBtQUM1eEkxUmdFV0xlbVZhTWI?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-22T02:44:08Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-25T21:18:01Z"
+ },
+ {
   "id": "x-830d35a539aafe44",
   "title": "Serious accident in Teltow: 20-year-old trapped in car against house wall",
   "summary": "On Monday evening, a young woman was trapped between a VW and a house wall on private property in Teltow. She suffered life-threatening injuries and was airlifted to...",
@@ -15931,7 +15961,7 @@
   ],
   "image": "https://www.rainews.it/cropgd/1200x630/dl/img/2023/12/28/1703791207482_Intervento_vigili_del_fuoco.PNG",
   "lang": "it",
-  "score": 6,
+  "score": 13,
   "sources": [
    {
     "title": "Car hits a pole in Paluzza. Stuck driver freed by police",
