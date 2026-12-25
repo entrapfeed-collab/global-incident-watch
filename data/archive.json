@@ -1,5 +1,62 @@
 [
  {
+  "id": "e-392",
+  "title": "Elazığ'da elektrikli araç alev alev yandı",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVmlUNmJPaTRuVWVKaFY4TnBRQkJpUEp1NlhBazY5VEdkUWRqaHZKMWt0NW1IQ1p6Z1U1VFlDVGl2cVpWUVFaTjIyZUZtV2kzTzZXV29udnNZRG52QmRCOHpzTWxTY252Qk5iSlZSLUdwRk84eGdUeEVKRHhHczVQajUwa9IBiAFBVV95cUxNSk1NbjJaX3FBREp3VkEtR1hqZ0xBZFZPWi13eTk2X3hiZ01GRHlnSS1VSTJSWDNiLXp5NHo0Sl9Bd1E5bjRYYXFQdm1sZGRJdlVDUVZpU1FabXZQbWNxejcwd0hZZTFYTnpxLUhNb0lyOU9hLVBSeDJtUFVtTnpTYWtlY3VHUHdn?oc=5",
+  "date": "2026-12-25T06:53:56Z",
+  "last_update": "2026-12-25T06:53:56Z",
+  "country": "Turkey",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Elazığ'da elektrikli araç alev alev yandı",
+    "title_original": "Elazığ'da elektrikli araç alev alev yandı",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVmlUNmJPaTRuVWVKaFY4TnBRQkJpUEp1NlhBazY5VEdkUWRqaHZKMWt0NW1IQ1p6Z1U1VFlDVGl2cVpWUVFaTjIyZUZtV2kzTzZXV29udnNZRG52QmRCOHpzTWxTY252Qk5iSlZSLUdwRk84eGdUeEVKRHhHczVQajUwa9IBiAFBVV95cUxNSk1NbjJaX3FBREp3VkEtR1hqZ0xBZFZPWi13eTk2X3hiZ01GRHlnSS1VSTJSWDNiLXp5NHo0Sl9Bd1E5bjRYYXFQdm1sZGRJdlVDUVZpU1FabXZQbWNxejcwd0hZZTFYTnpxLUhNb0lyOU9hLVBSeDJtUFVtTnpTYWtlY3VHUHdn?oc=5",
+    "outlet": "Son Dakika 23",
+    "lang": "tr",
+    "published": "2026-12-25T06:53:56Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-25T07:52:08Z",
+  "ingested": "2026-12-25T07:52:08Z"
+ },
+ {
+  "id": "e-390",
+  "title": "Tesla Driver Killed in Crash With Two Big Rigs on I-5 Near Peltier Road in San Joaquin County",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUUw5eE5NaVZZZDRTa2ctX25Ha24telZQbkJTOXBNWHQ3NExFaS05RHlBczJEaHgtVEtrZERCUVRfY2RFU3BpZ2tBMGdTTDhkS19Gd2ZLNEs2UzFtR2thZXZNQW1BLXZfWDUwalplbmxLMkpPcVZiWjlJd28xM0c4N0xHLVM2SGItcWRCNmRMNVJRYUtRMzU2ZDFpRXN2b21CM1RVblBXS3V3NWs?oc=5",
+  "date": "2026-12-25T01:28:59Z",
+  "last_update": "2026-12-25T01:28:59Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Tesla Driver Killed in Crash With Two Big Rigs on I-5 Near Peltier Road in San Joaquin County",
+    "title_original": "Tesla Driver Killed in Crash With Two Big Rigs on I-5 Near Peltier Road in San Joaquin County",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUUw5eE5NaVZZZDRTa2ctX25Ha24telZQbkJTOXBNWHQ3NExFaS05RHlBczJEaHgtVEtrZERCUVRfY2RFU3BpZ2tBMGdTTDhkS19Gd2ZLNEs2UzFtR2thZXZNQW1BLXZfWDUwalplbmxLMkpPcVZiWjlJd28xM0c4N0xHLVM2SGItcWRCNmRMNVJRYUtRMzU2ZDFpRXN2b21CM1RVblBXS3V3NWs?oc=5",
+    "outlet": "Carrazco Law",
+    "lang": "en",
+    "published": "2026-12-25T01:28:59Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-25T07:52:08Z",
+  "ingested": "2026-12-25T07:52:08Z"
+ },
+ {
   "id": "x-60d138e06833ac9b",
   "title": "Head-on collision in Ponte dell'Olio: two injured, one stuck in the car",
   "summary": "Head-on collision in Ponte dell'Olio: two injured, one stuck in the Libertà car",
@@ -88,6 +145,62 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-25T03:31:04Z"
+ },
+ {
+  "id": "t-289",
+  "title": "Nagano's \"Shin-Wada Tunnel\" temporarily closed due to vehicles getting stuck and an accident...",
+  "title_original": "長野の「新和田トンネル」が一時通行止めに スタックと事故が発生 ...",
+  "url": "https://news.yahoo.co.jp/articles/9f77b25348fd8467a367392d334084f797a52ef8",
+  "date": "2026-12-24T23:29:00Z",
+  "last_update": "2026-12-24T23:29:00Z",
+  "country": "Japan",
+  "tunnel": "Shin-Wada Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "Nagano's \"Shin-Wada Tunnel\" temporarily closed due to vehicles getting stuck and an accident...",
+    "title_original": "長野の「新和田トンネル」が一時通行止めに スタックと事故が発生 ...",
+    "url": "https://news.yahoo.co.jp/articles/9f77b25348fd8467a367392d334084f797a52ef8",
+    "outlet": "Yahoo!ニュース",
+    "lang": "ja",
+    "published": "2026-12-24T23:29:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-25T07:52:08Z",
+  "ingested": "2026-12-25T07:52:08Z"
+ },
+ {
+  "id": "t-291",
+  "title": "Emergency repair to guardrail following accident on A20 towards Benelux Tunnel",
+  "title_original": "Spoedreparatie aan vangrail na ongeval op A20 richting Beneluxtunnel",
+  "url": "https://www.rodi.nl/schiedam/112-nieuws/125306/spoedreparatie-aan-vangrail-na-ongeval-op-a20-richting-beneluxtunnel",
+  "date": "2026-12-24T23:03:00Z",
+  "last_update": "2026-12-24T23:03:00Z",
+  "country": "Netherlands",
+  "tunnel": "Benelux Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "nl",
+  "sources": [
+   {
+    "title": "Emergency repair to guardrail following accident on A20 towards Benelux Tunnel",
+    "title_original": "Spoedreparatie aan vangrail na ongeval op A20 richting Beneluxtunnel",
+    "url": "https://www.rodi.nl/schiedam/112-nieuws/125306/spoedreparatie-aan-vangrail-na-ongeval-op-a20-richting-beneluxtunnel",
+    "outlet": "Rodi.nl",
+    "lang": "nl",
+    "published": "2026-12-24T23:03:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-25T07:52:08Z",
+  "ingested": "2026-12-25T07:52:08Z"
  },
  {
   "id": "e-386",
@@ -210,6 +323,90 @@
   "ingested": "2026-12-25T01:46:43Z"
  },
  {
+  "id": "t-288",
+  "title": "Nagano's \"Heavy Snow Tunnel\" temporarily closed to traffic! Stuck vehicles and accidents...",
+  "title_original": "長野の「豪雪地トンネル」が一時通行止めに！ スタック車と事故が ...",
+  "url": "https://kuruma-news.jp/post/1162511",
+  "date": "2026-12-24T16:00:00Z",
+  "last_update": "2026-12-24T16:00:00Z",
+  "country": "Japan",
+  "tunnel": "Heavy Snow Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "Nagano's \"Heavy Snow Tunnel\" temporarily closed to traffic! Stuck vehicles and accidents...",
+    "title_original": "長野の「豪雪地トンネル」が一時通行止めに！ スタック車と事故が ...",
+    "url": "https://kuruma-news.jp/post/1162511",
+    "outlet": "くるまのニュース",
+    "lang": "ja",
+    "published": "2026-12-24T16:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-25T07:52:08Z",
+  "ingested": "2026-12-25T07:52:08Z"
+ },
+ {
+  "id": "t-290",
+  "title": "Trailer breakdown in the Kukaibashi Tunnel, part of National Route 106 closed",
+  "title_original": "区界トンネルでトレーラー故障、国道106号の一部通行止め",
+  "url": "https://www.iwate-np.co.jp/article/2026/12/25/199694",
+  "date": "2026-12-24T16:00:00Z",
+  "last_update": "2026-12-24T16:00:00Z",
+  "country": "Japan",
+  "tunnel": "Kukaibashi Tunnel",
+  "types": [
+   "other"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "Trailer breakdown in the Kukaibashi Tunnel, part of National Route 106 closed",
+    "title_original": "区界トンネルでトレーラー故障、国道106号の一部通行止め",
+    "url": "https://www.iwate-np.co.jp/article/2026/12/25/199694",
+    "outlet": "岩手日報",
+    "lang": "ja",
+    "published": "2026-12-24T16:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-25T07:52:08Z",
+  "ingested": "2026-12-25T07:52:08Z"
+ },
+ {
+  "id": "t-292",
+  "title": "In the Matsuyamadō Tunnel in Saijō, a compact car collided with a truck and overturned...",
+  "title_original": "西条の松山道トンネル内で軽乗用車がトラックなどに衝突し横転 ...",
+  "url": "https://www.fnn.jp/articles/-/1178773",
+  "date": "2026-12-24T16:00:00Z",
+  "last_update": "2026-12-24T16:00:00Z",
+  "country": "Japan",
+  "tunnel": "Matsuyamadō Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "In the Matsuyamadō Tunnel in Saijō, a compact car collided with a truck and overturned...",
+    "title_original": "西条の松山道トンネル内で軽乗用車がトラックなどに衝突し横転 ...",
+    "url": "https://www.fnn.jp/articles/-/1178773",
+    "outlet": "FNNプライムオンライン",
+    "lang": "ja",
+    "published": "2026-12-24T16:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-25T07:52:08Z",
+  "ingested": "2026-12-25T07:52:08Z"
+ },
+ {
   "id": "e-379",
   "title": "Mercedes-Benz hit with class-action lawsuit in U.S. over EQB battery fire risk",
   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX2VXZnBBdFAtUldnQ2l3NmptSHVFbE9qcWZ2M1VLSHZuUGRDdkg2QzZNZE1OaS1KTFpCWTNfZFB3MzRCUUZHNHQ1eFlybmtEZTZKbDRIaEhTYllwZVJSNFRuaDk1RVVjaUNmdTNGcG56VzFkN2hDQ1ptcF9kdUdWNUZxNXZ2czl2TjJndw?oc=5",
@@ -294,6 +491,35 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-24T13:42:19Z",
   "ingested": "2026-12-24T13:42:19Z"
+ },
+ {
+  "id": "e-388",
+  "title": "30 befor going home #tesla | tesla factory fire | TikTok",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5obmFzZ01veUw5TklhR3g5TnViYmVWZ1I4NmE4ZFBFOEpKUTZtSDVrUFdZWUlBbFJlWFlN?oc=5",
+  "date": "2026-12-24T12:14:06Z",
+  "last_update": "2026-12-24T12:14:06Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire in structure/garage"
+  ],
+  "primary_type": "fire in structure/garage",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "30 befor going home #tesla | tesla factory fire | TikTok",
+    "title_original": "30 befor going home #tesla | tesla factory fire | TikTok",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5obmFzZ01veUw5TklhR3g5TnViYmVWZ1I4NmE4ZFBFOEpKUTZtSDVrUFdZWUlBbFJlWFlN?oc=5",
+    "outlet": "Howl.link",
+    "lang": "en",
+    "published": "2026-12-24T12:14:06Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-25T07:52:08Z",
+  "ingested": "2026-12-25T07:52:08Z"
  },
  {
   "id": "x-0990eb844de07dc5",
@@ -1932,7 +2158,7 @@
   "title_original": "남양주 덕릉터널서 버스 단독 사고…3명 중상",
   "url": "https://www.khan.co.kr/article/202612241115001",
   "date": "2026-12-23T13:15:00Z",
-  "last_update": "2026-12-24T16:00:00Z",
+  "last_update": "2026-12-24T17:05:00Z",
   "country": "South Korea",
   "types": [
    "fire",
@@ -2045,12 +2271,28 @@
     "published": "2026-12-24T14:40:00Z"
    },
    {
+    "title": "Bus accident in Deokneung Tunnel, Namyangju, on Christmas morning… 19 people injured",
+    "title_original": "성탄절 아침 남양주 덕릉터널서 버스 사고…19명 부상",
+    "url": "https://www.seoul.co.kr/news/society/2026/12/25/20261225500105",
+    "outlet": "서울신문",
+    "lang": "ko",
+    "published": "2026-12-24T15:58:00Z"
+   },
+   {
     "title": "In Namyangju, Gyeonggi Province, a bus crashed into a tunnel wall... 19 people seriously injured.",
     "title_original": "경기 남양주에서 버스가 터널 벽 들이받아...19명 중경상",
     "url": "https://www.ytn.co.kr/_ln/0103_202612251222127213",
     "outlet": "YTN",
     "lang": "ko",
     "published": "2026-12-24T16:00:00Z"
+   },
+   {
+    "title": "A single-vehicle accident involving a village bus in Deokneung Tunnel, Namyangju-si… 19 people injured",
+    "title_original": "남양주시 덕릉터널서 마을버스 단독사고…19명 부상",
+    "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045186",
+    "outlet": "기호일보",
+    "lang": "ko",
+    "published": "2026-12-24T17:05:00Z"
    }
   ],
   "feed": "tunnel",
@@ -2155,6 +2397,33 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-23T13:43:48Z",
   "ingested": "2026-12-23T13:43:48Z"
+ },
+ {
+  "id": "t-293",
+  "title": "What should you do if a vehicle catches fire in a tunnel? Two cases show you the right way to do it.",
+  "title_original": "隧道内车辆起火该怎么做？两个案例告诉你正确做法",
+  "url": "https://feng.ifeng.com/c/8z62nz32q5y",
+  "date": "2026-12-23T11:24:00Z",
+  "last_update": "2026-12-23T11:24:00Z",
+  "country": "Hong Kong",
+  "types": [
+   "fire"
+  ],
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "What should you do if a vehicle catches fire in a tunnel? Two cases show you the right way to do it.",
+    "title_original": "隧道内车辆起火该怎么做？两个案例告诉你正确做法",
+    "url": "https://feng.ifeng.com/c/8z62nz32q5y",
+    "outlet": "feng.ifeng.com",
+    "lang": "zh",
+    "published": "2026-12-23T11:24:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-25T07:52:08Z",
+  "ingested": "2026-12-25T07:52:08Z"
  },
  {
   "id": "t-272",
@@ -4388,6 +4657,38 @@
   "ingested": "2026-12-22T16:30:24Z"
  },
  {
+  "id": "e-387",
+  "title": "Tesla Semi I-880 Fire: Reopenings 7 Hours Apart [2026]",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNekZSRjVVZXRpUTc5UTFleENLYV9kdUU1ZU9iV0RuNTZYN3hoUnk3T3JOUFdkWHNyQkpydFBtdk1uOFdMR0F3WWJWVmZjRzRRUkZoajBrZVZnQzJKczBkSFRWYVI0Mm1RQjZScHNUODdOWHdhS0psOFhKeGZwU2R5ay1makdfeW9aclFlVEFybw?oc=5",
+  "date": "2026-12-22T15:30:18Z",
+  "last_update": "2026-12-22T15:30:18Z",
+  "country": "United States",
+  "category": "truck",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Tesla SEMI",
+  "suppression": [
+   "duration: 7 Hours"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Tesla Semi I-880 Fire: Reopenings 7 Hours Apart [2026]",
+    "title_original": "Tesla Semi I-880 Fire: Reopenings 7 Hours Apart [2026]",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNekZSRjVVZXRpUTc5UTFleENLYV9kdUU1ZU9iV0RuNTZYN3hoUnk3T3JOUFdkWHNyQkpydFBtdk1uOFdMR0F3WWJWVmZjRzRRUkZoajBrZVZnQzJKczBkSFRWYVI0Mm1RQjZScHNUODdOWHdhS0psOFhKeGZwU2R5ay1makdfeW9aclFlVEFybw?oc=5",
+    "outlet": "shattered.io",
+    "lang": "en",
+    "published": "2026-12-22T15:30:18Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-25T07:52:08Z",
+  "ingested": "2026-12-25T07:52:08Z"
+ },
+ {
   "id": "t-253",
   "title": "From covering up shoddy construction of the Mapo Tunnel to murder… The 10-year corruption scandal of ‘Crash 2’ is exposed.",
   "title_original": "마부터널 부실공사 숨기려 살인까지…‘크래시2’ 10년 비리 밝혀",
@@ -4496,6 +4797,35 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-23T01:46:34Z",
   "ingested": "2026-12-23T01:46:34Z"
+ },
+ {
+  "id": "e-389",
+  "title": "BYD Loses 255 Cars After Seawater Triggers Massive Fire",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQk54M05IdjhxRzkwNzd6Njd0RG5PLXpFWUh5NUlIbWFSVVU4QWNHaHg2WnROeG9lUmZza2s3T2xHSTh6ZGxjLXAtQm9qUElpcHR2T3NoRlN4UEN5djdGOU1LdGhQZE42NjhrZkk2Z2JjU1pqcUZwNzBGdnBGa1FvMjFhelVPWEJ3ZE5UcVV3?oc=5",
+  "date": "2026-12-22T14:15:00Z",
+  "last_update": "2026-12-22T14:15:00Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "submersion"
+  ],
+  "primary_type": "submersion",
+  "vehicle": "BYD",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "BYD Loses 255 Cars After Seawater Triggers Massive Fire",
+    "title_original": "BYD Loses 255 Cars After Seawater Triggers Massive Fire",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQk54M05IdjhxRzkwNzd6Njd0RG5PLXpFWUh5NUlIbWFSVVU4QWNHaHg2WnROeG9lUmZza2s3T2xHSTh6ZGxjLXAtQm9qUElpcHR2T3NoRlN4UEN5djdGOU1LdGhQZE42NjhrZkk2Z2JjU1pqcUZwNzBGdnBGa1FvMjFhelVPWEJ3ZE5UcVV3?oc=5",
+    "outlet": "Autoblog",
+    "lang": "en",
+    "published": "2026-12-22T14:15:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-25T07:52:08Z",
+  "ingested": "2026-12-25T07:52:08Z"
  },
  {
   "id": "x-6df8124638900437",
@@ -5279,6 +5609,35 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-23T09:31:54Z"
+ },
+ {
+  "id": "e-391",
+  "title": "畫面曝！代駕開特斯拉突「暴衝撞牆」起火 車主坐副駕慘死",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWGdIeUJ1LWIwVmJILXJnMnNjWmpQd0RKSWZyTktwVEJzSWkySlg1NFNNemZ5dHllV3N4SG40Tk5ETjdwd1RzeGxLUEQ2YmhSTVZVWVRCYjZCR1VIMjhOeHpjX2pnY04ydllWY2Z5SnFQRUcyaWhYajYzSURRMmNwQXBPMjZlbVItMS1XeHQ4U1NtT0V1VVV0VmVDNE00eFJ5cG5HY19RSkxEVmNY0gFLQVVfeXFMTVg0LTlaVXhXR3JGZGVITlo0ZUV4WXM0YS1rOGp4bEptOTFBNkFqWVE0dG00d0tWZFByRHFwbEFIQnM1VFZnNUtmbkUw?oc=5",
+  "date": "2026-12-22T10:05:25Z",
+  "last_update": "2026-12-22T10:05:25Z",
+  "country": "Taiwan",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Tesla",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "畫面曝！代駕開特斯拉突「暴衝撞牆」起火 車主坐副駕慘死",
+    "title_original": "畫面曝！代駕開特斯拉突「暴衝撞牆」起火 車主坐副駕慘死",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWGdIeUJ1LWIwVmJILXJnMnNjWmpQd0RKSWZyTktwVEJzSWkySlg1NFNNemZ5dHllV3N4SG40Tk5ETjdwd1RzeGxLUEQ2YmhSTVZVWVRCYjZCR1VIMjhOeHpjX2pnY04ydllWY2Z5SnFQRUcyaWhYajYzSURRMmNwQXBPMjZlbVItMS1XeHQ4U1NtT0V1VVV0VmVDNE00eFJ5cG5HY19RSkxEVmNY0gFLQVVfeXFMTVg0LTlaVXhXR3JGZGVITlo0ZUV4WXM0YS1rOGp4bEptOTFBNkFqWVE0dG00d0tWZFByRHFwbEFIQnM1VFZnNUtmbkUw?oc=5",
+    "outlet": "三立新聞",
+    "lang": "zh",
+    "published": "2026-12-22T10:05:25Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-25T07:52:08Z",
+  "ingested": "2026-12-25T07:52:08Z"
  },
  {
   "id": "x-e9243cb05f392750",
