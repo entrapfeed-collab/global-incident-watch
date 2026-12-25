@@ -148,6 +148,35 @@
   "ingested": "2026-12-25T11:23:21Z"
  },
  {
+  "id": "t-301",
+  "title": "Two more tankers hit mines in the Strait of Hormuz, causing a fire: Iran",
+  "title_original": "होर्मुज में बारूदी सुरंगों से टकराए दो और टैंकर, लगी आग : ईरान",
+  "url": "https://www.msn.com/hi-in/science/botany/%E0%A4%B9-%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A5%81%E0%A4%9C-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%AC-%E0%A4%B0%E0%A5%82%E0%A4%A6-%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%82%E0%A4%97-%E0%A4%82-%E0%A4%B8%E0%A5%87-%E0%A4%9F%E0%A4%95%E0%A4%B0-%E0%A4%8F-%E0%A4%A6-%E0%A4%94%E0%A4%B0-%E0%A4%9F%E0%A5%88%E0%A4%82%E0%A4%95%E0%A4%B0-%E0%A4%B2%E0%A4%97-%E0%A4%86%E0%A4%97-%E0%A4%88%E0%A4%B0-%E0%A4%A8/ar-AA2kkz9L",
+  "date": "2026-12-25T07:01:15Z",
+  "last_update": "2026-12-25T07:01:15Z",
+  "country": "Iran",
+  "types": [
+   "fire",
+   "hazmat",
+   "crash"
+  ],
+  "lang": "hi",
+  "sources": [
+   {
+    "title": "Two more tankers hit mines in the Strait of Hormuz, causing a fire: Iran",
+    "title_original": "होर्मुज में बारूदी सुरंगों से टकराए दो और टैंकर, लगी आग : ईरान",
+    "url": "https://www.msn.com/hi-in/science/botany/%E0%A4%B9-%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A5%81%E0%A4%9C-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%AC-%E0%A4%B0%E0%A5%82%E0%A4%A6-%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%82%E0%A4%97-%E0%A4%82-%E0%A4%B8%E0%A5%87-%E0%A4%9F%E0%A4%95%E0%A4%B0-%E0%A4%8F-%E0%A4%A6-%E0%A4%94%E0%A4%B0-%E0%A4%9F%E0%A5%88%E0%A4%82%E0%A4%95%E0%A4%B0-%E0%A4%B2%E0%A4%97-%E0%A4%86%E0%A4%97-%E0%A4%88%E0%A4%B0-%E0%A4%A8/ar-AA2kkz9L",
+    "outlet": "हिन्दुस्तान on MSN",
+    "lang": "hi",
+    "published": "2026-12-25T07:01:15Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-25T16:23:30Z",
+  "ingested": "2026-12-25T16:23:30Z"
+ },
+ {
   "id": "e-392",
   "title": "Elazığ'da elektrikli araç alev alev yandı",
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORkxKSzFjNEYwU1M5VW1fcnFySENlVGNINHZqbHNQZ2ZUa3VmMUgyRDhCTjFwQVFDVi1BdHJoN2l0Y1BRdnRKYTd1bnhJZVdjdUpuZFBYdlV2TlZCV0FRc0RycGhBcFpVUU5tZjRIaHhxTmU5Vk90U0dSWWE1eUR4VVpGR3VwOVVsZHRadzB3?oc=5",
@@ -568,6 +597,36 @@
   "ingested": "2026-12-25T07:52:08Z"
  },
  {
+  "id": "t-300",
+  "title": "Baisha and Danzhou Jointly Conduct Fire Emergency Rescue Drill for Yingge Ridge Tunnel",
+  "title_original": "白沙联合儋州开展鹦哥岭隧道消防应急救援演练",
+  "url": "https://finance.sina.com.cn/wm/2026-12-25/doc-inkfiztf7065334.shtml",
+  "date": "2026-12-24T21:22:00Z",
+  "last_update": "2026-12-24T21:22:00Z",
+  "country": "China",
+  "tunnel": "Yingge Ridge Tunnel",
+  "types": [
+   "fire",
+   "crash",
+   "drill"
+  ],
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "Baisha and Danzhou Jointly Conduct Fire Emergency Rescue Drill for Yingge Ridge Tunnel",
+    "title_original": "白沙联合儋州开展鹦哥岭隧道消防应急救援演练",
+    "url": "https://finance.sina.com.cn/wm/2026-12-25/doc-inkfiztf7065334.shtml",
+    "outlet": "新浪财经",
+    "lang": "zh",
+    "published": "2026-12-24T21:22:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-25T16:23:30Z",
+  "ingested": "2026-12-25T16:23:30Z"
+ },
+ {
   "id": "t-297",
   "title": "Xiaojin Highway Maintenance Center Conducts Tunnel Fire Emergency Drill",
   "title_original": "小金公路养护中心开展隧道火灾应急演练",
@@ -924,6 +983,33 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-25T10:27:41Z",
   "ingested": "2026-12-25T10:27:41Z"
+ },
+ {
+  "id": "t-299",
+  "title": "\"slbc-tunnel-collapse\"",
+  "url": "https://telanganatoday.com/tag/slbc-tunnel-collapse",
+  "date": "2026-12-24T16:00:00Z",
+  "last_update": "2026-12-24T16:00:00Z",
+  "country": "India",
+  "tunnel": "Get SLBC Tunnel",
+  "types": [
+   "collapse"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "\"slbc-tunnel-collapse\"",
+    "title_original": "\"slbc-tunnel-collapse\"",
+    "url": "https://telanganatoday.com/tag/slbc-tunnel-collapse",
+    "outlet": "Telangana Today",
+    "lang": "en",
+    "published": "2026-12-24T16:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-25T16:23:30Z",
+  "ingested": "2026-12-25T16:23:30Z"
  },
  {
   "id": "e-379",
@@ -3252,6 +3338,38 @@
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-23T18:25:48Z",
   "lang": "de"
+ },
+ {
+  "id": "x-ed07afb7b40771be",
+  "title": ": Serious accident on the L424 near Sulz",
+  "summary": "The rescue workers were alerted to an accident between Sulz and Aistaig on Wednesday around 4:20 p.m. According to initial reports, one person was trapped: police and fire brigade were on duty.",
+  "url": "https://www.swp.de/lokales/horb/feuerwehr-ist-alarmiert-schwerer-unfall-auf-der-l424-bei-sulz-person-eingeklemmt-79893235.html",
+  "date": "2026-12-23T08:48:00Z",
+  "first_seen": "2026-12-25T15:49:34Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://cdn.swp.de/2026/12/23/1ecee961-1771-4d1b-9c7f-4c33498cd1fc.jpg?width=1200&crop=3000%2C1687%2C0%2C158&format=webp&token=89d1f19cf76f3981dd14be46c19cfd6b6207581b6c14ffa2b59686ff9c753776",
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": ": Serious accident on the L424 near Sulz",
+    "url": "https://www.swp.de/lokales/horb/feuerwehr-ist-alarmiert-schwerer-unfall-auf-der-l424-bei-sulz-person-eingeklemmt-79893235.html",
+    "outlet": "Südwest Presse",
+    "lang": "de",
+    "published": "2026-12-23T08:48:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-25T16:23:30Z"
  },
  {
   "id": "x-aa7a0aac0ba7aa43",
