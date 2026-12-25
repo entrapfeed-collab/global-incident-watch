@@ -1055,6 +1055,37 @@
   "ingested": "2026-12-24T07:50:52Z"
  },
  {
+  "id": "x-38d365c536ed2a88",
+  "title": "Northern Arizona Fire District Receives $40,546 Highway Safety Grant to Enhance Vehicle Extrication and Emergency Medical Response",
+  "summary": "Northern Arizona Fire District Receives $40,546 Highway Safety Grant to Enhance Vehicle Extrication and Emergency Medical Response The Bee",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZWlEYmRZQjltT3JGRDRfMDJaSUdnNlhwSlBPb1R3bXRMenlnRTZjUUZtbXNRNnotM1dZMFR6ZzF1cUY3UHQ1NWtxeE95SUFBWDRBSldlRmJ1bWhoQkM3VC0tNVdXUGp0UmVyeUpobWVCN0hzZEJhc3ZROF9aYUtvX0hoVmRjdzdEdWI0NWVzakdTTDZPSFlDbEJpb3pnc0NBdk4yeld4b1lDTDNIbm81ZW1CTjNLaFpHbV9CMjJhS2dxRm10WTJTVHcxNWo3SDN3RWVVRXdCOEF1cEdXUmxJX2k4bVFNY2pLdko1MnJ0RlRNRVZKVDc2RXRB?oc=5",
+  "date": "2026-12-24T01:49:34Z",
+  "first_seen": "2026-12-25T05:00:19Z",
+  "country": "United Kingdom",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extrication",
+   "fire district"
+  ],
+  "lang": "en",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Northern Arizona Fire District Receives $40,546 Highway Safety Grant to Enhance Vehicle Extrication and Emergency Medical Response",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZWlEYmRZQjltT3JGRDRfMDJaSUdnNlhwSlBPb1R3bXRMenlnRTZjUUZtbXNRNnotM1dZMFR6ZzF1cUY3UHQ1NWtxeE95SUFBWDRBSldlRmJ1bWhoQkM3VC0tNVdXUGp0UmVyeUpobWVCN0hzZEJhc3ZROF9aYUtvX0hoVmRjdzdEdWI0NWVzakdTTDZPSFlDbEJpb3pnc0NBdk4yeld4b1lDTDNIbm81ZW1CTjNLaFpHbV9CMjJhS2dxRm10WTJTVHcxNWo3SDN3RWVVRXdCOEF1cEdXUmxJX2k4bVFNY2pLdko1MnJ0RlRNRVZKVDc2RXRB?oc=5",
+    "outlet": "The Bee",
+    "lang": "en",
+    "published": "2026-12-24T01:49:34Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-25T05:36:12Z"
+ },
+ {
   "id": "t-277",
   "title": "Six injured in collision in Ceuta Tunnel in Porto",
   "title_original": "Seis feridos em colisão no Túnel de Ceuta no Porto",
@@ -13020,13 +13051,14 @@
     "title": "Two-car crash with reported entrapment at Howe and Fair Oaks, Sacramento CA",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNazY1Qzc4OEFydzlYX1A0Wks3Y0RCZmNKdXc2X3ZTZ2FDU3duWExiUlBtdF9RQVFyRVQ2azJZVzJZb0dibldLaXR6aGtFLXRUamZhQjZZT2RRXzEwZ29mUWdJSnhIY1IyaVE3TlBseEsyMnZJZDRZaXNZU3BwcEQ4bTJFdFgwTzFldEtmSXFzRDkyRTNJRW9fZHRXMjd6bEZIQnVHOXY5TmFGeEhJUS1YUkxtekVJVHJsdTFvNjBIdWhEcGtPazh3aTNCc2tXdmV4c1E?oc=5",
     "outlet": "NewsBreak: Local News & Alerts",
-    "lang": null,
+    "lang": "en",
     "published": "2026-12-20T06:57:35Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-25T04:37:35Z"
+  "ingested": "2026-12-25T04:37:35Z",
+  "lang": "en"
  },
  {
   "id": "x-5156ac4921aff571",
