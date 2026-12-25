@@ -46,6 +46,37 @@
   "ingested": "2026-12-25T19:28:01Z"
  },
  {
+  "id": "x-fd7a131e6fc25762",
+  "title": "Woman Extricated Following Christmas Morning Crash in St. Petersburg",
+  "summary": "Woman Extricated Following Christmas Morning Crash in St. Petersburg IONTB",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWHBKQV9MRHRseDBTVW41MHJ0YUFhc0s0MUNoWWYxVmJRWE82akY3c2l2Y0FILS1LN094akZBdWpIOWtDdlF1dXRqWGd3RW9pVGNqU0pSemZRZjBiZk9jdnhtenhFTU45U0lxUXNDR1k0a1A2V2RuckF3dzA1VTRWaHpiRTNWRVlLZVMwenBOZw?oc=5",
+  "date": "2026-12-25T15:41:32Z",
+  "first_seen": "2026-12-25T19:46:57Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "lang": "en",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Woman Extricated Following Christmas Morning Crash in St. Petersburg",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWHBKQV9MRHRseDBTVW41MHJ0YUFhc0s0MUNoWWYxVmJRWE82akY3c2l2Y0FILS1LN094akZBdWpIOWtDdlF1dXRqWGd3RW9pVGNqU0pSemZRZjBiZk9jdnhtenhFTU45U0lxUXNDR1k0a1A2V2RuckF3dzA1VTRWaHpiRTNWRVlLZVMwenBOZw?oc=5",
+    "outlet": "IONTB",
+    "lang": "en",
+    "published": "2026-12-25T15:41:32Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-25T20:18:29Z"
+ },
+ {
   "id": "e-402",
   "title": "Le modèle est vendu plus de 67 000 euros : Alpine demande aux propriétaires d'A390 de ne plus utiliser leur véhicule électrique à cause d'un risque d'incendie",
   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQM2JDTVcxS2VkTlFCSWlwbXc1ckRCdXVab0xnaGQxWVo2NnFpNTZwek9MVWlxLTFwTF9OMHJlOVlpU0dRSHVtVHYtZk1TNFNMNGd4UFltR2dfOUFUdXl6UWRobjRySE1MNWlRYWk1VE5LeU14czJNYXIyb0NnUmw0MWhFb2lqelRkWkRZRTNmNjhCajh4OUJoTEdXckZidm1jdlFNTTNNQUNaQ2lLZ0pXX1gwcXFYQV9zRUZYOXE3d3VXQXR5dE1RamtnM1Zqcm5YcThKcERSZTZ3OEZpZkNwb0JxSnF3S0FNS0E2YlVSUmEtU1FUZkVLb3hmYTNqdlpZdEpmWVo2Y19OUGdiVmNQTWR6RWZHRUphX1JCUjczUXY2c1NNY3luRWstTnphdkFLUkZIbw?oc=5",
@@ -705,6 +736,37 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-25T07:52:08Z",
   "ingested": "2026-12-25T07:52:08Z"
+ },
+ {
+  "id": "x-c8f76fd6281abb34",
+  "title": "1 person trapped inside their vehicle following canal crash, Florence County Fire Rescue says",
+  "summary": "1 person trapped inside their vehicle following canal crash, Florence County Fire Rescue says WBTW",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMkJoNlBmS0h0QUJjRlY0QVhJTEdybG92cUdzMmRSNnI2dDR4U0M5X08xak5ENnJMeHVlY0dxNXBNbnRxMVVuS3Y3MVZfQ0Y5UGdyNWFtaEFwd0tYaEpocWR0djBienNCVVFWcVBWSGFDOU1VdVZidXRVOC1mTl80QWk4djJOalRhR3Ffdk9Gdld5ajh5WHdCclByd3QzLUFvVEJmZ1JiOUxzUHJOalJqYmIya21scE92WHNHTHBuM25iMzVoQkJEdmRIajZlTDNpbEdSNk9sWldlT1nSAeABQVVfeXFMTkhLMF80WDV1OHVLM3o2aXVNNG5qR3lFYWpXQWlhNWVKQVhiY3RWMTJqOE90eUdZRENDZlVGMjFOZWtmc040NnBLcERhMDZyQTJpWm5pZDJuNHZOY2thd1VYMGlkLXp1c1QydDhBLXdFU1ZHRVlCRFQycXJlT2drMEUxaFdaLWx0Rl9OMVczcFd5Q1VidEFMRFNlbUJUazBkUHQwbklOOWpCOGdVbWFBZ2EzOEpPTWR6NEpnZjIwUUQ5NE5kdzZhTWpCNXpQM0FMQ2Mwc3ZJeGZscjNhZzBkVEE?oc=5",
+  "date": "2026-12-24T21:53:08Z",
+  "first_seen": "2026-12-25T19:46:57Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "fire rescue",
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 8,
+  "sources": [
+   {
+    "title": "1 person trapped inside their vehicle following canal crash, Florence County Fire Rescue says",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMkJoNlBmS0h0QUJjRlY0QVhJTEdybG92cUdzMmRSNnI2dDR4U0M5X08xak5ENnJMeHVlY0dxNXBNbnRxMVVuS3Y3MVZfQ0Y5UGdyNWFtaEFwd0tYaEpocWR0djBienNCVVFWcVBWSGFDOU1VdVZidXRVOC1mTl80QWk4djJOalRhR3Ffdk9Gdld5ajh5WHdCclByd3QzLUFvVEJmZ1JiOUxzUHJOalJqYmIya21scE92WHNHTHBuM25iMzVoQkJEdmRIajZlTDNpbEdSNk9sWldlT1nSAeABQVVfeXFMTkhLMF80WDV1OHVLM3o2aXVNNG5qR3lFYWpXQWlhNWVKQVhiY3RWMTJqOE90eUdZRENDZlVGMjFOZWtmc040NnBLcERhMDZyQTJpWm5pZDJuNHZOY2thd1VYMGlkLXp1c1QydDhBLXdFU1ZHRVlCRFQycXJlT2drMEUxaFdaLWx0Rl9OMVczcFd5Q1VidEFMRFNlbUJUazBkUHQwbklOOWpCOGdVbWFBZ2EzOEpPTWR6NEpnZjIwUUQ5NE5kdzZhTWpCNXpQM0FMQ2Mwc3ZJeGZscjNhZzBkVEE?oc=5",
+    "outlet": "WBTW",
+    "lang": "en",
+    "published": "2026-12-24T21:53:08Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-25T20:18:29Z"
  },
  {
   "id": "t-300",
@@ -4356,6 +4418,37 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-23T10:30:09Z",
   "ingested": "2026-12-23T10:30:09Z"
+ },
+ {
+  "id": "x-cccfbd16ce556dab",
+  "title": "27-year-old driver extricated, hospitalized after SUV veers left, rolls onto its side on bridge in Gurnee",
+  "summary": "27-year-old driver extricated, hospitalized after SUV veers left, rolls onto its side on bridge in Gurnee Lake and McHenry County Scanner",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb2lzREhtVjhOTm9jMjFHaXZKWVlGVWtucGQ0aDdhWkJwckJ2NGNEblJjaWc1Rm5ibTRfV0czX3hhbzVIemJGTnQwc1ZlWWFZUFJsZUt3T21sZzYwYWZzZThSWUZMU1d6d3cwR0dMVG9yNXdjbWlERE9ueVUzUmxKRXJXT3ZCN3p4MXBDUVdkb0REa21BUk5JdWUyRDN4Z2haRm45VWF3c3pUVXlJOFRKQnhrNzF1SGVXdlpBMTJQQTgxT2E4OTljN19uTWJoQm92N0V5SFBOMHdyREl4a3hVUFNDb2k?oc=5",
+  "date": "2026-12-23T00:30:00Z",
+  "first_seen": "2026-12-25T19:46:57Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "lang": "en",
+  "score": 9,
+  "sources": [
+   {
+    "title": "27-year-old driver extricated, hospitalized after SUV veers left, rolls onto its side on bridge in Gurnee",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb2lzREhtVjhOTm9jMjFHaXZKWVlGVWtucGQ0aDdhWkJwckJ2NGNEblJjaWc1Rm5ibTRfV0czX3hhbzVIemJGTnQwc1ZlWWFZUFJsZUt3T21sZzYwYWZzZThSWUZMU1d6d3cwR0dMVG9yNXdjbWlERE9ueVUzUmxKRXJXT3ZCN3p4MXBDUVdkb0REa21BUk5JdWUyRDN4Z2haRm45VWF3c3pUVXlJOFRKQnhrNzF1SGVXdlpBMTJQQTgxT2E4OTljN19uTWJoQm92N0V5SFBOMHdyREl4a3hVUFNDb2k?oc=5",
+    "outlet": "Lake and McHenry County Scanner",
+    "lang": "en",
+    "published": "2026-12-23T00:30:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-25T20:18:29Z"
  },
  {
   "id": "x-4b59c7adfaff55ce",
