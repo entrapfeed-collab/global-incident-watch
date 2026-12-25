@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-25T11:23:21Z",
- "added": 2,
- "updated": 2,
+ "generated": "2026-12-25T12:20:28Z",
+ "added": 0,
+ "updated": 200,
  "archive_total": 1088,
  "sources": [
   {
@@ -11,7 +11,7 @@
    "records": 200,
    "scraper_generated": null,
    "repo": "https://github.com/entrapfeed-collab/entrapment-feed",
-   "from": "https://raw.githubusercontent.com/entrapfeed-collab/entrapment-feed/main/data/items.json"
+   "from": "https://entrapfeed-collab.github.io/entrapment-feed/feed.json"
   },
   {
    "name": "Tunnel Incident Monitor",
@@ -29,7 +29,7 @@
    "records": 261,
    "scraper_generated": "2026-12-25T07:28:10Z",
    "repo": "https://github.com/entrapfeed-collab/ev-incident-monitor",
-   "from": "https://raw.githubusercontent.com/entrapfeed-collab/ev-incident-monitor/main/docs/incidents.json"
+   "from": "https://entrapfeed-collab.github.io/ev-incident-monitor/incidents.json"
   }
  ]
 }
