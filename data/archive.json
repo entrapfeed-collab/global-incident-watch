@@ -141,6 +141,70 @@
   "ingested": "2026-12-25T19:28:01Z"
  },
  {
+  "id": "x-e743519bee5652e4",
+  "title": "Driver pinned by overturned vehicle in Suffolk crash",
+  "summary": "Police and firefighters were called to the 1000 block of Cherry Grove N. where they found the vehicle on its side, and the occupant ejected and trapped underneath.",
+  "url": "https://www.13newsnow.com/article/news/local/mycity/suffolk/driver-pinned-overturned-vehicle-crash-suffolk-va/291-c1dbd8e3-022b-49dd-9073-66935e42328a",
+  "date": "2026-12-25T13:35:00Z",
+  "first_seen": "2026-12-25T21:42:46Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "firefighters",
+   "pinned",
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 13,
+  "sources": [
+   {
+    "title": "Driver pinned by overturned vehicle in Suffolk crash",
+    "url": "https://www.13newsnow.com/article/news/local/mycity/suffolk/driver-pinned-overturned-vehicle-crash-suffolk-va/291-c1dbd8e3-022b-49dd-9073-66935e42328a",
+    "outlet": "13NEWSNOW.com",
+    "lang": "en",
+    "published": "2026-12-25T13:35:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-25T22:20:27Z"
+ },
+ {
+  "id": "x-313d14a45168918c",
+  "title": "Person seriously injured after being pinned by car: SFR",
+  "summary": "A person was seriously injured after they were pinned under a car on Friday, according to Suffolk Fire & Rescue.",
+  "url": "https://www.wtkr.com/news/in-the-community/suffolk/person-seriously-injured-after-being-pinned-by-car-sfr",
+  "date": "2026-12-25T12:40:00Z",
+  "first_seen": "2026-12-25T21:42:46Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "fire & rescue",
+   "pinned"
+  ],
+  "image": "https://ewscripps.brightspotcdn.com/dims4/default/db243ad/2147483647/strip/true/crop/423x222+0+73/resize/1200x630!/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2Fe3%2F57%2F4e1a36484dedae207abadf4f1248%2Fcar4.jpg",
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Person seriously injured after being pinned by car: SFR",
+    "url": "https://www.wtkr.com/news/in-the-community/suffolk/person-seriously-injured-after-being-pinned-by-car-sfr",
+    "outlet": "News 3 WTKR Norfolk",
+    "lang": "en",
+    "published": "2026-12-25T12:40:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-25T22:20:27Z"
+ },
+ {
   "id": "x-38fde31ac2ace9ce",
   "title": "Irvine: Woman Cut From Car Following Rollover Crash",
   "summary": "Irvine: Woman Cut From Car Following Rollover Crash County News Service",
@@ -533,6 +597,37 @@
   "ingested": "2026-12-25T10:27:41Z"
  },
  {
+  "id": "x-a6dd9a094c3c47ee",
+  "title": "Suffolk Driver Pinned Under Overturned Car, Airlifted With Serious Injuries",
+  "summary": "A Suffolk crash left one driver pinned under their own car on Christmas morning. Crews freed them in under 30 minutes.",
+  "url": "https://hoodline.com/2026/12/suffolk-driver-pinned-under-overturned-car-airlifted-with-serious-injuries/",
+  "date": "2026-12-25T02:30:00Z",
+  "first_seen": "2026-12-25T21:42:43Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "pinned"
+  ],
+  "image": "https://img.hoodline.com/2026/12/suffolk-driver-pinned-under-overturned-car-airlifted-with-serious-injuries.webp",
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Suffolk Driver Pinned Under Overturned Car, Airlifted With Serious Injuries",
+    "url": "https://hoodline.com/2026/12/suffolk-driver-pinned-under-overturned-car-airlifted-with-serious-injuries/",
+    "outlet": "Hoodline",
+    "lang": "en",
+    "published": "2026-12-25T02:30:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-25T22:20:27Z"
+ },
+ {
   "id": "x-8ce3dcf4b60c7e30",
   "title": "Person freed by firefighters after four-vehicle A63 crash",
   "summary": "A person was trapped and had to be freed by firefighters when four vehicles were involved in a collision late on Christmas Eve.",
@@ -653,6 +748,37 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-25T03:31:04Z"
+ },
+ {
+  "id": "x-05269cc0a56f5983",
+  "title": "Eventful Christmas for firefighters in the VHP Zone",
+  "summary": "While many celebrated Christmas with family, the firefighters of the Vesdre, Hoëgne & Plateau Zone were not idle: two fires and an extrication accident mobilized emergency services in recent ...",
+  "url": "https://www.vedia.be/info/noel-mouvemente-pour-les-pompiers-de-la-zone-vhp/215632",
+  "date": "2026-12-25T00:05:00Z",
+  "first_seen": "2026-12-25T21:43:00Z",
+  "country": "Belgium",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "désincarcér",
+   "pompiers"
+  ],
+  "lang": "fr",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Eventful Christmas for firefighters in the VHP Zone",
+    "url": "https://www.vedia.be/info/noel-mouvemente-pour-les-pompiers-de-la-zone-vhp/215632",
+    "outlet": "Vedia",
+    "lang": "fr",
+    "published": "2026-12-25T00:05:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-25T22:20:27Z"
  },
  {
   "id": "t-294",
