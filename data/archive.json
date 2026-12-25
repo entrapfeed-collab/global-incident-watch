@@ -722,6 +722,37 @@
   "ingested": "2026-12-25T07:52:08Z"
  },
  {
+  "id": "x-2f7bed383cadf059",
+  "title": "Alarm in the middle of Christmas night: accident on the Pyhrnautobahn",
+  "summary": "A traffic accident on the Pyhrnautobahn (A9) kept emergency services busy on the night of Christmas Day. Initially there was suspicion that people could be trapped in a vehicle.",
+  "url": "https://www.5min.at/steiermark/5202612251737/alarm-mitten-in-der-weihnachtsnacht-unfall-auf-der-pyhrnautobahn/",
+  "date": "2026-12-24T19:37:00Z",
+  "first_seen": "2026-12-25T16:48:49Z",
+  "country": "Austria",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "image": "https://www.5min.at/wp-content/uploads/ogimages/771431.jpg?v=ea8eef7a00a18bfbc6f6b566dea9dedf",
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Alarm in the middle of Christmas night: accident on the Pyhrnautobahn",
+    "url": "https://www.5min.at/steiermark/5202612251737/alarm-mitten-in-der-weihnachtsnacht-unfall-auf-der-pyhrnautobahn/",
+    "outlet": "5 Minuten",
+    "lang": "de",
+    "published": "2026-12-24T19:37:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-25T17:23:13Z"
+ },
+ {
   "id": "e-380",
   "title": "Electric Jaguar Fire Destroys Grandmother's Harrogate Home",
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mYjZJUENHbGlKVmk2UExwQ1Y2dU1vaHhsTUlGdkE4MHJGbHRuVVEySUJ1aHBxZXFCaldlTm9KQ1VMcC00a1RkekY0REFLNVNKNW1TcEljWXF0OWNQS0FoMUc0cm9kcDVFU3c?oc=5",
@@ -15665,6 +15696,37 @@
   "ingested": "2026-12-20T13:31:40Z"
  },
  {
+  "id": "x-119de74e2301e8f4",
+  "title": "Car hits a pole in Paluzza. Stuck driver freed by police",
+  "summary": "Car hits a pole in Paluzza. Trapped driver freed by RaiNews police",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWGktdkxhdzNNNGp3SlVxbklFMmU3bXp4X0hXTFFDR2YxLXhiV0ZpWmVmUHh1NEJfNEJpTEZQb1BuSGJxbjF6cXBhM241SVJldmdsRVNFSU02UGtYWjBvU2JseDdIREJjb3VHZDFqTWplY1E1NFBmU0VNa3Z2Y0N0VVZXWHRrbVNPMXp1a2dDbG01U0ZFNkhNdWF0MDFuZnBoUllKcjRZUVRqanFNajNDbWZPZ2JhVDhZbkloTlZVbFlxVXFETmlraUFLNnIzeDhJWUlwRHQtLWpVNHhZa29tOEdNNFlDNDB2M1kwLVA1ZERRMXNt0gH6AUFVX3lxTE1oc3NJajJjc1hpYVNsVi1UQWdGcTEzQWZVQlJyY0ZUaTgwVGRUQm9VYTVZZVhvVlZvQTNBMUNZNG85M2R3eEdLTHkzZTN5TTJWSTB1czJscHJRMlg4RXUyU3FTbmNNQnlValQybjh6YVZpaVNhRk9OOEhtQWFPZEVWSVU4LUtESzY5cWxOeTNLOU9sbTJ2dm5tNHM2b1hvWDZaanhWU0ZjMHlRNXVTUC1xV3o0RDctTTNFaHBzOVU4ZVVxNlpsLW1QTzNZTXJ6RVY0UXN6Q3YweFJ0SGZVVzdMR0hrbmREZGxoRGkwa1hySnVzV1B0Wmdkc2c?oc=5",
+  "date": "2026-12-19T11:08:40Z",
+  "first_seen": "2026-12-19T11:39:57Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat"
+  ],
+  "image": "https://www.rainews.it/cropgd/1200x630/dl/img/2023/12/28/1703791207482_Intervento_vigili_del_fuoco.PNG",
+  "lang": "it",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Car hits a pole in Paluzza. Stuck driver freed by police",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWGktdkxhdzNNNGp3SlVxbklFMmU3bXp4X0hXTFFDR2YxLXhiV0ZpWmVmUHh1NEJfNEJpTEZQb1BuSGJxbjF6cXBhM241SVJldmdsRVNFSU02UGtYWjBvU2JseDdIREJjb3VHZDFqTWplY1E1NFBmU0VNa3Z2Y0N0VVZXWHRrbVNPMXp1a2dDbG01U0ZFNkhNdWF0MDFuZnBoUllKcjRZUVRqanFNajNDbWZPZ2JhVDhZbkloTlZVbFlxVXFETmlraUFLNnIzeDhJWUlwRHQtLWpVNHhZa29tOEdNNFlDNDB2M1kwLVA1ZERRMXNt0gH6AUFVX3lxTE1oc3NJajJjc1hpYVNsVi1UQWdGcTEzQWZVQlJyY0ZUaTgwVGRUQm9VYTVZZVhvVlZvQTNBMUNZNG85M2R3eEdLTHkzZTN5TTJWSTB1czJscHJRMlg4RXUyU3FTbmNNQnlValQybjh6YVZpaVNhRk9OOEhtQWFPZEVWSVU4LUtESzY5cWxOeTNLOU9sbTJ2dm5tNHM2b1hvWDZaanhWU0ZjMHlRNXVTUC1xV3o0RDctTTNFaHBzOVU4ZVVxNlpsLW1QTzNZTXJ6RVY0UXN6Q3YweFJ0SGZVVzdMR0hrbmREZGxoRGkwa1hySnVzV1B0Wmdkc2c?oc=5",
+    "outlet": "RaiNews",
+    "lang": "it",
+    "published": "2026-12-19T11:08:40Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-19T11:57:22Z"
+ },
+ {
   "id": "x-e9b565e463c85a26",
   "title": "Man trapped in car crash in Thalgau, three injured, some seriously",
   "summary": "Serious traffic accident on Friday evening on Fuschler Straße (L227) in Thalgau: Three men between the ages of 23 and 26 were injured, two of them seriously. One person had to be freed from the wreckage by the fire department using hydraulic rescue equipment.",
@@ -16691,39 +16753,6 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-19T04:22:06Z"
- },
- {
-  "id": "x-119de74e2301e8f4",
-  "title": "Car hits a pole in Paluzza. Stuck driver freed by police",
-  "summary": "The accident during the night on the SS52 bis. The Fire Brigade used shears and a spreader and extracted the injured person with the medical staff...",
-  "url": "https://www.rainews.it/tgr/fvg/articoli/2026/12/auto-contro-un-palo-a-paluzza-conducente-incastrato-liberato-dai-vigili--b1060aa7-102b-4414-ad07-e012b6d1f612.html",
-  "date": "2026-12-19T03:19:00Z",
-  "first_seen": "2026-12-19T11:39:57Z",
-  "country": "Italy",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "estratt",
-   "incastrat",
-   "vigili del fuoco"
-  ],
-  "image": "https://www.rainews.it/cropgd/1200x630/dl/img/2023/12/28/1703791207482_Intervento_vigili_del_fuoco.PNG",
-  "lang": "it",
-  "score": 13,
-  "sources": [
-   {
-    "title": "Car hits a pole in Paluzza. Stuck driver freed by police",
-    "url": "https://www.rainews.it/tgr/fvg/articoli/2026/12/auto-contro-un-palo-a-paluzza-conducente-incastrato-liberato-dai-vigili--b1060aa7-102b-4414-ad07-e012b6d1f612.html",
-    "outlet": "RaiNews",
-    "lang": "it",
-    "published": "2026-12-19T03:19:00Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-19T11:57:22Z"
  },
  {
   "id": "x-981948b5fe24fac0",
