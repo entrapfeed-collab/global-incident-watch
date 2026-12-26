@@ -265,6 +265,34 @@
   "ingested": "2026-12-25T13:38:03Z"
  },
  {
+  "id": "t-302",
+  "title": "At the entrance of the Charyeong Tunnel, a passenger car skidded on an icy road and collided with a structure.",
+  "title_original": "차령터널 입구서 승용차 눈길에 미끄러져 구조물 충돌",
+  "url": "https://news.jkn.co.kr/post/1197368",
+  "date": "2026-12-25T11:52:00Z",
+  "last_update": "2026-12-25T11:52:00Z",
+  "country": "South Korea",
+  "tunnel": "Charyeong Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "At the entrance of the Charyeong Tunnel, a passenger car skidded on an icy road and collided with a structure.",
+    "title_original": "차령터널 입구서 승용차 눈길에 미끄러져 구조물 충돌",
+    "url": "https://news.jkn.co.kr/post/1197368",
+    "outlet": "재경일보",
+    "lang": "ko",
+    "published": "2026-12-25T11:52:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-26T01:43:18Z",
+  "ingested": "2026-12-26T01:43:18Z"
+ },
+ {
   "id": "e-396",
   "title": "寧夏高速貨車起火 4大學生保住8新能源車 其中3人曾送校友奔喪",
   "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxNMnE2dVVndUU3Z2l3anlxQVdYVzloSHBNdWpkbGxNbTA2NEZvbDF3REYyLU0xOXZwTEpySHFncE9LVkEyYVRhQndvcUhsNkkyeUlrZ01ETXB2RFhGMjJnUFRxQkowUERfLS01elh0TkY0SkNLX1BWS1hZYWlCZ0JEOEdOYXphQUM1WkdVN0NXWlZkczMtTWJPaUFqVzR3b1ZmZjU0Q3ZOaHZXRHdTTjJaQVo1XzdpWFdCY2QyVVMwUTF1VTVJOVNwanZScjFTelUtLUhlckMyYkE1X0tFLXZSVEdQNm4wM3U3UmJfQ0FFWWktT19za1E0Mm56QXFiX2JfX3h2Rld6OG9tLXNCMzRyVXZ3NUxHanMteGFWeDdkanRKT2NVenc4bGdQbzZqSFFhWmFNSGJrMGZfLVdFYWwwRHdmdm5RV19NaUxBWEJFSHh0Yld2M1JoQTBSbzhqQ1hkOGktUnpEcGhrUU9oT3lMN09yOUVMT2JUWDZFTFlEaEVLU0JFMmxISGdGa2I5NEJoTkVmemxlcUlOYlU1UDQ5ODg4eHFyMFd4OWdHek95QnpGQXJF?oc=5",
@@ -843,7 +871,7 @@
   "title_original": "長野の「新和田トンネル」が一時通行止めに スタックと事故が発生 ...",
   "url": "https://news.yahoo.co.jp/articles/9f77b25348fd8467a367392d334084f797a52ef8",
   "date": "2026-12-24T23:29:00Z",
-  "last_update": "2026-12-24T23:29:00Z",
+  "last_update": "2026-12-25T15:25:00Z",
   "country": "Japan",
   "tunnel": "Shin-Wada Tunnel",
   "types": [
@@ -858,6 +886,14 @@
     "outlet": "Yahoo!ニュース",
     "lang": "ja",
     "published": "2026-12-24T23:29:00Z"
+   },
+   {
+    "title": "Snow accident closes Shin-Wada Tunnel in Nagano",
+    "title_original": "Acidente com neve fecha túnel Shin-Wada em Nagano",
+    "url": "https://alternativa.co.jp/noticias/japao/203827/acidente-com-neve-fecha-tunel-shin-wada-em-nagano/",
+    "outlet": "alternativa",
+    "lang": "pt",
+    "published": "2026-12-25T15:25:00Z"
    }
   ],
   "feed": "tunnel",
@@ -1887,6 +1923,34 @@
   "ingested": "2026-12-24T13:42:19Z"
  },
  {
+  "id": "e-407",
+  "title": "Hong Kong warns SAIC EV taxi drivers after \"phantom acceleration\" causes fatal crash",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd1NPM296LVJjU1JsRlA2OHlrSHZqSWxwOTM5cHQxV2YyTi1ZdmxiS3UtcHFrVkFDb00wZkMxWi1jREZRcF9sSEk2b2wyRkljdXpkLTVKTmNaWlhyeHFfVmdCRDdjVEpoc1RiUXl5bTg4T3RhekRFcmNOaXl1ZVFlZjI1cUd5Tm5iN0gzUGZoT1NNNVpMNk1lZnJKcXFyeGxIY09rcHdNdWJVUkNzLUY1TW9GLTlObWVZZnV3?oc=5",
+  "date": "2026-12-24T08:26:00Z",
+  "last_update": "2026-12-24T08:26:00Z",
+  "country": "Hong Kong",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Hong Kong warns SAIC EV taxi drivers after \"phantom acceleration\" causes fatal crash",
+    "title_original": "Hong Kong warns SAIC EV taxi drivers after \"phantom acceleration\" causes fatal crash",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd1NPM296LVJjU1JsRlA2OHlrSHZqSWxwOTM5cHQxV2YyTi1ZdmxiS3UtcHFrVkFDb00wZkMxWi1jREZRcF9sSEk2b2wyRkljdXpkLTVKTmNaWlhyeHFfVmdCRDdjVEpoc1RiUXl5bTg4T3RhekRFcmNOaXl1ZVFlZjI1cUd5Tm5iN0gzUGZoT1NNNVpMNk1lZnJKcXFyeGxIY09rcHdNdWJVUkNzLUY1TW9GLTlObWVZZnV3?oc=5",
+    "outlet": "CarNewsChina.com",
+    "lang": "en",
+    "published": "2026-12-24T08:26:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-26T01:43:18Z",
+  "ingested": "2026-12-26T01:43:18Z"
+ },
+ {
   "id": "x-b57b5464933faf10",
   "title": "Huntley Car Plunges Into Creek Near Rail Tracks, Trapping Two Inside",
   "summary": "Two people were trapped inside a vehicle Wednesday night after it went down an embankment and landed in a creek near Kreutzer Road and the railroad tracks in Huntley. Firefighters freed both occupants ...",
@@ -1917,6 +1981,64 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-24T18:18:26Z"
+ },
+ {
+  "id": "e-403",
+  "title": "Christmas Morning Fire Destroys Tesla, Shed on El Sueno Road",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPalBfOERxbE5HRTNVX2dna3RLUHl0aGRlUFFDYWNTN1pKUXlEM2pCM2dVLTNsTk9STXJqcTFSdERiUjUzdDVDS1cxS2NWT2pIc3NncV9UWjhlNmc4TXJLN3MxbHZfVmVEZFZod2xOODVsX2FkQldMNnR1emFBUl9zU2FqZ05ORld2R3YyQmU5cWQ?oc=5",
+  "date": "2026-12-24T08:00:00Z",
+  "last_update": "2026-12-24T08:00:00Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Christmas Morning Fire Destroys Tesla, Shed on El Sueno Road",
+    "title_original": "Christmas Morning Fire Destroys Tesla, Shed on El Sueno Road",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPalBfOERxbE5HRTNVX2dna3RLUHl0aGRlUFFDYWNTN1pKUXlEM2pCM2dVLTNsTk9STXJqcTFSdERiUjUzdDVDS1cxS2NWT2pIc3NncV9UWjhlNmc4TXJLN3MxbHZfVmVEZFZod2xOODVsX2FkQldMNnR1emFBUl9zU2FqZ05ORld2R3YyQmU5cWQ?oc=5",
+    "outlet": "edhat",
+    "lang": "en",
+    "published": "2026-12-24T08:00:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-26T01:43:18Z",
+  "ingested": "2026-12-26T01:43:18Z"
+ },
+ {
+  "id": "e-408",
+  "title": "Key facts: Tesla limits Cybercab after crash; targets Europe fleet; Germany clears Emag deal",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQVBfLTFtZXNWZDJ2UTFzTFFGdjZnZXo1QWhRbHNkOERRSGNlczBZV185N2VPYkdRQ2FZNE1ReGY1MW9hdUkwZkp1NnNxS3I1RV84TTEwdjJnMm5XYVNLMFNwb2RITVJPMmhQdEJFaDdFeHlPMi1nMURZdEZzbXMzNTAtVUZPck83eDE2ZURINDlpQ2JSVTBOZkpmeFFoSmU3TWhhQnVHNkJzaDdscEhnaWU0OGNwdzZpaFBKdk11SG9iN0VldTVZV2ZMQjFidFNIelRxS0pyTGxFd2E1NkVRUF9EZzVDZw?oc=5",
+  "date": "2026-12-24T08:00:00Z",
+  "last_update": "2026-12-24T08:00:00Z",
+  "country": "Germany",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Key facts: Tesla limits Cybercab after crash; targets Europe fleet; Germany clears Emag deal",
+    "title_original": "Key facts: Tesla limits Cybercab after crash; targets Europe fleet; Germany clears Emag deal",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQVBfLTFtZXNWZDJ2UTFzTFFGdjZnZXo1QWhRbHNkOERRSGNlczBZV185N2VPYkdRQ2FZNE1ReGY1MW9hdUkwZkp1NnNxS3I1RV84TTEwdjJnMm5XYVNLMFNwb2RITVJPMmhQdEJFaDdFeHlPMi1nMURZdEZzbXMzNTAtVUZPck83eDE2ZURINDlpQ2JSVTBOZkpmeFFoSmU3TWhhQnVHNkJzaDdscEhnaWU0OGNwdzZpaFBKdk11SG9iN0VldTVZV2ZMQjFidFNIelRxS0pyTGxFd2E1NkVRUF9EZzVDZw?oc=5",
+    "outlet": "TradingView",
+    "lang": "en",
+    "published": "2026-12-24T08:00:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-26T01:43:18Z",
+  "ingested": "2026-12-26T01:43:18Z"
  },
  {
   "id": "e-377",
@@ -2667,44 +2789,6 @@
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-23T19:31:29Z"
- },
- {
-  "id": "e-338",
-  "title": "Tesla detected truck 11 seconds before crash that killed Indian American doctor, lawsuit alleges",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ3E1LVZFSFNOV0JHeTJrRjFyb3lmZzk4b21MbmEzclNfSW5tNEJETjR0V0wzSHZIQk11S3VxdEcwUTBIVjZVZ2plZ3lLOVNOMHowLXcwaHdNNVVXd1ZReGQxVlNVSWMySUxhUXFDZF9xSUlhakp3bmt0amd4UFMwWjJWSm4xN3czLXRHUkw1dFRXUDRIcExLYXVrX0NmOE5naHRzUA?oc=5",
-  "date": "2026-12-23T18:14:45Z",
-  "last_update": "2026-12-24T12:44:29Z",
-  "country": "United States",
-  "category": "passenger EV",
-  "types": [
-   "crash (no fire reported)",
-   "follow-up: lawsuit/legal"
-  ],
-  "primary_type": "crash (no fire reported)",
-  "vehicle": "Tesla",
-  "lang": "en",
-  "sources": [
-   {
-    "title": "Tesla detected truck 11 seconds before crash that killed Indian American doctor, lawsuit alleges",
-    "title_original": "Tesla detected truck 11 seconds before crash that killed Indian American doctor, lawsuit alleges",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ3E1LVZFSFNOV0JHeTJrRjFyb3lmZzk4b21MbmEzclNfSW5tNEJETjR0V0wzSHZIQk11S3VxdEcwUTBIVjZVZ2plZ3lLOVNOMHowLXcwaHdNNVVXd1ZReGQxVlNVSWMySUxhUXFDZF9xSUlhakp3bmt0amd4UFMwWjJWSm4xN3czLXRHUkw1dFRXUDRIcExLYXVrX0NmOE5naHRzUA?oc=5",
-    "outlet": "The American Bazaar",
-    "lang": "en",
-    "published": "2026-12-23T18:14:45Z"
-   },
-   {
-    "title": "Family of U.S. doctor killed in crash while using Tesla Autopilot files lawsuit",
-    "title_original": "Family of U.S. doctor killed in crash while using Tesla Autopilot files lawsuit",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX0xzWGN0c1lxTG4yMmhNb3ZmbXByazBTcFNKbnhnS0ZlWnRXa1JLUVRlQ3NmMWFMZU14NTJmRFlsZk5WMkNhNF90dUpCMFM0NndwOU1xTkZhVXNLYkIyaFdRNW4zSVdHb0lrS0ZGLWF6QmRaRmoxWG9qUDBBa0JPa3RxRkNva2JSZHp6elJJVmJFVXJIZGtJSHBCdGl3UF9vMnpSODAzMlp4WDhvYW9qN0N2UExVOFRIc0E?oc=5",
-    "outlet": "CTV News",
-    "lang": "en",
-    "published": "2026-12-24T12:44:29Z"
-   }
-  ],
-  "feed": "ev",
-  "source_name": "EV Incident Monitor",
-  "first_seen": "2026-12-23T19:31:29Z",
   "ingested": "2026-12-23T19:31:29Z"
  },
  {
@@ -4322,6 +4406,68 @@
   "ingested": "2026-12-23T07:50:08Z"
  },
  {
+  "id": "e-338",
+  "title": "Tesla detected truck 11 seconds before crash that killed Indian American doctor, lawsuit alleges",
+  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNc0hxbXhjbmt5dFlKSm5Td2p6ellBcE9OUUVtSDFBeEwyN0N5NW4tQldzYzlHLUphd1JxSWlUVVg1Um1qR1ZVRkVPNW8tY2ZFVzNFSDlnYTg4SE1jMURIY2kyNGZ2eDZsMExWV0NsSWFYQ3lkaWI5d3p1aFp3NzBTQUxOYlBJUzU1ekJ3Zzh6MFN5Vnd5el9DM3FLMmN0T0RLSU9XNE9ZYkxhVnhsM3pDWkYtTWdfWWVEdS1oX3RQY2NIYU5hNmRiOEJTUkJRM3c4aHFESFlQOVF1dlVRLTQzQ0FqUDhrbnJPdk1KRnVFd25DSlF2WF9uOGgxc9IBgAJBVV95cUxPaFE3dWxZd212dnZGTWxGN0NMbWM1d1k1eWFTX2FEQUpJc0wyR1IwellFOUNHSVA2RTBLYk1aV21ZX2UwME10Z0RnZU9RWUEyTHpiMEtCSmY2ZG9oTURremtLRTMtSEJmQTB0amYxUFlTRFJlYWc5VXZreU9ZdWkxVW9fbGRIRGl6QmItYzJubzBVYy1yWUItN083VzFoUEh0bnpUZmhva1UxaFRYekQyTXdwdWpnVFl4NHdIUWFLc1JzRTk4amljU2tVbGMzMHJvVWFubGpGSVBGbDhqNTVENHRqaVltc2NlNmlyMUtkWTlTVkpESjJNMHVBVWNTamo5?oc=5",
+  "date": "2026-12-23T03:01:21Z",
+  "last_update": "2026-12-24T12:44:29Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)",
+   "follow-up: lawsuit/legal"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla SEMI",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Tesla detected truck 11.2 seconds before fatal crash but failed to brake, US doctor's family alleges...",
+    "title_original": "Tesla detected truck 11.2 seconds before fatal crash but failed to brake, US doctor's family alleges...",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNc0hxbXhjbmt5dFlKSm5Td2p6ellBcE9OUUVtSDFBeEwyN0N5NW4tQldzYzlHLUphd1JxSWlUVVg1Um1qR1ZVRkVPNW8tY2ZFVzNFSDlnYTg4SE1jMURIY2kyNGZ2eDZsMExWV0NsSWFYQ3lkaWI5d3p1aFp3NzBTQUxOYlBJUzU1ekJ3Zzh6MFN5Vnd5el9DM3FLMmN0T0RLSU9XNE9ZYkxhVnhsM3pDWkYtTWdfWWVEdS1oX3RQY2NIYU5hNmRiOEJTUkJRM3c4aHFESFlQOVF1dlVRLTQzQ0FqUDhrbnJPdk1KRnVFd25DSlF2WF9uOGgxc9IBgAJBVV95cUxPaFE3dWxZd212dnZGTWxGN0NMbWM1d1k1eWFTX2FEQUpJc0wyR1IwellFOUNHSVA2RTBLYk1aV21ZX2UwME10Z0RnZU9RWUEyTHpiMEtCSmY2ZG9oTURremtLRTMtSEJmQTB0amYxUFlTRFJlYWc5VXZreU9ZdWkxVW9fbGRIRGl6QmItYzJubzBVYy1yWUItN083VzFoUEh0bnpUZmhva1UxaFRYekQyTXdwdWpnVFl4NHdIUWFLc1JzRTk4amljU2tVbGMzMHJvVWFubGpGSVBGbDhqNTVENHRqaVltc2NlNmlyMUtkWTlTVkpESjJNMHVBVWNTamo5?oc=5",
+    "outlet": "Moneycontrol.com",
+    "lang": "en",
+    "published": "2026-12-23T03:01:21Z"
+   },
+   {
+    "title": "Tesla (NASDAQ: TSLA) Faces Lawsuit Over a Fatal Autopilot Crash Into a Crossing Truck",
+    "title_original": "Tesla (NASDAQ: TSLA) Faces Lawsuit Over a Fatal Autopilot Crash Into a Crossing Truck",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQVJBZWVTNHNWSEwxMDlSWUdzX3RNVTJ6akRVSXJSYzNUWlNha3hONklUY3pPcGptQTNWVE9zUm54cmlHQWZzUkRpbzFHbUxhZVJBWjZPa05QejAxbzBXZUFOYjJvU1UwQ1Vud3NZblpWVW5LOFc3LWlZSTdfMW4yWFVma1hVakktc1JQRVo4WEsyVlBhODZHdVdmNjJEbDJFNm1OTDBkeDZ1Tmt4Z0d4dms5Uno4MnhMTzEtaXBIYVhMckE?oc=5",
+    "outlet": "Kalkine India",
+    "lang": "en",
+    "published": "2026-12-23T12:01:00Z"
+   },
+   {
+    "title": "Tesla detected truck 11 seconds before crash that killed Indian American doctor, lawsuit alleges",
+    "title_original": "Tesla detected truck 11 seconds before crash that killed Indian American doctor, lawsuit alleges",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ3E1LVZFSFNOV0JHeTJrRjFyb3lmZzk4b21MbmEzclNfSW5tNEJETjR0V0wzSHZIQk11S3VxdEcwUTBIVjZVZ2plZ3lLOVNOMHowLXcwaHdNNVVXd1ZReGQxVlNVSWMySUxhUXFDZF9xSUlhakp3bmt0amd4UFMwWjJWSm4xN3czLXRHUkw1dFRXUDRIcExLYXVrX0NmOE5naHRzUA?oc=5",
+    "outlet": "The American Bazaar",
+    "lang": "en",
+    "published": "2026-12-23T18:14:45Z"
+   },
+   {
+    "title": "Tesla Faces Another Fatal Accident Lawsuit: Autopilot Detected Semi-Truck 11 Seconds Early but Failed to Brake",
+    "title_original": "Tesla Faces Another Fatal Accident Lawsuit: Autopilot Detected Semi-Truck 11 Seconds Early but Failed to Brake",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jNjdVSXEtb1ozZDVuZXhOdGV5MWZKUEhlQm5hUHNNTjRhUmhRSGQ0MVBtUjI1eXQ3MTB2d3B2cWpXTFFVMTNHRlNJOHp1bUJkMzRPOHB6NkxwM1lVMF9yZzY2aU1OOFBKY2RHdEpnN0dpb254c0E?oc=5",
+    "outlet": "BigGo Finance",
+    "lang": "en",
+    "published": "2026-12-23T20:25:00Z"
+   },
+   {
+    "title": "Family of U.S. doctor killed in crash while using Tesla Autopilot files lawsuit",
+    "title_original": "Family of U.S. doctor killed in crash while using Tesla Autopilot files lawsuit",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX0xzWGN0c1lxTG4yMmhNb3ZmbXByazBTcFNKbnhnS0ZlWnRXa1JLUVRlQ3NmMWFMZU14NTJmRFlsZk5WMkNhNF90dUpCMFM0NndwOU1xTkZhVXNLYkIyaFdRNW4zSVdHb0lrS0ZGLWF6QmRaRmoxWG9qUDBBa0JPa3RxRkNva2JSZHp6elJJVmJFVXJIZGtJSHBCdGl3UF9vMnpSODAzMlp4WDhvYW9qN0N2UExVOFRIc0E?oc=5",
+    "outlet": "CTV News",
+    "lang": "en",
+    "published": "2026-12-24T12:44:29Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-23T19:31:29Z",
+  "ingested": "2026-12-23T19:31:29Z"
+ },
+ {
   "id": "t-264",
   "title": "京成押上線の脱線事故「トンネルの中で脱線が始まっていた ...",
   "url": "https://news.yahoo.co.jp/articles/35cd5ae0de08eecbd60e0d5c14db4d4603eb3067/images/000",
@@ -4370,6 +4516,14 @@
     "outlet": "TradingView",
     "lang": "zh",
     "published": "2026-12-23T02:22:02Z"
+   },
+   {
+    "title": "Tesla(TSLA.US)因駕駛輔助系統涉致命車禍遭起訴",
+    "title_original": "Tesla(TSLA.US)因駕駛輔助系統涉致命車禍遭起訴",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTUlyOWU4aEM1aFVWZklRUWl0WHYtcF94WGdnSGVlMUVGc1I4RGMwclZETmZxc21tQm5uY25XdXBKWlFNaEdsLXZsUWdOMDhhZG56LXh3ZWE4Q016NFM4dmh3alU1SGU2c3RPOWg5SndBVUNRNEFpTW5NRkZ1czY4RG9RTzZkY0pXOEdrbzM1dFV1OE5BQWpCMTBaTmpwSENYV3c?oc=5",
+    "outlet": "AASTOCKS.com",
+    "lang": "zh",
+    "published": "2026-12-23T03:26:00Z"
    },
    {
     "title": "特斯拉因涉駕輔技術致命車禍遭起訴",
@@ -8830,7 +8984,7 @@
   "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzlkWnVINTlFWTJMVTVlVHk5Y1Vtb0V4eHVKVTBwN1RsaGVUNUt0YUVHLWxOSEZkSEh4U05zRWswNzd3ZXNWQ0VtLVI0VmZaeHNQall0a2NZTjBkdUVNREhYZ1Zvd1B2OUNDX2Rkby1KSEJnUkRBUkJkT2NsbVlyWTVvUHJPYTJDVnVHOFNMZTZfRDlxdXY4anN3VWVmd0ZELTNOSmJ4YVFkUFJyUTV3NGlJRzhETzhrZUFz?oc=5",
   "date": "2026-12-21T19:10:31Z",
-  "last_update": "2026-12-25T13:00:00Z",
+  "last_update": "2026-12-25T20:36:28Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -8945,6 +9099,14 @@
     "published": "2026-12-23T00:49:00Z"
    },
    {
+    "title": "Tesla Added to Lawsuit Alleging Autopilot Failure in Doctor’s Fatal Crash",
+    "title_original": "Tesla Added to Lawsuit Alleging Autopilot Failure in Doctor’s Fatal Crash",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbzNrQ0J3WUtLRjJJTDEwTGd2bTVXU2pkTDVhYXUtOTlNd0Y2Zi1kU0ZCRVpuRmNrZ29ZOWdHYXhVVlp1Vkgtc1RnMFlMWkZDZzZ5SFJwaGhFcnNWSFQ0NDJkN3NWNHROb09PeHJka0FQd0RhYTVWYTZzWDBTZk1iR1ZtdlcwX1hTc05kU0hMSFI5WXU4VWJfZHprTUhoNmJtbUtnNk4wQXozdFctSDJFRA?oc=5",
+    "outlet": "JournalArta",
+    "lang": "en",
+    "published": "2026-12-23T02:06:00Z"
+   },
+   {
     "title": "Tesla poursuivi en justice pour un accident mortel survenu en 2025 et lié à une technologie d'aide à la condui",
     "title_original": "Tesla poursuivi en justice pour un accident mortel survenu en 2025 et lié à une technologie d'aide à la condui",
     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQc0RlUEIzLTFEUDY0RTBucVU3dGlLMmk4dmNTVWVqcnp1bkhmUDZEZDJoVGdlUnlKNGtOOGNWYmpjRUJUZVpHM1R2N01pVW1OclBmdjVtRk96ZTFmRzhJQVcyVW15LUlGNm9HT0RhYU9nWUpYc2NPRVlPQlFKeW1CTmtIWWRVYXlnNWhVanJUeHB1TG10dC13WUtaOHc1cll6ZWVReGZ3bW9pOHN4RThWVl84V1drci1STUFSVWZxeHc4ZG1VbzdaMi1NUk1xbDF0d1FpY0ZhTGp2S2RNSEduSUk2YmY2WFNNaDdzZUk1dWpaUjF0cUV1YzZIdjZLXzRWNWFIZnBPdVFna01ScEFnZUR0N01jd0ltVWfSAZ8CQVVfeXFMUDg3RHRaOXFROFBIeFBIWnpmU1pMcEhJTzUxQ2ROY1VYUXRJYTFuN2VJSmtqc01MalRYQjg4Ry1ENFpicTNCM0tNQVpTaW5jdEN6eDd2THhUclU5QTJ6a2toTDBXQkI5dGd4R2prSEJnM2ktQmFBSGhYSU5jVzRuUkxFd0lUS0s0VkZtRXJBVF9reUZDbDluaU5pTXpiamxkNXdST24wQXZkZlkyalAwSWo3bm5mZThHNENXX0VRc3lwU2VfWmY1NWJ3RlVBUnVnWWMyNUFtRjg2ckV3bkpzQ0ZNMnhqLWRIMmFYWGpOdGZ0UmNHYkRReVJwYWRTX055UTVlcFNkeFlHLW85Rkc3WnozYWJTY28xR2M4bm5oQmM?oc=5",
@@ -8985,12 +9147,36 @@
     "published": "2026-12-23T03:10:49Z"
    },
    {
+    "title": "Tesla Faces Illinois Lawsuit After 2025 Model 3 Fatal Autopilot Crash",
+    "title_original": "Tesla Faces Illinois Lawsuit After 2025 Model 3 Fatal Autopilot Crash",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZklRV05qdXRDdDc0NjhWcUVMeEZQREF5UXJwLVFGeWNoZXVPemxScDA5UkV2TTVZQWZVQkY3NEZCdS1jc203RmxDNWtlVW9qZG1FbmUtLUNONDBFR1paYVUwcG92c3puY0M2VVNBT3dPalRhTEo0NlEzb1gzZ3RqS01TLXRwUVJ1ck1RTmVCYUpVZ0ZtcnU2RnY3TFA3cl9HU2hQamVqMA?oc=5",
+    "outlet": "BASENOR",
+    "lang": "en",
+    "published": "2026-12-23T04:04:32Z"
+   },
+   {
     "title": "“11초 동안 트럭을 감지하고도 안 멈췄다” 테슬라, 또다시 사망사고 소송",
     "title_original": "“11초 동안 트럭을 감지하고도 안 멈췄다” 테슬라, 또다시 사망사고 소송",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lQVhObWwtTnV2RGhqMU1NdWFHMzI5Zmw3ZXhLamRrbkpvOHdlNUNoalZVdENfVjlzYWdZU3dSTVplaVZlaHJvcmxuSmRHSWhfYVNseWpfUmxjTkJWeWVmVDh0NXZVYnVXTm1MNzJLYWHSAWtBVV95cUxPbWJSNFdFUXJHYWVkZElkRFhIQXZ6bm9KclBsNFJrd3Z2eGpvcTFWTm5uRGZoYmRvSjRtX1hUZksxVUxmT1Z2RDNkN0JacTJRMElNUTBPUUtBSUphRUpmeWx0clczOXBwVjMwRQ?oc=5",
     "outlet": "더드라이브",
     "lang": "ko",
     "published": "2026-12-23T04:14:35Z"
+   },
+   {
+    "title": "Tesla's Autopilot detected truck 11 seconds before fatal crash but allegedly failed to act, lawsuit claims",
+    "title_original": "Tesla's Autopilot detected truck 11 seconds before fatal crash but allegedly failed to act, lawsuit claims",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNN2RSQTlwZlBxY0RUbFNDdmVnVHp4N0hYMHA2X2oyRVl2aVpYYXczUlFhbVY1alhscF9UaFgzTS1CZXdCSHBWRXZhNVBkSDZHWGtxZWhhUThnV21hT2owTFB1R3hhNFNRczBxajZFbUVQT3ZCQWgtazZFb0pYb0lBdDkwaGJUOW02cjM4T3NjcUFMNF94OGtDSnJKUDJaQkhiZC1NYzBCamVBY1F3Qjk0VS1IVWhlWnhFWXZKY3N1eThURWNDcTBtLXFQWWJ2SktCWl9wUlhlY3g5clNOTm1EN0VySWdXSkhSdWx6R1QxX3XSAfYBQVVfeXFMT2U4RDR5WWFldmVnYlhCMlMtbnl5Z2MtMzBVLW1MQ2dTcmlYc0dadmpMLUl0aTR2UlFkM0JpTVRlTDEtbEFidmMtSDhGbjZJb1RoOFM5VHN3MmRYaUsybnNpd1JjVkVPc1FGeHllcUVqQXg0bVdwRFY0ZDd2UndGbFFKaUlCaWVJbVQ1Y0s4OFQtT2RNS194YkUyb3dFclZXY0NLRkhfVnNCUVh2SVNMSW8yN3RWN0dzNFJ4ZXVKT29UX0pJaEgwRkJGRGg1YVdBb0Z5dnVRelQ2bER0Y2Z0dXY0ZXdqcFJrd1NKLVJOSnNQcDJpcHN3?oc=5",
+    "outlet": "Livemint",
+    "lang": "en",
+    "published": "2026-12-23T04:22:48Z"
+   },
+   {
+    "title": "Family of Illinois doctor sues Tesla over deadly crash",
+    "title_original": "Family of Illinois doctor sues Tesla over deadly crash",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11QUtxcDJ1ZUl3MXMtZmhPVG9qeFNGQmFtaGZPNXdNSXI0N1o4U3dJdGdyWU9UWWhUek5IRzdRZEY0OVhGZWpUaDBZX2Q0aTRfR1MzdXZB?oc=5",
+    "outlet": "ABC7 Chicago",
+    "lang": "en",
+    "published": "2026-12-23T04:28:49Z"
    },
    {
     "title": "[미국 특징주] 오토파일럿 켜고 트럭과 충돌…테슬라 또 사망 사고",
@@ -9031,6 +9217,14 @@
     "outlet": "연합뉴스",
     "lang": "ko",
     "published": "2026-12-23T05:39:51Z"
+   },
+   {
+    "title": "Tesla sued again over Autopilot death; family says truck detected 11 seconds before crash",
+    "title_original": "Tesla sued again over Autopilot death; family says truck detected 11 seconds before crash",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnSExsOG9MajZ2WFA4SjljNS1VUjhoMk1qMzFjRWdzajQyeW5sTVhab0x1YnN3MVJBblpsSDFHendMazd2WUJldXJERFRLQmdZMmx2VUxmWQ?oc=5",
+    "outlet": "헤럴드경제",
+    "lang": "en",
+    "published": "2026-12-23T05:48:21Z"
    },
    {
     "title": "테슬라, 또 ‘오토파일럿’ 사망 사고로 피소…유족 “충돌 11초 전 트럭 감지하고도 제동 안 해”",
@@ -9113,6 +9307,14 @@
     "published": "2026-12-23T07:13:00Z"
    },
    {
+    "title": "Tesla sued after roof sheared off, doctor decapitated in autopilot crash",
+    "title_original": "Tesla sued after roof sheared off, doctor decapitated in autopilot crash",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrVzEwWXZ5MTZRTmlDZ0ZMVHIyVHJNZ2V6bElGeU4zaGR0dWc5bnVLekZ4ZzZHdWtZOV82azBTTFdodmY0MVhxSGF0Vl94ZEJBczNqd1R3WURCQkE?oc=5",
+    "outlet": "Fox Business",
+    "lang": "en",
+    "published": "2026-12-23T07:16:43Z"
+   },
+   {
     "title": "Illinois doctor was killed in Tesla Autopilot crash in 2025. His widow now sues Elon Musk's company, alle",
     "title_original": "Illinois doctor was killed in Tesla Autopilot crash in 2025. His widow now sues Elon Musk's company, alle",
     "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOaEZrR2k5ZHdOZ1A3dEFtWTN3ZDNrV3BoMllPamdOYWR2U3FlREYyejhxSnNwdFpMS0F4M2dlYWtRdEZKNkpPbEdleG9rX3d1d3p5NTRPTy1DdXlPdkV6MkxFSjJWSEtNRXd1UFc3UVM5OGh5LUNDT2NLZHhEWl9weXJwUEloVE0xSzVCVmthUk5COGZQcl8xVGpKanh5UkExZVZLUUxYd3Job3hsSlJkNUtVSEJUd2VxYkdCZk85MENNeTdlSkJCWGhpTmRxb29oQWkwRmR1MUFvbnhxWU5xYngwbVd1TEozWGpIR3o1dUQ2MnZXUlY5aXU1NUJ2bXpkZUc4Q3lfQlNQTWVHb3JkUHJGSXJ4d3VjYUt5QWtpZFljSWdqdjQzb0VXc25vOFhoVTBB0gG4AkFVX3lxTE1IcXN4TDZ5VzE4Tkw3a1Z3SGZVREVabEpNQkFBc19LU2xWRDZpakNsNUZBS1NsMV9vZHdBNTlFcEZXaVdnemFKSC1mSkxOU0hKQUpfbGsyTHBiQ28tODVRN3UxaE01ZV9UTFlCZUJ6SXBncVprZ1ltS3FPdW9YUVQtZ3gtMVdNU2UybjFLYk8wa1JFZzM4OG1PVnllakE1Z1lwckY1MG5uc29uSksyemxDWUNXWk43U2NKWFpBX0NJcFpERGdrZWlHdC10SVV2dXJVOGhpcl9xSkhnNTVwRXZIR0VrR2Uta2lmRkk3cTBuRlhEclVxV3BOMmh3aGlIbmlTM29UUk9md2tUOFdHQk1jRkJ4cldXOV9EWXZEQmNaeWhicFBVWVBQU0FuNXpTSXBMZnpIeDB1Ug?oc=5",
@@ -9137,12 +9339,44 @@
     "published": "2026-12-23T10:20:21Z"
    },
    {
+    "title": "Tesla sued over fatal crash tied to driver assistance software, Reuters reports",
+    "title_original": "Tesla sued over fatal crash tied to driver assistance software, Reuters reports",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLTFaZTRXSFVyUW1CemtGVE80Sm9BYU5PNWFoWkI4dFhVbmxrVDFfNTFRYVEtQ2kybWR5T0Q0a2lRV2FQSHZldExuUGZGdEJRMFdOSE5UWjNtejNOd1hoNXpsNWtyMlhXY2Q2bnhnUlRZVE0zTlRCQmxyODM5N0xaZHMwcllYSTI1U05iVkhVRjFyUzdIWGpfdi1iMDVUMnkzR2Rtdk9oTGZnWl9DUXpsX3dINTBzbHFqTFcyaGZzN2hWcDdSTy0w?oc=5",
+    "outlet": "TipRanks",
+    "lang": "en",
+    "published": "2026-12-23T10:55:10Z"
+   },
+   {
     "title": "Tesla faces wrongful death lawsuit over fatal Illinois crash involving Autopilot",
     "title_original": "Tesla faces wrongful death lawsuit over fatal Illinois crash involving Autopilot",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GRG01WW1JU2gxOGpQOUhZMEVvNXJJNWtjWXNIaWhBWkprdDh1Q200ajJ3WkJSYzhXRHZzRGNVUTA5NU96NXFPMm1kZzBSaUtZM3JzMmYwMU0wWGZiUkFkVDNDa0JCZTlMbEg2QmF1aGs?oc=5",
     "outlet": "CBT News",
     "lang": "en",
     "published": "2026-12-23T11:08:16Z"
+   },
+   {
+    "title": "Tesla sued over alleged Autopilot failure in fatal Illinois truck crash",
+    "title_original": "Tesla sued over alleged Autopilot failure in fatal Illinois truck crash",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkTFE2cHZacElSYkxpTlYyM0QtNzNxQjhiQlVnRmZmWDN4Q0tBX2hpb25PMjczcUpaVmJmUTEwa3JWMk9zbWdsSXBOdWdUTUU3bXc?oc=5",
+    "outlet": "Digg",
+    "lang": "en",
+    "published": "2026-12-23T11:15:46Z"
+   },
+   {
+    "title": "Tesla faces fresh safety lawsuit over fatal Autopilot crash",
+    "title_original": "Tesla faces fresh safety lawsuit over fatal Autopilot crash",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMDNGMjNmc1dLTnhPOHQ5TGw1dGRjaF9JV1FqWEgyRTZRWEQ3WWNmX09waVcwUkNDRmI5SC1kRThpTEtKb1N5UElUX3llTmdCUTh3dkZIbWFVcVFtajFHYVhlQU0tZWlNVkdnckJxYjgtczUwa2d2c1F3ZUFocEVETHhPeGtUbjl5VU5WcExaTEwxdXZ1Qkk4aExaR05GVU80ZzloZTJNVQ?oc=5",
+    "outlet": "NewsBytes",
+    "lang": "en",
+    "published": "2026-12-23T11:38:32Z"
+   },
+   {
+    "title": "Tesla Faces Wrongful Death Lawsuit Over Fatal 2025 Autopilot Crash",
+    "title_original": "Tesla Faces Wrongful Death Lawsuit Over Fatal 2025 Autopilot Crash",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsNHV5Q1J1eFJxa3pMa3J0emNULWZCcHc5QjdrMEF4MmlsMXIxal9zSkswYUUzZUt3OFBGTGZSeFhseEJQbVpiNlM5b0w1OUVfT0NBZ3RFdUhUYzZyNGc?oc=5",
+    "outlet": "https://www.businesstimes-bd.com/",
+    "lang": "en",
+    "published": "2026-12-23T11:55:44Z"
    },
    {
     "title": "Family of Peoria doctor sues Tesla after deadly crash",
@@ -9153,6 +9387,22 @@
     "published": "2026-12-23T12:12:00Z"
    },
    {
+    "title": "Widow sues Tesla over fatal Autopilot crash in 2025",
+    "title_original": "Widow sues Tesla over fatal Autopilot crash in 2025",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSUk2Y0pZMGR1c2VaYTVrNUtzLV8weS1OcnZiTTFoR056di03ZzRuU1R6d0NTdXl2UENzTlM5Vlc2QVh1c09ZZmpsVnd0UEh1cmtrckVuZnVBOWMxb0EyM2ZjWWZVOGpibzVpSGQzZ3ZyMW1CTnFDdWc2SEFiSm9iV1JwaXhLcUdnV3ZDSmc2cTdHTnYzck1BTzhQbmI?oc=5",
+    "outlet": "NewsBytes",
+    "lang": "en",
+    "published": "2026-12-23T14:15:10Z"
+   },
+   {
+    "title": "Tesla Added to Wrongful-Death Lawsuit Over Fatal Autopilot Crash in Illinois",
+    "title_original": "Tesla Added to Wrongful-Death Lawsuit Over Fatal Autopilot Crash in Illinois",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNUxPdDktZ0tsX21IejBwb3MtdUhQYmVZMEhGSjlhMmJZVVFNMXQ3TDZKU0ZPRzV2alFXSUZjdEFtV2NpTHJjd05hM0xWWFZReDFNOC1Nb2lJcDF5aFhwRWItU0NZdF95cVRUc2t5VURINlZoMTBVSGJkNnJBcmpqZTZfcWs4V1diQUNVT1paWV92VGZhVDFuQjByODlvanNlM0FSdnNhcnpqcUpoQ2pmSmJDUjZPREtJZm1fTXVjb1p3Qm5Hb1Zxbw?oc=5",
+    "outlet": "marketscreener.com",
+    "lang": "en",
+    "published": "2026-12-23T14:32:24Z"
+   },
+   {
     "title": "Tesla sued over fatal 2025 autopilot crash after allegedly spotting semi-truck",
     "title_original": "Tesla sued over fatal 2025 autopilot crash after allegedly spotting semi-truck",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSUxZbDFxTjdWU2dPY1duRjFYY1gxMEtWcW9INmJMZUM5aEdTdDdDQU9YNndnM2poZmVqbGVSampIN1JRZHdnOGgtWFdsRm80STZSYXhjSkFsNTZHSElqVlBzeGZxX0FCX1ZwR0ozVzlBaWpKbUlTTXdLclBOd29HTmhLU3BNd1FJMHEyOW9QRjlnb0NnUzBuanVPdjVWU0lSWTluUWFPRmhpVmtJWjlhb1haY2hIeEtnMENtbNIBuAFBVV95cUxNdTd3Rzc5UXVlTE9ITGtyeHUyS1BKdUd4amdtZi15SVdWLWRTVFdPX3BRdFk4YWp6Nzc1NmdvSzRGLTJ2U3I3ejZRUWd2M2w2aFM2X3ZVN3FCUjYxSUYtZVJKaWJHbDNMRzF3WkpEbjgyWUY1U052NWdwVmpRU1AtTFcyWnBWXzB6d2F6a0ZsYzZpWThSbE9sQmhmcWhEYlNCc0x1NEpOSEhvc2sxVjBQUVNnMFVEU3pI?oc=5",
@@ -9161,12 +9411,60 @@
     "published": "2026-12-23T17:13:00Z"
    },
    {
+    "title": "Tesla Added To Wrongful Death Suit Over Crash That Decapitated IL Doctor",
+    "title_original": "Tesla Added To Wrongful Death Suit Over Crash That Decapitated IL Doctor",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOczZtaXlFUE5qUnBFYVRnY3lub2hZY1R2VndJTFRYcmJ6cFFXUURyTzlHbS02VjhwQUt0aDBRTGVFR25ydmRsMmt5NzRJY0tON201ZEVmT1NNZXVnN012T2lFcTRQeXo1bDVxRk4wWXl2dVpZcm5jUklVZC00NXlCbkJocy1ucHpxcG55ZVIwMm96ZERnQk1JT01obmltSEpkMFpjYtIBuwFBVV95cUxOWHFrdkc3Q0JMYnE3YXMwUWU2V0dGZU5qS01fbG0waVZIR19sM1Q1VkFlb3ExQlZyemc4bDVIR2U1R2ZQNTFVbHBaMF81WFpiejZJMFVnRElwYlA0UjhyLVdjWmtpTkhaUWRILVR1N3BjXzE1cllsVVI1LW8zLUoySzRUdW1JV0ZZZXExcXBqeEpXRFhPVWdXc3V1Z3ZrQWpqbUpCclVHYWFneUlnd2M5TFc1Tm1jZUd3dEUw?oc=5",
+    "outlet": "Patch",
+    "lang": "en",
+    "published": "2026-12-23T18:24:04Z"
+   },
+   {
+    "title": "Reuters: Tesla faces wrongful-death suit over 2025 Illinois crash involving driver-assistance",
+    "title_original": "Reuters: Tesla faces wrongful-death suit over 2025 Illinois crash involving driver-assistance",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1zczFrOUFnMW9SbEdFWTg3cG1HWi1HVlQ5dGpMeHJBZVl5QVNKalhRV3ZiOWI0UVM0LVczVzdTWEt6bmZm?oc=5",
+    "outlet": "Digg",
+    "lang": "en",
+    "published": "2026-12-23T19:07:22Z"
+   },
+   {
     "title": "Tesla sued over fatal Autopilot crash with a crossing semi truck",
     "title_original": "Tesla sued over fatal Autopilot crash with a crossing semi truck",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaVBLN2JWZTdxaDdTZW1EN2VOeVNqbVlFVG51YkRmYTZnMmZMUExlUnlnT2psV2c3VGxnQnpGVUc4OE9EZURJdW5ZNGkyTWJtU2dwdXRXVjd6bkJtSXo1ZTZUaXFxZXcyWjdwTm9pWFE4YzNPU3JzX1lMaXBYYjc1blFNbURURGZaM25aOVJMdHdQQWw1MUs1ZA?oc=5",
     "outlet": "TechSpot",
     "lang": "en",
     "published": "2026-12-23T19:55:00Z"
+   },
+   {
+    "title": "Fatal crash: Lawsuit filed against Tesla",
+    "title_original": "Fatal crash: Lawsuit filed against Tesla",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQmpuczJuXzNoZHlwdV84WTBlMEFwODhiWGUxS29vNFhTVXZ6QWNJMnctLXpSWjlPTnNSckg0VGVobEZQbDY0Wkgxck56QzhpYW1BRUNOSUhOaDljY1BrYVcxaTdLV3J1SXFNU3YySjFYT25DYm9tOVlLV24tbFRFdEJhSDhFeHYxWGc?oc=5",
+    "outlet": "heise online",
+    "lang": "en",
+    "published": "2026-12-23T21:45:00Z"
+   },
+   {
+    "title": "Tesla Sued After Doctor's Decapitation Crash Death | IL PatchPM",
+    "title_original": "Tesla Sued After Doctor's Decapitation Crash Death | IL PatchPM",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMjNqMktXRFFBZW5TMVc2T2hwT29JQmxCeTZUMm9tQzA1UC04Rk5lX29rcWZnazJGU1hLTnplR2ZCcUc5cVpjOFFscFZqYWpSU0RxeDdYd2ZRaXJBdzVrTzVEc1dJWHhyMHd6WUp6NWROTXpodndjLWhyY3VpVXk1Qy1zUUd6aVhPRjBHMXk2M1VfT1g0XzhnWW84bGVrUdIBrwFBVV95cUxOMG13bkQzQ3VkOXNxX0hHcTdwa3U2c2ptREh3NzQydUlqSjNtVl8tVzV0YUZuNnQzejJhajFESDZGcmhLV3lRVE15TmtWMTlvbjRHYl82T3M2TUhqWFdJSC1qTDVPM29vWWt5c3Q0ZktZa2xpODZndVZzem85SXlrWnJNVWExT2hQUDdVV1dEOVpRcGc5LTF5TUJ6UXdUSE1TZWpiQWR3RGZrUWNnbE13?oc=5",
+    "outlet": "Patch",
+    "lang": "en",
+    "published": "2026-12-23T22:20:59Z"
+   },
+   {
+    "title": "Tesla Autopilot Lawsuit — Family Sues After Fatal Truck Collision",
+    "title_original": "Tesla Autopilot Lawsuit — Family Sues After Fatal Truck Collision",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rSnQwbUdVMFVjdEh3Z3hHOW9ZcDVDYkJEaGNpOUo1QUtiVFNvSXNGYk45R3hac2toNkVfbmtSN1lfQ0ZtdXByYmQxdmpRelJQbXFWVmhjeDlYc3IzSWhj?oc=5",
+    "outlet": "The Korea Daily",
+    "lang": "en",
+    "published": "2026-12-23T23:40:59Z"
+   },
+   {
+    "title": "Elon Musk named in lawsuit over Tesla crash that decapitated, killed doctor",
+    "title_original": "Elon Musk named in lawsuit over Tesla crash that decapitated, killed doctor",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcFpHc2t6YkVhRkZDWlE0ckpVNU91LVg2U09faW44OHFxM2NNenYxY1RZM3pYeGY5SzZuNGxwa3A0U1RMcGdWcTcxb0pwdXJXY2NOeFhNVkQ0TWpkdjlNMGZZVHA5UEVNMDVKNUdYZ0hWV2FDTnE3VldSTTE5dzV0am1keHozM1FUQjZaelNzR2kwSk5yakR4RVJIUEFIcXFFakRYMFhlSzBYQXQtYXR1VEdWTkV4NU5XdTJIZnlNYUprOHl1alREdE05YVdDVXI3?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-23T23:58:46Z"
    },
    {
     "title": "Illinois family sues Tesla over deadly crash",
@@ -9185,12 +9483,84 @@
     "published": "2026-12-24T06:52:29Z"
    },
    {
+    "title": "Tesla Sued After Autopilot Crash: \"Truck Detected, No Braking\"",
+    "title_original": "Tesla Sued After Autopilot Crash: \"Truck Detected, No Braking\"",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTnhkZ1dTNzZkV0YzSzBZcm1JbFZLSmpMTjdlOGxJb1BZZ3VOd3RtYmRyTGlLaE95eG1hZUQ0NGJReUhaUG5IS2xXVHE1RUM5ZXR3aUp2WXV4NmRaVG1EalF3bUZrcndOUmdkY0FlczhIWEY0a0NNRS1UdmVEU0RRMW9kTVJTYldPZVUzVzNEQUQybHoybHV3VzNpX1hnbkU?oc=5",
+    "outlet": "Seoul Economic Daily",
+    "lang": "en",
+    "published": "2026-12-24T09:44:59Z"
+   },
+   {
+    "title": "Tesla Detected Truck 11 Seconds Before Fatal Illinois Crash but Failed to Brake Automatically, Family Claims",
+    "title_original": "Tesla Detected Truck 11 Seconds Before Fatal Illinois Crash but Failed to Brake Automatically, Family Claims",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWG03aU5GRmVwZFhVYVAxRVpWOWZyTEpOTHc1SHFhOE1pZ3ZZWWpLR0h6VWd4YU5CcEhZUnFnMHNvUWdjU21aMlVsMGVxVGJ1RWpBWVhMQkxWczZ3clU4VGhhSGlsNnhQWUhkTjB3U1lLMFNlR0EtYmZHOEFLX3hjVA?oc=5",
+    "outlet": "AOL.com",
+    "lang": "en",
+    "published": "2026-12-24T12:14:13Z"
+   },
+   {
+    "title": "Tesla Sued Over Fatal Crash After Allegedly Detecting Truck 11 Seconds Earlier",
+    "title_original": "Tesla Sued Over Fatal Crash After Allegedly Detecting Truck 11 Seconds Earlier",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeGkyLW01M1NPMnZIYmM4NXpIRGlTcVhkWUhQUTZtS1dhazdBTVNsbzZRZEM5emk5NXMwTUJoQzR4a1NCWWR2aVNFZVU3MjlNS1h4dGk2bGItZF9TWV9OU19lRmJ1LUp3QWppc000VWpzenJvZlBNeG5Db0RvaXVSUFNKbXN5VzU1ZVhjWk91V3BZVDB5S25HWmdGUlNHM3lzMF9ITXNERmlvTTFu?oc=5",
+    "outlet": "Autoblog",
+    "lang": "en",
+    "published": "2026-12-24T13:45:00Z"
+   },
+   {
+    "title": "Tesla Sued Over Doctor's Decapitation as Autopilot Allegedly Detected Truck 11 Seconds Before Fatal Crash",
+    "title_original": "Tesla Sued Over Doctor's Decapitation as Autopilot Allegedly Detected Truck 11 Seconds Before Fatal Crash",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNjQ3Q3VvZlF5TVhhN1RfOUJfQlhnMTVTdlBxZDdTYjd2aUJYbkhudjBmV1FjUFExc1RlRURQY1ozT1U2Q014NUd0c0RyMnh0Yzd5d3pkYlRuZUpocE1qMTEtaWpuXzFLcDl2Wlo0Xzc1RF9fcTIyZHEtMlBvQVhidFlJbFltb20xSVE?oc=5",
+    "outlet": "International Business Times UK",
+    "lang": "en",
+    "published": "2026-12-24T14:37:32Z"
+   },
+   {
+    "title": "Fatal Crash Between Tesla Model 3 And Tractor Trailer Results In Wrongful Death Lawsuit",
+    "title_original": "Fatal Crash Between Tesla Model 3 And Tractor Trailer Results In Wrongful Death Lawsuit",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTmVjYndOdmZWeVlPcUtKMldRZFhHM1dLRFZWY29yX1N6T1hKcUFjWGF6YXNReUd5WjRHLWcxRjA1VmRMRW1UY09LbllLdFR2M0dNYTFqN2NTeGtHNlhBak4ybE1vODR6RUlxbzdRQjZad09sMnRYbFFmNmNraS05M1RGY09IeEgwbmFGN01JMkw5SVNXaFRISGF3ZUZLWFhiMUt3WXpwc0JoY195dlI5UkxvUk5NYU5YS2ZJNm90TTRGbTQ?oc=5",
+    "outlet": "CleanTechnica",
+    "lang": "en",
+    "published": "2026-12-24T17:50:18Z"
+   },
+   {
+    "title": "Tesla sued over fatal 2025 crash",
+    "title_original": "Tesla sued over fatal 2025 crash",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ1A2YmZTUWwwYVlpakkxT3lEWlhuOEJSUmFBblMxUEVqUE55QnoyeTNJMzEzcUpkQkVoYnhUdDN0V2RjSEVwX3hFaUZNRDRJc0d2Yi1TMFZiYjltT1E5OEhNTDBUUDF0cWZnLUFyUzF2bGxlWGx4ZnJ4WC1PbngyZjJwMA?oc=5",
+    "outlet": "Billings Gazette",
+    "lang": "en",
+    "published": "2026-12-24T18:23:35Z"
+   },
+   {
+    "title": "Tesla Sued Over Fatal 2025 Autopilot Crash That Decapitated Illinois Doctor, Lawsuit Says Elon Musk Misrepresented Safety Of Autopilot Technology",
+    "title_original": "Tesla Sued Over Fatal 2025 Autopilot Crash That Decapitated Illinois Doctor, Lawsuit Says Elon Musk Misrepresented Safety Of Autopilot Technology",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGLXd5Qy04TjJJNS1Ob001cjdvdnZtQ0JxTFR6UVA3Qy1hUTE3Wk1fQkp2bElDcktiY1ZxSUVEZ2dIbHFzU3A3RVh0Z3lrSE9kSUxUcDNVS2lMLTU0VHoxeFl6OFhoY1k?oc=5",
+    "outlet": "IMDb",
+    "lang": "en",
+    "published": "2026-12-25T02:50:55Z"
+   },
+   {
     "title": "Widow Sues Tesla Over Fatal Illinois Truck Crash",
     "title_original": "Widow Sues Tesla Over Fatal Illinois Truck Crash",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaldEQlBxVjU5LXdLQXZQUEY3UGlxR05FN2tYQ0MxVl9tZTQyM21mU3NZdkdqazllUVF1T0Jvck5MaHp6MTJKcnBtcThIQndsWFRFNFNLalNyZndHQjJDMGYyXzdXSUF4RmhVazZkeGtkNlpKUDhKYkljVzBZSDBvTmlyNHg?oc=5",
     "outlet": "JFeed",
     "lang": "en",
     "published": "2026-12-25T13:00:00Z"
+   },
+   {
+    "title": "Tesla cameras saw semi 11.2 seconds before fatal Autopilot crash, lawsuit says",
+    "title_original": "Tesla cameras saw semi 11.2 seconds before fatal Autopilot crash, lawsuit says",
+    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOMUtVdy1DSlJ1WENyR0hhQlp0YlJGY3hrdTdPQXZoUTY3SDFGZnJzRHNrOEJ4NGJpeEhNVHNSQ1lCU1dENEhxTkRoZU1CZXdsSmpkZEZzZGxjb1VadmREcDVFMVlnRzBnQ0FHXzM3emF6Nk1QS0hQZ3Y4dktYdEtqRWRmcjVaYTVSSVpKTmN2dmlZYk5BTXFVTzN6OEZvUG42Y0lLUU9JR1VsVUpaV00zTVBCTEkwMWpUUGc3bkRmemkzWGdWOGVMeW94MkpjVHJuWlBuNkJqNS1lUmtVLTU0NmZtcWFIdDRXTkJIdjMxVi0ybVlZWnptOGtBX2p3TXR6TTNGSjBJSEZKZjF1RmlnNmR0QmtzT19XY0lPdkNVLXlnRk0?oc=5",
+    "outlet": "Law and Crime News",
+    "lang": "en",
+    "published": "2026-12-25T20:00:00Z"
+   },
+   {
+    "title": "Tesla Cameras Saw a Semitruck 11.2 Seconds Before a Fatal Autopilot Crash, Lawsuit Claims",
+    "title_original": "Tesla Cameras Saw a Semitruck 11.2 Seconds Before a Fatal Autopilot Crash, Lawsuit Claims",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSExHVTVDX21saG4zNzhZSnlkWm5WOXFRUmIwWmxHY2k2cGhGWmJMY1ZqY0tkWmtocVU4NDhKWENaVld3X2E1LU1yX01Ydk9GdFhENk9mcVFXMXF1b3k4OXVnREZ5cjlsaVZZdjhJMmlQODdWdjZEcTdtN3NDcUdXeUpvSXRZbVh6Y2x0VndBWkNBTFZLQ2szREpxSWo2Zlk4RXc0NkJ1U0pibEpNOHRYcnRFSlNVN0wwZ2NxRUtMRmJUUTQtWlFYNnpPR05tbk55akpjVmdkVVZTN2UwZ3k3SzI0V2tjQQ?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-25T20:36:28Z"
    }
   ],
   "feed": "ev",
@@ -10071,6 +10441,35 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-21T13:45:00Z",
   "ingested": "2026-12-21T13:45:00Z"
+ },
+ {
+  "id": "x-dec96a8d476c29e9",
+  "title": "Truck crash with person pinned under vehicle, Westland MI",
+  "summary": "Truck crash with person pinned under vehicle, Westland MI NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMHBOLWlhelg4aG5Wa2NaY08tdmZQb3JMRENmT2NmejFMOXl1dnJFbjRYam5lWXQzVGg0X1BfV2U2aURKSGd5ZEJRSWI1dl9QcVR5bFdray0wYmI1YjM0VDFSVU5WODdQbEhZVkF2NmFuZWlZTTRPa1kwUllZcGxfZzlmT0Y5ZkZYRkR5clB3RFAwSldHWko2V000Zml5RjRFendtNy1ZZ01aWG90SVNibXlyVjk?oc=5",
+  "date": "2026-12-21T12:06:52Z",
+  "first_seen": "2026-12-26T01:05:07Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "pinned"
+  ],
+  "score": 7,
+  "sources": [
+   {
+    "title": "Truck crash with person pinned under vehicle, Westland MI",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMHBOLWlhelg4aG5Wa2NaY08tdmZQb3JMRENmT2NmejFMOXl1dnJFbjRYam5lWXQzVGg0X1BfV2U2aURKSGd5ZEJRSWI1dl9QcVR5bFdray0wYmI1YjM0VDFSVU5WODdQbEhZVkF2NmFuZWlZTTRPa1kwUllZcGxfZzlmT0Y5ZkZYRkR5clB3RFAwSldHWko2V000Zml5RjRFendtNy1ZZ01aWG90SVNibXlyVjk?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": null,
+    "published": "2026-12-21T12:06:52Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T01:43:18Z"
  },
  {
   "id": "e-227",
