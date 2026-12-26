@@ -336,6 +336,70 @@
   "ingested": "2026-12-26T15:14:50Z"
  },
  {
+  "id": "x-dcf0f14f6f118fc1",
+  "title": "Accident on the B51 Driver runs into oncoming traffic",
+  "summary": "Two cars collide head-on on the B51 near Bassum. The fire department has to get three trapped people out of the wreckage. Investigators are now concerned with what put the 64-year-old on the wrong track.",
+  "url": "https://www.n-tv.de/panorama/Autofahrerin-geraet-in-Gegenverkehr-drei-Schwerverletzte-id31680525.html",
+  "date": "2026-12-26T13:41:00Z",
+  "first_seen": "2026-12-26T22:40:58Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://www.n-tv.de/img/31680523/1798317896/Img_16_9/1200/641265538.jpg",
+  "lang": "de",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Accident on the B51 Driver runs into oncoming traffic",
+    "url": "https://www.n-tv.de/panorama/Autofahrerin-geraet-in-Gegenverkehr-drei-Schwerverletzte-id31680525.html",
+    "outlet": "n-tv.de",
+    "lang": "de",
+    "published": "2026-12-26T13:41:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T23:12:47Z"
+ },
+ {
+  "id": "x-947fb16b6ea82091",
+  "title": "Accident in Netphen-Eckmannshausen: Fire brigade frees driver",
+  "summary": "(wS/red) Netphen-Eckmannshausen December 26, 2026 | On the evening of Boxing Day, a driver was injured in a serious accident on Allenbacher Straße in Eckmannshausen. The fire department had to free the 49-year-old from his car using hydraulic rescue equipment. At around 9:14 p.m. on Saturday (December 26th), the fire brigade, rescue service, emergency doctor and police were...",
+  "url": "https://wirsiegen.de/2026/12/unfall-in-netphen-eckmannshausen-feuerwehr-befreit-fahrer-vollsperrung/448553/",
+  "date": "2026-12-26T13:39:00Z",
+  "first_seen": "2026-12-26T22:40:56Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "image": "https://wirsiegen.de/wp-content/uploads/2026/12/Unfall-Netphen-Eckmannshausen3.jpg",
+  "lang": "de",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Accident in Netphen-Eckmannshausen: Fire brigade frees driver",
+    "url": "https://wirsiegen.de/2026/12/unfall-in-netphen-eckmannshausen-feuerwehr-befreit-fahrer-vollsperrung/448553/",
+    "outlet": "wirSiegen - Das Siegerland Portal - News & Infos aus dem Siegerland & Nachbargebiete",
+    "lang": "de",
+    "published": "2026-12-26T13:39:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T23:12:47Z"
+ },
+ {
   "id": "e-421",
   "title": "Los bomberos sofocan el incendio en un coche eléctrico en la autopista de Inca",
   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSVYtaTFvU1hXYUJlT1NvWmRrTWNxb0hrZVEwaUh3NzVXNTZ5Qk5TVGFQbUNnM3ladlFXeFZGSmRPRm9sUi05X3J5NXVCTE9La3NuWXUwNmhtUmVtM2lZTVJLNUxfQ1g1NC1tbE5sRkF0UktGNnR1eE5uQkRzNC1QZ184M25NX21jZFA1N052WV96MHhGbUFJaEZSX0R6U29JOVU3V1UtdThVSWVXTTNCMGFR0gGyAUFVX3lxTE9kZENhRGNpSWxJdkpOUUxVWEVYVDlUWHBOUDFvRXVBT1hLcTBXY3EwbjY5aS1nQlJhVV9XSF9LRGR1dTVucDlGdFVxbWdNcFNaei10aE1BLXJVT1lFMDZLN1dBdW5LN1Mwc2hwUUVnbFJySU4xNkpGVnRuUUI4NkNUc2xqMjB2bVJ1UmpjcGR2aGVBSUlpVm9HV0VST1g1LWx3UGh2MzBxT1dOYzdIU1ctY3c?oc=5",
@@ -470,6 +534,38 @@
   "ingested": "2026-12-26T13:28:49Z"
  },
  {
+  "id": "x-2dd7fb8e5591f8e6",
+  "title": "Woman Trapped, Extricated After Christmas Morning Crash in St. Petersburg",
+  "summary": "St. Petersburg crews freed a trapped woman from a wrecked car early Christmas morning. Police are still untangling what happened.",
+  "url": "https://hoodline.com/2026/12/woman-trapped-extricated-after-christmas-morning-crash-in-st-petersburg/",
+  "date": "2026-12-26T12:16:00Z",
+  "first_seen": "2026-12-26T22:40:53Z",
+  "country": "Ireland",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "trapped"
+  ],
+  "image": "https://img.hoodline.com/2026/12/woman-trapped-extricated-after-christmas-morning-crash-in-st-petersburg.webp",
+  "lang": "en",
+  "score": 11,
+  "sources": [
+   {
+    "title": "Woman Trapped, Extricated After Christmas Morning Crash in St. Petersburg",
+    "url": "https://hoodline.com/2026/12/woman-trapped-extricated-after-christmas-morning-crash-in-st-petersburg/",
+    "outlet": "Hoodline",
+    "lang": "en",
+    "published": "2026-12-26T12:16:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T23:12:47Z"
+ },
+ {
   "id": "e-418",
   "title": "Alpine (Renault) orders to stop 1,800 electric SUVs due to fire risk",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU3ZjU1hJVWotVW5RdmhFU1JmRHpaY2MzYzlPYU9pQUt4UkhybFNyQ0ZTcHFEekFhdS0tYWRpNnFrTDVGVExwWXZpY0JZcDV0d3Z6M1ZNNnMyQXJQT2xEUnJMUGkwMkRHNFZtRkFFMVVRdWJrbThLNXAteFR6dThBWncwckVPWXVKNmg2aURhNGNNNkEtYnVUeWNCeTR1MkxTSFoxUkFFYXNpZw?oc=5",
@@ -526,6 +622,37 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-26T19:21:45Z",
   "ingested": "2026-12-26T19:21:45Z"
+ },
+ {
+  "id": "x-8c8f6383cf696d04",
+  "title": ": Motorcyclist trapped under car",
+  "summary": "Hechinger Straße in Albstadt-Tailfingen is completely closed after a serious accident. According to initial information, a car and a motorcycle are said to be involved. A rescue helicopter is also in use.",
+  "url": "https://www.swp.de/lokales/albstadt/unfall-in-albstadt-tailfingen-hechinger-strasse-am-netto-markt-voll-gesperrt-79896217.html",
+  "date": "2026-12-26T09:51:00Z",
+  "first_seen": "2026-12-26T22:40:55Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "image": "https://cdn.swp.de/2026/12/26/cd043582-313c-4544-9454-d2004793a126.jpg?width=1200&crop=5120%2C2880%2C0%2C880&format=webp&token=167d074ad8bed617123427b99bca38e0e5dcd10c19b8d7f5102567cbb89fd1aa",
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": ": Motorcyclist trapped under car",
+    "url": "https://www.swp.de/lokales/albstadt/unfall-in-albstadt-tailfingen-hechinger-strasse-am-netto-markt-voll-gesperrt-79896217.html",
+    "outlet": "Südwest Presse",
+    "lang": "de",
+    "published": "2026-12-26T09:51:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T23:12:47Z"
  },
  {
   "id": "x-800b753c7cd10192",
@@ -2122,6 +2249,37 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-25T07:52:08Z",
   "ingested": "2026-12-25T07:52:08Z"
+ },
+ {
+  "id": "x-a83005f5321edd43",
+  "title": "Firefighters smash windscreen of overturned truck to rescue trapped person",
+  "summary": "Firefighters smashed through the windscreen of an overturned truck to rescue a person trapped inside after a crash in Istanbul, Turkey. Footage captured on December 23 shows crews using tools to break ...",
+  "url": "https://www.msn.com/en-nz/news/other/firefighters-smash-windscreen-of-overturned-truck-to-rescue-trapped-person/vi-AA2kkjrz",
+  "date": "2026-12-25T06:45:41Z",
+  "first_seen": "2026-12-26T22:40:53Z",
+  "country": "Ireland",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Firefighters smash windscreen of overturned truck to rescue trapped person",
+    "url": "https://www.msn.com/en-nz/news/other/firefighters-smash-windscreen-of-overturned-truck-to-rescue-trapped-person/vi-AA2kkjrz",
+    "outlet": "Stories by SWNS on MSN",
+    "lang": "en",
+    "published": "2026-12-25T06:45:41Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T23:12:47Z"
  },
  {
   "id": "x-6645228cdd64ea92",
