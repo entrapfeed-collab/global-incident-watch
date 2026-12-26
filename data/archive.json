@@ -1,5 +1,36 @@
 [
  {
+  "id": "x-62c5b6c3277dd001",
+  "title": "Man reportedly driving 'aggressively' left injured, trapped in rollover crash that shut down Route 41 in Lake Bluff",
+  "summary": "A man was trapped and hospitalized after police say he may have been driving aggressively before his vehicle rolled over and landed on its roof, shutting down southbound Route 41 in Lake Bluff.",
+  "url": "https://www.lakemchenryscanner.com/2026/12/26/man-reportedly-driving-aggressively-left-injured-trapped-in-rollover-crash-that-shut-down-route-41-in-lake-bluff/",
+  "date": "2026-12-26T17:53:23Z",
+  "first_seen": "2026-12-26T18:49:28Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "image": "https://www.lakemchenryscanner.com/wp-content/uploads/2026/12/lake-bluff-route-41-rollover-crash-lmcs414e3908fb.jpg",
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Man reportedly driving 'aggressively' left injured, trapped in rollover crash that shut down Route 41 in Lake Bluff",
+    "url": "https://www.lakemchenryscanner.com/2026/12/26/man-reportedly-driving-aggressively-left-injured-trapped-in-rollover-crash-that-shut-down-route-41-in-lake-bluff/",
+    "outlet": "Lake and McHenry County Scanner",
+    "lang": "en",
+    "published": "2026-12-26T17:53:23Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T19:21:45Z"
+ },
+ {
   "id": "x-04ef1c0a512b9d86",
   "title": "Santo Stefano, he loses control of the car and overturns: driver stuck in the passenger compartment",
   "summary": "Santo Stefano, loses control of the car and overturns: driver stuck in the cockpit Città della Spezia",
@@ -60,6 +91,65 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-26T18:12:23Z"
+ },
+ {
+  "id": "x-6b33c0f44eae4312",
+  "title": "Co-driver trapped in head-on collision between two cars",
+  "summary": "Co-driver trapped in head-on collision of two cars 112Meldkamer.nl",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZGZhaFlKQnJQMTJGbGRKSjJQeHREQS1EQ21QaEFqTC1CMHFyTFBnWXdhWGZlYlU0eTVOdlgydkNiZWRMSERaeWMyUDl0MFpVWHFHWWtQTG1Scm5aLVphM2MzZ0V2RTQxUkZRbEJaRGs2MlE3R2hhcXk3eGxOV2dHcDktV1lnV1VZMHJ5NXNoQjBlYjRPUXc?oc=5",
+  "date": "2026-12-26T16:51:22Z",
+  "first_seen": "2026-12-26T18:49:46Z",
+  "country": "Netherlands",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "lang": "nl",
+  "score": 10,
+  "sources": [
+   {
+    "title": "Co-driver trapped in head-on collision between two cars",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZGZhaFlKQnJQMTJGbGRKSjJQeHREQS1EQ21QaEFqTC1CMHFyTFBnWXdhWGZlYlU0eTVOdlgydkNiZWRMSERaeWMyUDl0MFpVWHFHWWtQTG1Scm5aLVphM2MzZ0V2RTQxUkZRbEJaRGs2MlE3R2hhcXk3eGxOV2dHcDktV1lnV1VZMHJ5NXNoQjBlYjRPUXc?oc=5",
+    "outlet": "112Meldkamer.nl",
+    "lang": "nl",
+    "published": "2026-12-26T16:51:22Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T19:21:45Z"
+ },
+ {
+  "id": "e-416",
+  "title": "Electric Car Explodes, Destroying Grandmother’s Home in Devastating Blast",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaGJZSEM0YmZ2ZHJjSklyUVMzekM1ZmVMd1Zid3RQdjRfa05USFBlX0pmRktpT1NCTjN4aUd2a0NBem5BdjR6cUpfVkcxdGJIdDNOa3hWa192SXhCUjkzbGRWeDJrcmxsX1VhMkt5T3Q2ZnJmbUMzRjd2elZ4TTdKU2NscmtQbWJkbV9XbmFLWmJzcWN3WXdXbzk5R1FJQXlfbWc?oc=5",
+  "date": "2026-12-26T15:10:07Z",
+  "last_update": "2026-12-26T15:10:07Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire in structure/garage"
+  ],
+  "primary_type": "fire in structure/garage",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Electric Car Explodes, Destroying Grandmother’s Home in Devastating Blast",
+    "title_original": "Electric Car Explodes, Destroying Grandmother’s Home in Devastating Blast",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaGJZSEM0YmZ2ZHJjSklyUVMzekM1ZmVMd1Zid3RQdjRfa05USFBlX0pmRktpT1NCTjN4aUd2a0NBem5BdjR6cUpfVkcxdGJIdDNOa3hWa192SXhCUjkzbGRWeDJrcmxsX1VhMkt5T3Q2ZnJmbUMzRjd2elZ4TTdKU2NscmtQbWJkbV9XbmFLWmJzcWN3WXdXbzk5R1FJQXlfbWc?oc=5",
+    "outlet": "Gadget Review",
+    "lang": "en",
+    "published": "2026-12-26T15:10:07Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-26T19:21:45Z",
+  "ingested": "2026-12-26T19:21:45Z"
  },
  {
   "id": "x-2d4e82b98c396833",
@@ -153,6 +243,34 @@
   "ingested": "2026-12-26T15:14:50Z"
  },
  {
+  "id": "e-421",
+  "title": "Los bomberos sofocan el incendio en un coche eléctrico en la autopista de Inca",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSVYtaTFvU1hXYUJlT1NvWmRrTWNxb0hrZVEwaUh3NzVXNTZ5Qk5TVGFQbUNnM3ladlFXeFZGSmRPRm9sUi05X3J5NXVCTE9La3NuWXUwNmhtUmVtM2lZTVJLNUxfQ1g1NC1tbE5sRkF0UktGNnR1eE5uQkRzNC1QZ184M25NX21jZFA1N052WV96MHhGbUFJaEZSX0R6U29JOVU3V1UtdThVSWVXTTNCMGFR0gGyAUFVX3lxTE9kZENhRGNpSWxJdkpOUUxVWEVYVDlUWHBOUDFvRXVBT1hLcTBXY3EwbjY5aS1nQlJhVV9XSF9LRGR1dTVucDlGdFVxbWdNcFNaei10aE1BLXJVT1lFMDZLN1dBdW5LN1Mwc2hwUUVnbFJySU4xNkpGVnRuUUI4NkNUc2xqMjB2bVJ1UmpjcGR2aGVBSUlpVm9HV0VST1g1LWx3UGh2MzBxT1dOYzdIU1ctY3c?oc=5",
+  "date": "2026-12-26T13:26:00Z",
+  "last_update": "2026-12-26T13:26:00Z",
+  "country": "Spain",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "es",
+  "sources": [
+   {
+    "title": "Los bomberos sofocan el incendio en un coche eléctrico en la autopista de Inca",
+    "title_original": "Los bomberos sofocan el incendio en un coche eléctrico en la autopista de Inca",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSVYtaTFvU1hXYUJlT1NvWmRrTWNxb0hrZVEwaUh3NzVXNTZ5Qk5TVGFQbUNnM3ladlFXeFZGSmRPRm9sUi05X3J5NXVCTE9La3NuWXUwNmhtUmVtM2lZTVJLNUxfQ1g1NC1tbE5sRkF0UktGNnR1eE5uQkRzNC1QZ184M25NX21jZFA1N052WV96MHhGbUFJaEZSX0R6U29JOVU3V1UtdThVSWVXTTNCMGFR0gGyAUFVX3lxTE9kZENhRGNpSWxJdkpOUUxVWEVYVDlUWHBOUDFvRXVBT1hLcTBXY3EwbjY5aS1nQlJhVV9XSF9LRGR1dTVucDlGdFVxbWdNcFNaei10aE1BLXJVT1lFMDZLN1dBdW5LN1Mwc2hwUUVnbFJySU4xNkpGVnRuUUI4NkNUc2xqMjB2bVJ1UmpjcGR2aGVBSUlpVm9HV0VST1g1LWx3UGh2MzBxT1dOYzdIU1ctY3c?oc=5",
+    "outlet": "Ultima Hora",
+    "lang": "es",
+    "published": "2026-12-26T13:26:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-26T19:21:45Z",
+  "ingested": "2026-12-26T19:21:45Z"
+ },
+ {
   "id": "x-e0b1c9b8cebc1691",
   "title": "He goes off the road and gets stuck between the sheets of the car which catches fire: seriously ill in hospital",
   "summary": "He goes off the road and gets stuck between the sheets of the car which catches fire: serious in hospital Quotidiano Di Puglia",
@@ -168,7 +286,7 @@
    "incastrat"
   ],
   "lang": "it",
-  "score": 6,
+  "score": 7,
   "sources": [
    {
     "title": "He goes off the road and gets stuck between the sheets of the car which catches fire: seriously ill in hospital",
@@ -181,6 +299,64 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-26T13:28:49Z"
+ },
+ {
+  "id": "e-418",
+  "title": "Alpine (Renault) orders to stop 1,800 electric SUVs due to fire risk",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU3ZjU1hJVWotVW5RdmhFU1JmRHpaY2MzYzlPYU9pQUt4UkhybFNyQ0ZTcHFEekFhdS0tYWRpNnFrTDVGVExwWXZpY0JZcDV0d3Z6M1ZNNnMyQXJQT2xEUnJMUGkwMkRHNFZtRkFFMVVRdWJrbThLNXAteFR6dThBWncwckVPWXVKNmg2aURhNGNNNkEtYnVUeWNCeTR1MkxTSFoxUkFFYXNpZw?oc=5",
+  "date": "2026-12-26T11:19:28Z",
+  "last_update": "2026-12-26T11:19:28Z",
+  "country": "United Kingdom",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Renault",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Alpine (Renault) orders to stop 1,800 electric SUVs due to fire risk",
+    "title_original": "Alpine (Renault) orders to stop 1,800 electric SUVs due to fire risk",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU3ZjU1hJVWotVW5RdmhFU1JmRHpaY2MzYzlPYU9pQUt4UkhybFNyQ0ZTcHFEekFhdS0tYWRpNnFrTDVGVExwWXZpY0JZcDV0d3Z6M1ZNNnMyQXJQT2xEUnJMUGkwMkRHNFZtRkFFMVVRdWJrbThLNXAteFR6dThBWncwckVPWXVKNmg2aURhNGNNNkEtYnVUeWNCeTR1MkxTSFoxUkFFYXNpZw?oc=5",
+    "outlet": "Diari ARA",
+    "lang": "en",
+    "published": "2026-12-26T11:19:28Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-26T19:21:45Z",
+  "ingested": "2026-12-26T19:21:45Z"
+ },
+ {
+  "id": "e-422",
+  "title": "特斯拉FSD避连环车祸紧急转向零刮痕",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wMkNCVERsZUhjYWhaTHFVdVEycFk2YktQTXIta3ZkRDBmYTRUaEpFTjBuSjc0LWlRdmNQcG8zZUpfZlB3OFZBSnU5a0dPTTVmUFJNRnhqREV5d3llZEg1TzBvdnlzemQ5TFBDckJKUXZMWjg?oc=5",
+  "date": "2026-12-26T10:36:55Z",
+  "last_update": "2026-12-26T10:36:55Z",
+  "country": "Taiwan",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "特斯拉FSD避连环车祸紧急转向零刮痕",
+    "title_original": "特斯拉FSD避连环车祸紧急转向零刮痕",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wMkNCVERsZUhjYWhaTHFVdVEycFk2YktQTXIta3ZkRDBmYTRUaEpFTjBuSjc0LWlRdmNQcG8zZUpfZlB3OFZBSnU5a0dPTTVmUFJNRnhqREV5d3llZEg1TzBvdnlzemQ5TFBDckJKUXZMWjg?oc=5",
+    "outlet": "新浪网",
+    "lang": "zh",
+    "published": "2026-12-26T10:36:55Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-26T19:21:45Z",
+  "ingested": "2026-12-26T19:21:45Z"
  },
  {
   "id": "x-800b753c7cd10192",
@@ -244,6 +420,35 @@
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-26T10:16:11Z",
   "lang": "it"
+ },
+ {
+  "id": "t-316",
+  "title": "Varenna: Car overturns on Provincial Road 72 – Panic in the Morcate tunnel",
+  "title_original": "Varenna, auto si ribalta sulla Provinciale 72: paura nella galleria di Morcate",
+  "url": "https://www.laprovinciaunicatv.it/stories/lecco/lago/varenna-auto-si-ribalta-sulla-provinciale-72-paura-nella-galleria-di-morcate-o_4022226_11/",
+  "date": "2026-12-26T08:02:00Z",
+  "last_update": "2026-12-26T08:02:00Z",
+  "country": "Italy",
+  "tunnel": "Galleria Morcate",
+  "types": [
+   "fire",
+   "crash"
+  ],
+  "lang": "it",
+  "sources": [
+   {
+    "title": "Varenna: Car overturns on Provincial Road 72 – Panic in the Morcate tunnel",
+    "title_original": "Varenna, auto si ribalta sulla Provinciale 72: paura nella galleria di Morcate",
+    "url": "https://www.laprovinciaunicatv.it/stories/lecco/lago/varenna-auto-si-ribalta-sulla-provinciale-72-paura-nella-galleria-di-morcate-o_4022226_11/",
+    "outlet": "La Provincia Unica Tv",
+    "lang": "it",
+    "published": "2026-12-26T08:02:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-26T19:21:45Z",
+  "ingested": "2026-12-26T19:21:45Z"
  },
  {
   "id": "x-6414040a65c5098e",
@@ -333,6 +538,38 @@
   "ingested": "2026-12-26T16:15:09Z"
  },
  {
+  "id": "x-b0065e8bd117a2f7",
+  "title": "Two freed after cars collide in Christmas Day crash",
+  "summary": "Two people had to be freed from their car by emergency crews after a collision on Christmas Day. Fire crews were called at about 22:30 GMT to Longslow near Market Dayton, after the two-car crash, ...",
+  "url": "https://www.bbc.co.uk/news/articles/cmy00n1pl754o",
+  "date": "2026-12-26T06:07:00Z",
+  "first_seen": "2026-12-26T18:49:33Z",
+  "country": "United Kingdom",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "fire crews",
+   "freed from"
+  ],
+  "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/196a/live/0d527640-0131-11f2-b23c-992667df8a33.jpg",
+  "lang": "en",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Two freed after cars collide in Christmas Day crash",
+    "url": "https://www.bbc.co.uk/news/articles/cmy00n1pl754o",
+    "outlet": "BBC News",
+    "lang": "en",
+    "published": "2026-12-26T06:07:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T19:21:45Z"
+ },
+ {
   "id": "t-311",
   "title": "ANAS awards the contract for the widening of the Colle di Tenda Tunnel; a €109.4 million contract to the consortium led by Amplia",
   "title_original": "Anas aggiudica l'allargamento del Tunnel del Colle di Tenda; appalto da €109,4 milioni al gruppo guidato da Amplia",
@@ -359,6 +596,35 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-26T13:28:49Z",
   "ingested": "2026-12-26T13:28:49Z"
+ },
+ {
+  "id": "e-420",
+  "title": "Electric vehicle fire in driveway threatens Loyola home, Los Altos CA",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVk0xTDc0SnJaNVp5Sy1KamRDN0EwamJScFpDZzU3QzdhMlRsT2RnYmFEMDlHc2NFTTRDU1VFclo4MXZtdTlPMGtBMW1ETzVDMkxCeDVBTjFOQmdrUWFXdFV1N2FSZUdEVHl4YnJWMm9YLVVHemU1dU9aVVM2ZUxjOUthN3RRLXZMaG5tTExMUVV0bWhldFFfXzZBaXJSQXVxNmdoRmdKU2Y0VElyVHh3Tmo2UkhIZw?oc=5",
+  "date": "2026-12-26T02:41:50Z",
+  "last_update": "2026-12-26T02:41:50Z",
+  "country": "Singapore",
+  "category": "passenger EV",
+  "types": [
+   "fire in structure/garage",
+   "fire while parked"
+  ],
+  "primary_type": "fire in structure/garage",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Electric vehicle fire in driveway threatens Loyola home, Los Altos CA",
+    "title_original": "Electric vehicle fire in driveway threatens Loyola home, Los Altos CA",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVk0xTDc0SnJaNVp5Sy1KamRDN0EwamJScFpDZzU3QzdhMlRsT2RnYmFEMDlHc2NFTTRDU1VFclo4MXZtdTlPMGtBMW1ETzVDMkxCeDVBTjFOQmdrUWFXdFV1N2FSZUdEVHl4YnJWMm9YLVVHemU1dU9aVVM2ZUxjOUthN3RRLXZMaG5tTExMUVV0bWhldFFfXzZBaXJSQXVxNmdoRmdKU2Y0VElyVHh3Tmo2UkhIZw?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-26T02:41:50Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-26T19:21:45Z",
+  "ingested": "2026-12-26T19:21:45Z"
  },
  {
   "id": "x-b1b775eb9f1da188",
@@ -391,6 +657,35 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-26T11:13:38Z"
+ },
+ {
+  "id": "t-314",
+  "title": "26 dead, 10 injured in China highway tunnel fire",
+  "url": "https://operativmm.az/en/post/26-dead-10-injured-in-china-highway-tunnel-fire/94339",
+  "date": "2026-12-26T01:37:00Z",
+  "last_update": "2026-12-26T01:37:00Z",
+  "country": "China",
+  "tunnel": "Tsiken Tunnel",
+  "types": [
+   "fire"
+  ],
+  "dead": 26,
+  "injured": 10,
+  "lang": "en",
+  "sources": [
+   {
+    "title": "26 dead, 10 injured in China highway tunnel fire",
+    "title_original": "26 dead, 10 injured in China highway tunnel fire",
+    "url": "https://operativmm.az/en/post/26-dead-10-injured-in-china-highway-tunnel-fire/94339",
+    "outlet": "operativmm",
+    "lang": "en",
+    "published": "2026-12-26T01:37:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-26T19:21:45Z",
+  "ingested": "2026-12-26T19:21:45Z"
  },
  {
   "id": "x-fc1e37c7fcb3038c",
@@ -573,6 +868,33 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-26T12:15:44Z"
+ },
+ {
+  "id": "t-315",
+  "title": "Train derails near Botale Tunnel on main line",
+  "url": "https://www.dailymirror.lk/breaking-news/Train-derails-near-Botale-Tunnel-on-main-line/108-358065",
+  "date": "2026-12-25T23:41:00Z",
+  "last_update": "2026-12-25T23:41:00Z",
+  "country": "United States",
+  "tunnel": "Botale Tunnel",
+  "types": [
+   "rail"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Train derails near Botale Tunnel on main line",
+    "title_original": "Train derails near Botale Tunnel on main line",
+    "url": "https://www.dailymirror.lk/breaking-news/Train-derails-near-Botale-Tunnel-on-main-line/108-358065",
+    "outlet": "Daily Mirror",
+    "lang": "en",
+    "published": "2026-12-25T23:41:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-26T19:21:45Z",
+  "ingested": "2026-12-26T19:21:45Z"
  },
  {
   "id": "t-310",
@@ -1113,6 +1435,14 @@
     "published": "2026-12-25T23:45:17Z"
    },
    {
+    "title": "Four- and six-vehicle pileups in Seongnam Yeosu Tunnel… Four people injured",
+    "title_original": "성남 여수터널 4중·6중 잇단 추돌…4명 부상",
+    "url": "https://www.theonetv.kr/news/articleView.html?idxno=258445",
+    "outlet": "OBC",
+    "lang": "ko",
+    "published": "2026-12-26T00:26:00Z"
+   },
+   {
     "title": "Fires at Siheung and Pocheon factories... followed by a series of rear-end collisions in tunnels / YTN",
     "title_original": "시흥·포천 공장에서 화재...터널 안 추돌 사고도 잇달아 / YTN",
     "url": "https://www.msn.com/ko-kr/news/other/%EC%8B%9C%ED%9D%A5-%ED%8F%AC%EC%B2%9C-%EA%B3%B5%EC%9E%A5%EC%97%90%EC%84%9C-%ED%99%94%EC%9E%AC%ED%84%B0%EB%84%90-%EC%95%88-%EC%B6%94%EB%8F%8C-%EC%82%AC%EA%B3%A0%EB%8F%84-%EC%9E%87%EB%8B%AC%EC%95%84-ytn/vi-AA2kmKJv",
@@ -1323,7 +1653,8 @@
   "country": "United Kingdom",
   "category": "passenger EV",
   "types": [
-   "fire (unspecified)"
+   "fire (unspecified)",
+   "fire in structure/garage"
   ],
   "primary_type": "fire (unspecified)",
   "vehicle": "Jaguar",
@@ -1332,6 +1663,14 @@
    {
     "title": "Grandma left homeless days before Christmas after electric Jaguar ‘explodes’",
     "title_original": "Grandma left homeless days before Christmas after electric Jaguar ‘explodes’",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUWtzSF9SRmhHSjRmbFBxMnh5NnA4SU9RdmV6SXZCeXZmOXFuM2F2UC1fVkZIQ2w0RG5PVUNraC1WWmhRTXcxMkJCTE9vU1h6UHRuQ0NsVllQeF8wNU44cHRseXVwRkkzZWtmZm9VMzAtUjZ4cWYxODUtOC05a09RVzFIWUctbENySUJYSnBNdzhRQ3hNOTkwWEllbUlmM3Fsb0pUcGxR?oc=5",
+    "outlet": "The Independent",
+    "lang": "en",
+    "published": "2026-12-25T11:17:00Z"
+   },
+   {
+    "title": "Grandmother left homeless days before Christmas after electric Jaguar ‘explodes’ outside her home",
+    "title_original": "Grandmother left homeless days before Christmas after electric Jaguar ‘explodes’ outside her home",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUWtzSF9SRmhHSjRmbFBxMnh5NnA4SU9RdmV6SXZCeXZmOXFuM2F2UC1fVkZIQ2w0RG5PVUNraC1WWmhRTXcxMkJCTE9vU1h6UHRuQ0NsVllQeF8wNU44cHRseXVwRkkzZWtmZm9VMzAtUjZ4cWYxODUtOC05a09RVzFIWUctbENySUJYSnBNdzhRQ3hNOTkwWEllbUlmM3Fsb0pUcGxR?oc=5",
     "outlet": "The Independent",
     "lang": "en",
@@ -1763,6 +2102,36 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-25T22:20:27Z"
+ },
+ {
+  "id": "e-419",
+  "title": "Tesla faces lawsuit over fatal crash involving driver assistance technology",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObFdONnc3cXAydW1sdDliR0R5ejlHcFB2d2JUMmRkWlpFYkRBTlFQdlNVSnE0QVptQmgwdGY3UkozWUpJM1F2SWQxWVBDSXZrS05iNXdsRHpfc2xvMEJQcFdqU240SWUyQ2dwX1JlS21DeEszOU0yTkd4OXNHR3NIT2pQY2tBRkNsd3dWRFJmTlRGU3NlLVppSTBDNDZJSE90RGNBcGtLLW4zbWJyemI1eDNBSdIBuAFBVV95cUxQNjZfb2JULTRZX1pxa1k1dTRkdVhzTldFVDQ0Y0NZcGF6WS1jN2JwMkdadXhPZUZQbldJVHRmV1Q2R2xvOTdVRkJ4WUZvZ2w0NnNSV24xNWlDbmRYaklUaVJnMlJ2Y0FoRy1kdFN4OG05V2RiZnRvenRLNW52VVQxaDhyMHZzcW9KZFdrdzVJMzNDaFpZOXZHdHI0SXZHWmV5VFpZQ1o3VnFEQTFaYm5Va2RjMFVuMUJ5?oc=5",
+  "date": "2026-12-25T02:28:54Z",
+  "last_update": "2026-12-25T02:28:54Z",
+  "country": "United Kingdom",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)",
+   "follow-up: lawsuit/legal"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Tesla faces lawsuit over fatal crash involving driver assistance technology",
+    "title_original": "Tesla faces lawsuit over fatal crash involving driver assistance technology",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObFdONnc3cXAydW1sdDliR0R5ejlHcFB2d2JUMmRkWlpFYkRBTlFQdlNVSnE0QVptQmgwdGY3UkozWUpJM1F2SWQxWVBDSXZrS05iNXdsRHpfc2xvMEJQcFdqU240SWUyQ2dwX1JlS21DeEszOU0yTkd4OXNHR3NIT2pQY2tBRkNsd3dWRFJmTlRGU3NlLVppSTBDNDZJSE90RGNBcGtLLW4zbWJyemI1eDNBSdIBuAFBVV95cUxQNjZfb2JULTRZX1pxa1k1dTRkdVhzTldFVDQ0Y0NZcGF6WS1jN2JwMkdadXhPZUZQbldJVHRmV1Q2R2xvOTdVRkJ4WUZvZ2w0NnNSV24xNWlDbmRYaklUaVJnMlJ2Y0FoRy1kdFN4OG05V2RiZnRvenRLNW52VVQxaDhyMHZzcW9KZFdrdzVJMzNDaFpZOXZHdHI0SXZHWmV5VFpZQ1o3VnFEQTFaYm5Va2RjMFVuMUJ5?oc=5",
+    "outlet": "NEWS10 ABC",
+    "lang": "en",
+    "published": "2026-12-25T02:28:54Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-26T19:21:45Z",
+  "ingested": "2026-12-26T19:21:45Z"
  },
  {
   "id": "x-8ce3dcf4b60c7e30",
@@ -3653,6 +4022,35 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-25T05:36:12Z"
+ },
+ {
+  "id": "e-417",
+  "title": "Highway 50 crash between Tesla and SUV, Shingle Springs CA",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY1NLM1luMi1keGtoSHNJblZZaGZQdmNPeXR2aU1LNFpoMzhlczFzMWc0VlRmNGxySlhQX3FPVDlvR0pScEJDb1JBQWZJQmM3UjI2V1NySEJsbnl6c3JyZ1dPZnVENVoybnhPSFVYQTFocHB3SWNBWGQydERlVk14R0hNbWdIaXpmVllRazhDS2JCN0F3VnhRUHFlZXFzTWNKLXQ1R1YweGJtazRiSy1VMVMtZ0tIZw?oc=5",
+  "date": "2026-12-24T01:14:07Z",
+  "last_update": "2026-12-24T01:14:07Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Highway 50 crash between Tesla and SUV, Shingle Springs CA",
+    "title_original": "Highway 50 crash between Tesla and SUV, Shingle Springs CA",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY1NLM1luMi1keGtoSHNJblZZaGZQdmNPeXR2aU1LNFpoMzhlczFzMWc0VlRmNGxySlhQX3FPVDlvR0pScEJDb1JBQWZJQmM3UjI2V1NySEJsbnl6c3JyZ1dPZnVENVoybnhPSFVYQTFocHB3SWNBWGQydERlVk14R0hNbWdIaXpmVllRazhDS2JCN0F3VnhRUHFlZXFzTWNKLXQ1R1YweGJtazRiSy1VMVMtZ0tIZw?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-24T01:14:07Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-26T19:21:45Z",
+  "ingested": "2026-12-26T19:21:45Z"
  },
  {
   "id": "t-277",
@@ -14394,6 +14792,14 @@
     "published": "2026-12-25T23:25:00Z"
    },
    {
+    "title": "Mumbai-Pune Expressway crash: 83-year-old woman killed, driver seriously injured inside Missing Link tunnel",
+    "title_original": "Mumbai-Pune Expressway crash: 83-year-old woman killed, driver seriously injured inside Missing Link tunnel",
+    "url": "https://www.mid-day.com/mumbai/mumbai-news/article/mumbai-pune-expressway-crash-83-year-old-woman-killed-driver-seriously-injured-inside-missing-link-tunnel-23665644",
+    "outlet": "Mid-Day",
+    "lang": "en",
+    "published": "2026-12-26T00:35:00Z"
+   },
+   {
     "title": "Elderly woman dies in bus crash in Missing Link tunnel on Mumbai-Pune Expressway",
     "title_original": "Elderly woman dies in bus crash in Missing Link tunnel on Mumbai-Pune Expressway",
     "url": "https://indianexpress.com/article/cities/pune/mumbai-pune-expressway-missing-link-tunnel-bus-crash-woman-killed-11021785/",
@@ -24423,10 +24829,10 @@
  },
  {
   "id": "t-126",
-  "title": "Man Charged After I-80 Tunnel Crash Deaths Enters Not Guilty Pleas",
+  "title": "Snakeheads in flooded tunnel puddles",
   "url": "https://www.msn.com/en-in/news/other/tunnel-experts-warn-of-2nd-blast-at-asansol-mine-cite-damaged-ventilation-system-fire-hazard/ar-AA2jMyIw",
   "date": "2026-12-17T07:05:25Z",
-  "last_update": "2026-12-24T03:01:32Z",
+  "last_update": "2026-12-26T08:14:40Z",
   "country": "United States",
   "types": [
    "fire",
@@ -24525,6 +24931,14 @@
     "outlet": "IT'S HISTORY on MSN",
     "lang": "en",
     "published": "2026-12-24T03:01:32Z"
+   },
+   {
+    "title": "Snakeheads in flooded tunnel puddles",
+    "title_original": "Snakeheads in flooded tunnel puddles",
+    "url": "https://www.msn.com/en-us/news/other/snakeheads-in-flooded-tunnel-puddles/vi-AA2knnF0",
+    "outlet": "Bass Fishing Productions on MSN",
+    "lang": "en",
+    "published": "2026-12-26T08:14:40Z"
    }
   ],
   "feed": "tunnel",
