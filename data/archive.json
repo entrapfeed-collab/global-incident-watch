@@ -30,6 +30,67 @@
   "ingested": "2026-12-26T08:25:52Z"
  },
  {
+  "id": "x-6960a115ab8b3699",
+  "title": "Collision between a truck and a car at the Gossolengo roundabout, one person stuck",
+  "summary": "Head-on collision along the Gossolengo provincial road between a waste collection truck and a Fiat Panda. The accident occurred at 3.30 pm...",
+  "url": "https://www.piacenzasera.it/2026/12/scontro-tra-un-camion-e-unauto-alla-rotonda-di-gossolengo-un-incastrato/676471/",
+  "date": "2026-12-26T00:50:00Z",
+  "first_seen": "2026-12-26T08:51:56Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat"
+  ],
+  "lang": "it",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Collision between a truck and a car at the Gossolengo roundabout, one person stuck",
+    "url": "https://www.piacenzasera.it/2026/12/scontro-tra-un-camion-e-unauto-alla-rotonda-di-gossolengo-un-incastrato/676471/",
+    "outlet": "PiacenzaSera",
+    "lang": "it",
+    "published": "2026-12-26T00:50:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T09:17:50Z"
+ },
+ {
+  "id": "x-7ff181c11efe8c52",
+  "title": "Maser: car goes off the road. Stuck driver freed",
+  "summary": "Intervention by the Treviso Fire Brigade on the evening of 25 December. Shortly before 10.00 pm, along the SP248 Marosticana in Maser, a car ...",
+  "url": "https://www.giornalenordest.it/maser-auto-finisce-fuori-strada-liberato-conducente-incastrato/",
+  "date": "2026-12-26T00:19:00Z",
+  "first_seen": "2026-12-26T08:51:56Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "lang": "it",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Maser: car goes off the road. Stuck driver freed",
+    "url": "https://www.giornalenordest.it/maser-auto-finisce-fuori-strada-liberato-conducente-incastrato/",
+    "outlet": "Giornale Nord Est",
+    "lang": "it",
+    "published": "2026-12-26T00:19:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T09:17:50Z"
+ },
+ {
   "id": "x-9b0a92d466289242",
   "title": "Two people trapped: Serious traffic accident between Ulfen and Breitau",
   "summary": "Two people trapped: Serious traffic accident between Ulfen and Breitau HNA",
