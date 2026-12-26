@@ -298,6 +298,36 @@
   "ingested": "2026-12-26T11:13:38Z"
  },
  {
+  "id": "x-fc1e37c7fcb3038c",
+  "title": "Three-car crash with person pinned in pickup truck, Columbus OH",
+  "summary": "Three-car crash with person pinned in pickup truck, Columbus OH NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeHJ2SDlGNTRFazRqNnphRk1KMHZ3RlcxYTY0R04yMXE5WEQwSzRPWHR2cmk4dXZUbVJjMGFEbEl3bXc4MXRobnVoVjY1aFg5VmhEaUxWR2l1Ui1MMll4QXRucHNOdldVRzU5SjhmR19XZ1M2dUZDbDR3YWxqVmdvV080RVBBSDJMaF8xYjJNeU9Kc0JuUHJnZHgxSXl4ZTlYeUM0NlhMc1dpRXZnSzNRZE5WeGtfVzJFa2NWWFhXX0R3SmM?oc=5",
+  "date": "2026-12-26T01:29:46Z",
+  "first_seen": "2026-12-26T16:43:22Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "pinned"
+  ],
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Three-car crash with person pinned in pickup truck, Columbus OH",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeHJ2SDlGNTRFazRqNnphRk1KMHZ3RlcxYTY0R04yMXE5WEQwSzRPWHR2cmk4dXZUbVJjMGFEbEl3bXc4MXRobnVoVjY1aFg5VmhEaUxWR2l1Ui1MMll4QXRucHNOdldVRzU5SjhmR19XZ1M2dUZDbDR3YWxqVmdvV080RVBBSDJMaF8xYjJNeU9Kc0JuUHJnZHgxSXl4ZTlYeUM0NlhMc1dpRXZnSzNRZE5WeGtfVzJFa2NWWFhXX0R3SmM?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-26T01:29:46Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T17:14:13Z"
+ },
+ {
   "id": "x-87c567f246eae7f7",
   "title": "Two rescued from car perched ‘precariously’ on two wheels after late-night Christmas crash",
   "summary": "Firefighters rescued two people trapped in a car which ended up teetering precariously on two wheels after a late-night Christmas crash.",
@@ -571,6 +601,39 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-25T23:16:31Z"
+ },
+ {
+  "id": "x-22bd3455246fa4b7",
+  "title": "Firefighters free two people trapped in their vehicle after an accident on the A-23 in Sarrión",
+  "summary": "The members of the Teruel Provincial Council have had to free two of the five occupants of the vehicle that crashed at kilometer 78 of the highway...",
+  "url": "https://www.aragonplay.es/aragonnoticias/teruel/bomberos-excarcelan-dos-personas-atrapadas-vehiculo-accidente-23-sarrion.html",
+  "date": "2026-12-25T19:09:00Z",
+  "first_seen": "2026-12-26T16:43:41Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad",
+   "bomberos",
+   "excarcel"
+  ],
+  "image": "https://imagenes.aragonplay.es/files/og_thumbnail/uploads/2026/12/26/6b2fdf7324b5f.png",
+  "lang": "es",
+  "score": 13,
+  "sources": [
+   {
+    "title": "Firefighters free two people trapped in their vehicle after an accident on the A-23 in Sarrión",
+    "url": "https://www.aragonplay.es/aragonnoticias/teruel/bomberos-excarcelan-dos-personas-atrapadas-vehiculo-accidente-23-sarrion.html",
+    "outlet": "Aragón Play",
+    "lang": "es",
+    "published": "2026-12-25T19:09:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T17:14:13Z"
  },
  {
   "id": "x-fd55a7c8fa0def40",
@@ -1819,6 +1882,37 @@
   "ingested": "2026-12-25T07:52:08Z"
  },
  {
+  "id": "x-4a772a783f1477ad",
+  "title": "Tram hits car: Fire department has to free trapped driver",
+  "summary": "Tram hits car: Fire department has to free trapped driver SWR",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTjhueDVhOURTdWo1MEhGWm9PWnlwUDRpaHVSZTc1UUpzTHNJRERYRDVrTm41dlQ1djEyU2ZjMHJtbXhRSXQzOXFvLW9NTzhIV3RwM0szMG1JZ090YzBLVHU1UjBzaHY4Q2pDRWVUZzBrY0Z4azVSUzJwU1NlQ3FjY211emxZT0RpZVE2TmdpTlprTWxQWlg2Nm9WLXBsSVpiSXRVQTFzV0o1MXFHWEFwcXJhdVR0Zw?oc=5",
+  "date": "2026-12-24T23:00:00Z",
+  "first_seen": "2026-12-26T16:43:33Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Tram hits car: Fire department has to free trapped driver",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTjhueDVhOURTdWo1MEhGWm9PWnlwUDRpaHVSZTc1UUpzTHNJRERYRDVrTm41dlQ1djEyU2ZjMHJtbXhRSXQzOXFvLW9NTzhIV3RwM0szMG1JZ090YzBLVHU1UjBzaHY4Q2pDRWVUZzBrY0Z4azVSUzJwU1NlQ3FjY211emxZT0RpZVE2TmdpTlprTWxQWlg2Nm9WLXBsSVpiSXRVQTFzV0o1MXFHWEFwcXJhdVR0Zw?oc=5",
+    "outlet": "SWR",
+    "lang": "de",
+    "published": "2026-12-24T23:00:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T17:14:13Z"
+ },
+ {
   "id": "x-c8f76fd6281abb34",
   "title": "1 person trapped inside their vehicle following canal crash, Florence County Fire Rescue says",
   "summary": "1 person trapped inside their vehicle following canal crash, Florence County Fire Rescue says WBTW",
@@ -2613,6 +2707,37 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-24T19:28:14Z",
   "ingested": "2026-12-24T19:28:14Z"
+ },
+ {
+  "id": "x-292d8130b5db8c00",
+  "title": "Man in Papendrecht trapped under company bus while changing wheels",
+  "summary": "Man in Papendrecht trapped under company bus during wheel change DrechtstedenVandaag",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmxrZUNGZWVYUnFWR3dEeVd0bGNrckp0LVJGLWYzY0ZHQjRnWWxOZ1h1VjZxVGtnckQ2SEhCbGNMUnJvVkdLcDZSYnhhVzNiZUV3bWNqc3FHOGZhUF91VU81WHdFUWM2cTFzRmF2czAtS1pMSHVOeTRxZTVTdFViVVp3Z3BPTU5LRHpEWWtJa3VwR3U5SXNzcTlSeDNneGxVOUNYUA?oc=5",
+  "date": "2026-12-24T09:42:59Z",
+  "first_seen": "2026-12-17T04:53:36Z",
+  "country": "Netherlands",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "lang": "nl",
+  "score": 10,
+  "sources": [
+   {
+    "title": "Man in Papendrecht trapped under company bus while changing wheels",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmxrZUNGZWVYUnFWR3dEeVd0bGNrckp0LVJGLWYzY0ZHQjRnWWxOZ1h1VjZxVGtnckQ2SEhCbGNMUnJvVkdLcDZSYnhhVzNiZUV3bWNqc3FHOGZhUF91VU81WHdFUWM2cTFzRmF2czAtS1pMSHVOeTRxZTVTdFViVVp3Z3BPTU5LRHpEWWtJa3VwR3U5SXNzcTlSeDNneGxVOUNYUA?oc=5",
+    "outlet": "DrechtstedenVandaag",
+    "lang": "nl",
+    "published": "2026-12-24T09:42:59Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-17T05:26:41Z"
  },
  {
   "id": "x-21419bc08e287e67",
@@ -12670,13 +12795,14 @@
     "title": "Tesla faces wrongful death lawsuit after father and son were trapped in car fire: \"Why couldn't they get out?\"",
     "url": "https://www.msn.com/en-us/news/other/tesla-faces-wrongful-death-lawsuit-after-father-and-son-were-trapped-in-car-fire-why-couldn-t-they-get-out/ar-AA2k3g5R",
     "outlet": "The Mary Sue on MSN",
-    "lang": null,
+    "lang": "en",
     "published": "2026-12-21T07:00:00Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-26T16:15:09Z"
+  "ingested": "2026-12-26T16:15:09Z",
+  "lang": "en"
  },
  {
   "id": "x-292748dc3b4b9ce0",
@@ -18108,37 +18234,6 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-20T13:31:40Z",
   "ingested": "2026-12-20T13:31:40Z"
- },
- {
-  "id": "x-292d8130b5db8c00",
-  "title": "Man in Papendrecht trapped under company bus while changing wheels",
-  "summary": "Man in Papendrecht trapped under company bus during wheel change DrechtstedenVandaag",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmxrZUNGZWVYUnFWR3dEeVd0bGNrckp0LVJGLWYzY0ZHQjRnWWxOZ1h1VjZxVGtnckQ2SEhCbGNMUnJvVkdLcDZSYnhhVzNiZUV3bWNqc3FHOGZhUF91VU81WHdFUWM2cTFzRmF2czAtS1pMSHVOeTRxZTVTdFViVVp3Z3BPTU5LRHpEWWtJa3VwR3U5SXNzcTlSeDNneGxVOUNYUA?oc=5",
-  "date": "2026-12-19T08:00:00Z",
-  "first_seen": "2026-12-17T04:53:36Z",
-  "country": "Netherlands",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "beknel",
-   "bekneld"
-  ],
-  "lang": "nl",
-  "score": 10,
-  "sources": [
-   {
-    "title": "Man in Papendrecht trapped under company bus while changing wheels",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmxrZUNGZWVYUnFWR3dEeVd0bGNrckp0LVJGLWYzY0ZHQjRnWWxOZ1h1VjZxVGtnckQ2SEhCbGNMUnJvVkdLcDZSYnhhVzNiZUV3bWNqc3FHOGZhUF91VU81WHdFUWM2cTFzRmF2czAtS1pMSHVOeTRxZTVTdFViVVp3Z3BPTU5LRHpEWWtJa3VwR3U5SXNzcTlSeDNneGxVOUNYUA?oc=5",
-    "outlet": "DrechtstedenVandaag",
-    "lang": "nl",
-    "published": "2026-12-19T08:00:00Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-17T05:26:41Z"
  },
  {
   "id": "e-190",
