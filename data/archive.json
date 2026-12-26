@@ -171,6 +171,43 @@
   "ingested": "2026-12-25T19:28:01Z"
  },
  {
+  "id": "t-303",
+  "title": "Four people injured in a series of rear-end collisions within an hour at the Seongnam Yeosu Tunnel",
+  "title_original": "성남 여수터널서 1시간 새 잇단 추돌사고…4명 부상",
+  "url": "https://www.fnnews.com/news/202612261224017246",
+  "date": "2026-12-25T14:23:00Z",
+  "last_update": "2026-12-25T14:25:00Z",
+  "country": "South Korea",
+  "tunnel": "Seongnam Yeosu Tunnel",
+  "types": [
+   "crash"
+  ],
+  "injured": 4,
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "Continuous accidents at 80-meter intervals in the Seongnam Yeosu Tunnel… A six-car pileup one hour after a four-car pileup",
+    "title_original": "성남 여수터널서 80m 간격 연속 사고…4중 추돌 1시간 뒤 6중",
+    "url": "https://www.fnnews.com/news/202612261224017246",
+    "outlet": "파이낸셜뉴스",
+    "lang": "ko",
+    "published": "2026-12-25T14:23:00Z"
+   },
+   {
+    "title": "Four people injured in a series of rear-end collisions within an hour at the Seongnam Yeosu Tunnel",
+    "title_original": "성남 여수터널서 1시간 새 잇단 추돌사고…4명 부상",
+    "url": "https://www.kyeonggi.com/article/20261226580059",
+    "outlet": "경기일보",
+    "lang": "ko",
+    "published": "2026-12-25T14:25:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-26T04:27:50Z",
+  "ingested": "2026-12-26T04:27:50Z"
+ },
+ {
   "id": "x-e743519bee5652e4",
   "title": "Driver pinned by overturned vehicle in Suffolk crash",
   "summary": "Police and firefighters were called to the 1000 block of Cherry Grove N. where they found the vehicle on its side, and the occupant ejected and trapped underneath.",
