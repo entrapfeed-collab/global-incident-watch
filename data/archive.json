@@ -211,6 +211,33 @@
   "ingested": "2026-12-26T08:25:52Z"
  },
  {
+  "id": "t-313",
+  "title": "The Saorge tunnels closed after an accident; the Roya Valley cut off from traffic on the RD 6204",
+  "title_original": "Les tunnels de Saorge fermés après un accident, la vallée de la Roya coupée à la circulation sur la RD 6204",
+  "url": "https://www.nicematin.com/info-trafic/les-tunnels-de-saorge-fermes-apres-un-accident-la-vallee-de-la-roya-coupee-a-la-circulation-sur-la-rd-6204-10781645",
+  "date": "2026-12-26T06:49:00Z",
+  "last_update": "2026-12-26T06:49:00Z",
+  "country": "Belgium",
+  "types": [
+   "crash"
+  ],
+  "lang": "fr",
+  "sources": [
+   {
+    "title": "The Saorge tunnels closed after an accident; the Roya Valley cut off from traffic on the RD 6204",
+    "title_original": "Les tunnels de Saorge fermés après un accident, la vallée de la Roya coupée à la circulation sur la RD 6204",
+    "url": "https://www.nicematin.com/info-trafic/les-tunnels-de-saorge-fermes-apres-un-accident-la-vallee-de-la-roya-coupee-a-la-circulation-sur-la-rd-6204-10781645",
+    "outlet": "Nice-Matin",
+    "lang": "fr",
+    "published": "2026-12-26T06:49:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-26T16:15:09Z",
+  "ingested": "2026-12-26T16:15:09Z"
+ },
+ {
   "id": "t-311",
   "title": "ANAS awards the contract for the widening of the Colle di Tenda Tunnel; a €109.4 million contract to the consortium led by Amplia",
   "title_original": "Anas aggiudica l'allargamento del Tunnel del Colle di Tenda; appalto da €109,4 milioni al gruppo guidato da Amplia",
@@ -428,7 +455,7 @@
   "title_original": "익산장수고속도로 방곡터널 승용차 화재…인명피해 없어",
   "url": "https://www.fnnews.com/news/202612262107392811",
   "date": "2026-12-25T23:07:00Z",
-  "last_update": "2026-12-25T23:07:00Z",
+  "last_update": "2026-12-26T00:16:00Z",
   "country": "South Korea",
   "tunnel": "Banggok Tunnel",
   "types": [
@@ -443,6 +470,14 @@
     "outlet": "파이낸셜뉴스",
     "lang": "ko",
     "published": "2026-12-25T23:07:00Z"
+   },
+   {
+    "title": "Vehicle fire in Banggok Tunnel on the Iksan-Jangsu Expressway··· 5.7 million KRW in damages",
+    "title_original": "익산장수고속도로 방곡터널서 차량 화재···570만 원 피해",
+    "url": "https://www.jjan.kr/article/20261226500119",
+    "outlet": "전북일보",
+    "lang": "ko",
+    "published": "2026-12-26T00:16:00Z"
    }
   ],
   "feed": "tunnel",
@@ -478,6 +513,34 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-26T13:28:49Z",
   "ingested": "2026-12-26T13:28:49Z"
+ },
+ {
+  "id": "t-312",
+  "title": "Car fire in Jangsu Banggok Tunnel… extinguished in 15 minutes",
+  "title_original": "장수 방곡터널서 승용차 화재…15분 만에 진화",
+  "url": "https://news.jkn.co.kr/post/1198611",
+  "date": "2026-12-25T22:40:00Z",
+  "last_update": "2026-12-25T22:40:00Z",
+  "country": "South Korea",
+  "tunnel": "Jangsu Banggok Tunnel",
+  "types": [
+   "fire"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "Car fire in Jangsu Banggok Tunnel… extinguished in 15 minutes",
+    "title_original": "장수 방곡터널서 승용차 화재…15분 만에 진화",
+    "url": "https://news.jkn.co.kr/post/1198611",
+    "outlet": "재경일보",
+    "lang": "ko",
+    "published": "2026-12-25T22:40:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-26T16:15:09Z",
+  "ingested": "2026-12-26T16:15:09Z"
  },
  {
   "id": "x-9b0a92d466289242",
@@ -12587,6 +12650,35 @@
   "ingested": "2026-12-21T13:45:00Z"
  },
  {
+  "id": "x-e2ad9c8343331974",
+  "title": "Tesla faces wrongful death lawsuit after father and son were trapped in car fire: \"Why couldn't they get out?\"",
+  "summary": "A Georgia family has filed a wrongful death lawsuit against Tesla after a father and his 14-year-old son died in a vehicle fire following a crash in December 2024. The complaint alleges that the pair ...",
+  "url": "https://www.msn.com/en-us/news/other/tesla-faces-wrongful-death-lawsuit-after-father-and-son-were-trapped-in-car-fire-why-couldn-t-they-get-out/ar-AA2k3g5R",
+  "date": "2026-12-21T07:00:00Z",
+  "first_seen": "2026-12-26T15:40:26Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "score": 7,
+  "sources": [
+   {
+    "title": "Tesla faces wrongful death lawsuit after father and son were trapped in car fire: \"Why couldn't they get out?\"",
+    "url": "https://www.msn.com/en-us/news/other/tesla-faces-wrongful-death-lawsuit-after-father-and-son-were-trapped-in-car-fire-why-couldn-t-they-get-out/ar-AA2k3g5R",
+    "outlet": "The Mary Sue on MSN",
+    "lang": null,
+    "published": "2026-12-21T07:00:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T16:15:09Z"
+ },
+ {
   "id": "x-292748dc3b4b9ce0",
   "title": "First Responders Extricate Driver After Pickup Crashes Into Tree on Route 392",
   "summary": "First responders from several area agencies worked together Saturday morning to rescue a driver trapped inside a pickup truck that crashed into a tree along Route 392.",
@@ -14017,12 +14109,28 @@
     "published": "2026-12-25T00:37:00Z"
    },
    {
+    "title": "Two more ships hit naval mines near the Strait of Hormuz and...",
+    "title_original": "हरमुज जलडमरुमध्य के पास नौसैनिक बारूदी सुरंगों से टकराकर दो और ...",
+    "url": "https://www.lokmatnews.in/world/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc-a001-w02/",
+    "outlet": "लोकमत न्यूज हिन्दी",
+    "lang": "hi",
+    "published": "2026-12-25T03:31:00Z"
+   },
+   {
     "title": "Falling victim to naval mines near the Strait of Hormuz...",
     "title_original": "होर्मुज जलडमरूमध्य के पास नौसैनिक बारूदी सुरंगों की चपेट में आने ...",
     "url": "https://www.lokmatnews.in/world/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc-a001-w01/",
     "outlet": "लोकमत न्यूज हिन्दी",
     "lang": "hi",
     "published": "2026-12-25T04:20:00Z"
+   },
+   {
+    "title": "Fatal accident in expressway tunnel, woman's death causes panic",
+    "title_original": "एक्सप्रेसवे की सुरंग में दर्दनाक दुर्घटना, महिला की मौत से हड़कंप",
+    "url": "https://jantaserishta.com/local/maharashtra/tragic-accident-in-expressway-tunnel-womans-death-causes-a-stir-4969952",
+    "outlet": "जनता से रिश्ता",
+    "lang": "hi",
+    "published": "2026-12-25T23:18:00Z"
    },
    {
     "title": "Mumbai-Pune Expressway: Woman killed as car crashes inside Missing Link tunnel",
