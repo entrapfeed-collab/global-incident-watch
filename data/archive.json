@@ -1,5 +1,67 @@
 [
  {
+  "id": "x-04ef1c0a512b9d86",
+  "title": "Santo Stefano, he loses control of the car and overturns: driver stuck in the passenger compartment",
+  "summary": "Santo Stefano, loses control of the car and overturns: driver stuck in the cockpit Città della Spezia",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yeE1aUWZtVHFGNVFrV1AzUnNESzNfWmI0T1AxLWphX0x4c1B2dWlJcnZpSXNYb0wxUHA0WXRGMV9FeEZSbi03dnJBSGR5VXlCSXVDcw?oc=5",
+  "date": "2026-12-26T17:12:00Z",
+  "first_seen": "2026-12-26T17:39:13Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat"
+  ],
+  "lang": "it",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Santo Stefano, he loses control of the car and overturns: driver stuck in the passenger compartment",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yeE1aUWZtVHFGNVFrV1AzUnNESzNfWmI0T1AxLWphX0x4c1B2dWlJcnZpSXNYb0wxUHA0WXRGMV9FeEZSbi03dnJBSGR5VXlCSXVDcw?oc=5",
+    "outlet": "Città della Spezia",
+    "lang": "it",
+    "published": "2026-12-26T17:12:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T18:12:23Z"
+ },
+ {
+  "id": "x-b28952d0be9d0e1b",
+  "title": "Firefighters rescue two injured people trapped in a car after an accident in Sarrión",
+  "summary": "Firefighters rescue two injured people trapped in a car after an accident in Sarrión Heraldo de Aragón",
+  "url": "https://www.heraldo.es/noticias/aragon/teruel/2026/12/26/los-bomberos-rescatan-dos-heridos-atrapados-un-coche-sarrion-2080063.html",
+  "date": "2026-12-26T16:57:19Z",
+  "first_seen": "2026-12-26T17:39:11Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad",
+   "bomberos"
+  ],
+  "image": "https://imagenes.heraldo.es/files/image_1920_1080/uploads/imagenes/2026/12/26/6b2ff08b932743-43229322.jpeg",
+  "lang": "es",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Firefighters rescue two injured people trapped in a car after an accident in Sarrión",
+    "url": "https://www.heraldo.es/noticias/aragon/teruel/2026/12/26/los-bomberos-rescatan-dos-heridos-atrapados-un-coche-sarrion-2080063.html",
+    "outlet": "heraldo.es",
+    "lang": "es",
+    "published": "2026-12-26T16:57:19Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T18:12:23Z"
+ },
+ {
   "id": "x-2d4e82b98c396833",
   "title": "Car crashes head-on into house wall in Bavaria – man is trapped and dies",
   "summary": "Car crashes head-on into house wall in Bavaria – man is trapped and dies Merkur.de",
@@ -119,6 +181,39 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-26T13:28:49Z"
+ },
+ {
+  "id": "x-800b753c7cd10192",
+  "title": "Serious accident on the A8 near Saarwellingen – fire brigade frees trapped 24-year-old",
+  "summary": "Saarwellingen. On Boxing Day today (December 26th) a serious traffic accident occurred on the A8 near the Saarwellingen exit at around 1.30 p.m. A 24-year-old driver veered off the road to the right for reasons that are still unclear. His Toyota drove across the grass verge, rolled over and ended up crashing between trees and bushes...",
+  "url": "https://blaulichtreport-saarland.de/2026/12/schwerer-unfall-auf-der-a8-bei-saarwellingen-feuerwehr-befreit-eingeklemmten-24-jaehrigen/",
+  "date": "2026-12-26T08:53:00Z",
+  "first_seen": "2026-12-26T17:39:05Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://blaulichtreport-saarland.de/wp-content/uploads/2026/12/20261226_135720.jpg",
+  "lang": "de",
+  "score": 13,
+  "sources": [
+   {
+    "title": "Serious accident on the A8 near Saarwellingen – fire brigade frees trapped 24-year-old",
+    "url": "https://blaulichtreport-saarland.de/2026/12/schwerer-unfall-auf-der-a8-bei-saarwellingen-feuerwehr-befreit-eingeklemmten-24-jaehrigen/",
+    "outlet": "Blaulichtreport-Saarland.de",
+    "lang": "de",
+    "published": "2026-12-26T08:53:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T18:12:23Z"
  },
  {
   "id": "x-7a1b1589ab4b73ba",
@@ -601,6 +696,38 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-25T23:16:31Z"
+ },
+ {
+  "id": "x-d71f771f8c28f894",
+  "title": "Accident on N17B: Car hits a tree",
+  "summary": "A car crashed into a tree between Fouhren and Bettel. One person was injured and had to be freed by rescue workers.",
+  "url": "https://www.lessentiel.lu/de/story/luxemburg-auto-prallt-gegen-baum-rettungsdienst-muss-person-befreien-103691992",
+  "date": "2026-12-25T19:53:00Z",
+  "first_seen": "2026-12-26T17:39:08Z",
+  "country": "Switzerland",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt"
+  ],
+  "image": "https://media.lessentiel.lu/19/image/2026/06/04/011ec914-bd44-4cba-973b-95bf11f549ed.jpg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C4000%2C2667&s=8a0b2bcf6d09d9db1e7e2e9a0f482d91",
+  "lang": "de",
+  "score": 11,
+  "sources": [
+   {
+    "title": "Accident on N17B: Car hits a tree",
+    "url": "https://www.lessentiel.lu/de/story/luxemburg-auto-prallt-gegen-baum-rettungsdienst-muss-person-befreien-103691992",
+    "outlet": "L'essentiel",
+    "lang": "de",
+    "published": "2026-12-25T19:53:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T18:12:23Z"
  },
  {
   "id": "x-22bd3455246fa4b7",
