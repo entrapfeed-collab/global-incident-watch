@@ -30,6 +30,33 @@
   "ingested": "2026-12-25T23:16:31Z"
  },
  {
+  "id": "t-305",
+  "title": "A passenger car and a road bike collided in a tunnel. A man in his 50s was unconscious...",
+  "title_original": "トンネル内で乗用車とロードバイクが衝突 50代くらいの男性が意識 ...",
+  "url": "https://www.fnn.jp/articles/-/1179394",
+  "date": "2026-12-25T16:01:00Z",
+  "last_update": "2026-12-25T16:01:00Z",
+  "country": "Japan",
+  "types": [
+   "crash"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "A passenger car and a road bike collided in a tunnel. A man in his 50s was unconscious...",
+    "title_original": "トンネル内で乗用車とロードバイクが衝突 50代くらいの男性が意識 ...",
+    "url": "https://www.fnn.jp/articles/-/1179394",
+    "outlet": "FNNプライムオンライン",
+    "lang": "ja",
+    "published": "2026-12-25T16:01:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-26T07:38:52Z",
+  "ingested": "2026-12-26T07:38:52Z"
+ },
+ {
   "id": "e-400",
   "title": "Gran, 58, left homeless for Christmas after electric car 'explodes' outside her home causing £30k in damages",
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORTBFZWFwVi1oQXpWeFRLZTU4QlI2ZFlvcFo5clpyRXFrcFMxTnZHZUVnQWFYZF8xOEpsM2dsT2h3bGstNVdhS0ZwX2J3SEl6bmpTc1k0R2J6M2N2enV1MEx5X2xtLXFwTkFqemdLVUluTlJSTXdHWmlUdU82VDFHSWF3YVhnbFBMLUx0SHZJeVhwUdIBlwFBVV95cUxPTzJfYlkwYTMtNXFJTkhPai00NWllV1FSRE9vQi1MNl9mSjRNV2tEUFVTRFdBSld3ZXJLdEhlRDRod2UyTk1udDVWenBrUXlZMGMzLXFIekVEQW5PbF9PWlRFZzVHMUtVZmJCWE51U1pGSGJMeEdsN0dzZnAydnhXX3NmSl9pNzUtSmVOWktJR2l4NTc5bm5J?oc=5",
@@ -111,7 +138,7 @@
   "title": "Le modèle est vendu plus de 67 000 euros : Alpine demande aux propriétaires d'A390 de ne plus utiliser leur véhicule électrique à cause d'un risque d'incendie",
   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQM2JDTVcxS2VkTlFCSWlwbXc1ckRCdXVab0xnaGQxWVo2NnFpNTZwek9MVWlxLTFwTF9OMHJlOVlpU0dRSHVtVHYtZk1TNFNMNGd4UFltR2dfOUFUdXl6UWRobjRySE1MNWlRYWk1VE5LeU14czJNYXIyb0NnUmw0MWhFb2lqelRkWkRZRTNmNjhCajh4OUJoTEdXckZidm1jdlFNTTNNQUNaQ2lLZ0pXX1gwcXFYQV9zRUZYOXE3d3VXQXR5dE1RamtnM1Zqcm5YcThKcERSZTZ3OEZpZkNwb0JxSnF3S0FNS0E2YlVSUmEtU1FUZkVLb3hmYTNqdlpZdEpmWVo2Y19OUGdiVmNQTWR6RWZHRUphX1JCUjczUXY2c1NNY3luRWstTnphdkFLUkZIbw?oc=5",
   "date": "2026-12-25T15:40:32Z",
-  "last_update": "2026-12-25T17:58:00Z",
+  "last_update": "2026-12-26T06:00:00Z",
   "country": "France",
   "category": "passenger EV",
   "types": [
@@ -135,6 +162,14 @@
     "outlet": "ladepeche.fr",
     "lang": "fr",
     "published": "2026-12-25T17:58:00Z"
+   },
+   {
+    "title": "Alpine demande aux propriétaires de 1 783 A390 en France de ne plus conduire leur voiture électrique à cause d'un risque d'incendie",
+    "title_original": "Alpine demande aux propriétaires de 1 783 A390 en France de ne plus conduire leur voiture électrique à cause d'un risque d'incendie",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa01QMDZGNDFKdW1BaXlnSGM3MGVUMHEzQ25mSGJtSGNJT0xGT1RrNmV6OTBYWG9XRmx2YUJyX1RCUHFaUXluNFRuYUYzUXl3aURrWFV0NkZBcHBvSC1nVXRocnRqQmFXOExFaEJSczE0SWtyNURRLUsyVHV2XzBEM3FLT2NCNVNUZE9FZmFuOWhZZ3djeVlYaUxvLVRDQ25BTXd5a3ZR?oc=5",
+    "outlet": "Clubic.com",
+    "lang": "fr",
+    "published": "2026-12-26T06:00:00Z"
    }
   ],
   "feed": "ev",
@@ -172,11 +207,11 @@
  },
  {
   "id": "t-303",
-  "title": "Four people injured in a series of rear-end collisions within an hour at the Seongnam Yeosu Tunnel",
-  "title_original": "성남 여수터널서 1시간 새 잇단 추돌사고…4명 부상",
+  "title": "A series of traffic accidents in Seongnam Yeosu Tunnel… 4 people injured",
+  "title_original": "성남 여수터널서 잇단 교통사고…4명 부상",
   "url": "https://www.fnnews.com/news/202612261224017246",
   "date": "2026-12-25T14:23:00Z",
-  "last_update": "2026-12-25T14:25:00Z",
+  "last_update": "2026-12-25T20:48:00Z",
   "country": "South Korea",
   "tunnel": "Seongnam Yeosu Tunnel",
   "types": [
@@ -200,6 +235,38 @@
     "outlet": "경기일보",
     "lang": "ko",
     "published": "2026-12-25T14:25:00Z"
+   },
+   {
+    "title": "A series of traffic accidents in Seongnam Yeosu Tunnel… 4 people injured",
+    "title_original": "성남 여수터널서 잇단 교통사고…4명 부상",
+    "url": "https://www.fnnews.com/news/202612261321451119",
+    "outlet": "파이낸셜뉴스",
+    "lang": "ko",
+    "published": "2026-12-25T15:22:00Z"
+   },
+   {
+    "title": "Another rear-end collision in the Seongnam Yeosu Tunnel within an hour... 4 people injured",
+    "title_original": "성남 여수터널서 1시간 만에 또 추돌사고...4명 부상",
+    "url": "https://www.ytn.co.kr/_ln/0103_202612261616314688",
+    "outlet": "YTN",
+    "lang": "ko",
+    "published": "2026-12-25T16:01:00Z"
+   },
+   {
+    "title": "A series of traffic accidents in the Seongnam Yeosu Tunnel… 4 people injured",
+    "title_original": "성남 여수터널에서 잇단 교통사고…4명 부상",
+    "url": "https://www.yna.co.kr/view/MYH20261226008500038",
+    "outlet": "연합뉴스",
+    "lang": "ko",
+    "published": "2026-12-25T17:07:00Z"
+   },
+   {
+    "title": "Four- and six-vehicle pileups within an hour at Seongnam Yeosu Tunnel… Four people injured",
+    "title_original": "성남 여수터널서 1시간 새 4중·6중 추돌사고…4명 부상",
+    "url": "https://www.msn.com/ko-kr/news/other/%EC%84%B1%EB%82%A8-%EC%97%AC%EC%88%98%ED%84%B0%EB%84%90%EC%84%9C-1%EC%8B%9C%EA%B0%84-%EC%83%88-4%EC%A4%91-6%EC%A4%91-%EC%B6%94%EB%8F%8C%EC%82%AC%EA%B3%A0-4%EB%AA%85-%EB%B6%80%EC%83%81/ar-AA2klSca",
+    "outlet": "데일리안 on MSN",
+    "lang": "ko",
+    "published": "2026-12-25T20:48:00Z"
    }
   ],
   "feed": "tunnel",
@@ -386,6 +453,91 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-25T13:38:03Z",
   "ingested": "2026-12-25T13:38:03Z"
+ },
+ {
+  "id": "e-411",
+  "title": "Grandma left homeless days before Christmas after electric Jaguar ‘explodes’",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUWtzSF9SRmhHSjRmbFBxMnh5NnA4SU9RdmV6SXZCeXZmOXFuM2F2UC1fVkZIQ2w0RG5PVUNraC1WWmhRTXcxMkJCTE9vU1h6UHRuQ0NsVllQeF8wNU44cHRseXVwRkkzZWtmZm9VMzAtUjZ4cWYxODUtOC05a09RVzFIWUctbENySUJYSnBNdzhRQ3hNOTkwWEllbUlmM3Fsb0pUcGxR?oc=5",
+  "date": "2026-12-25T11:17:00Z",
+  "last_update": "2026-12-25T11:17:00Z",
+  "country": "United Kingdom",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Jaguar",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Grandma left homeless days before Christmas after electric Jaguar ‘explodes’",
+    "title_original": "Grandma left homeless days before Christmas after electric Jaguar ‘explodes’",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUWtzSF9SRmhHSjRmbFBxMnh5NnA4SU9RdmV6SXZCeXZmOXFuM2F2UC1fVkZIQ2w0RG5PVUNraC1WWmhRTXcxMkJCTE9vU1h6UHRuQ0NsVllQeF8wNU44cHRseXVwRkkzZWtmZm9VMzAtUjZ4cWYxODUtOC05a09RVzFIWUctbENySUJYSnBNdzhRQ3hNOTkwWEllbUlmM3Fsb0pUcGxR?oc=5",
+    "outlet": "The Independent",
+    "lang": "en",
+    "published": "2026-12-25T11:17:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-26T07:38:52Z",
+  "ingested": "2026-12-26T07:38:52Z"
+ },
+ {
+  "id": "e-412",
+  "title": "美 교통 당국, 테슬라 돌진사고에 관",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rVi00WVFLQTBNLUlVRXRZYVk0bnVNbzNsOXVseE5BaktpQTB5eTVlc2RmSTJBSGNIYzVRY1VpRlJfWDBXTFdPajd0a3REMEpFRmdGbnZlbWhLQkNuM0o4N3RQNHNiSXV0?oc=5",
+  "date": "2026-12-25T11:13:59Z",
+  "last_update": "2026-12-25T11:13:59Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "美 교통 당국, 테슬라 돌진사고에 관",
+    "title_original": "美 교통 당국, 테슬라 돌진사고에 관",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rVi00WVFLQTBNLUlVRXRZYVk0bnVNbzNsOXVseE5BaktpQTB5eTVlc2RmSTJBSGNIYzVRY1VpRlJfWDBXTFdPajd0a3REMEpFRmdGbnZlbWhLQkNuM0o4N3RQNHNiSXV0?oc=5",
+    "outlet": "이투데이",
+    "lang": "ko",
+    "published": "2026-12-25T11:13:59Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-26T07:38:52Z",
+  "ingested": "2026-12-26T07:38:52Z"
+ },
+ {
+  "id": "t-304",
+  "title": "In Sochi, a person died in a traffic accident involving a shuttle minibus at the entrance to a tunnel.",
+  "title_original": "В Сочи человек погиб в ДТП с вахтовым микроавтобусом на въезде в тоннель",
+  "url": "https://rg.ru/2026/12/26/reg-ufo/v-sochi-chelovek-pogib-v-dtp-s-vahtovym-mikroavtobusom-na-vezde-v-tonnel.html",
+  "date": "2026-12-25T11:11:00Z",
+  "last_update": "2026-12-25T11:11:00Z",
+  "country": "Russia",
+  "types": [
+   "crash"
+  ],
+  "lang": "ru",
+  "sources": [
+   {
+    "title": "In Sochi, a person died in a traffic accident involving a shuttle minibus at the entrance to a tunnel.",
+    "title_original": "В Сочи человек погиб в ДТП с вахтовым микроавтобусом на въезде в тоннель",
+    "url": "https://rg.ru/2026/12/26/reg-ufo/v-sochi-chelovek-pogib-v-dtp-s-vahtovym-mikroavtobusom-na-vezde-v-tonnel.html",
+    "outlet": "Российская газета",
+    "lang": "ru",
+    "published": "2026-12-25T11:11:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-26T07:38:52Z",
+  "ingested": "2026-12-26T07:38:52Z"
  },
  {
   "id": "e-398",
@@ -4591,6 +4743,14 @@
     "outlet": "AASTOCKS.com",
     "lang": "zh",
     "published": "2026-12-23T03:26:00Z"
+   },
+   {
+    "title": "討論牆 | 特斯拉因 2025 年致命車禍挨告，事故與駕駛輔助技術有關",
+    "title_original": "討論牆 | 特斯拉因 2025 年致命車禍挨告，事故與駕駛輔助技術有關",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11ZEJsT21tZ2xVVEttY3NpX1FjSUQwQ0l4Y0Y1Vmt3RUZMMUp4VW9DUzdsbkF2bmZ3UzRxbFdCNGd0ZlRIcFV6Q0VsQkdERVFfVVdLY3FhN3g3T3MzUlNacXExWng?oc=5",
+    "outlet": "LINE TODAY",
+    "lang": "zh",
+    "published": "2026-12-23T09:54:36Z"
    },
    {
     "title": "特斯拉因涉駕輔技術致命車禍遭起訴",
@@ -25650,11 +25810,11 @@
  },
  {
   "id": "t-98",
-  "title": "Silver sedan swerves and hits guardrail at tunnel exit in Zhejiang",
+  "title": "26 dead, 10 injured in tunnel fire in China's Fujian Province",
   "title_original": "Incendio en túnel deja 26 muertos; pasajeros de autobús quedaron atrapados",
   "url": "https://www.sohu.com/a/1115971983_121106902",
   "date": "2026-12-16T09:20:00Z",
-  "last_update": "2026-12-24T10:44:00Z",
+  "last_update": "2026-12-25T12:44:00Z",
   "country": "China",
   "tunnel": "Jikeng Tunnel",
   "types": [
@@ -25744,6 +25904,22 @@
     "outlet": "搜狐",
     "lang": "zh",
     "published": "2026-12-24T10:44:00Z"
+   },
+   {
+    "title": "26 people died in a fire in a road tunnel in China",
+    "title_original": "В Китае при пожаре в автомобильном тоннеле погибли 26 человек",
+    "url": "https://report.az/ru/drugie-strany/v-kitae-pri-pozhare-v-avtomobilnom-tonnele-pogibli-26-chelovek",
+    "outlet": "Report.az",
+    "lang": "ru",
+    "published": "2026-12-25T11:08:00Z"
+   },
+   {
+    "title": "26 dead, 10 injured in tunnel fire in China's Fujian Province",
+    "title_original": "26 dead, 10 injured in tunnel fire in China's Fujian Province",
+    "url": "https://report.az/en/other-countries/26-dead-10-injured-in-tunnel-fire-in-china-s-fujian-province",
+    "outlet": "Report.az",
+    "lang": "en",
+    "published": "2026-12-25T12:44:00Z"
    }
   ],
   "feed": "tunnel",
@@ -30104,7 +30280,7 @@
   "title": "Tesla's doors would not open after fiery crash into tree, trapping father and son: Lawsuit",
   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPUlM1NlhtSFB2VHhudjhESDZlMVVabkRpZ0lwbWFfc0RxRXZ6V1ZlRHZSTXM2d3ZsSzBUN0pGVWFKYzJBX3E5ZWJscWRoMHl5RnAwRkUwMlpMWklWR1pVSGJnTWFyXy02ejJ4dUotY0F5ZHBqeFBNYmZzRmoyWGxZWjdFbGtMMG1ic2FHOW1yY3lLUHk3cjdVYjR2Y0JjbDVfWGNVd1JDbEsxYzZwd0RzMnpxODhuSHV5bzNobDM5MWJ6QllOb0NxaGN3RHk1TGNyOEU1NTljUUdWRDJhRktnT2NJWHpwYTN2TmRJZnFhNTVWcEFCU0l4enFfcDV2UVRYcDhNZGtabWRHNEdNWnpiUGp6QQ?oc=5",
   "date": "2026-12-14T17:05:00Z",
-  "last_update": "2026-12-23T16:51:30Z",
+  "last_update": "2026-12-24T08:46:09Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -30214,6 +30390,14 @@
     "published": "2026-12-21T23:24:56Z"
    },
    {
+    "title": "Tesla Semi I-880 Fire: Reopenings 7 Hours Apart [2026]",
+    "title_original": "Tesla Semi I-880 Fire: Reopenings 7 Hours Apart [2026]",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNekZSRjVVZXRpUTc5UTFleENLYV9kdUU1ZU9iV0RuNTZYN3hoUnk3T3JOUFdkWHNyQkpydFBtdk1uOFdMR0F3WWJWVmZjRzRRUkZoajBrZVZnQzJKczBkSFRWYVI0Mm1RQjZScHNUODdOWHdhS0psOFhKeGZwU2R5ay1makdfeW9aclFlVEFybw?oc=5",
+    "outlet": "shattered.io",
+    "lang": "en",
+    "published": "2026-12-22T15:30:18Z"
+   },
+   {
     "title": "Tesla Driver Killed in Horrific Autopilot Crash With Semi-Truck, Widow Demands Answers",
     "title_original": "Tesla Driver Killed in Horrific Autopilot Crash With Semi-Truck, Widow Demands Answers",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbjdEeEZnMk9QbHhPM2xNbktJcWdjMUlNUjJGSlIwVThvanJYdzVleXI5aXR0LTI4QlNzTmpXNGxvaXA1d1BjZzVEc1VCOHZhSFZJbHMxa2NlbFptWnR3M2VJZ3JPeVI0eEdhVTBacFh6UEl3SnNLczUwa0c3WWprMFNZTWN1V2dORDVuYUFvRFJhX0l1aE5Gb2R0R21kbGQ1d0UxV2VteW82eDdOTm9BYWdIdWo?oc=5",
@@ -30244,12 +30428,23 @@
     "outlet": "Wide Open Country",
     "lang": "en",
     "published": "2026-12-23T16:51:30Z"
+   },
+   {
+    "title": "Lodi I-5 Crash: 3 Vehicles, 1 Dead, Tesla Under Semi",
+    "title_original": "Lodi I-5 Crash: 3 Vehicles, 1 Dead, Tesla Under Semi",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX3NjMnk0ZXA2MXhWNmp6aGNhNnpWUUdBbWJKTVQzaEJFb1FIWEhMd2FqaW9UTi0yckZBdURpeTByUVdzcHg4S2Y5T3dQS1JNNFFjUG5FT014MDlkYll5X2NpVXRrUEs2aHVud01Pckw0MHExVUxfS1ZDbGk0bWxWWDI4dU5qMnVTVHJ2aUxyWFlyNEhvSkE?oc=5",
+    "outlet": "shattered.io",
+    "lang": "en",
+    "published": "2026-12-24T08:46:09Z"
    }
   ],
   "feed": "ev",
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-16T12:14:30Z",
-  "ingested": "2026-12-16T12:14:30Z"
+  "ingested": "2026-12-16T12:14:30Z",
+  "suppression": [
+   "duration: 7 Hours"
+  ]
  },
  {
   "id": "x-eafda2887728c483",
@@ -30491,7 +30686,7 @@
   "title_original": "隧道火灾联合应急演练",
   "url": "https://www.sohu.com/a/1114989283_122475294",
   "date": "2026-12-14T13:15:00Z",
-  "last_update": "2026-12-24T20:17:00Z",
+  "last_update": "2026-12-25T16:07:00Z",
   "country": "Taiwan",
   "tunnel": "Fenghuangling Tunnel",
   "types": [
@@ -30670,6 +30865,14 @@
     "outlet": "搜狐",
     "lang": "zh",
     "published": "2026-12-24T20:17:00Z"
+   },
+   {
+    "title": "\"Multiple parties along the way\" enhance emergency response capabilities, and real-world drills strengthen the tunnel safety defense line",
+    "title_original": "“一路多方”提升应急能力，实战演练筑牢隧道安全防线",
+    "url": "https://news.qq.com/rain/a/20261226A0AY8600",
+    "outlet": "腾讯网",
+    "lang": "zh",
+    "published": "2026-12-25T16:07:00Z"
    }
   ],
   "feed": "tunnel",
