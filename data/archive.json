@@ -1,5 +1,96 @@
 [
  {
+  "id": "x-2d4e82b98c396833",
+  "title": "Car crashes head-on into house wall in Bavaria – man is trapped and dies",
+  "summary": "Car crashes head-on into house wall in Bavaria – man is trapped and dies Merkur.de",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdDR6ZnVJUnpxRGx5bzlzcVdPM0MtMm9pNVBKX0diS3NWaUdpQTRzSEdNYUpOTWwyR1ZGejBFQlhyaTVGXzctcFZhSGlpdkJON2twMXdBZ0R0ZzFBZjVVVmhOTFFnTzRHZHdwRGNoZTRlS19Mcy1DbXRmVzd6QXNmSUFMd0pITVNxVG1KSF9OUDVYVWp2WEk2YnNZV1I4NUp1TmNqcXQ2NTg?oc=5",
+  "date": "2026-12-26T14:37:09Z",
+  "first_seen": "2026-12-26T14:41:08Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Car crashes head-on into house wall in Bavaria – man is trapped and dies",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdDR6ZnVJUnpxRGx5bzlzcVdPM0MtMm9pNVBKX0diS3NWaUdpQTRzSEdNYUpOTWwyR1ZGejBFQlhyaTVGXzctcFZhSGlpdkJON2twMXdBZ0R0ZzFBZjVVVmhOTFFnTzRHZHdwRGNoZTRlS19Mcy1DbXRmVzd6QXNmSUFMd0pITVNxVG1KSF9OUDVYVWp2WEk2YnNZV1I4NUp1TmNqcXQ2NTg?oc=5",
+    "outlet": "Merkur.de",
+    "lang": "de",
+    "published": "2026-12-26T14:37:09Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T15:14:50Z"
+ },
+ {
+  "id": "x-c63f2dfb5323397c",
+  "title": "Driver is trapped in wreckage after car overturns on MG-369",
+  "summary": "Driver is trapped in wreckage after car rolls over on MG-369 Jornal da Região",
+  "url": "https://minasacontece.com.br/noticias/motorista-fica-presa-as-ferragens-apos-carro-capotar-na-mg-369-em-alfenas/",
+  "date": "2026-12-26T13:58:00Z",
+  "first_seen": "2026-12-26T14:41:15Z",
+  "country": "Brazil",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "presa às ferragens"
+  ],
+  "lang": "pt",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Driver is trapped in wreckage after car overturns on MG-369",
+    "url": "https://minasacontece.com.br/noticias/motorista-fica-presa-as-ferragens-apos-carro-capotar-na-mg-369-em-alfenas/",
+    "outlet": "Jornal da Região",
+    "lang": "pt",
+    "published": "2026-12-26T13:58:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T15:14:50Z"
+ },
+ {
+  "id": "x-5217f546df4cbcfb",
+  "title": "Serious accident on MG-050: Firefighters need to use hydraulic equipment to remove driver trapped in wreckage",
+  "summary": "Serious accident on MG-050: Firefighters need to use hydraulic equipment to remove driver trapped in wreckage www.jornaldaregiaoonline.com.br",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWFY5elBPTG5qQTZYLVU1SnNwQ25JZUhYQVc1ejI4S0ZuT0ptV0NoVGdRQ2xmUlFjT1hSRjdnUVZGT0JPWTFvOTlzYU9hNU9qbjZnS2NTZDk2RGtVWElNdlhva21tRVFZVjh3eWRoN0V3ZVpiV1JpTTV3ZUw4bFhpWVZGZ09tU2Uzam1rZEdFT0hwR2JlUW1ZOFlrSV9obnltSkxUVFlGNWNxSDdwckhkV2hPanUwTVVKZm9MSXE1S3RhcEstejRxLTJRTGdPX21MM0lUcnNTQ2w2SjZoaEk4VGNLWnJITjVNdml3?oc=5",
+  "date": "2026-12-26T13:50:00Z",
+  "first_seen": "2026-12-26T14:41:15Z",
+  "country": "Brazil",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "bombeiros",
+   "preso às ferragens"
+  ],
+  "lang": "pt",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Serious accident on MG-050: Firefighters need to use hydraulic equipment to remove driver trapped in wreckage",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWFY5elBPTG5qQTZYLVU1SnNwQ25JZUhYQVc1ejI4S0ZuT0ptV0NoVGdRQ2xmUlFjT1hSRjdnUVZGT0JPWTFvOTlzYU9hNU9qbjZnS2NTZDk2RGtVWElNdlhva21tRVFZVjh3eWRoN0V3ZVpiV1JpTTV3ZUw4bFhpWVZGZ09tU2Uzam1rZEdFT0hwR2JlUW1ZOFlrSV9obnltSkxUVFlGNWNxSDdwckhkV2hPanUwTVVKZm9MSXE1S3RhcEstejRxLTJRTGdPX21MM0lUcnNTQ2w2SjZoaEk4VGNLWnJITjVNdml3?oc=5",
+    "outlet": "www.jornaldaregiaoonline.com.br",
+    "lang": "pt",
+    "published": "2026-12-26T13:50:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T15:14:50Z"
+ },
+ {
   "id": "x-e0b1c9b8cebc1691",
   "title": "He goes off the road and gets stuck between the sheets of the car which catches fire: seriously ill in hospital",
   "summary": "He goes off the road and gets stuck between the sheets of the car which catches fire: serious in hospital Quotidiano Di Puglia",
@@ -417,6 +508,38 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-25T23:16:31Z"
+ },
+ {
+  "id": "x-fd55a7c8fa0def40",
+  "title": "Accident in Nister-Möhrendorf: Seriously injured: 37-year-old truck crashes into tree",
+  "summary": "The local fire brigade frees a trapped driver in Nister-Möhrendorf on Boxing Day. Local residents provided first aid. According to police, the driver was speeding and drunk when the accident occurred.",
+  "url": "https://www.rhein-zeitung.de/lokales/westerwaelder-zeitung/schwerverletzt-37-jaehriger-kracht-mit-lastauto-an-baum_arid-4180059.html",
+  "date": "2026-12-25T17:08:00Z",
+  "first_seen": "2026-12-26T14:41:07Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://www.rhein-zeitung.de/cms_media/module_img/8743/4371734_1_defaultxl_img_3959.jpeg?v=1798295318",
+  "lang": "de",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Accident in Nister-Möhrendorf: Seriously injured: 37-year-old truck crashes into tree",
+    "url": "https://www.rhein-zeitung.de/lokales/westerwaelder-zeitung/schwerverletzt-37-jaehriger-kracht-mit-lastauto-an-baum_arid-4180059.html",
+    "outlet": "Rhein-Zeitung",
+    "lang": "de",
+    "published": "2026-12-25T17:08:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T15:14:50Z"
  },
  {
   "id": "t-306",
