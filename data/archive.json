@@ -241,6 +241,39 @@
   "ingested": "2026-12-26T09:17:50Z"
  },
  {
+  "id": "x-609079d3a92cef25",
+  "title": "Updated: Accident on the B414 in Nister-Möhrendorf",
+  "summary": "A 37-year-old was seriously injured in an accident on the B414 in Nister-Möhrendorf on Boxing Day. The fire department freed the trapped driver from his van...",
+  "url": "https://www.ww-kurier.de/artikel/179940-aktualisiert--unfall-auf-der-b414-in-nister-moehrendorf---fahrer-schwer-verletzt",
+  "date": "2026-12-26T00:03:00Z",
+  "first_seen": "2026-12-26T11:39:48Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://www.ak-kurier.de/akkurier/www/upload/WW_NMVU261226Z01.JPEG",
+  "lang": "de",
+  "score": 11,
+  "sources": [
+   {
+    "title": "Updated: Accident on the B414 in Nister-Möhrendorf",
+    "url": "https://www.ww-kurier.de/artikel/179940-aktualisiert--unfall-auf-der-b414-in-nister-moehrendorf---fahrer-schwer-verletzt",
+    "outlet": "Westerwald Kurier",
+    "lang": "de",
+    "published": "2026-12-26T00:03:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T12:15:44Z"
+ },
+ {
   "id": "x-9b0a92d466289242",
   "title": "Two people trapped: Serious traffic accident between Ulfen and Breitau",
   "summary": "Two people trapped: Serious traffic accident between Ulfen and Breitau HNA",
