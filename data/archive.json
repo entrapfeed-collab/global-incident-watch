@@ -31,6 +31,100 @@
   "ingested": "2026-12-27T12:16:13Z"
  },
  {
+  "id": "e-437",
+  "title": "雷諾因起火風險 要求逾千輛電動車停駛",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tTDNoa1lvNnhMd0ZuN1BmajR0Zm5fT2xqNGpqVzgxNDZubWVEcnhCdHBPeVh6NkRzbjJFYk1LdW5JM1J4OWctOVhxODJud2dIRHFZTGxxbkpGeXE3UGxiNXNmbDE0Q1ZpclBta1NNOA?oc=5",
+  "date": "2026-12-27T09:57:00Z",
+  "last_update": "2026-12-27T12:00:00Z",
+  "country": "Taiwan",
+  "category": "micromobility",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "雷諾因起火風險 要求逾千輛電動車停駛",
+    "title_original": "雷諾因起火風險 要求逾千輛電動車停駛",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tTDNoa1lvNnhMd0ZuN1BmajR0Zm5fT2xqNGpqVzgxNDZubWVEcnhCdHBPeVh6NkRzbjJFYk1LdW5JM1J4OWctOVhxODJud2dIRHFZTGxxbkpGeXE3UGxiNXNmbDE0Q1ZpclBta1NNOA?oc=5",
+    "outlet": "香港電台新聞網",
+    "lang": "zh",
+    "published": "2026-12-27T09:57:00Z"
+   },
+   {
+    "title": "法國雷諾逾千電動車涉起火風險需停駛",
+    "title_original": "法國雷諾逾千電動車涉起火風險需停駛",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNclJOSUlCQzV6b1Q1RktWN2RKbXloUnJLMWRZQ1BYbVZiLTUtcUJSMUZUUGxTZ0RfN2JmaE40N21Edncxd3VvNmhkMUZDMmF4bXdrZDB5cWRRVW1Zejg5V2ZqYThMTVJ2RzlZcmdPMjdpNm90SW9LdFIzUl9qZlBOX28zMA?oc=5",
+    "outlet": "TDM",
+    "lang": "zh",
+    "published": "2026-12-27T12:00:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-27T13:30:52Z",
+  "ingested": "2026-12-27T13:30:52Z"
+ },
+ {
+  "id": "e-440",
+  "title": "รถยนต์ไฟฟ้า Jaguar I-Pace เกิดไฟไหม้ขณะชาร์จไฟ ทำให้เจ้าของบ้านได้รับความเสียหายอย่างมาก",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmswYmIzd3VNZXdPMHVjQUZKMVB6X2VRRWx6TmR1VlpkcDVfUFlLZVlsQWxFcHdYZGhneWJwUVhKSG5XV1FpVjdaZGlOZHhxTWFQejFGMjg2THRMYWRaZ3NpTVFHekdRYVp0anlDdkJmVnE5bkQyZWhVOWVpZlB1YjUxOFprZTM0Ny1RS3FBOVRqZGg2REtXY0VNQQ?oc=5",
+  "date": "2026-12-27T07:27:42Z",
+  "last_update": "2026-12-27T07:27:42Z",
+  "country": "Thailand",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Jaguar I-Pace",
+  "lang": "th",
+  "sources": [
+   {
+    "title": "รถยนต์ไฟฟ้า Jaguar I-Pace เกิดไฟไหม้ขณะชาร์จไฟ ทำให้เจ้าของบ้านได้รับความเสียหายอย่างมาก",
+    "title_original": "รถยนต์ไฟฟ้า Jaguar I-Pace เกิดไฟไหม้ขณะชาร์จไฟ ทำให้เจ้าของบ้านได้รับความเสียหายอย่างมาก",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmswYmIzd3VNZXdPMHVjQUZKMVB6X2VRRWx6TmR1VlpkcDVfUFlLZVlsQWxFcHdYZGhneWJwUVhKSG5XV1FpVjdaZGlOZHhxTWFQejFGMjg2THRMYWRaZ3NpTVFHekdRYVp0anlDdkJmVnE5bkQyZWhVOWVpZlB1YjUxOFprZTM0Ny1RS3FBOVRqZGg2REtXY0VNQQ?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "th",
+    "published": "2026-12-27T07:27:42Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-27T13:30:52Z",
+  "ingested": "2026-12-27T13:30:52Z"
+ },
+ {
+  "id": "e-434",
+  "title": "Ein Jaguar I-Pace Elektroauto geriet während des Ladevorgangs in Brand und verursachte erhebliche Schäden beim Hausbesitzer.",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbGhjVVBmRmJ6UWRibVppT2Fvdjh5VVJNcGJBQmYxNEd0Um9oWDFGeU00T2JQV1ZYV2JvYngtcE1Jd3VfMlpheC0zbGwtMks3VzFXc1M2UmpyZGljR0cycWlBaVdfbVNBc0trcVhLRklJNXkwMFFOMFlVNXRwN25ueG1vNTV1ZE9vS3BHRUE1VFdJMkNYSEZEcmRyMA?oc=5",
+  "date": "2026-12-27T05:30:15Z",
+  "last_update": "2026-12-27T05:30:15Z",
+  "country": "Germany",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Jaguar I-Pace",
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Ein Jaguar I-Pace Elektroauto geriet während des Ladevorgangs in Brand und verursachte erhebliche Schäden beim Hausbesitzer.",
+    "title_original": "Ein Jaguar I-Pace Elektroauto geriet während des Ladevorgangs in Brand und verursachte erhebliche Schäden beim Hausbesitzer.",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbGhjVVBmRmJ6UWRibVppT2Fvdjh5VVJNcGJBQmYxNEd0Um9oWDFGeU00T2JQV1ZYV2JvYngtcE1Jd3VfMlpheC0zbGwtMks3VzFXc1M2UmpyZGljR0cycWlBaVdfbVNBc0trcVhLRklJNXkwMFFOMFlVNXRwN25ueG1vNTV1ZE9vS3BHRUE1VFdJMkNYSEZEcmRyMA?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "de",
+    "published": "2026-12-27T05:30:15Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-27T13:30:52Z",
+  "ingested": "2026-12-27T13:30:52Z"
+ },
+ {
   "id": "e-429",
   "title": "因起火風險 法國雷諾要求逾千輛電動汽車停駛",
   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PaGxVc3dwdHJFcUFKR0g1X2FlX3laeDRSclo0NVNTay1OTkVLNXVscWlQRWZlVXBjWUdfcWZIUmRjVzFjX3BYRVpMSC1PZ3FKRTFzLTRDejVZbG1yZVdzSVZB?oc=5",
@@ -57,6 +151,62 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-27T07:38:06Z",
   "ingested": "2026-12-27T07:38:06Z"
+ },
+ {
+  "id": "t-329",
+  "title": "An SUV caught fire near the Bolu Mountain Tunnel and became unusable",
+  "title_original": "Bolu Dağı Tüneli yakınında cip alev aldı, kullanılamaz hale geldi",
+  "url": "https://www.haberkenti.com/bolu-dagi-tuneli-yakininda-cip-alev-aldi-kullanilamaz-hale-geldi",
+  "date": "2026-12-27T04:45:00Z",
+  "last_update": "2026-12-27T04:45:00Z",
+  "country": "Turkey",
+  "tunnel": "Bolu Mountain Tunnel",
+  "types": [
+   "fire"
+  ],
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "An SUV caught fire near the Bolu Mountain Tunnel and became unusable",
+    "title_original": "Bolu Dağı Tüneli yakınında cip alev aldı, kullanılamaz hale geldi",
+    "url": "https://www.haberkenti.com/bolu-dagi-tuneli-yakininda-cip-alev-aldi-kullanilamaz-hale-geldi",
+    "outlet": "haberkenti.com",
+    "lang": "tr",
+    "published": "2026-12-27T04:45:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-27T13:30:52Z",
+  "ingested": "2026-12-27T13:30:52Z"
+ },
+ {
+  "id": "t-328",
+  "title": "Savoie Accident in the Épine Tunnel on the A43: Traffic is disrupted",
+  "title_original": "Savoie Accident dans le tunnel de l'Epine sur l'A43 : la circulation est perturbée",
+  "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/27/accident-dans-le-tunnel-de-l-epine-sur-l-a43-la-circulation-est-perturbee",
+  "date": "2026-12-27T04:35:00Z",
+  "last_update": "2026-12-27T04:35:00Z",
+  "country": "France",
+  "tunnel": "Tunnel Epine",
+  "types": [
+   "crash"
+  ],
+  "lang": "fr",
+  "sources": [
+   {
+    "title": "Savoie Accident in the Épine Tunnel on the A43: Traffic is disrupted",
+    "title_original": "Savoie Accident dans le tunnel de l'Epine sur l'A43 : la circulation est perturbée",
+    "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/27/accident-dans-le-tunnel-de-l-epine-sur-l-a43-la-circulation-est-perturbee",
+    "outlet": "Le Dauphiné Libéré",
+    "lang": "fr",
+    "published": "2026-12-27T04:35:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-27T13:30:52Z",
+  "ingested": "2026-12-27T13:30:52Z"
  },
  {
   "id": "e-430",
@@ -93,6 +243,39 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-27T07:38:06Z",
   "ingested": "2026-12-27T07:38:06Z"
+ },
+ {
+  "id": "x-d788e304f362d779",
+  "title": "Fire brigade frees two seriously injured people after an accident in Großefehn",
+  "summary": "Serious accident in Großefehn on Boxing Day: An 81-year-old and his 79-year-old passenger are trapped and seriously injured.",
+  "url": "https://ms-aktuell.de/welt/unfall-grossefehn-26-12-2026/",
+  "date": "2026-12-27T04:31:00Z",
+  "first_seen": "2026-12-27T12:55:44Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://ms-aktuell.de/wp-content/uploads/2023/07/technology-g04fd6cc6a_1280.jpg",
+  "lang": "de",
+  "score": 11,
+  "sources": [
+   {
+    "title": "Fire brigade frees two seriously injured people after an accident in Großefehn",
+    "url": "https://ms-aktuell.de/welt/unfall-grossefehn-26-12-2026/",
+    "outlet": "Münster Aktuell",
+    "lang": "de",
+    "published": "2026-12-27T04:31:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-27T13:30:52Z"
  },
  {
   "id": "x-5d2d6a4cdbc79cca",
@@ -156,6 +339,38 @@
   "ingested": "2026-12-27T07:38:06Z"
  },
  {
+  "id": "x-f0da075f73370039",
+  "title": "Marcaria, multi-car accident on the former state road 10 at the crossroads for San Michele in Bosco: four injured, among them a one-year-old child",
+  "summary": "Four people injured, including a one-year-old child, and a motorist pulled from the wreckage by firefighters. It is the... Find out more...",
+  "url": "https://www.gazzettadimantova.it/territorio-mantovano/marcaria-incidente-tra-piu-auto-sulla-ex-statale-10-all-incrocio-per-san-michele-in-bosco-quattro-feriti-tra-loro-un-bimbo-di-un-anno-1.13222667",
+  "date": "2026-12-27T03:48:00Z",
+  "first_seen": "2026-12-27T12:55:52Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "estratt",
+   "vigili del fuoco"
+  ],
+  "image": "https://gfx.gazzettadimantova.it/image/contentid/policy:1.13222666:1798372122/image.jpg?f=16x9&h=450&w=800&$p$f$h$w=7061f55",
+  "lang": "it",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Marcaria, multi-car accident on the former state road 10 at the crossroads for San Michele in Bosco: four injured, among them a one-year-old child",
+    "url": "https://www.gazzettadimantova.it/territorio-mantovano/marcaria-incidente-tra-piu-auto-sulla-ex-statale-10-all-incrocio-per-san-michele-in-bosco-quattro-feriti-tra-loro-un-bimbo-di-un-anno-1.13222667",
+    "outlet": "Gazzetta di Mantova",
+    "lang": "it",
+    "published": "2026-12-27T03:48:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-27T13:30:52Z"
+ },
+ {
   "id": "x-dd071c39298de650",
   "title": "Serious accident near Spiesen",
   "summary": "Spiesen-Elversberg. In a serious accident near Spiesen-Elversberg, a car ended up in a ditch - the driver was trapped inside. The police have initial clues as to how the accident occurred.",
@@ -186,6 +401,64 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-27T12:16:13Z"
+ },
+ {
+  "id": "t-331",
+  "title": "A man dies after being hit by a car as he got out of his vehicle following an accident in a tunnel in Málaga",
+  "title_original": "Muere un hombre atropellado al salir de su coche tras un accidente en un túnel de Málaga",
+  "url": "https://www.lavozdelsur.es/ediciones/malaga/muere-un-hombre-atropellado-al-salir-de-su-coche-tras-un-accidente-en-un-tunel-de-malaga.html",
+  "date": "2026-12-27T01:23:00Z",
+  "last_update": "2026-12-27T01:23:00Z",
+  "country": "Spain",
+  "tunnel": "Túnel Málaga",
+  "types": [
+   "crash",
+   "flood"
+  ],
+  "lang": "es",
+  "sources": [
+   {
+    "title": "A man dies after being hit by a car as he got out of his vehicle following an accident in a tunnel in Málaga",
+    "title_original": "Muere un hombre atropellado al salir de su coche tras un accidente en un túnel de Málaga",
+    "url": "https://www.lavozdelsur.es/ediciones/malaga/muere-un-hombre-atropellado-al-salir-de-su-coche-tras-un-accidente-en-un-tunel-de-malaga.html",
+    "outlet": "lavozdelsur",
+    "lang": "es",
+    "published": "2026-12-27T01:23:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-27T13:30:52Z",
+  "ingested": "2026-12-27T13:30:52Z"
+ },
+ {
+  "id": "e-441",
+  "title": "BMW เรียกคืนรถยนต์ทั่วโลกราว 2 ล้านคัน เสี่ยงไฟไหม้จากมอเตอร์สตาร์ท แม้ดับเครื่องยนต์แล้ว - รถใหม่วันนี้ ข่าวรถยนต์ EV ราคารถยนต์ไฟฟ้า รถยนต์พลังงานไฟฟ้า",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tdWxyY0s5SFN1bEo0Q2R6TEl1NlFxRDF5d3lrWjFJUTlhRGJaTzM2V1NwbS1tNlkzbkN0bC1HMnh4bm54c3dWdGNwMXpTbjdqMFY3MGZxVQ?oc=5",
+  "date": "2026-12-27T01:13:34Z",
+  "last_update": "2026-12-27T01:13:34Z",
+  "country": "Thailand",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BMW",
+  "lang": "th",
+  "sources": [
+   {
+    "title": "BMW เรียกคืนรถยนต์ทั่วโลกราว 2 ล้านคัน เสี่ยงไฟไหม้จากมอเตอร์สตาร์ท แม้ดับเครื่องยนต์แล้ว - รถใหม่วันนี้ ข่าวรถยนต์ EV ราคารถยนต์ไฟฟ้า รถยนต์พลังงานไฟฟ้า",
+    "title_original": "BMW เรียกคืนรถยนต์ทั่วโลกราว 2 ล้านคัน เสี่ยงไฟไหม้จากมอเตอร์สตาร์ท แม้ดับเครื่องยนต์แล้ว - รถใหม่วันนี้ ข่าวรถยนต์ EV ราคารถยนต์ไฟฟ้า รถยนต์พลังงานไฟฟ้า",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tdWxyY0s5SFN1bEo0Q2R6TEl1NlFxRDF5d3lrWjFJUTlhRGJaTzM2V1NwbS1tNlkzbkN0bC1HMnh4bm54c3dWdGNwMXpTbjdqMFY3MGZxVQ?oc=5",
+    "outlet": "CAR250",
+    "lang": "th",
+    "published": "2026-12-27T01:13:34Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-27T13:30:52Z",
+  "ingested": "2026-12-27T13:30:52Z"
  },
  {
   "id": "x-5a1be61484f9f1e9",
@@ -417,6 +690,35 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-27T10:16:30Z",
   "ingested": "2026-12-27T10:16:30Z"
+ },
+ {
+  "id": "e-433",
+  "title": "Tesla crash with airbags deployed on I-580, Livermore CA",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTms5ZE9EVnhIZDNzbFN2QWlYOW91UG9BeHVmek9oem1oNFc0MW1SOEJwQjRONlJyY0tFUW1EUjJORVphMTl4YTVJSTJxWW1BNkdYbE9sWXl4OWRHVDE5Y2h4bHgxNHcxek9aUTJaX1VBaDlncU5mMzhGWGphMVVhRGY2bVpocHQwWDB4Z3h1ZEI1amJHcF8tdy10bWVtaTd6OUduMEtEQi1vQnAxRVEtM3RXUQ?oc=5",
+  "date": "2026-12-26T22:24:07Z",
+  "last_update": "2026-12-26T22:24:07Z",
+  "country": "Australia",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Tesla crash with airbags deployed on I-580, Livermore CA",
+    "title_original": "Tesla crash with airbags deployed on I-580, Livermore CA",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTms5ZE9EVnhIZDNzbFN2QWlYOW91UG9BeHVmek9oem1oNFc0MW1SOEJwQjRONlJyY0tFUW1EUjJORVphMTl4YTVJSTJxWW1BNkdYbE9sWXl4OWRHVDE5Y2h4bHgxNHcxek9aUTJaX1VBaDlncU5mMzhGWGphMVVhRGY2bVpocHQwWDB4Z3h1ZEI1amJHcF8tdy10bWVtaTd6OUduMEtEQi1vQnAxRVEtM3RXUQ?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-26T22:24:07Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-27T13:30:52Z",
+  "ingested": "2026-12-27T13:30:52Z"
  },
  {
   "id": "t-326",
@@ -750,6 +1052,36 @@
   "ingested": "2026-12-27T10:16:30Z"
  },
  {
+  "id": "x-14c22fbc8c55fb44",
+  "title": "Serious accident in Albstadt-Tailfingen: 16-year-old motorcyclist trapped under car – police are investigating",
+  "summary": "Serious accident in Albstadt-Tailfingen: 16-year-old motorcyclist trapped under car - police investigate Schwarzwälder Bote",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVlRTS1dVcEpva1ZudXFybDdKZElUY0laeGNGVnVWa2RHTXRLSUNQQjJ4RUgzdTZEZGZhX3pNaVBHMjFQcnVxYjBKZDNKc09IUHl0X01PSjJ4blB1QXlWSUhUb2c1c1VUVEFrdmdVR1J0QXRqeU13WjdNeDRVbGJXcGFJNE5aclAwRzhlZVFUT25JSmM3WVhxR1o4b2xBNzZ1ekEtOUVwc1BTMW83QnowU29FVEI4R2MzRHRVTFVnQVA1RVpIMWFjdi1VeWtFZ1RPc1NMOENzUzRQQQ?oc=5",
+  "date": "2026-12-26T16:51:23Z",
+  "first_seen": "2026-12-27T12:55:43Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Serious accident in Albstadt-Tailfingen: 16-year-old motorcyclist trapped under car – police are investigating",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVlRTS1dVcEpva1ZudXFybDdKZElUY0laeGNGVnVWa2RHTXRLSUNQQjJ4RUgzdTZEZGZhX3pNaVBHMjFQcnVxYjBKZDNKc09IUHl0X01PSjJ4blB1QXlWSUhUb2c1c1VUVEFrdmdVR1J0QXRqeU13WjdNeDRVbGJXcGFJNE5aclAwRzhlZVFUT25JSmM3WVhxR1o4b2xBNzZ1ekEtOUVwc1BTMW83QnowU29FVEI4R2MzRHRVTFVnQVA1RVpIMWFjdi1VeWtFZ1RPc1NMOENzUzRQQQ?oc=5",
+    "outlet": "Schwarzwälder Bote",
+    "lang": "de",
+    "published": "2026-12-26T16:51:23Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-27T13:30:52Z"
+ },
+ {
   "id": "x-6b33c0f44eae4312",
   "title": "Co-driver trapped in head-on collision between two cars",
   "summary": "Co-driver trapped in head-on collision of two cars 112Meldkamer.nl",
@@ -837,6 +1169,39 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-27T07:38:06Z",
   "ingested": "2026-12-27T07:38:06Z"
+ },
+ {
+  "id": "x-b7c03ef090fb1e20",
+  "title": "Fatal accident in Traspinedo (Valladolid): firefighters were only able to free the body",
+  "summary": "The driver was trapped by his legs after colliding head-on with a collection truck on the N-122...",
+  "url": "https://www.diariodevalladolid.es/valladolid/provincia/261227/289462/accidente-mortal-en-traspinedo-valladolid-los-bomberos-solo-pudieron-excarcelar-el-cuerpo.html",
+  "date": "2026-12-26T15:24:00Z",
+  "first_seen": "2026-12-27T12:55:50Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad",
+   "bomberos",
+   "excarcel"
+  ],
+  "image": "https://imagenes.diariodevalladolid.es/files/og_thumbnail/files/fp/uploads/2026/12/27/6b3101d690eb7.r_d.600-800-0.jpeg",
+  "lang": "es",
+  "score": 13,
+  "sources": [
+   {
+    "title": "Fatal accident in Traspinedo (Valladolid): firefighters were only able to free the body",
+    "url": "https://www.diariodevalladolid.es/valladolid/provincia/261227/289462/accidente-mortal-en-traspinedo-valladolid-los-bomberos-solo-pudieron-excarcelar-el-cuerpo.html",
+    "outlet": "Diario de Valladolid",
+    "lang": "es",
+    "published": "2026-12-26T15:24:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-27T13:30:52Z"
  },
  {
   "id": "e-416",
@@ -1342,7 +1707,7 @@
   "title_original": "Un fallecido en un accidente de tráfico en un túnel de la A-7 en Málaga",
   "url": "https://www.msn.com/es-es/noticias/otras/sucesos-fallece-un-hombre-en-un-accidente-de-tr%C3%A1fico-en-el-t%C3%BAnel-del-cerrado-de-calder%C3%B3n-en-la-autov%C3%ADa-a-7/ar-AA2kpqII",
   "date": "2026-12-26T12:15:00Z",
-  "last_update": "2026-12-27T01:18:00Z",
+  "last_update": "2026-12-27T03:06:00Z",
   "country": "Spain",
   "tunnel": "Túnel Cerrado",
   "types": [
@@ -1422,6 +1787,14 @@
     "outlet": "AZ Costa del Sol",
     "lang": "es",
     "published": "2026-12-27T01:18:00Z"
+   },
+   {
+    "title": "Man dies in a traffic accident in the Cerrado de Calderón tunnel on the A-7 highway in Málaga",
+    "title_original": "Muere un hombre en un accidente de tráfico en el túnel del Cerrado de Calderón en la autovía A-7, en Málaga",
+    "url": "https://www.europapress.es/andalucia/malaga-00356/noticia-muere-hombre-accidente-trafico-tunel-cerrado-calderon-autovia-malaga-20261227101528.html",
+    "outlet": "Europa Press",
+    "lang": "es",
+    "published": "2026-12-27T03:06:00Z"
    }
   ],
   "feed": "tunnel",
@@ -1583,11 +1956,11 @@
  },
  {
   "id": "t-316",
-  "title": "Varenna: Car overturns on Provincial Road 72 – Panic in the Morcate tunnel",
-  "title_original": "Varenna, auto si ribalta sulla Provinciale 72: paura nella galleria di Morcate",
+  "title": "Car overturns on the SP72 near the Morcate tunnel",
+  "title_original": "Auto si ribalta sulla SP72 nei pressi della galleria di Morcate",
   "url": "https://www.laprovinciaunicatv.it/stories/lecco/lago/varenna-auto-si-ribalta-sulla-provinciale-72-paura-nella-galleria-di-morcate-o_4022226_11/",
   "date": "2026-12-26T08:02:00Z",
-  "last_update": "2026-12-26T08:02:00Z",
+  "last_update": "2026-12-27T03:12:10Z",
   "country": "Italy",
   "tunnel": "Galleria Morcate",
   "types": [
@@ -1603,6 +1976,14 @@
     "outlet": "La Provincia Unica Tv",
     "lang": "it",
     "published": "2026-12-26T08:02:00Z"
+   },
+   {
+    "title": "Car overturns on the SP72 near the Morcate tunnel",
+    "title_original": "Auto si ribalta sulla SP72 nei pressi della galleria di Morcate",
+    "url": "https://www.msn.com/it-it/notizie/other/auto-si-ribalta-sulla-sp72-nei-pressi-della-galleria-di-morcate/ar-AA2kpDQD",
+    "outlet": "Lecco Notizie on MSN",
+    "lang": "it",
+    "published": "2026-12-27T03:12:10Z"
    }
   ],
   "feed": "tunnel",
@@ -2178,14 +2559,14 @@
   "title_original": "익산장수고속도로 방곡터널서 차량 화재…한때 정체",
   "url": "https://www.fnnews.com/news/202612262107392811",
   "date": "2026-12-25T23:07:00Z",
-  "last_update": "2026-12-26T09:16:00Z",
-  "country": "South Korea",
+  "last_update": "2026-12-26T22:41:00Z",
+  "country": "Germany",
   "tunnel": "Banggok Tunnel",
   "types": [
    "fire",
    "crash"
   ],
-  "lang": "ko",
+  "lang": "de",
   "sources": [
    {
     "title": "Car fire in Banggok Tunnel on the Iksan-Jangsu Expressway… No casualties",
@@ -2210,6 +2591,22 @@
     "outlet": "KBS 뉴스",
     "lang": "ko",
     "published": "2026-12-26T09:16:00Z"
+   },
+   {
+    "title": "Car fire in the Banggok Tunnel in Jangsu extinguished after 15 minutes",
+    "title_original": "Pkw-Brand im Banggok-Tunnel in Jangsu nach 15 Minuten gelöscht",
+    "url": "https://news.jkn.co.kr/editions/german/post/1200967",
+    "outlet": "JKN News",
+    "lang": "de",
+    "published": "2026-12-26T22:41:00Z"
+   },
+   {
+    "title": "Car fire in the Banggok Tunnel in Jangsu... extinguished in 15 minutes",
+    "title_original": "Incendio de un turismo en el túnel de Banggok en Jangsu... extinguido en 15 minutos",
+    "url": "https://news.jkn.co.kr/editions/spanish/post/1200965",
+    "outlet": "JKN News",
+    "lang": "es",
+    "published": "2026-12-26T22:41:00Z"
    }
   ],
   "feed": "tunnel",
@@ -4369,6 +4766,33 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-25T16:23:30Z",
   "ingested": "2026-12-25T16:23:30Z"
+ },
+ {
+  "id": "t-330",
+  "title": "Two-trailer Crash Near Menora Tunnel Causes Massive 20km Crawl",
+  "url": "https://www.bernama.com/en/news.php?id=2651858",
+  "date": "2026-12-24T16:00:00Z",
+  "last_update": "2026-12-24T16:00:00Z",
+  "country": "United Kingdom",
+  "tunnel": "Two-trailer Crash Near Menora Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Two-trailer Crash Near Menora Tunnel Causes Massive 20km Crawl",
+    "title_original": "Two-trailer Crash Near Menora Tunnel Causes Massive 20km Crawl",
+    "url": "https://www.bernama.com/en/news.php?id=2651858",
+    "outlet": "BERNAMA",
+    "lang": "en",
+    "published": "2026-12-24T16:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-27T13:30:52Z",
+  "ingested": "2026-12-27T13:30:52Z"
  },
  {
   "id": "e-379",
@@ -12075,7 +12499,7 @@
   "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzlkWnVINTlFWTJMVTVlVHk5Y1Vtb0V4eHVKVTBwN1RsaGVUNUt0YUVHLWxOSEZkSEh4U05zRWswNzd3ZXNWQ0VtLVI0VmZaeHNQall0a2NZTjBkdUVNREhYZ1Zvd1B2OUNDX2Rkby1KSEJnUkRBUkJkT2NsbVlyWTVvUHJPYTJDVnVHOFNMZTZfRDlxdXY4anN3VWVmd0ZELTNOSmJ4YVFkUFJyUTV3NGlJRzhETzhrZUFz?oc=5",
   "date": "2026-12-21T19:10:31Z",
-  "last_update": "2026-12-26T01:30:49Z",
+  "last_update": "2026-12-27T07:52:36Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -12716,6 +13140,14 @@
     "outlet": "Radio Seoul",
     "lang": "ko",
     "published": "2026-12-26T01:30:49Z"
+   },
+   {
+    "title": "Keluarga Dokter Gugat Tesla atas Kecelakaan Fatal Model 3",
+    "title_original": "Keluarga Dokter Gugat Tesla atas Kecelakaan Fatal Model 3",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rdVF5aTU1eTNKVGx6QlRINlFUenhpbHF5Qkk3RXlacy1PZkZ2bUtOOGFYWm4tbi1BOGlzZXhQVHBKTFJEYzBsT1RuLXgtS2NCb203dmlORkVYcWkyenVsQTB4dEg4bWpFa3JGYmZJWFF2TFNm?oc=5",
+    "outlet": "CentralBatam",
+    "lang": "id",
+    "published": "2026-12-27T07:52:36Z"
    }
   ],
   "feed": "ev",
@@ -16152,7 +16584,7 @@
   "title_original": "सूडान की अल-वहश सोना खदान में सुरंग ढही, 43 मजदूरों की मौत; 47 घायल",
   "url": "https://peoplesupdate.com/sudan-gold-mine-accident-202136",
   "date": "2026-12-20T22:33:00Z",
-  "last_update": "2026-12-27T00:56:00Z",
+  "last_update": "2026-12-27T05:08:00Z",
   "country": "India",
   "types": [
    "fire",
@@ -16373,6 +16805,14 @@
     "outlet": "himachaldastak",
     "lang": "hi",
     "published": "2026-12-27T00:56:00Z"
+   },
+   {
+    "title": "Meghalaya mine accident: NDRF enters the tunnel of death again, CM Sangma issues strict...",
+    "title_original": "मेघालय खदान हादसा: मौत की सुरंग में फिर उतरी NDRF, CM संगमा ने दिए सख्त ...",
+    "url": "https://www.timesnowhindi.com/india/meghalaya-mining-disaster-ndrf-searches-125-foot-deep-mine-death-toll-climbs-to-10-article-156729931",
+    "outlet": "Times Now Navbharat",
+    "lang": "hi",
+    "published": "2026-12-27T05:08:00Z"
    }
   ],
   "feed": "tunnel",
@@ -20413,7 +20853,7 @@
   "title": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY1NESWxXRndkX3pUMWdwaGFIcHR5YmdlWmxoYndCdWMzZF80YnY4MVZOZGE3ek9wenU4WE1ZeEYtZXc5dmNnR2lmS3NvbWNwbkE4TGhzT0F3Sm1Xc1dWTnFZNDBJS2hCT0s5cnJyZFF4c1lMeEdWcmZLVV9yMXBMLUZ5Q0VrZndEWUxQMWV0WUY5TjNOdml0ZlJPNG9vVTZ1U0c5M0t5U0NRQQ?oc=5",
   "date": "2026-12-19T06:00:00Z",
-  "last_update": "2026-12-27T05:44:41Z",
+  "last_update": "2026-12-27T07:45:18Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -20536,6 +20976,38 @@
     "outlet": "Vietnam.vn",
     "lang": "en",
     "published": "2026-12-27T05:44:41Z"
+   },
+   {
+    "title": "Sebuah mobil listrik Jaguar I-Pace terbakar saat sedang diisi daya, menyebabkan kerusakan signifikan pada pemilik rumah.",
+    "title_original": "Sebuah mobil listrik Jaguar I-Pace terbakar saat sedang diisi daya, menyebabkan kerusakan signifikan pada pemilik rumah.",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOTI0dk5tVmVPYUN0NWVwZkJwaldvNGpDb0FhTnRENE9fTm1XUFNjMVpoZDNJU1hqVmh4a2kyczE0bklxX0RvNHBFSUtfM1hFUHlpRmRJMjVlR29GX3otaE12QlJRckd0dk1JWi10emFoUXRIQUNMT1BYMVJPX0NRNmxZbmtJUVpVRFJtelg3SnplZGlRTHJJbVpjSQ?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "id",
+    "published": "2026-12-27T06:37:05Z"
+   },
+   {
+    "title": "Une voiture électrique Jaguar I-Pace a pris feu pendant la charge, causant d'importants dégâts à la maison du propriétaire.",
+    "title_original": "Une voiture électrique Jaguar I-Pace a pris feu pendant la charge, causant d'importants dégâts à la maison du propriétaire.",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeVdRa2Zsd0JDVThCaGZ2RkF0UGR4RW1HdnZRS0gzYzU2MXhyb2drY2QyYXBCcG9yVE9xaVN5ZmVTd24zN0wxMUs3c1dsQUFkU2Z0RVBXcGVtbjN3WnVyMjc3YmVhWmlmZnAtMXhScHRZdW54N1NET0ZFWlE4ZHg3QUVGNWlXUDBVa0o1Tk9xV3Zod1ZSOHZvZXprSQ?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "fr",
+    "published": "2026-12-27T06:43:55Z"
+   },
+   {
+    "title": "Şarj sırasında alev alan bir Jaguar I-Pace elektrikli otomobil, ev sahibine önemli hasar verdi.",
+    "title_original": "Şarj sırasında alev alan bir Jaguar I-Pace elektrikli otomobil, ev sahibine önemli hasar verdi.",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdlBWMVc1YTMweFdGSUtsT0pYZFl0bUJWR0IyaThtUmJmbEtqejRrUEY3WGJZNjJucng4R2lMOUpzQ3NTS1RBYnl2TVRyaGJhSFhLODU3N1FQVk1nWDZqR1JvZTl0dl90bjZ3YmdsV3IwOG1BVTdnVktzQnVMeUdXTEdwY3l6RWR4MkFjXzRpSl9WcnFIREt4bncyYw?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "tr",
+    "published": "2026-12-27T07:30:50Z"
+   },
+   {
+    "title": "Um carro elétrico Jaguar I-Pace pegou fogo enquanto carregava, causando danos significativos ao proprietário da casa.",
+    "title_original": "Um carro elétrico Jaguar I-Pace pegou fogo enquanto carregava, causando danos significativos ao proprietário da casa.",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOUhWZElPWUpYUllXSGdBT2pYbklRZmxTWkN1T2NEVnZ0bUx6ZTJDQmx5SXVlRXdCa0o0bF9fQnZJdXFJZnJ6U292V0ZOeG9JTzRfeVdXVWk1U1Z2c3BiaTdvaFl6alJOaVBJM2RXWjBGX1F0MGNaZmlCMFRHaW5Qa0dVUnAyenhra0FIWkpPS0xQNjBLdEpZS1BCMA?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "pt",
+    "published": "2026-12-27T07:45:18Z"
    }
   ],
   "feed": "ev",
@@ -26458,6 +26930,14 @@
     "outlet": "The Tribune on MSN",
     "lang": "en",
     "published": "2026-12-26T21:28:19Z"
+   },
+   {
+    "title": "Breaking! NHAI informs of car fire inside Tunnel-7 on Mandi bypass, all passengers safe",
+    "title_original": "Breaking! NHAI informs of car fire inside Tunnel-7 on Mandi bypass, all passengers safe",
+    "url": "https://www.msn.com/en-in/news/other/breaking-nhai-informs-of-car-fire-inside-tunnel-7-on-mandi-bypass-all-passengers-safe/vi-AA2kpc1b",
+    "outlet": "Asian News International on MSN",
+    "lang": "en",
+    "published": "2026-12-27T01:30:46Z"
    },
    {
     "title": "Man dies after being hit by vehicle in Malaga motorway tunnel",
