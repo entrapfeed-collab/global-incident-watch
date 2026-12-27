@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-cb45275ad917a417",
+  "title": "Crash leaves cop car without roof as officers are cut free from mangled wreck",
+  "summary": "Crash leaves cop car without roof as officers are cut free from mangled wreck The Sun",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2T0M5S2VMZHo5anc5YU45ZmFKTlV5RnBsUG93SFA0Mzh4a2JETXpZeTIxd3hzZ1B5ZFNWbFNRUmtKNVdTT1BpLVZQYkVRcS1xVG5BNFZlSEZ0Y29FQjROeXZySGdCQ2tLdWdkdDJCREdtUllqZWo1RGRTOXVtZGs?oc=5",
+  "date": "2026-12-27T22:22:00Z",
+  "first_seen": "2026-12-27T22:42:43Z",
+  "country": "United Kingdom",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "cut free"
+  ],
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Crash leaves cop car without roof as officers are cut free from mangled wreck",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2T0M5S2VMZHo5anc5YU45ZmFKTlV5RnBsUG93SFA0Mzh4a2JETXpZeTIxd3hzZ1B5ZFNWbFNRUmtKNVdTT1BpLVZQYkVRcS1xVG5BNFZlSEZ0Y29FQjROeXZySGdCQ2tLdWdkdDJCREdtUllqZWo1RGRTOXVtZGs?oc=5",
+    "outlet": "The Sun",
+    "lang": "en",
+    "published": "2026-12-27T22:22:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-27T23:13:52Z"
+ },
+ {
   "id": "e-446",
   "title": "Choque entre una camioneta y un auto eléctrico en Punta del Este obligó a la intervención de Bomberos",
   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdEtoVDR1Mld1OG9BdHdsU08zN0J4Uk15eGlWZHY2QWJYc09WbjhxaTk5Z3FqM1lfa1N4SFdfYjJxaEhMeDh4c3dPV2dsUGVwRXRtaExsTTdvMTg4RHdWUHVNX3JwRVZPaDgzcUN6bVotV3N3SzZlTjJ3NkF3THhjTkNGUGU3a2JQZGcwRA?oc=5",
@@ -277,6 +307,36 @@
   "first_seen": "2026-12-27T19:22:40Z",
   "ingested": "2026-12-27T19:22:40Z",
   "dead": 1
+ },
+ {
+  "id": "x-aca8acb64685a94c",
+  "title": "Overturned vehicle with person trapped on expressway, Pleasantville NJ",
+  "summary": "Overturned vehicle with person trapped on expressway, Pleasantville NJ NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRUljRnRHNlNqUDVJam0wSHE1RDhXOTF3cmxtd1hUc25MS01DMldoOVBOczRUWERsdGtxSWQ2MWpNeWN1QWg0VDZucURPRFA3MGxCdmxKeEhfWTg5dFpOQ1pXR1pRazFTcHltZlhUVnlvYm9NWFRHSG55RUZOakR1czlpNGd5ZDdvR2RGZlJkemdrUEtZdm5wakVNQV9zS3ZYWDQwRHdPdE1SQnVUSXhuelJqaDY3b0RGcU5NSnFQd3pwLU9VZ2hoMVYwSQ?oc=5",
+  "date": "2026-12-27T08:46:52Z",
+  "first_seen": "2026-12-27T22:42:47Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Overturned vehicle with person trapped on expressway, Pleasantville NJ",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRUljRnRHNlNqUDVJam0wSHE1RDhXOTF3cmxtd1hUc25MS01DMldoOVBOczRUWERsdGtxSWQ2MWpNeWN1QWg0VDZucURPRFA3MGxCdmxKeEhfWTg5dFpOQ1pXR1pRazFTcHltZlhUVnlvYm9NWFRHSG55RUZOakR1czlpNGd5ZDdvR2RGZlJkemdrUEtZdm5wakVNQV9zS3ZYWDQwRHdPdE1SQnVUSXhuelJqaDY3b0RGcU5NSnFQd3pwLU9VZ2hoMVYwSQ?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-27T08:46:52Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-27T23:13:52Z"
  },
  {
   "id": "e-448",
