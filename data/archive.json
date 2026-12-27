@@ -117,6 +117,33 @@
   "score": 11
  },
  {
+  "id": "t-337",
+  "title": "2 workers killed in pickup van accident inside Karnaphuli Tunnel",
+  "url": "https://www.observerbd.com/news/616698",
+  "date": "2026-12-27T13:47:00Z",
+  "last_update": "2026-12-27T13:47:00Z",
+  "country": "Canada",
+  "tunnel": "Karnaphuli Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "2 workers killed in pickup van accident inside Karnaphuli Tunnel",
+    "title_original": "2 workers killed in pickup van accident inside Karnaphuli Tunnel",
+    "url": "https://www.observerbd.com/news/616698",
+    "outlet": "The Daily Observer",
+    "lang": "en",
+    "published": "2026-12-27T13:47:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-27T22:15:18Z",
+  "ingested": "2026-12-27T22:15:18Z"
+ },
+ {
   "id": "x-8ce69b9dff79718f",
   "title": "Driver suffers serious injuries after crashing car into wall in Marinheira",
   "summary": "A 49-year-old woman was trapped inside the car after a collision on Rua da Marinheira, in Estreito de Câmara de Lobos. The victim suffered several injuries, one of them very serious to the head, and was transported to the hospital.",
@@ -216,11 +243,11 @@
  },
  {
   "id": "t-333",
-  "title": "Savoie: Nearly 40 firefighters mobilized for a fatal accident in the Siaix Tunnel",
-  "title_original": "Savoie : près de 40 pompiers mobilisés pour un accident mortel dans le tunnel du Siaix",
+  "title": "One dead and four seriously injured in a head-on collision in the Siaix Tunnel",
+  "title_original": "Un mort et quatre blessés graves dans une collision frontale au tunnel du Siaix",
   "url": "https://www.ici.fr/auvergne-rhone-alpes/savoie-73/savoie-pres-de-40-pompiers-mobilises-pour-un-accident-mortel-dans-le-tunnel-du-siaix-1038169",
   "date": "2026-12-27T09:47:00Z",
-  "last_update": "2026-12-27T09:47:00Z",
+  "last_update": "2026-12-27T11:41:00Z",
   "country": "France",
   "tunnel": "Siaix Tunnel",
   "types": [
@@ -235,12 +262,21 @@
     "outlet": "ici",
     "lang": "fr",
     "published": "2026-12-27T09:47:00Z"
+   },
+   {
+    "title": "One dead and four seriously injured in a head-on collision in the Siaix Tunnel",
+    "title_original": "Un mort et quatre blessés graves dans une collision frontale au tunnel du Siaix",
+    "url": "https://www.savoie-news.fr/reportages/societe/article/un-mort-et-quatre-blesses-graves-dans-une-collision-frontale-au-tunnel-du-siaix",
+    "outlet": "savoie-news",
+    "lang": "fr",
+    "published": "2026-12-27T11:41:00Z"
    }
   ],
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-27T19:22:40Z",
-  "ingested": "2026-12-27T19:22:40Z"
+  "ingested": "2026-12-27T19:22:40Z",
+  "dead": 1
  },
  {
   "id": "e-448",
@@ -789,6 +825,42 @@
   "ingested": "2026-12-27T01:43:15Z"
  },
  {
+  "id": "t-335",
+  "title": "Car on fire in tunnel: fear on the A26 and highway closed. At least 3 people overcome by fumes.",
+  "title_original": "Auto a fuoco in galleria: paura sull’A26 e autostrada chiusa. Almeno 3 intossicati",
+  "url": "https://www.ilsecoloxix.it/genova/news/auto-fuoco-galleria-paura-a26-k9h3necc/",
+  "date": "2026-12-27T00:37:00Z",
+  "last_update": "2026-12-27T05:30:00Z",
+  "country": "Italy",
+  "tunnel": "Galleria Bertè",
+  "types": [
+   "fire"
+  ],
+  "lang": "it",
+  "sources": [
+   {
+    "title": "Car on fire in tunnel: fear on the A26 and highway closed. At least 3 people overcome by fumes.",
+    "title_original": "Auto a fuoco in galleria: paura sull’A26 e autostrada chiusa. Almeno 3 intossicati",
+    "url": "https://www.ilsecoloxix.it/genova/news/auto-fuoco-galleria-paura-a26-k9h3necc/",
+    "outlet": "Il Secolo XIX",
+    "lang": "it",
+    "published": "2026-12-27T00:37:00Z"
+   },
+   {
+    "title": "LPG-powered car on fire in the Bertè tunnel, A26 blocked towards Gravellona Toce. Two-and-a-half-mile tailback",
+    "title_original": "Auto a Gpl in fiamme nella galleria Bertè, A26 bloccata verso Gravellona Toce. Quattro chilometri di coda",
+    "url": "https://genovaquotidiana.com/2026/12/27/auto-a-gpl-in-fiamme-nella-galleria-berte-a26-bloccata-verso-gravellona-toce-quattro-chilometri-di-coda/",
+    "outlet": "GenovaQuotidiana",
+    "lang": "it",
+    "published": "2026-12-27T05:30:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-27T22:15:18Z",
+  "ingested": "2026-12-27T22:15:18Z"
+ },
+ {
   "id": "x-8a0b861f19ac9204",
   "title": "Horror accident involving a young scooter driver: Every minute counts for the fire department in the dense neighborhood",
   "summary": "A young scooter driver was trapped under a car and seriously injured in a traffic accident on Saturday evening.",
@@ -1148,6 +1220,33 @@
   "ingested": "2026-12-26T21:13:41Z"
  },
  {
+  "id": "t-336",
+  "title": "Berkeley Hills, CA – Rider Seriously Injured in Motorcycle Crash on SR-24 in Caldecott Tunnel",
+  "url": "https://www.pacificattorneygroup.com/accident-news/berkeley-hills-ca-rider-seriously-injured-in-motorcycle-crash-on-sr-24-in-caldecott-tunnel/",
+  "date": "2026-12-26T18:21:00Z",
+  "last_update": "2026-12-26T18:21:00Z",
+  "country": "United States",
+  "tunnel": "Caldecott Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Berkeley Hills, CA – Rider Seriously Injured in Motorcycle Crash on SR-24 in Caldecott Tunnel",
+    "title_original": "Berkeley Hills, CA – Rider Seriously Injured in Motorcycle Crash on SR-24 in Caldecott Tunnel",
+    "url": "https://www.pacificattorneygroup.com/accident-news/berkeley-hills-ca-rider-seriously-injured-in-motorcycle-crash-on-sr-24-in-caldecott-tunnel/",
+    "outlet": "Pacific Attorney Group",
+    "lang": "en",
+    "published": "2026-12-26T18:21:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-27T22:15:18Z",
+  "ingested": "2026-12-27T22:15:18Z"
+ },
+ {
   "id": "e-425",
   "title": "Volvo XC40 híbrido: piden no cargarlo por riesgo de incendio",
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03NnFyUkFRbVI4LW5nRTNhNzNXV3hLV1A3NkFVNlNzYzNJRWU0R1ZwWTZJYXFjNllhcVR1RFVBa2VGSmExa2pkVWlDVDN0VHZHU2tSVDZtRlJVWTZFVmQwSjJjLVE0b0tMTWhyV2s5dlE2Y0hw?oc=5",
@@ -1241,17 +1340,17 @@
  },
  {
   "id": "t-324",
-  "title": "Chaos due to fire in the Mandi Bypass Tunnel; fire brigade team brings it under control",
+  "title": "Car Catches Fire Inside Mandi Bypass Tunnel, All Occupants Safe; Traffic Restored",
   "title_original": "मंडी बाईपास की सुरंग में आग से अफरातफरी, दमकल टीम ने पाया काबू",
   "url": "https://jantaserishta.com/local/himachal-pradesh/panic-ensues-following-a-fire-in-the-mandi-bypass-tunnel-fire-brigade-brings-it-under-control-4970440",
   "date": "2026-12-26T17:13:00Z",
-  "last_update": "2026-12-26T17:13:00Z",
+  "last_update": "2026-12-27T05:08:00Z",
   "country": "India",
   "tunnel": "Mandi Bypass Tunnel",
   "types": [
    "fire"
   ],
-  "lang": "hi",
+  "lang": "en",
   "sources": [
    {
     "title": "Chaos due to fire in the Mandi Bypass Tunnel; fire brigade team brings it under control",
@@ -1260,6 +1359,14 @@
     "outlet": "जनता से रिश्ता",
     "lang": "hi",
     "published": "2026-12-26T17:13:00Z"
+   },
+   {
+    "title": "Car Catches Fire Inside Mandi Bypass Tunnel, All Occupants Safe; Traffic Restored",
+    "title_original": "Car Catches Fire Inside Mandi Bypass Tunnel, All Occupants Safe; Traffic Restored",
+    "url": "https://thenewshimachal.com/2026/12/car-catches-fire-inside-mandi-bypass-tunnel-all-occupants-safe-traffic-restored/",
+    "outlet": "The News Himachal",
+    "lang": "en",
+    "published": "2026-12-27T05:08:00Z"
    }
   ],
   "feed": "tunnel",
@@ -2984,11 +3091,11 @@
  },
  {
   "id": "t-310",
-  "title": "Vehicle fire in Banggok Tunnel on the Iksan-Jangsu Expressway… Traffic was temporarily congested",
+  "title": "Car fire in Banggok Tunnel, Jangsu... extinguished in 15 minutes",
   "title_original": "익산장수고속도로 방곡터널서 차량 화재…한때 정체",
   "url": "https://www.fnnews.com/news/202612262107392811",
   "date": "2026-12-25T23:07:00Z",
-  "last_update": "2026-12-26T22:41:00Z",
+  "last_update": "2026-12-27T12:42:00Z",
   "country": "Germany",
   "tunnel": "Banggok Tunnel",
   "types": [
@@ -3044,6 +3151,14 @@
     "outlet": "JKN News",
     "lang": "fr",
     "published": "2026-12-26T22:41:00Z"
+   },
+   {
+    "title": "Car fire in Banggok Tunnel, Jangsu... extinguished in 15 minutes",
+    "title_original": "Car fire in Banggok Tunnel, Jangsu... extinguished in 15 minutes",
+    "url": "https://news.jkn.co.kr/editions/english/post/1200962",
+    "outlet": "JKN News",
+    "lang": "en",
+    "published": "2026-12-27T12:42:00Z"
    }
   ],
   "feed": "tunnel",
