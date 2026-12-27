@@ -1,5 +1,61 @@
 [
  {
+  "id": "e-446",
+  "title": "Choque entre una camioneta y un auto eléctrico en Punta del Este obligó a la intervención de Bomberos",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdEtoVDR1Mld1OG9BdHdsU08zN0J4Uk15eGlWZHY2QWJYc09WbjhxaTk5Z3FqM1lfa1N4SFdfYjJxaEhMeDh4c3dPV2dsUGVwRXRtaExsTTdvMTg4RHdWUHVNX3JwRVZPaDgzcUN6bVotV3N3SzZlTjJ3NkF3THhjTkNGUGU3a2JQZGcwRA?oc=5",
+  "date": "2026-12-27T18:20:00Z",
+  "last_update": "2026-12-27T18:20:00Z",
+  "country": "Spain",
+  "category": "truck",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "lang": "es",
+  "sources": [
+   {
+    "title": "Choque entre una camioneta y un auto eléctrico en Punta del Este obligó a la intervención de Bomberos",
+    "title_original": "Choque entre una camioneta y un auto eléctrico en Punta del Este obligó a la intervención de Bomberos",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdEtoVDR1Mld1OG9BdHdsU08zN0J4Uk15eGlWZHY2QWJYc09WbjhxaTk5Z3FqM1lfa1N4SFdfYjJxaEhMeDh4c3dPV2dsUGVwRXRtaExsTTdvMTg4RHdWUHVNX3JwRVZPaDgzcUN6bVotV3N3SzZlTjJ3NkF3THhjTkNGUGU3a2JQZGcwRA?oc=5",
+    "outlet": "FM Gente",
+    "lang": "es",
+    "published": "2026-12-27T18:20:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-27T19:22:40Z",
+  "ingested": "2026-12-27T19:22:40Z"
+ },
+ {
+  "id": "e-445",
+  "title": "Fire breaks out in DTC electric bus in Delhi’s Alipur, passengers escape unhurt",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbV9wOVBMSDNLaTZlbjlHaHBYTi1HanZJQTFsMnJvS01PMGV5M1AyS2hWYXpqbUNFeVhrZEloalBVampQNG53OVlQZUhUWVVtZmFyZ09sRXduV1piOEVmc1ROa2NscXBhV1Z0N3R6MWp3Smt2TVVJS1Q0ZE1HZk0yVWNkdFdHNXRnem4xaWpDaDEzakU0Zk9nazFMZ2kwYlVUd05Sci1zVHZTaXZEdEZobXJ30gG3AUFVX3lxTE9WMzhwQlVmVEFTMDFWWHFYbkFtTnc1VjlDMlZLMks5TEU3bTcyQ3FJa0RnWkJ2Z0dCeFpPWW9GU3F3NEJERnFvRWtzWUwxd1JYeXI2OXdQRlduMFZDbkxSTVFFMUNPUVFST2thQWpPQ0tGcjRSWU0wYmpYWXJWNGFfTk10ZjVsM21EbVlpQnNwT09McUxiQm5XOHFLeG05X29PNXRVMnR4Y001cTRFTTFqOG5VY1h3aw?oc=5",
+  "date": "2026-12-27T15:48:38Z",
+  "last_update": "2026-12-27T15:48:38Z",
+  "country": "India",
+  "category": "bus",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Fire breaks out in DTC electric bus in Delhi’s Alipur, passengers escape unhurt",
+    "title_original": "Fire breaks out in DTC electric bus in Delhi’s Alipur, passengers escape unhurt",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbV9wOVBMSDNLaTZlbjlHaHBYTi1HanZJQTFsMnJvS01PMGV5M1AyS2hWYXpqbUNFeVhrZEloalBVampQNG53OVlQZUhUWVVtZmFyZ09sRXduV1piOEVmc1ROa2NscXBhV1Z0N3R6MWp3Smt2TVVJS1Q0ZE1HZk0yVWNkdFdHNXRnem4xaWpDaDEzakU0Zk9nazFMZ2kwYlVUd05Sci1zVHZTaXZEdEZobXJ30gG3AUFVX3lxTE9WMzhwQlVmVEFTMDFWWHFYbkFtTnc1VjlDMlZLMks5TEU3bTcyQ3FJa0RnWkJ2Z0dCeFpPWW9GU3F3NEJERnFvRWtzWUwxd1JYeXI2OXdQRlduMFZDbkxSTVFFMUNPUVFST2thQWpPQ0tGcjRSWU0wYmpYWXJWNGFfTk10ZjVsM21EbVlpQnNwT09McUxiQm5XOHFLeG05X29PNXRVMnR4Y001cTRFTTFqOG5VY1h3aw?oc=5",
+    "outlet": "ThePrint",
+    "lang": "en",
+    "published": "2026-12-27T15:48:38Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-27T19:22:40Z",
+  "ingested": "2026-12-27T19:22:40Z"
+ },
+ {
   "id": "x-a2ac0691f85c8b34",
   "title": "Accident between two cars, he gets stuck: extracted by firefighters",
   "summary": "Accident between two cars, he gets stuck: extracted by the Telefriuli firefighters",
@@ -19,7 +75,7 @@
     "title": "Accident between two cars, he gets stuck: extracted by firefighters",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcjBtcC1RVklmY2NnVUxQNzdUVHJLdll4MlhNdzJ3TTBnTEhZN2x2OTd5c0M1X200eTE0WnNYdF9ZbEczQ1V1UkxkMkNPNHhsUUtMSkNrZEZuUlNxdmhQdHdJYmRqTEpjSThEa3Z6MGhuaWJzU29lUVV0UG1rRThOMG1PMmxzcGx0bVM4bWM4c05OU3QxcDNLWk40aV8?oc=5",
     "outlet": "Telefriuli",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-27T13:50:21Z"
    }
   ],
@@ -53,7 +109,7 @@
     "title": "Country road closed: Serious accident near Spiesen – fire brigade frees injured driver from car",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT3diMGFQc0NKZXF6OXdYUUVlYmVNdF9xbmNmdlNjTmtJTHN0VHJvUmY5U19ZaEFxVEk3RjQ4ZlpoOHFtd3VCLVBvZkNaSldkWG9tc0pNY1NEOVN4Q1I0ckFuWk16QjFuVWlQYkVDdTVuSkl4UDlVc29VbkN1UTE4aXBLcnZGWG5Td203T0VWYTJHNUdNTXMzYzdfYVF5d0laTFR0a1lxaWdzSUtPVDdaQ0pDQzNMLWFx?oc=5",
     "outlet": "Saarbrücker Zeitung",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-27T10:45:00Z"
    }
   ],
@@ -96,6 +152,62 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-27T13:30:52Z",
   "ingested": "2026-12-27T13:30:52Z"
+ },
+ {
+  "id": "t-333",
+  "title": "Savoie: Nearly 40 firefighters mobilized for a fatal accident in the Siaix Tunnel",
+  "title_original": "Savoie : près de 40 pompiers mobilisés pour un accident mortel dans le tunnel du Siaix",
+  "url": "https://www.ici.fr/auvergne-rhone-alpes/savoie-73/savoie-pres-de-40-pompiers-mobilises-pour-un-accident-mortel-dans-le-tunnel-du-siaix-1038169",
+  "date": "2026-12-27T09:47:00Z",
+  "last_update": "2026-12-27T09:47:00Z",
+  "country": "France",
+  "tunnel": "Siaix Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "fr",
+  "sources": [
+   {
+    "title": "Savoie: Nearly 40 firefighters mobilized for a fatal accident in the Siaix Tunnel",
+    "title_original": "Savoie : près de 40 pompiers mobilisés pour un accident mortel dans le tunnel du Siaix",
+    "url": "https://www.ici.fr/auvergne-rhone-alpes/savoie-73/savoie-pres-de-40-pompiers-mobilises-pour-un-accident-mortel-dans-le-tunnel-du-siaix-1038169",
+    "outlet": "ici",
+    "lang": "fr",
+    "published": "2026-12-27T09:47:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-27T19:22:40Z",
+  "ingested": "2026-12-27T19:22:40Z"
+ },
+ {
+  "id": "e-448",
+  "title": "雷诺紧急停驶逾千辆阿尔派电动汽车 ， 有起火隐患",
+  "url": "https://www.163.com/dy/article/LF5RHIQ50519C6T9.html",
+  "date": "2026-12-27T08:00:00Z",
+  "last_update": "2026-12-27T08:00:00Z",
+  "country": "China",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "雷诺紧急停驶逾千辆阿尔派电动汽车 ， 有起火隐患",
+    "title_original": "雷诺紧急停驶逾千辆阿尔派电动汽车 ， 有起火隐患",
+    "url": "https://www.163.com/dy/article/LF5RHIQ50519C6T9.html",
+    "outlet": "163.com",
+    "lang": "zh",
+    "published": "2026-12-27T08:00:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-27T19:22:40Z",
+  "ingested": "2026-12-27T19:22:40Z"
  },
  {
   "id": "e-440",
@@ -146,7 +258,7 @@
     "title": "St. Petersburg Driver With Two Prior DUIs Accused in Christmas Crash That Pinned Woman In Car",
     "url": "https://hoodline.com/2026/12/st-petersburg-driver-with-two-prior-duis-accused-in-christmas-crash-that-pinned-woman-in-car/",
     "outlet": "Hoodline",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-27T06:24:00Z"
    }
   ],
@@ -275,7 +387,7 @@
   "title": "驚悚撞！運將撞死逆向翁 名車擦撞攔車譙1／三重大都會公園旁車禍 8旬翁騎電動車逆向遭撞亡",
   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1eEdVREpYQkZVQUYwM1JCYVJxdERLMm5NektyQU5VeE1sNDF5YTNWV1FqQVgxbk44aG5YQ0hpcGsydW9Fa0hSMThGQmx5Q1ZBajBFaWlhcXU?oc=5",
   "date": "2026-12-27T04:32:00Z",
-  "last_update": "2026-12-27T05:53:19Z",
+  "last_update": "2026-12-27T15:22:52Z",
   "country": "Taiwan",
   "category": "micromobility",
   "types": [
@@ -299,6 +411,14 @@
     "outlet": "Yahoo新聞",
     "lang": "zh",
     "published": "2026-12-27T05:53:19Z"
+   },
+   {
+    "title": "三重大都會公園旁車禍！男騎士逆騎遭撞噴8旬翁騎電動車逆向遭撞亡",
+    "title_original": "三重大都會公園旁車禍！男騎士逆騎遭撞噴8旬翁騎電動車逆向遭撞亡",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yVDhoMm5TYndYSkFfRklWdGVuRmNOTEFjMHV3ZDlIS1o4dXFNdWh6Mm1FUlczSXBFUVJicWJId3psanJ4SHZtM0lVODRuMXR3QjA4LVNldWFHZmxaWGFZMzVaY1BwdlE?oc=5",
+    "outlet": "Mobile01",
+    "lang": "zh",
+    "published": "2026-12-27T15:22:52Z"
    }
   ],
   "feed": "ev",
@@ -331,7 +451,7 @@
     "title": "Fire brigade frees two seriously injured people after an accident in Großefehn",
     "url": "https://ms-aktuell.de/welt/unfall-grossefehn-26-12-2026/",
     "outlet": "Münster Aktuell",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-27T04:31:00Z"
    }
   ],
@@ -363,7 +483,7 @@
     "title": "TRAFFIC ADVISORY - HIGHWAY 76 Please avoid the area of Highway 76 and Highway 9 in Nichols, as lanes of traffic are currently blocked due to response…",
     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaXRhZHBrVnM5YkhTRWs2UTFrZnNEWTh6cmc0elhwTlZlTUo3b3hseWptTHlpR3BBTHZlejBOenhTYk1WWmxhaU9RNmlTdWd3QklMZkVsWldlc2luQ0p4N3MxT0hrYWJ1OTZkTFEtT2pXSDNmM3N3QmlEbmJYdlZ0YVpDb3JBMzg4dTU3S0wtcWp3UGFpOGlySFJGMy12MVVXdDVGR0VtaktsMHNuVnk5Y0JHeW5mRjQ0VVhtVFpFNFRTdlZSaGd5M3h6TnVRTHRWaVpuRXgtTjNPd1c5NUQwQ09hcGNXM1E?oc=5",
     "outlet": "Facebook",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-27T04:21:06Z"
    }
   ],
@@ -424,7 +544,7 @@
     "title": "Marcaria, multi-car accident on the former state road 10 at the crossroads for San Michele in Bosco: four injured, among them a one-year-old child",
     "url": "https://www.gazzettadimantova.it/territorio-mantovano/marcaria-incidente-tra-piu-auto-sulla-ex-statale-10-all-incrocio-per-san-michele-in-bosco-quattro-feriti-tra-loro-un-bimbo-di-un-anno-1.13222667",
     "outlet": "Gazzetta di Mantova",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-27T03:48:00Z"
    }
   ],
@@ -456,7 +576,7 @@
     "title": "Serious accident near Spiesen",
     "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-bei-spiesen-feuerwehr-befreit-verletzten-fahrer-aus-auto/ar-AA2kpNIY",
     "outlet": "Saarbrücker Zeitung on MSN",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-27T02:46:00Z"
    }
   ],
@@ -545,7 +665,7 @@
     "title": "Driver trapped after accident, road closed and tram blocked Parallelweg The Hague",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOazNVcDBFTjdPYk5YSWhiWWNkbWx3TS1zRHhQcnFHbjF1MDEzc1pVWXVsYjdxbElmT0VSbjFTOGpZODlPXzJjTGNCUG4tV19CakxsbVRVUmptbkU5aENIZVBLQXdsZ2p1Mm1qVnVlampES29GX0EyZDBMUEJjZUFnMWpnUGR4Z1NaZVIwZmVrYUcyZFBxUTU2LWQ5VTJRdW9jVVh3bjFUSQ?oc=5",
     "outlet": "District8.net",
-    "lang": "nl",
+    "lang": null,
     "published": "2026-12-27T01:00:29Z"
    }
   ],
@@ -629,7 +749,7 @@
     "title": "Horror accident involving a young scooter driver: Every minute counts for the fire department in the dense neighborhood",
     "url": "https://www.msn.com/de-ch/nachrichten/other/horror-unfall-mit-jungem-rollerfahrer-im-dichten-neben-z%C3%A4hlt-f%C3%BCr-die-feuerwehr-jede-minute/ar-AA2knbY2",
     "outlet": "Schwäbische Zeitung on MSN",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-26T23:35:00Z"
    }
   ],
@@ -661,7 +781,7 @@
     "title": "Horror accident involving a young scooter driver: In the thick fog, every minute counts for the fire department",
     "url": "https://www.msn.com/de-ch/autos/allgemein/horror-unfall-mit-jungem-rollerfahrer-im-dichten-nebel-z%C3%A4hlt-f%C3%BCr-die-feuerwehr-jede-minute/ar-AA2knMdD",
     "outlet": "Schwäbische Zeitung on MSN",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-26T23:35:00Z"
    }
   ],
@@ -674,7 +794,7 @@
   "title": "Electric car bursts into flames on Mallorca motorway, setting pine forest alight",
   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRV9KNVlUR3F5MG5pTzdBR3BwWm1lSXdQVnJCUG1DQVFaZXU1ckJLa0dBQ2o5eDJOTlJ0TEJPeXpzUWNsRVdEbFVOR0pSUDVra2FKTUtRTlBGdGxIQVl5QkRIVU00MDBtdy1yaDhQaTdDdXVwd2E2VU1LcmhMR29keUVTcmMtZWgtUURubW9CQnNoVFpGYUpXMWhyaFdIZ2psbGJ4VW9BZmRQQjV6bHRMcUhrLVhaWU5NV21oVWV6Mk96Zk9vV3hkVHJYdjhOYnFkbmVXb2taZ0lsOUpzRXlNYdIB4AFBVV95cUxQNm5TQVcxY1VZLWUyNC1IT3lVRTl2OVNYSF9tNks3Ny0zMnNaYVJpWDNwcHR0THItQnEwMmg4VHF0WVNLR0EwWmZYbkJWcEktLTV3QXlCbHByOTZJMmhLVHJXeEwzSWpIOEltTDVHSWR4UmMwR3ZsWmFmWHBObG1wNTBKeTI0ejkyVFg0aU81Y2dIOFlKbXNFc3U4VWRDQ19PaGk4THNPSC1wWkhMdHVsY09icFhGVU9kX0JDMXlCWndOY1IzUWY2anlRdGxkbUhoZGRfVlh6S19sQ3BmM25feA?oc=5",
   "date": "2026-12-26T23:32:14Z",
-  "last_update": "2026-12-26T23:32:14Z",
+  "last_update": "2026-12-27T13:18:00Z",
   "country": "Singapore",
   "category": "passenger EV",
   "types": [
@@ -690,6 +810,14 @@
     "outlet": "Majorca Daily Bulletin",
     "lang": "en",
     "published": "2026-12-26T23:32:14Z"
+   },
+   {
+    "title": "Electric car catches fire on Mallorca motorway as flames spread to nearby pine forest",
+    "title_original": "Electric car catches fire on Mallorca motorway as flames spread to nearby pine forest",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTzUtU256ZlpDUmpvaWJJTWZlZWlyajJQLS1ub3RYUm94UUJORjZHbFgwVmNZbEVuUE9zcng2eGhDd1JUYnVOdmU1bzZYZlFTcVFEem5Ud3NmajJmWEVhZllvZkdMZGJqdVdsNVZZckdpdlItaUM4T01oNzczcm5kV2pDRTZTLWJ2ZVlsUDlOQlR2aUlWcmRhTjcyZ2thLUdXRTRTWV92SGZRVW1VMXRpcV91WDBXYzlOazZIUUVhOHVLel9xY3pV?oc=5",
+    "outlet": "Euro Weekly News",
+    "lang": "en",
+    "published": "2026-12-27T13:18:00Z"
    }
   ],
   "feed": "ev",
@@ -754,6 +882,34 @@
   "ingested": "2026-12-27T10:16:30Z"
  },
  {
+  "id": "t-334",
+  "title": "Car fire breaks out in Changshui Fanggu Tunnel... extinguished after 15 minutes",
+  "title_original": "长水防谷隧道内发生轿车火灾……15分钟后被扑灭",
+  "url": "https://news.jkn.co.kr/editions/chinese/post/1200964",
+  "date": "2026-12-26T22:41:00Z",
+  "last_update": "2026-12-26T22:41:00Z",
+  "country": "China",
+  "tunnel": "Changshui Fanggu Tunnel",
+  "types": [
+   "fire"
+  ],
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "Car fire breaks out in Changshui Fanggu Tunnel... extinguished after 15 minutes",
+    "title_original": "长水防谷隧道内发生轿车火灾……15分钟后被扑灭",
+    "url": "https://news.jkn.co.kr/editions/chinese/post/1200964",
+    "outlet": "JKN News",
+    "lang": "zh",
+    "published": "2026-12-26T22:41:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-27T19:22:40Z",
+  "ingested": "2026-12-27T19:22:40Z"
+ },
+ {
   "id": "e-433",
   "title": "Tesla crash with airbags deployed on I-580, Livermore CA",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTms5ZE9EVnhIZDNzbFN2QWlYOW91UG9BeHVmek9oem1oNFc0MW1SOEJwQjRONlJyY0tFUW1EUjJORVphMTl4YTVJSTJxWW1BNkdYbE9sWXl4OWRHVDE5Y2h4bHgxNHcxek9aUTJaX1VBaDlncU5mMzhGWGphMVVhRGY2bVpocHQwWDB4Z3h1ZEI1amJHcF8tdy10bWVtaTd6OUduMEtEQi1vQnAxRVEtM3RXUQ?oc=5",
@@ -809,6 +965,35 @@
   "ingested": "2026-12-27T10:16:30Z"
  },
  {
+  "id": "e-444",
+  "title": "Non-injury crash involving pickup and Tesla on US 50, Sacramento CA",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTGlKYUNmampic1JxNjBQeDQyN0g1eHl4RndJbjFqb0JRSG9VN1F4S3BHT1J2VVR6d0VfZnFjMG80NTY5YjI5d3hlcy02UjdncXdwQXNmWWlMTURHSFY2cVd1RDdsQi0tdGhZbGphc0s4cGJxemdYUGFGM004SnpHWHh4VlljeHQ3TFdISFZCVWFTSmQ5YnFjaEpMWG5oQVFwUU1VaGNmTGVEUkNwcG90Z2pSYU1JRFo2dThDcVJJVkctUQ?oc=5",
+  "date": "2026-12-26T22:23:05Z",
+  "last_update": "2026-12-26T22:23:05Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Non-injury crash involving pickup and Tesla on US 50, Sacramento CA",
+    "title_original": "Non-injury crash involving pickup and Tesla on US 50, Sacramento CA",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTGlKYUNmampic1JxNjBQeDQyN0g1eHl4RndJbjFqb0JRSG9VN1F4S3BHT1J2VVR6d0VfZnFjMG80NTY5YjI5d3hlcy02UjdncXdwQXNmWWlMTURHSFY2cVd1RDdsQi0tdGhZbGphc0s4cGJxemdYUGFGM004SnpHWHh4VlljeHQ3TFdISFZCVWFTSmQ5YnFjaEpMWG5oQVFwUU1VaGNmTGVEUkNwcG90Z2pSYU1JRFo2dThDcVJJVkctUQ?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-26T22:23:05Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-27T19:22:40Z",
+  "ingested": "2026-12-27T19:22:40Z"
+ },
+ {
   "id": "x-27e2f4904aa7e958",
   "title": "Car rams fence at tram track in Schilderswijk, driver becomes trapped",
   "summary": "A motorist was injured in a single-vehicle accident on Parallelweg in The Hague on Saturday evening. The driver knocked over the fence along the tram track and eventually came to a stop against a parked van behind the fence.",
@@ -829,7 +1014,7 @@
     "title": "Car rams fence at tram track in Schilderswijk, driver becomes trapped",
     "url": "https://www.ad.nl/112-nieuws-den-haag/auto-ramt-hekwerk-bij-trambaan-in-schilderswijk-bestuurder-raakt-bekneld~a089c1e4/",
     "outlet": "AD.nl",
-    "lang": "nl",
+    "lang": null,
     "published": "2026-12-26T22:12:12Z"
    }
   ],
@@ -863,7 +1048,7 @@
     "title": "St. Petersburg Christmas Crash: Woman Extricated, Truck Probed",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0t0VUpRR0ZMUlJOd0I1V25Qb01KRmRoR3haYlJsaGN5ZHBxTDFTZ2JKUGtRTXBlcmstTzQ3dmlDR3VOUmJlb2RDRjEwczVYNTRsS2FLTXB3QlRRenJsb0FWVnlRRjhkQlM5UjU5VmNCS01MQ1ktWE80OERYRFZYZ0dfY0ZoNGNPQ0ktLXpPTkptaWFtOHU5SVJDMjlZVThWWk9j?oc=5",
     "outlet": "Hoodline",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-26T20:26:09Z"
    }
   ],
@@ -893,7 +1078,7 @@
     "title": "He goes off the road and gets stuck between the sheets of the car which catches fire: an elderly man dies in hospital",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRUU4Vmhuc3FiZWFrU2thV3hjZGF2N09raFkteWU0VmtCdVJTUmZrcFd3OUdfZ2VfcVF5bTl2YUp4NTFGYjYycEQzTmdrZThhaVVReFZXdVhOV2JLWjY2eldmRnF5U2ZGQ0JJTm9RX2FvcG40QkRVLU9vNjJOZmdUcU1DdkRPaUU3eUpQQUpIcHc5M2JsSEt3alZ4Wlg0OVp2WXNXWXBkOTNRazJiNGp2TFVFU25QQnhrOEF2aUZNX3NnSE5KNkxLRS04TGZPSGtQelBz0gHYAUFVX3lxTE5KcUhMR3lWb2J4VDRzMTQzZ2tEdjVhdWQxaHVqX2ltM0hHamNFRXJpU3RJNnVaSFlSdkUxdnFvZlVBaFBxR1o1ajlwajNPMjBsXzU5d3p4MGE5Unh6OHJ4eUVIZEMtWG1RdWVEbHVURHowOHdNTlpEVmIwWlhXbndmUWVWc24zeTRKcDFSOHVPRWhpRFgwLWdvZkJRRHViTkhRem1raGNWSlk3RVFrTUNfLVJodXc1ZWN2ZlF0Rm1IRFpURjd5b0VOOWd6WTVyRGxmak94OGJaQQ?oc=5",
     "outlet": "Quotidiano Di Puglia",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-26T20:25:03Z"
    }
   ],
@@ -953,7 +1138,7 @@
     "title": "Man reportedly driving 'aggressively' left injured, trapped in rollover crash that shut down Route 41 in Lake Bluff",
     "url": "https://www.lakemchenryscanner.com/2026/12/26/man-reportedly-driving-aggressively-left-injured-trapped-in-rollover-crash-that-shut-down-route-41-in-lake-bluff/",
     "outlet": "Lake and McHenry County Scanner",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-26T17:53:23Z"
    }
   ],
@@ -985,7 +1170,7 @@
     "title": "Co-driver becomes trapped in head-on collision between cars",
     "url": "https://www.112-ov.nl/2026/12/26/video/bijrijder-raakt-bekneld-bij-frontale-botsing-tussen-autos/",
     "outlet": "112 Overijssel",
-    "lang": "nl",
+    "lang": null,
     "published": "2026-12-26T17:40:38Z"
    }
   ],
@@ -1043,7 +1228,7 @@
     "title": "Santo Stefano, he loses control of the car and overturns: driver stuck in the passenger compartment",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yeE1aUWZtVHFGNVFrV1AzUnNESzNfWmI0T1AxLWphX0x4c1B2dWlJcnZpSXNYb0wxUHA0WXRGMV9FeEZSbi03dnJBSGR5VXlCSXVDcw?oc=5",
     "outlet": "Città della Spezia",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-26T17:12:00Z"
    }
   ],
@@ -1075,7 +1260,7 @@
     "title": "Firefighters free person trapped in car after crash at Livadia motorway exit",
     "url": "https://en.philenews.com/local/livadia-motorway-exit-crash-firefighters-rescue-person/",
     "outlet": "en.philenews",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-26T17:08:00Z"
    }
   ],
@@ -1107,7 +1292,7 @@
     "title": "Firefighters rescue two injured people trapped in a car after an accident in Sarrión",
     "url": "https://www.heraldo.es/noticias/aragon/teruel/2026/12/26/los-bomberos-rescatan-dos-heridos-atrapados-un-coche-sarrion-2080063.html",
     "outlet": "heraldo.es",
-    "lang": "es",
+    "lang": null,
     "published": "2026-12-26T16:57:19Z"
    }
   ],
@@ -1137,7 +1322,7 @@
     "title": "Serious accident in Albstadt-Tailfingen: motorcyclist trapped under car - Hechinger Straße closed",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVlRTS1dVcEpva1ZudXFybDdKZElUY0laeGNGVnVWa2RHTXRLSUNQQjJ4RUgzdTZEZGZhX3pNaVBHMjFQcnVxYjBKZDNKc09IUHl0X01PSjJ4blB1QXlWSUhUb2c1c1VUVEFrdmdVR1J0QXRqeU13WjdNeDRVbGJXcGFJNE5aclAwRzhlZVFUT25JSmM3WVhxR1o4b2xBNzZ1ekEtOUVwc1BTMW83QnowU29FVEI4R2MzRHRVTFVnQVA1RVpIMWFjdi1VeWtFZ1RPc1NMOENzUzRQQQ?oc=5",
     "outlet": "Schwarzwälder Bote",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-26T16:51:23Z"
    }
   ],
@@ -1167,7 +1352,7 @@
     "title": "Serious accident in Albstadt-Tailfingen: 16-year-old motorcyclist trapped under car – police are investigating",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVlRTS1dVcEpva1ZudXFybDdKZElUY0laeGNGVnVWa2RHTXRLSUNQQjJ4RUgzdTZEZGZhX3pNaVBHMjFQcnVxYjBKZDNKc09IUHl0X01PSjJ4blB1QXlWSUhUb2c1c1VUVEFrdmdVR1J0QXRqeU13WjdNeDRVbGJXcGFJNE5aclAwRzhlZVFUT25JSmM3WVhxR1o4b2xBNzZ1ekEtOUVwc1BTMW83QnowU29FVEI4R2MzRHRVTFVnQVA1RVpIMWFjdi1VeWtFZ1RPc1NMOENzUzRQQQ?oc=5",
     "outlet": "Schwarzwälder Bote",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-26T16:51:23Z"
    }
   ],
@@ -1198,7 +1383,7 @@
     "title": "Co-driver trapped in head-on collision between two cars",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZGZhaFlKQnJQMTJGbGRKSjJQeHREQS1EQ21QaEFqTC1CMHFyTFBnWXdhWGZlYlU0eTVOdlgydkNiZWRMSERaeWMyUDl0MFpVWHFHWWtQTG1Scm5aLVphM2MzZ0V2RTQxUkZRbEJaRGs2MlE3R2hhcXk3eGxOV2dHcDktV1lnV1VZMHJ5NXNoQjBlYjRPUXc?oc=5",
     "outlet": "112Meldkamer.nl",
-    "lang": "nl",
+    "lang": null,
     "published": "2026-12-26T16:51:22Z"
    }
   ],
@@ -1229,7 +1414,7 @@
     "title": "Larnaca: firefighters free person trapped after car leaves motorway at Livadia",
     "url": "https://www.kiprinform.com/en/news/larnaca-firefighters-free-person-trapped-after-car-leaves-motorway-at-livadia/",
     "outlet": "kiprinform",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-26T16:00:00Z"
    }
   ],
@@ -1317,7 +1502,7 @@
     "title": "Fatal accident in Traspinedo (Valladolid): firefighters were only able to free the body",
     "url": "https://www.diariodevalladolid.es/valladolid/provincia/261227/289462/accidente-mortal-en-traspinedo-valladolid-los-bomberos-solo-pudieron-excarcelar-el-cuerpo.html",
     "outlet": "Diario de Valladolid",
-    "lang": "es",
+    "lang": null,
     "published": "2026-12-26T15:24:00Z"
    }
   ],
@@ -1431,7 +1616,7 @@
     "title": "Scooter driver trapped under car",
     "url": "https://www.msn.com/de-at/autos/allgemein/rollerfahrer-unter-auto-eingeklemmt/ar-AA2ko8fa",
     "outlet": "Schwäbische Zeitung on MSN",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-26T14:45:29Z"
    }
   ],
@@ -1461,7 +1646,7 @@
     "title": "Car crashes head-on into house wall in Bavaria – man is trapped and dies",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdDR6ZnVJUnpxRGx5bzlzcVdPM0MtMm9pNVBKX0diS3NWaUdpQTRzSEdNYUpOTWwyR1ZGejBFQlhyaTVGXzctcFZhSGlpdkJON2twMXdBZ0R0ZzFBZjVVVmhOTFFnTzRHZHdwRGNoZTRlS19Mcy1DbXRmVzd6QXNmSUFMd0pITVNxVG1KSF9OUDVYVWp2WEk2YnNZV1I4NUp1TmNqcXQ2NTg?oc=5",
     "outlet": "Merkur.de",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-26T14:37:09Z"
    }
   ],
@@ -1518,7 +1703,7 @@
     "title": "Driver is trapped in wreckage after car overturns on MG-369",
     "url": "https://minasacontece.com.br/noticias/motorista-fica-presa-as-ferragens-apos-carro-capotar-na-mg-369-em-alfenas/",
     "outlet": "Jornal da Região",
-    "lang": "pt",
+    "lang": null,
     "published": "2026-12-26T13:58:00Z"
    }
   ],
@@ -1549,13 +1734,42 @@
     "title": "Serious accident on MG-050: Firefighters need to use hydraulic equipment to remove driver trapped in wreckage",
     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWFY5elBPTG5qQTZYLVU1SnNwQ25JZUhYQVc1ejI4S0ZuT0ptV0NoVGdRQ2xmUlFjT1hSRjdnUVZGT0JPWTFvOTlzYU9hNU9qbjZnS2NTZDk2RGtVWElNdlhva21tRVFZVjh3eWRoN0V3ZVpiV1JpTTV3ZUw4bFhpWVZGZ09tU2Uzam1rZEdFT0hwR2JlUW1ZOFlrSV9obnltSkxUVFlGNWNxSDdwckhkV2hPanUwTVVKZm9MSXE1S3RhcEstejRxLTJRTGdPX21MM0lUcnNTQ2w2SjZoaEk4VGNLWnJITjVNdml3?oc=5",
     "outlet": "www.jornaldaregiaoonline.com.br",
-    "lang": "pt",
+    "lang": null,
     "published": "2026-12-26T13:50:00Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-26T15:14:50Z"
+ },
+ {
+  "id": "e-447",
+  "title": "테슬라, 무디스의 신용 등급 상향 · 중국의 계속된 폭발적 수요 '관건은 마진'",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SOEZKYWhfVzBsLWZLYnpiZDMtNUg4RTNHcU55ek5NVWZFRVpQdW01ekpzTzhCUDZlb19RdWF0WW1FajZTZDltQVRuMjRxcjVPSzdyNkNDcERYWjRaQmc?oc=5",
+  "date": "2026-12-26T13:41:15Z",
+  "last_update": "2026-12-26T13:41:15Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Tesla",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "테슬라, 무디스의 신용 등급 상향 · 중국의 계속된 폭발적 수요 '관건은 마진'",
+    "title_original": "테슬라, 무디스의 신용 등급 상향 · 중국의 계속된 폭발적 수요 '관건은 마진'",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SOEZKYWhfVzBsLWZLYnpiZDMtNUg4RTNHcU55ek5NVWZFRVpQdW01ekpzTzhCUDZlb19RdWF0WW1FajZTZDltQVRuMjRxcjVPSzdyNkNDcERYWjRaQmc?oc=5",
+    "outlet": "다나와 자동차",
+    "lang": "ko",
+    "published": "2026-12-26T13:41:15Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-27T19:22:40Z",
+  "ingested": "2026-12-27T19:22:40Z"
  },
  {
   "id": "x-dcf0f14f6f118fc1",
@@ -1581,7 +1795,7 @@
     "title": "Accident on the B51 Driver runs into oncoming traffic",
     "url": "https://www.n-tv.de/panorama/Autofahrerin-geraet-in-Gegenverkehr-drei-Schwerverletzte-id31680525.html",
     "outlet": "n-tv.de",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-26T13:41:00Z"
    }
   ],
@@ -1613,7 +1827,7 @@
     "title": "Accident in Netphen-Eckmannshausen: Fire brigade frees driver",
     "url": "https://wirsiegen.de/2026/12/unfall-in-netphen-eckmannshausen-feuerwehr-befreit-fahrer-vollsperrung/448553/",
     "outlet": "wirSiegen - Das Siegerland Portal - News & Infos aus dem Siegerland & Nachbargebiete",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-26T13:39:00Z"
    }
   ],
@@ -1709,7 +1923,7 @@
     "title": "Accident on the B51: Driver runs into oncoming traffic",
     "url": "https://www.msn.com/de-de/nachrichten/other/unfall-auf-der-b51-autofahrerin-ger%C3%A4t-in-gegenverkehr-drei-schwerverletzte/ar-AA2koai1",
     "outlet": "n-tv on MSN",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-26T12:41:57Z"
    }
   ],
@@ -1739,7 +1953,7 @@
     "title": "He goes off the road and gets stuck between the sheets of the car which catches fire: seriously ill in hospital",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRUU4Vmhuc3FiZWFrU2thV3hjZGF2N09raFkteWU0VmtCdVJTUmZrcFd3OUdfZ2VfcVF5bTl2YUp4NTFGYjYycEQzTmdrZThhaVVReFZXdVhOV2JLWjY2eldmRnF5U2ZGQ0JJTm9RX2FvcG40QkRVLU9vNjJOZmdUcU1DdkRPaUU3eUpQQUpIcHc5M2JsSEt3alZ4Wlg0OVp2WXNXWXBkOTNRazJiNGp2TFVFU25QQnhrOEF2aUZNX3NnSE5KNkxLRS04TGZPSGtQelBz0gHYAUFVX3lxTE5KcUhMR3lWb2J4VDRzMTQzZ2tEdjVhdWQxaHVqX2ltM0hHamNFRXJpU3RJNnVaSFlSdkUxdnFvZlVBaFBxR1o1ajlwajNPMjBsXzU5d3p4MGE5Unh6OHJ4eUVIZEMtWG1RdWVEbHVURHowOHdNTlpEVmIwWlhXbndmUWVWc24zeTRKcDFSOHVPRWhpRFgwLWdvZkJRRHViTkhRem1raGNWSlk3RVFrTUNfLVJodXc1ZWN2ZlF0Rm1IRFpURjd5b0VOOWd6WTVyRGxmak94OGJaQQ?oc=5",
     "outlet": "Quotidiano Di Puglia",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-26T12:34:49Z"
    }
   ],
@@ -1749,10 +1963,10 @@
  },
  {
   "id": "t-322",
-  "title": "SUV catches fire inside tunnel in Himachal's Mandi, occupants leap out to escape",
+  "title": "Fortuner catches fire inside Mandi tunnel; five occupants escape",
   "url": "https://www.larazon.es/andalucia/malaga/muere-accidente-trafico-tunel-malaga_202612276b30d938ca3ee244ee0cf9f7.html",
   "date": "2026-12-26T12:24:00Z",
-  "last_update": "2026-12-27T01:19:27Z",
+  "last_update": "2026-12-27T06:01:00Z",
   "country": "India",
   "tunnel": "Bindrabani Tunnel",
   "types": [
@@ -1792,6 +2006,22 @@
     "outlet": "ThePrint हिंदी on MSN",
     "lang": "hi",
     "published": "2026-12-27T01:19:27Z"
+   },
+   {
+    "title": "Fortuner catches fire inside Mandi tunnel; five occupants escape",
+    "title_original": "Fortuner catches fire inside Mandi tunnel; five occupants escape",
+    "url": "https://www.daijiworld.com/news/newsDisplay?newsID=1340082",
+    "outlet": "Daijiworld",
+    "lang": "en",
+    "published": "2026-12-27T05:05:00Z"
+   },
+   {
+    "title": "Himachal: Car catches fire inside Tunnel-7 on Mandi Bypass, all occupants safe",
+    "title_original": "Himachal: Car catches fire inside Tunnel-7 on Mandi Bypass, all occupants safe",
+    "url": "https://firstindia.co.in/news/himachal-pradesh/himachal-car-catches-fire-inside-tunnel-7-on-mandi-bypass-all-occupants-safe-1798360302",
+    "outlet": "First India",
+    "lang": "en",
+    "published": "2026-12-27T06:01:00Z"
    }
   ],
   "feed": "tunnel",
@@ -1823,7 +2053,7 @@
     "title": "Woman Trapped, Extricated After Christmas Morning Crash in St. Petersburg",
     "url": "https://hoodline.com/2026/12/woman-trapped-extricated-after-christmas-morning-crash-in-st-petersburg/",
     "outlet": "Hoodline",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-26T12:16:00Z"
    }
   ],
@@ -1837,7 +2067,7 @@
   "title_original": "Un fallecido en un accidente de tráfico en un túnel de la A-7 en Málaga",
   "url": "https://www.msn.com/es-es/noticias/otras/sucesos-fallece-un-hombre-en-un-accidente-de-tr%C3%A1fico-en-el-t%C3%BAnel-del-cerrado-de-calder%C3%B3n-en-la-autov%C3%ADa-a-7/ar-AA2kpqII",
   "date": "2026-12-26T12:15:00Z",
-  "last_update": "2026-12-27T03:06:00Z",
+  "last_update": "2026-12-27T08:08:00Z",
   "country": "Spain",
   "tunnel": "Túnel Cerrado",
   "types": [
@@ -1925,6 +2155,14 @@
     "outlet": "Europa Press",
     "lang": "es",
     "published": "2026-12-27T03:06:00Z"
+   },
+   {
+    "title": "A 56-year-old man dies in a traffic accident in the Cerrado de Calderón tunnel on the A-7 highway",
+    "title_original": "Fallece un hombre de 56 años en un accidente de tráfico en el túnel del Cerrado de Calderón de la autovía A-7",
+    "url": "https://www.eldiarioalerta.com/articulo/sucesos/fallece-un-hombre-de-56-anos-en-un-accidente-de-trafico-en-el-tunel-del-cerrado-de-calderon-de-la-autovia-a-7/20261227160811588488.html",
+    "outlet": "ALERTA El Diario de Cantabria",
+    "lang": "es",
+    "published": "2026-12-27T08:08:00Z"
    }
   ],
   "feed": "tunnel",
@@ -2013,7 +2251,7 @@
     "title": ": Motorcyclist trapped under car",
     "url": "https://www.swp.de/lokales/albstadt/unfall-in-albstadt-tailfingen-hechinger-strasse-am-netto-markt-voll-gesperrt-79896217.html",
     "outlet": "Südwest Presse",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-26T09:51:00Z"
    }
   ],
@@ -2046,7 +2284,7 @@
     "title": "Serious accident on the A8 near Saarwellingen – fire brigade frees trapped 24-year-old",
     "url": "https://blaulichtreport-saarland.de/2026/12/schwerer-unfall-auf-der-a8-bei-saarwellingen-feuerwehr-befreit-eingeklemmten-24-jaehrigen/",
     "outlet": "Blaulichtreport-Saarland.de",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-26T08:53:00Z"
    }
   ],
@@ -2075,7 +2313,7 @@
     "title": "Maser, car goes off the road and ends up in a field: driver pulled from the wreckage in serious condition",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNW1UT2NaQmEtdDNRWWNseUlYTjhkMjVGd0E1aFVONzBVSkczRndKMnVReW9xV0tXLVR1bGxwbWpZZ01ZSlZISFRPNjBtNHh1Wk9Na2NMcGdUc1FWdVhmNnppVXhWeWxwdU9qWEczanhiYkY1bkdLdkt6WVg4NjRrcGZVV2ZwNWhSVzNoNGItY2N2SmVRbmlfRGp0RDF2d9IBmAFBVV95cUxOTDFPLXFYM01RakFXTHlYajNVYkh3a2dabF82V2RBSkZRZ1pWSUtWbXFuclliVWRaREY0SGR5ODE5SVNvNEhiUGxlT3JPazRTeGdmdWg0dVpkaXp2bEhPV2V0UFVVZ3BBQkI0akFFQ1VYVE5aaGt1WnpqRDJ1SHdNb0tVZHRBWG1yZXp3NFJuYnNNcTY0NGNpdQ?oc=5",
     "outlet": "Il Gazzettino",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-26T08:04:53Z"
    }
   ],
@@ -2142,7 +2380,7 @@
     "title": "Gossolengo, car against waste truck: a young man trapped and injured",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUEhLdjJSUFpkOThQMDFuc093YnFtbzhSN3dhWE9wLXJtZFFSdVFuSmdjYmphY2lxZVhlamw4VW1vQXIySnpsZU92a3Z4TXlUOS1lc0dzLUlaeWpXbnhsOWI2VVhsU0JkdFVCakhtbzFIMXEtanlra3dSU1pySW03d1M1Z0xBcC14MmJBejRUd1RPb0p4VllsclJJSjc1Rk1HLTZBaWRRRU52YTEzbW9DSXFILVBZSUltQVZSTg?oc=5",
     "outlet": "Libertà",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-26T07:52:00Z"
    }
   ],
@@ -2199,7 +2437,7 @@
     "title": "He goes off the road with the car and gets stuck between the sheets of metal",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaV9rRE9DeDhQWHlVNVFyeTZDTVVneEpXZHQ4Q0t2Y29VeWJHcDhzR2otaHFjRDk1bFFJbGMwY0Ewd0dBSGZvbHBKOGYzT1ZSb2ZiZDRCZnczRl9IZzViZ2xkbThQMTVDc0xmajJnQm1vdGVwV3ZwTDE0NV9ZUGZFU2pDR1RfMHdHUmlXMTZiWU9pcGF4NGh1cGdyelRhS3pjMXhMZjRQMnRFQmdhRUtF?oc=5",
     "outlet": "TrevisoToday",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-26T07:11:59Z"
    }
   ],
@@ -2258,7 +2496,7 @@
     "title": "Two freed after cars collide in Christmas Day crash",
     "url": "https://www.bbc.co.uk/news/articles/cmy00n1pl754o",
     "outlet": "BBC News",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-26T06:07:00Z"
    }
   ],
@@ -2288,7 +2526,7 @@
     "title": "Vehicle crash with people trapped at N 72nd and Congress, Milwaukee WI",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcm9URGJWMjFocHozd2JoTkVzaVdvRkJFQmpYLVJLajFWSjRRRXUybzI2RmFreDQ4N3dxYzhOMGZ2Yk91UFBTcVdFZ21aNmg2VG5DUVdJc09id21YZTlQM2ZKNzNXeG5SeFFPcjJ3MGJKc05aT1pDaUszQXJaSHZVeXVLT3FpVWYzZFJ6bzRCSVpGY3dCQTRsNVJmUDRCZVJfTnc0MWFiWEI0NUZ0R1FNOHpQc0dwVWxlbW0xUF9lMG1XMFQ5LVE?oc=5",
     "outlet": "NewsBreak: Local News & Alerts",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-26T04:30:35Z"
    }
   ],
@@ -2346,7 +2584,7 @@
     "title": "Two-vehicle crash with one person trapped in Waldorf, Waldorf MD",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSktDQ2s2dmkwTXB6UXFYdklvR2JoTDBlWGlwcUpjV05vOVZyZVRpNlVYSEIwUmphZHBiaHR3cXJMU0NLcmk4ZVJpblo1Q0xDX3J1UlgtYzRYQVZXUkdWeWtwc3RNVlBsdzhqeXFkdWhJNnU1Um9Ta0VxSU1IbjJtajNKVDdyQmU4T3lEaUhMTUEtYXo3c2I0SWRGb3BtYVR1T0xiYldubkR1eVRYQU00UUJKQnNLazBQZ2FtSzRn?oc=5",
     "outlet": "NewsBreak: Local News & Alerts",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-26T02:43:28Z"
    }
   ],
@@ -2407,7 +2645,7 @@
     "title": "Stuck in the car after the head-on crash with a truck, freed by the firefighters: a young man injured",
     "url": "https://www.piacenza24.eu/incastrato-nellauto-dopo-lo-schianto-frontale-con-un-camion/",
     "outlet": "Piacenza24",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-26T02:08:00Z"
    }
   ],
@@ -2436,7 +2674,7 @@
     "title": "Crash with possible entrapment at Groveport and Watkins, Columbus OH",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOHFpWV9YVmQ2WldVVXhLR0Mwb1EyN0hhMS15QmxPNFVsaUMxZFFFSGptTVVqdklNelBUNzRLNnc5WDljLXZ6RkhlcUlpUzYwb0JISXdtM3dBS09DeFRtYkVkQVpGR0JpeEJHQ3FVVmFxRUhhOTdGVjl5U2ZQQlgzWjJRQ0ZQSHlFMF9tMEhTSGdEaHlqVUlDXzZOUU9BcTdmWlM1bjZmLWRPZlNCNlIySTd3R2duUTBydUhzY2tNaF90Vi0zUG56bg?oc=5",
     "outlet": "NewsBreak: Local News & Alerts",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-26T02:00:31Z"
    }
   ],
@@ -2496,7 +2734,7 @@
     "title": "Three-car crash with person pinned in pickup truck, Columbus OH",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeHJ2SDlGNTRFazRqNnphRk1KMHZ3RlcxYTY0R04yMXE5WEQwSzRPWHR2cmk4dXZUbVJjMGFEbEl3bXc4MXRobnVoVjY1aFg5VmhEaUxWR2l1Ui1MMll4QXRucHNOdldVRzU5SjhmR19XZ1M2dUZDbDR3YWxqVmdvV080RVBBSDJMaF8xYjJNeU9Kc0JuUHJnZHgxSXl4ZTlYeUM0NlhMc1dpRXZnSzNRZE5WeGtfVzJFa2NWWFhXX0R3SmM?oc=5",
     "outlet": "NewsBreak: Local News & Alerts",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-26T01:29:46Z"
    }
   ],
@@ -2527,7 +2765,7 @@
     "title": "Two rescued from car perched ‘precariously’ on two wheels after late-night Christmas crash",
     "url": "https://www.shropshirestar.com/news/two-rescued-from-car-perched-precariously-on-two-wheels-after-late-night-christmas-crash-9527147",
     "outlet": "Shropshire Star",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-26T01:28:00Z"
    }
   ],
@@ -2558,7 +2796,7 @@
     "title": "Collision between a truck and a car at the Gossolengo roundabout, one person stuck",
     "url": "https://www.piacenzasera.it/2026/12/scontro-tra-un-camion-e-unauto-alla-rotonda-di-gossolengo-un-incastrato/676471/",
     "outlet": "PiacenzaSera",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-26T00:50:00Z"
    }
   ],
@@ -2615,7 +2853,7 @@
     "title": "Maser: car goes off the road. Stuck driver freed",
     "url": "https://www.giornalenordest.it/maser-auto-finisce-fuori-strada-liberato-conducente-incastrato/",
     "outlet": "Giornale Nord Est",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-26T00:19:00Z"
    }
   ],
@@ -2648,7 +2886,7 @@
     "title": "Updated: Accident on the B414 in Nister-Möhrendorf",
     "url": "https://www.ww-kurier.de/artikel/179940-aktualisiert--unfall-auf-der-b414-in-nister-moehrendorf---fahrer-schwer-verletzt",
     "outlet": "Westerwald Kurier",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-26T00:03:00Z"
    }
   ],
@@ -2839,7 +3077,7 @@
     "title": "Two people trapped: Serious traffic accident between Ulfen and Breitau",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQlVlNGhRWEh1eUI1blEzYmpTNjBpcDZLZndtVHRzcmJqeThORWFoS29kRkVrYlhzdDlRdzc2SFUtS0pPUlE3RlI5c0g3WWdDTC0wajdLYWJSeWNtN01ZMnBZMnFxNWVqTGNCR2xQeXZVVXV2YUNUY0ZDZGVicXZva2EwZE5Kem1UcnRJQjJkS0tFUGdfeER5QWhhY3RkbU5KVjNjckNFVWNYWWZwM3JyeVJqQVZfS090UE1sTllpcUxkRHliMkIxc3Nn?oc=5",
     "outlet": "HNA",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-25T20:49:03Z"
    }
   ],
@@ -2870,7 +3108,7 @@
     "title": "YappApp . . A person was freed by firefighters after a four-vehicle crash on the A63 near Lumby late on Christmas Eve. The collision happened about…",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQLUJtU2FDSFlSZkR2eHd1a1BwMUwwS0N5aHFZaTJzR0Y0WEZTNmtuQlBSNFprazF3RmxaZVlsM2lMSlZxcFN0Q0l0dEtYQnRKOXpuemlJTnVXcjYwLUM3REtSMEdpbXhtMlhWUzUwcEJUMTBqNlVYVzZ5ZHM5bXlQUVI5UldPbmVmLXdiVHllQzBjVlVuT0JhRHRaeTlFRWZaR24tLVF6bUpTTEZmb0dkbzdzTGcwTXpKMWNRSmhRalkzeUk5bllBNWU2VDgtMVVWYnVLMHBadzBhUQ?oc=5",
     "outlet": "Facebook",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-25T20:36:00Z"
    }
   ],
@@ -2902,7 +3140,7 @@
     "title": "Accident on N17B: Car hits a tree",
     "url": "https://www.lessentiel.lu/de/story/luxemburg-auto-prallt-gegen-baum-rettungsdienst-muss-person-befreien-103691992",
     "outlet": "L'essentiel",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-25T19:53:00Z"
    }
   ],
@@ -2935,7 +3173,7 @@
     "title": "Firefighters free two people trapped in their vehicle after an accident on the A-23 in Sarrión",
     "url": "https://www.aragonplay.es/aragonnoticias/teruel/bomberos-excarcelan-dos-personas-atrapadas-vehiculo-accidente-23-sarrion.html",
     "outlet": "Aragón Play",
-    "lang": "es",
+    "lang": null,
     "published": "2026-12-25T19:09:00Z"
    }
   ],
@@ -2967,7 +3205,7 @@
     "title": "Accident in Nister-Möhrendorf: Seriously injured: 37-year-old truck crashes into tree",
     "url": "https://www.rhein-zeitung.de/lokales/westerwaelder-zeitung/schwerverletzt-37-jaehriger-kracht-mit-lastauto-an-baum_arid-4180059.html",
     "outlet": "Rhein-Zeitung",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-25T17:08:00Z"
    }
   ],
@@ -2999,7 +3237,7 @@
     "title": "Driver extricated from overturned vehicle after early morning crash in Menifee",
     "url": "https://myvalleynews.com/blog/2026/12/25/driver-extricated-from-overturned-vehicle-after-early-morning-crash-in-menifee-2/",
     "outlet": "Valley News",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-25T17:04:00Z"
    }
   ],
@@ -3166,7 +3404,7 @@
     "title": "Woman Extricated Following Christmas Morning Crash in St. Petersburg",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWHBKQV9MRHRseDBTVW41MHJ0YUFhc0s0MUNoWWYxVmJRWE82akY3c2l2Y0FILS1LN094akZBdWpIOWtDdlF1dXRqWGd3RW9pVGNqU0pSemZRZjBiZk9jdnhtenhFTU45U0lxUXNDR1k0a1A2V2RuckF3dzA1VTRWaHpiRTNWRVlLZVMwenBOZw?oc=5",
     "outlet": "IONTB",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-25T15:41:32Z"
    }
   ],
@@ -3380,7 +3618,7 @@
     "title": "Driver pinned by overturned vehicle in Suffolk crash",
     "url": "https://www.13newsnow.com/article/news/local/mycity/suffolk/driver-pinned-overturned-vehicle-crash-suffolk-va/291-c1dbd8e3-022b-49dd-9073-66935e42328a",
     "outlet": "13NEWSNOW.com",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-25T13:35:00Z"
    }
   ],
@@ -3410,7 +3648,7 @@
     "title": "Vehicle crash with entrapment in Torrance, Torrance CA",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlVjYndmWk5LdHZEOVgwLXZOOXZGYjRQSzVZYksxdllNWFRqbk1kYXpWU3RUS3o4WDE1YzJHSDBCRUtmQnQ4M0NOOXg4Yzg3UEhBcEVwVlZGUWwyU01IVThyQjZCanJzWVJGcXpmeDI0eXFYSm1YOVowWmZSVTBxaFdCcVJRanZyRkNOMHlkUGhjZzZGeUh6SDR1c1BEV1hYeE9zWUduc3FidVhqNEw0?oc=5",
     "outlet": "NewsBreak: Local News & Alerts",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-25T12:48:55Z"
    }
   ],
@@ -3442,7 +3680,7 @@
     "title": "Person seriously injured after being pinned by car: SFR",
     "url": "https://www.wtkr.com/news/in-the-community/suffolk/person-seriously-injured-after-being-pinned-by-car-sfr",
     "outlet": "News 3 WTKR Norfolk",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-25T12:40:00Z"
    }
   ],
@@ -3472,7 +3710,7 @@
     "title": "Irvine: Woman Cut From Car Following Rollover Crash",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QMElqb29CWGFTTVRiZVV4NVZHNUZBcHVzc281WDVyRm80X1ZnZXJGR1J5Y0s5bDJiYVVWU2ZWSURwa3JvNnU4R0x3V0o0VjdkeFRWWEg2d09JYVRYam93X2N3c3VWWGFqdFRERkhoMlhIYXg0N1JJNy12T1VJZw?oc=5",
     "outlet": "County News Service",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-25T12:36:43Z"
    }
   ],
@@ -3682,7 +3920,7 @@
     "title": "Apple Valley, CA- 2 Critical after Crash on Cahulla Road and Joshua RoadThe wreck happened on Cahulla Road and Joshua Road at around 4:47 p.m.…",
     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbGZ4OFlINE1zWjdyY08wWlV5MDhvN1dlVjl1S3dsc3RlLTVUbC1UT3BHLUlRZERLd3dxQVRkMm9qaXhJWnlUdmNra0ZyaTA3dS1WRkQ2TzloYmJSLW1NVzBlTXlzLTM3dWVNTnREUGJHNnE0SzdOcmF6M2FsRVFXUWhiRkk5Mmpxdkk5ZjhYbnB1X3lITWdkTi13ZjJxRGM0UUJhVFpiLTAzQ19TS19YbXY1VmZRcmF0c0hVZHZ5dGFNZm5yUjN0bXJtYlVySG5ZX09qWm1KcDBCVVhB?oc=5",
     "outlet": "Facebook",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-25T07:12:45Z"
    }
   ],
@@ -3712,7 +3950,7 @@
     "title": "Serious accident on A 72: driver trapped",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVUxrUXcxQVNLNjE0RUFWV2dTbklvdWpNdndfMXgtcGdHUjVOMVFoRnV4LWN2elpUYzd1ZzI4NXQ3eXo0WW44Z2VFb0JOc21xMDVkV0taVjhtejVQUnp6ZXhyUnpMTTFXMW84QmxHcHpVYkg1ZExMYWNqTWVBYVBCenhlZ0VzSjMtVERoM1BOWloyRWlSVGJEMUZreFlqZGM?oc=5",
     "outlet": "Radio Zwickau",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-25T07:11:53Z"
    }
   ],
@@ -3808,7 +4046,7 @@
     "title": "Firefighters smash windscreen of overturned truck to rescue trapped person",
     "url": "https://www.msn.com/en-nz/news/other/firefighters-smash-windscreen-of-overturned-truck-to-rescue-trapped-person/vi-AA2kkjrz",
     "outlet": "Stories by SWNS on MSN",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-25T06:45:41Z"
    }
   ],
@@ -3839,13 +4077,41 @@
     "title": "Stolen extrication pliers: a Tarn-et-Garonne fire station burglarized for loot of 40,000 euros",
     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQcHZySWpGUFF6VXhLZHlzTjhVQUREajdEcWczQ3poZVZycVF3UV9abzZJV012ODlPb0VTXy1lQmZjRXRiVDd0WkJacHRNY1hHaG9BR0Y4RkZWMXdUQ1dCMWlrQ3lRWkN3OGFvMDU1OEJ2c3JOcm16bEIwVEdZeEFYaGp2V2gzbGVEZjlsRk1PRno5aDZOd2xtaW50enlUZ1pzMktWeTNSYUtEZWdXNGNMQjBrLWZ5NVlWQ0ZUTl9Zb1IwaE9EWVVwOXBfaTlwb0RqOTRfRU16VHJKZDJHRFZHMzNMSlc5SkN3MkVwMEx6eG1KV3YyR1RTdlJhR09qR1VZ?oc=5",
     "outlet": "ladepeche.fr",
-    "lang": "fr",
+    "lang": null,
     "published": "2026-12-25T06:02:00Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-25T10:27:41Z"
+ },
+ {
+  "id": "e-443",
+  "title": "Mumbai Accident News: EV Crashes Into Clothes Showroom At Grant Road, Videos Go Viral",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTi10aVFpNEpxWlVOQkdnN20zOXhYSnhhZksxeERraXhWakRtREpaYjFhYnZiZUp2eWxsZ0xya0s5OUFzSWhYVWIwTlh2SnRaZDhiMU5VMkZHUnVqeml2Vy1aTk1KX2RKb2IzQ213bW9IQUVJZnpHcE4tZkJLVkxvX1hQUEItVmhTMnBVc1hZNUhmZG5nUWk0a2VROFViZnJ6TmRxR2pRUlFsTHFkUkdURlN3akRudHR4eDdheEg1c9IBxAFBVV95cUxOZ2hRcEQxTUszcF92MjJ4ZmI0akJXNHExOEtnc3hrcGJOaFZnV2U2VTFyRkV2NExNTWhFeXFCMkFYajdOb292WWthOVROSDhIbkIyWEJjOVJBNVVHdXFRUnJsbU5LYTdtR0xYMnU1QV8xMXYzOEMxNXVfSHg3dUZfdWNJQWlPeWV4NmxFbzNCMkJkejdhcVJlUlFTeWNldE5KVUtvc1FZV3h4c01FM1BBU2tLWWd0bF8zODVUaW9uX2NnSk41?oc=5",
+  "date": "2026-12-25T05:35:29Z",
+  "last_update": "2026-12-25T05:35:29Z",
+  "country": "India",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Mumbai Accident News: EV Crashes Into Clothes Showroom At Grant Road, Videos Go Viral",
+    "title_original": "Mumbai Accident News: EV Crashes Into Clothes Showroom At Grant Road, Videos Go Viral",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTi10aVFpNEpxWlVOQkdnN20zOXhYSnhhZksxeERraXhWakRtREpaYjFhYnZiZUp2eWxsZ0xya0s5OUFzSWhYVWIwTlh2SnRaZDhiMU5VMkZHUnVqeml2Vy1aTk1KX2RKb2IzQ213bW9IQUVJZnpHcE4tZkJLVkxvX1hQUEItVmhTMnBVc1hZNUhmZG5nUWk0a2VROFViZnJ6TmRxR2pRUlFsTHFkUkdURlN3akRudHR4eDdheEg1c9IBxAFBVV95cUxOZ2hRcEQxTUszcF92MjJ4ZmI0akJXNHExOEtnc3hrcGJOaFZnV2U2VTFyRkV2NExNTWhFeXFCMkFYajdOb292WWthOVROSDhIbkIyWEJjOVJBNVVHdXFRUnJsbU5LYTdtR0xYMnU1QV8xMXYzOEMxNXVfSHg3dUZfdWNJQWlPeWV4NmxFbzNCMkJkejdhcVJlUlFTeWNldE5KVUtvc1FZV3h4c01FM1BBU2tLWWd0bF8zODVUaW9uX2NnSk41?oc=5",
+    "outlet": "Free Press Journal",
+    "lang": "en",
+    "published": "2026-12-25T05:35:29Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-27T19:22:40Z",
+  "ingested": "2026-12-27T19:22:40Z"
  },
  {
   "id": "x-60db8d218611a012",
@@ -3869,7 +4135,7 @@
     "title": "Accident on Christmas night: emergency services respond to the A9",
     "url": "https://www.msn.com/de-at/nachrichten/other/unfall-in-der-weihnachtsnacht-einsatzkr%C3%A4fte-r%C3%BCcken-auf-a9-aus/ar-AA2kjP9Z",
     "outlet": "5 Minuten on MSN",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-25T03:37:46Z"
    }
   ],
@@ -3986,7 +4252,7 @@
     "title": "Vehicle crashes into house, person trapped underneath, Ellenwood GA",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMXpCUHFKVnlvT3dBV2J5aEJkS0Y4M0dtS2U5WDRLV0s4bEtJY2tWRnBiRXlZc0ZNZEFFVTdTUHp5UHNNTVRaeGpQREtMNVlGdU1lQTBFelZXUGN6d3ZOTks3NjVKQVdsQ0JSVllHWkFnUUlZZG9YYzlqcXdmbnhDTENDWVRxR0NLU05DMnh0RUJBVU4yNUdBdEYzaFl5U3IzY19SVXlDa1ptR0UxQ19GaEkxdkd0NzNCSHhKZVVDeWU?oc=5",
     "outlet": "NewsBreak: Local News & Alerts",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-25T02:50:09Z"
    }
   ],
@@ -4016,7 +4282,7 @@
     "title": "Vehicle crash with trapped person on River Ridge Rd, Ellenwood GA",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWnVPRHR6elBvNVhScXYxLWs4ZDJXYmpDYTZNUmU3V0s2bW1UczBHUlVLa1AwMmM5Y1F6WFhXQ3FoNzhEbkFZdGxMSVZyQmZOSGI0ZTZCeGJ3R1AxcFRmRlRCUFowRmtTTWoxZlBKVHNtMnBkWDZUNEVZVWhkbm9iN0E0eXZHakJZT3dhMU9SSEFOSk1tOVJGZ19udHdqeUdkaVQzWU1VMTFzNFlqOGVCRVlKWVJhMHJFZWxzUXN1eUlxdGN6?oc=5",
     "outlet": "NewsBreak: Local News & Alerts",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-25T02:50:06Z"
    }
   ],
@@ -4047,7 +4313,7 @@
     "title": "Suffolk Driver Pinned Under Overturned Car, Airlifted With Serious Injuries",
     "url": "https://hoodline.com/2026/12/suffolk-driver-pinned-under-overturned-car-airlifted-with-serious-injuries/",
     "outlet": "Hoodline",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-25T02:30:00Z"
    }
   ],
@@ -4109,7 +4375,7 @@
     "title": "Person freed by firefighters after four-vehicle A63 crash",
     "url": "https://www.gazetteherald.co.uk/news/26847354.person-freed-firefighters-four-vehicle-a63-crash/",
     "outlet": "Gazette & Herald",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-25T01:13:00Z"
    }
   ],
@@ -4139,7 +4405,7 @@
     "title": "Head-on collision in Ponte dell'Olio: two injured, one stuck in the car",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaEZDdWxhSFNDYkc3YUZPMDllNEtrVFA0cGZEMTZfQnRFTTltWHdTRHgxNFE5bDFLUkZUUDI0eG96cXpnTDFod0VocTkzeUdZYVhjMDhxbzFCRkMxYXZKQkIxWmlQaHBsYWU1SHl6RFlEODVLMElKSVlkNzlwbEEwaGRueFduQVhZRXhCc1ZESDgtX04xVzRYRGVKZmN4S3pTd1hCN0tBOEpWUDNpOFp5R2RJUlFqclRGVVFHaFd4SXRLckthVXVnQmN3?oc=5",
     "outlet": "Libertà",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-25T01:00:00Z"
    }
   ],
@@ -4169,7 +4435,7 @@
     "title": "Accident near Bad Nauheim: After crash: passenger trapped, car catches fire",
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNamxZaVRINkJmcXJNNVpLYTRYYVJxR2kxUkYtTTlXN1ZTT1dJLTVNbnc1c1lWYnBQdGFKaS1tNkQ2c18yUVNuUnljNWxWQ3ZvclhaV3FTTjFNZmtwYVZQYXA1WUtKcm5aMkpSUmd1eGEyeGRIOGI5RDhGd1pHLTdua1ZaQkg5OTUzVTN2QnBoTWE4X1EtblNlZ2xEZXhYQklTdW10OTdMMzBGdThnOGJPZzJrY2EwN2trb3J6a1hXenV0Y015NmJyVHZ6T1hiV2hWVFE0anQ4WQ?oc=5",
     "outlet": "STERN.de",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-25T00:53:13Z"
    }
   ],
@@ -4199,7 +4465,7 @@
     "title": "Accident near Bad Nauheim: After crash: passenger trapped, car catches fire - Main-Post",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVFo4R0ZDOEJNcHc2aEJfeThqbjkySHRaNzR0aEpaLWlvODFnWFZUTXdKZWg1ZkZHaDJXUXl2cUhJN09WTWlfSWNGOXZ0bnliSms4TkpPWXlCVkhTZ1dkOGZ3RGVnaDd3bmZIQW8tSTZ6WHdwUUdsbGdTaGtGOEVGeGF0amZGcWxfemRlRDJLeFEwSVJGR0FNZWRLYTFoNTBZb1JueGkxcl81c0ZieHo2VmhMOURSYnM?oc=5",
     "outlet": "Main-Post",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-25T00:53:13Z"
    }
   ],
@@ -4230,7 +4496,7 @@
     "title": "Eventful Christmas for firefighters in the VHP Zone",
     "url": "https://www.vedia.be/info/noel-mouvemente-pour-les-pompiers-de-la-zone-vhp/215632",
     "outlet": "Vedia",
-    "lang": "fr",
+    "lang": null,
     "published": "2026-12-25T00:05:00Z"
    }
   ],
@@ -4352,7 +4618,7 @@
     "title": "Tram hits car: Fire department has to free trapped driver",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTjhueDVhOURTdWo1MEhGWm9PWnlwUDRpaHVSZTc1UUpzTHNJRERYRDVrTm41dlQ1djEyU2ZjMHJtbXhRSXQzOXFvLW9NTzhIV3RwM0szMG1JZ090YzBLVHU1UjBzaHY4Q2pDRWVUZzBrY0Z4azVSUzJwU1NlQ3FjY211emxZT0RpZVE2TmdpTlprTWxQWlg2Nm9WLXBsSVpiSXRVQTFzV0o1MXFHWEFwcXJhdVR0Zw?oc=5",
     "outlet": "SWR",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-24T23:00:00Z"
    }
   ],
@@ -4383,7 +4649,7 @@
     "title": "1 person trapped inside their vehicle following canal crash, Florence County Fire Rescue says",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMkJoNlBmS0h0QUJjRlY0QVhJTEdybG92cUdzMmRSNnI2dDR4U0M5X08xak5ENnJMeHVlY0dxNXBNbnRxMVVuS3Y3MVZfQ0Y5UGdyNWFtaEFwd0tYaEpocWR0djBienNCVVFWcVBWSGFDOU1VdVZidXRVOC1mTl80QWk4djJOalRhR3Ffdk9Gdld5ajh5WHdCclByd3QzLUFvVEJmZ1JiOUxzUHJOalJqYmIya21scE92WHNHTHBuM25iMzVoQkJEdmRIajZlTDNpbEdSNk9sWldlT1nSAeABQVVfeXFMTkhLMF80WDV1OHVLM3o2aXVNNG5qR3lFYWpXQWlhNWVKQVhiY3RWMTJqOE90eUdZRENDZlVGMjFOZWtmc040NnBLcERhMDZyQTJpWm5pZDJuNHZOY2thd1VYMGlkLXp1c1QydDhBLXdFU1ZHRVlCRFQycXJlT2drMEUxaFdaLWx0Rl9OMVczcFd5Q1VidEFMRFNlbUJUazBkUHQwbklOOWpCOGdVbWFBZ2EzOEpPTWR6NEpnZjIwUUQ5NE5kdzZhTWpCNXpQM0FMQ2Mwc3ZJeGZscjNhZzBkVEE?oc=5",
     "outlet": "WBTW",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-24T21:53:08Z"
    }
   ],
@@ -4472,7 +4738,7 @@
     "title": "Vehicle crash with extrication on Roberts Road, Columbus OH",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2ZuTDkwSERtQlBGd3lrWmtDaE5CcXRHOEh0azkycm42cktobHdjbUpEaGNJdzl2aEo3ZlEyZExVSU0wTmtmZ2JDQkJncm91NU93WjJDS2NuVVVVSkhCN1JpRDNlRVJmaS00QlYtRW1INDM0WmQ3d2dTYXJxSjdyUjdZZnZhSk5jRk1EekdxTG9FX0lFcFB4MnhsM0xzYTU4YU1mXzBqdU9tdURiLW45U0hzZHA2YlBSQlpicGVn?oc=5",
     "outlet": "NewsBreak: Local News & Alerts",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-24T21:06:23Z"
    }
   ],
@@ -4577,7 +4843,7 @@
     "title": "Alarm in the middle of Christmas night: accident on the Pyhrnautobahn",
     "url": "https://www.5min.at/steiermark/5202612251737/alarm-mitten-in-der-weihnachtsnacht-unfall-auf-der-pyhrnautobahn/",
     "outlet": "5 Minuten",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-24T19:37:00Z"
    }
   ],
@@ -4636,7 +4902,7 @@
     "title": "Vehicle crash with person trapped on Bethlehem Pike, Coopersburg PA",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOUx1T09RaGY0SmEzZGpMcW9sS05ZcmZIS1FST1FhWFFlTnowTEpnekNRNFExZU5aMkN0aGlMZEdRc2lWOTNSazJjdmxTUjlzbUhNTWN2SG11Q29Rc3BKaW9GS0ZaWU9PUHU4Y1dJZDJaZ1B3YW5wMHFmdDE3YS1qdE5kRFF1MFNvR2VGR25id3RldEw0ZGNfdkhpbHJZX2FqXzJtZWxNaFBqRERXelVYYlpzM05pVXJEWVA1UWh3c2E?oc=5",
     "outlet": "NewsBreak: Local News & Alerts",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-24T17:44:30Z"
    }
   ],
@@ -4667,7 +4933,7 @@
     "title": "Firefighters extricate 2 people after vehicle goes down 12-foot embankment, lands on its side in creek in Huntley",
     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSGQxajg3c09jQTNKamx6RWNCXzlCUTJ5UnVwd3dGQ1U1bEVEbEJqcDB3N0o1alFWUHVGU2ZnNDBsY1JiaTJVeW9QWF9KMFROeFdVRVFZdFUtVGZtVVZZX1h1aVd1Z3FBTFptRWxwRzhTUi15THlYemtYRkVSYk5XbWlOcF9XaEtibGZWTnliRXZnWEpieDl6eUxtN1BzTGFjcUhidnp6TWducThUT01RYVZqRnZqUGRGV1llLWR5RHFwTENnN2t4T3E4cW1kUWNHdWgtQmhBRnBmdExqMEJSc2xaSjhub2dfZllkcWwtemU?oc=5",
     "outlet": "Lake and McHenry County Scanner",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-24T17:37:47Z"
    }
   ],
@@ -4699,7 +4965,7 @@
     "title": "Van overturns on the road to Barco: a person taken by helicopter to S. Chiara",
     "url": "https://www.ladige.it/territori/valsugana-primiero/furgone-si-rovescia-sulla-strada-per-barco-una-persona-trasportata-in-elicottero-al-santa-chiara-xqw3czvi",
     "outlet": "l'Adige",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-24T17:17:00Z"
    }
   ],
@@ -4730,7 +4996,7 @@
     "title": "After crash: passenger trapped, car catches fire",
     "url": "https://www.welt.de/regionales/hessen/article6b2dbf0ea11b8fcd31848467/nach-crash-beifahrer-eingeklemmt-auto-faengt-feuer.html",
     "outlet": "DIE WELT",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-24T16:55:00Z"
    }
   ],
@@ -5088,7 +5354,7 @@
     "title": "Accident between two cars leaves driver trapped in wreckage in Pancas",
     "url": "https://perolacapixaba.com.br/motorista-fica-preso-as-ferragens-apos-batida-entre-dois-carros-em-pancas/",
     "outlet": "Pérola Capixaba",
-    "lang": "pt",
+    "lang": null,
     "published": "2026-12-24T12:13:00Z"
    }
   ],
@@ -5118,7 +5384,7 @@
     "title": "Veneto - Collision between car and van, both end up in the ditch: driver stuck in the passenger compartment",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUW9YRVJMbGlIc2xDS2JsSVdpV2lNNVFaLVZjVG9waUhvMjZ4Umt3NVBxOEVvMWwzRDBmYXVWSk5iZjZyWndYeVZ4a2EzZnExS3A5ZE91M09fUnlyajQ4Q2dDOHo1VjQ1U2k2YmJPdkhSOGRraEthYzdaMmgxYkVWMXU5OThYN1RaZDJoYmFXVkZtREgwSUxwa0xRVHAtQkt0d2c3WTFVSm1zRnF2TTFYTENNc3lWaGlNMy1EUTRHU04?oc=5",
     "outlet": "TViWeb",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-24T11:41:00Z"
    }
   ],
@@ -5176,7 +5442,7 @@
     "title": "Cessalto, collision between car and van: a driver remains stuck in the passenger compartment",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVEs0LXR0ZGJienc0ajZBNW8wdGp6SnhNc3lRU040VXJGWXhYN05teG1sTlg5VzkzZDNsbGVtMkpvMHRjS3I3RFFndjQxVXVMMUhoNEE2LWxJWTZWaUFlbHdsSG54X3RWMW1qZEN4dGpMVHVweVNEQkMtcHlDWVc3NXdTVkpad0lQU1RXZkVPNFdRVW5hV2lQc3NqcDZKWjZWQWdGcEhsbUIxU0hob1J3WEtyWjlKMzVneTdfUnpMR3J1OHM2QnFwc2QtMmQ?oc=5",
     "outlet": "La Piazza Web",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-24T10:50:13Z"
    }
   ],
@@ -5236,7 +5502,7 @@
     "title": "Man in Papendrecht trapped under company bus while changing wheels",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmxrZUNGZWVYUnFWR3dEeVd0bGNrckp0LVJGLWYzY0ZHQjRnWWxOZ1h1VjZxVGtnckQ2SEhCbGNMUnJvVkdLcDZSYnhhVzNiZUV3bWNqc3FHOGZhUF91VU81WHdFUWM2cTFzRmF2czAtS1pMSHVOeTRxZTVTdFViVVp3Z3BPTU5LRHpEWWtJa3VwR3U5SXNzcTlSeDNneGxVOUNYUA?oc=5",
     "outlet": "DrechtstedenVandaag",
-    "lang": "nl",
+    "lang": null,
     "published": "2026-12-24T09:42:59Z"
    }
   ],
@@ -5268,7 +5534,7 @@
     "title": "Cuq-Toulza. Six injured in a violent collision on the RN126, a driver extricated",
     "url": "https://www.letarnlibre.com/actualite-16201-cuq-toulza-six-blesses-dans-une-violente-collision-sur-la-rn126-une-conductrice-desincarceree",
     "outlet": "letarnlibre.com",
-    "lang": "fr",
+    "lang": null,
     "published": "2026-12-24T09:27:00Z"
    }
   ],
@@ -5398,7 +5664,7 @@
     "title": "Tulare County, CA – Injuries Reported in 2-Vehicle Collision on Highway 190The two-vehicle collision occurred on December 23 on Highway 190 near…",
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbkVTTm9pQ1ctSWlsODZtNDY0M053R2dqbVdYbkk0RDBET05VSUFiZ19ldnN5c1pWM3U3UHRac3ZVQ2cwMlJMSk9ZZXIyd05WQUR3VmtOTnBLaW5iV05mRHNKSFdxNHJlNjFjWktxN1k2aFdBbDRKU25tZ1VIZWZUVWU1WkZNd0ZBNW44dVhyZzZUUlZKZU9XczVISzFJTVUySlRNMTJ6UGtOVGNhazJFUEVZUWdLTFVqSWlHU0t3QlY3Ym9HR0w2RE8xVDRiLTVnN19zc05kR2RyN1dEUXc?oc=5",
     "outlet": "Facebook",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-24T08:49:52Z"
    }
   ],
@@ -5523,7 +5789,7 @@
     "title": "Huntley Car Plunges Into Creek Near Rail Tracks, Trapping Two Inside",
     "url": "https://hoodline.com/2026/12/huntley-car-plunges-into-creek-near-rail-tracks-trapping-two-inside/",
     "outlet": "Hoodline",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-24T08:10:00Z"
    }
   ],
@@ -5678,7 +5944,7 @@
     "title": "Head-on collision between two vehicles in Livadia – Fire Service called to free trapped occupants",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONS1FUTk3a2p2Tl9kWE5kQTdMelItd2dZSzRTUFhCMEpBMnBVcXdKN0hfRGw0TXRaLXQ4WVZlbEZNd1ZjZTBDYnJLXzFuci1HUmk0SURmMnlGdElkY2hBTk9JTXBfVkJKV3QySFhoRHUzV0ZWbVBMRnQ3RkRLY1JGcGRySFE3OHdGS1dTYk9iZW1PeVJuQUVOa1JaUWM4VGtQb3NWNk1JdmhSR0dxRW5YcHo0ZklpbFd6T0pWLVRB?oc=5",
     "outlet": "Ink.com",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-24T07:31:15Z"
    }
   ],
@@ -5705,7 +5971,7 @@
     "title": "Vehicle crash with person trapped on Rich Hill Road, Cheswick PA",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNy1QNVFxaDlPa1YxdlBvTWNFbGgzemN0dDJCUnRuLUxHb1hCSG1jaERxQXpWN2xtSlk2dW1QQWVDV2c3ZTd6bGV1d1BYc3BRSmRDdVZyczZsMUhGWTRIMHFKZDFVa2JqZGhaVEtKbkZEdGQ2Z1U0cnoyRFlYeU16RmV6VUwzOTVIOXJfRUVnbFc3LTU4ZFZGMC0wampEWnZlajRYVm5VQzFXd0l2ZWplYTlYMnRhb3h5WG1FMFkyX1NUdw?oc=5",
     "outlet": "NewsBreak: Local News & Alerts",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-24T06:33:06Z"
    }
   ],
@@ -5765,7 +6031,7 @@
     "title": "Overturned car crash with occupant trapped in Southington, Southington CT",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdER1TUlJNUNEeFZ5VTgyZzBDdjlvY0xyWExtT1FoLWh3QnJmTWROcG5yQkY0YlAtZ0VFa0xWWTAyS3VIU0VmRGJhMVBfblBhSlpFRmFQS1Y3QXZPd0pEZUxZR0R2SzVCRHBISXgtclpqS0x3Q0ZYd2UxYnhSbm1rWnRkVXRMMGhEYUZzX0QtMXN4TUNEYzJvUTBROGhZVG92MndaMEJWRnJkWUh5cU5vYWkzM1JfOFJ6bFJPbEg1eTZDXy1GTzllbnp3?oc=5",
     "outlet": "NewsBreak: Local News & Alerts",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-24T05:51:47Z"
    }
   ],
@@ -5850,7 +6116,7 @@
     "title": "Vehicle crash with person trapped at Lexi Lane, Columbus OH",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU1dHLXAwYkg1LTVrNDkxQ2ZjaWRXcWZIaWdlUlI3eFFZR25KSkVYR3NsQklGdEdSQlZXUk5xOGhETDA1RGJIUXJ5RF9iXzBYaDZpTmhrd1M0ZnlHUzFrX2IzbElnRzU0XzE2cndwaUo2UUFlQWdHTFJ3ZUNhcGlxZnY3RlJZeFBZV0oyZkJ5MlFOLVJxZ283TkdoZHhUU1pyYWs2VzFPdDRCUGRGSHMtUzE4Q0JZZnM?oc=5",
     "outlet": "NewsBreak: Local News & Alerts",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-24T04:41:19Z"
    }
   ],
@@ -5908,7 +6174,7 @@
     "title": "Accident near Bad Nauheim",
     "url": "https://www.sueddeutsche.de/panorama/unfall-bei-bad-nauheim-nach-crash-beifahrer-eingeklemmt-auto-faengt-feuer-dpa.urn-newsml-dpa-com-20090101-261225-930-198355",
     "outlet": "Süddeutsche.de",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-24T03:53:00Z"
    }
   ],
@@ -5994,7 +6260,7 @@
     "title": "Trapped driver rescued after 2-vehicle crash sends truck off road in Tulare, officials say",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeWRyX1VSQ2RmMEVIazFMVzMwVG92ajJyRERwUndvdTd4VlFadVI1UjVsUUpBTWFoOWIzMDRjdDc0V0hrMV9hVlUyLXdWeFNvSlNZVGhMYk9wRkxfMndNaUw5NDlzXy1JNkd5M1ZxSXdUcEFsbm9lMHFDTjZTQXhQWkFSZm5jN0JyUG9na1lkMXDSAZYBQVVfeXFMTUI1UkpLcWc2RXpMNG1mTVEwN3RiTTVqQnlrbWQ3TXA2bVhBVGt4YTlncHNFSXczd1loeFZaWW1nRUIyYy1fWHZWNGp2U2czVTliTEVUZ3pOMFpFUWVaUGwta002aXd2NmJxaFREN1NIekpIUUR3WDZwUEV3VWxQZHpIZFk2NU5ibDVYN0ZTU2lDWmNFcGdn?oc=5",
     "outlet": "YourCentralValley.com",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-24T02:34:48Z"
    }
   ],
@@ -6063,7 +6329,7 @@
     "title": "Northern Arizona Fire District Receives $40,546 Highway Safety Grant to Enhance Vehicle Extrication and Emergency Medical Response",
     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZWlEYmRZQjltT3JGRDRfMDJaSUdnNlhwSlBPb1R3bXRMenlnRTZjUUZtbXNRNnotM1dZMFR6ZzF1cUY3UHQ1NWtxeE95SUFBWDRBSldlRmJ1bWhoQkM3VC0tNVdXUGp0UmVyeUpobWVCN0hzZEJhc3ZROF9aYUtvX0hoVmRjdzdEdWI0NWVzakdTTDZPSFlDbEJpb3pnc0NBdk4yeld4b1lDTDNIbm81ZW1CTjNLaFpHbV9CMjJhS2dxRm10WTJTVHcxNWo3SDN3RWVVRXdCOEF1cEdXUmxJX2k4bVFNY2pLdko1MnJ0RlRNRVZKVDc2RXRB?oc=5",
     "outlet": "The Bee",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-24T01:49:34Z"
    }
   ],
@@ -6199,7 +6465,7 @@
     "title": "Trailer lorry driver trapped, 31 hurt in Skudai Highway crash",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YUmNVWXMtNzlYQ0VUMEcyc21tQWN6M0k2QjdXWWF0ODdNYXJsSzdxTHFMZmV3elY4dkc0T2dtclFud2hqdXl1V3hSekNRZU9WN1Rwci1VNTB1S2lGb3VYU1lhQ1lmQ3k4OTVQYzFkdlM1cEpzek5CNnZKNWdBUQ?oc=5",
     "outlet": "The Sun Malaysia",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-24T00:56:53Z"
    }
   ],
@@ -6312,7 +6578,7 @@
     "title": "The driver trapped in the overturned truck smoked a cigarette while waiting to be rescued.",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaXp4aVpncEVaSXZLSGxRS2hfRXBxNlVFRWljdDNld0ZsVTFTTVhnajNZc1pudXZpM3A5OWNWTmUzRWpZREFadXRBUDFBSUpMOWVGd2thQzVQV3dFWk1lc0xVY09BcUE3QUZkVlRLU3ZNVEw3U3YweWRLTUFYWUlpRHlFM0czS1Ax?oc=5",
     "outlet": "Haberler.com",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-23T21:26:26Z"
    }
   ],
@@ -6343,7 +6609,7 @@
     "title": "Freiburg Police: Freiburg: Cyclist injured and trapped after traffic accident - witnesses reported... - nachrichten-heute.net",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMm5GQkpLYVdKV0E5bDZJV1RxWjltU21qa1lSRkFpSDgyaTl1ZkVWRTNGbUM1c3Q4THlLQmREZENYSjRYSzNoVlplV1F1OVlPcmdISnZMc0ZxWnRPSE1tYVpsOUg3QWNUOF9XNDVrTnRjQldROUJnLU0zcmdLazBNb1hTcExsYVpsYmx6OUFGbndGdGszVjVzZ0hRSURLdExhQjVhRTlhOG5IVVZQLTY3eVdPWmlCNGh0RE9Hb3JxQy1DZmVGN2NCQmVEZWVIUlQzOXlqVThsdUpQZw?oc=5",
     "outlet": "nachrichten-heute.net",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-23T20:02:04Z"
    }
   ],
@@ -6373,7 +6639,7 @@
     "title": "Casualty cut free after crash on Carlyon Road in St Austell",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ0tsemJ2TWpLWnBWYlRQV2g2VGN4YWlPUGFrR2VFRUFKSVE0NGVjQzJ6Y0poRi15LWR4WnMza3hHdDc3aTYwdjJESUcwMHBLdENfNzY0anlSUU9jWmQ3WDJqaTJDeUwwbWpGdUJnM2UzeU8ySGNPdVJHY3VXb182VEF6SjFyWmxZRGlsRndZYWZKMXVGUUs4RzlKNWU?oc=5",
     "outlet": "CornishStuff",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-23T19:34:33Z"
    }
   ],
@@ -6429,7 +6695,7 @@
     "title": "Crash between cars in Valsugana, driver stuck between the sheets of metal",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSFRaVS1fRjRZa09kNGwyUkNPT0pUekhzbVVvTTBRNU4zQm4tanR3SmhsRUZIZDhqOHJDYWhyeURUcGE5cDJRUEFrcjExWUN4V3V0WDh0cTY5TUQ1bHB4VUtLc2dyWkxScmVjcEliamQyeGZ3RFl6X0JqQlBvdjgxTW5TWFVOYVpuYmtJYktoWDVRWjRqOWFYWA?oc=5",
     "outlet": "VicenzaToday",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-23T18:15:04Z"
    }
   ],
@@ -6460,7 +6726,7 @@
     "title": "TREVISO | Cessalto, collision between car and van: driver stuck between the sheets of metal",
     "url": "https://tgpadova.telenuovo.it/cronaca/2026/12/24/treviso-cessalto-scontro-tra-auto-e-furgone-conducente-incastrato-tra-le-lamiere",
     "outlet": "tgpadova.telenuovo",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-23T18:07:00Z"
    }
   ],
@@ -6490,7 +6756,7 @@
     "title": "Vehicle crash with extrication on I-71 northbound, Columbus OH",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOXdKbVlYTExqcThVYzA3OXNLcXFxcF94VlA0d0p2dEJqOTFRWno2Z3pNdGhiLUdQNTR0cUlHV3dDdkhia0FtblI5amhSQ05kZjk0d1NOX25rSFZNbmFETnFOZEZEX0Q4bEdIenE5dmgtSU1QQmJ6aEZycUhBR19uUGFSLXUtSlhacDNUbkRXOEhZT3cxcm1OSlNuRTlYa1B3cXdIZFkzQXlpS3BOUzMybXVfWGRKTG5MUFVHd2NfcGhUdw?oc=5",
     "outlet": "NewsBreak: Local News & Alerts",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-23T17:59:39Z"
    }
   ],
@@ -6577,7 +6843,7 @@
     "title": "Traffic accident in Hückelhoven: Car overturns after collision - one person is trapped",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeDBDRlNfYWo5SEVaTFRRTnNvTi1zWjZVNmV2UldNcE9WWUtjQlpUc0l2c1VreWxhaEd4a3BuNzVSR2JvWkc1V0JvcVpHZENqNEV4cFdMUzNPbGxVOEVWamJOcEJSUDd0UGdpanJ0N3pSWmRhZUd3ZGN1dUh0eEV6WkNiV1ZhWVlEQktxdnRINEhOUG5WcFI5V1dCVEYwTGZsNXRUaTR5YnZ6bVBjV1VkQ1pMaE13dw?oc=5",
     "outlet": "RP Online",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-23T17:00:00Z"
    }
   ],
@@ -6722,7 +6988,7 @@
     "title": "The fire brigade has been alerted: Serious accident on the L424 near Sulz – person trapped",
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNTZ0OHQ5cVR6Sm93U2tsTWkxYzh6ekxmc0RzUWZKcFpWc0ctSlZfVEJ2RGp6bFUwZDdfd3FGajFTa29OU29Uc1JBY2ItcWRLY1ZTd3JibEtySXdtYkFqejdydXIwbHdiTTA1d0dlb0NPU1BwUXFKLWNpUnhtaVFuM2dlTjl1bDNMS011eXdsMndZQTFqUm8waEVnY3hCSFVkYWZLVVJDemhKN0ItUEhJOUR4OE1DQTh6dzJEVGV2bjNGRFQ4ZjdhV0xfWXItbEd2V3VEQjVWQjhPc3U1a2Z0Mw?oc=5",
     "outlet": "Schwarzwälder Bote",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-23T15:47:46Z"
    }
   ],
@@ -6778,7 +7044,7 @@
     "title": "Emergency services at scene of crash as person trapped in vehicle",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOFRxS3JORm0yZ0FfR1gtU1dHMXpRN2ROVTlibnpWWVBLNVQ5dEVWNS1ZbHc2R2QyMXVNelN6Nms4bEM3Mm5zVVJuenhTQmJxak1QMW5EalBPdzhKNzVpSmlpTnNERVZLTVcwcm1vOUF5MUVQYWJyQV9GaFl1Rml4VDhzZk1ReWVHMDBjWUFJNVNYUHU5b0tlWklCUkxFWU9Fc053VG5zUm9kUVNTT3dUWXNaSllNOHVITmFXVmNjcFNoNkVFckVTSTBMQmxHc0lqdkV4TWNR?oc=5",
     "outlet": "Belfast Telegraph",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-23T14:45:00Z"
    }
   ],
@@ -7254,7 +7520,7 @@
     "title": "All lanes of Pee Dee Highway blocked after crash with entrapment",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa1JIOXRiZFZZLUp4dldvc3FFMVQycHJrVmZRRjVqSzVrVWNXa1JBNlI1M3I5cVUxanVLRjUzNmRTR3ZRSEFHOWdxZFNXYVFVRXF2SFd6VzZPc1oydHRrMGFnS2M4MUhpaGFXQVhDQWRkbUNEOXlLZXNxTGJUeFR2NTZlLUVkLUJ4TUlFWkQ2RktsV2NwRTBv?oc=5",
     "outlet": "WPDE",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-23T11:10:26Z"
    }
   ],
@@ -7284,7 +7550,7 @@
     "title": "Two-vehicle crash with trapped driver on Cedartown Hwy, Rome GA",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZy1iU2FqQ2xDeFRuYzB2bHpwS29tVzNkRWRqTmlRYjVPT0VtTkJtQVh6VU9oaVk1YXRJV2NWUmFzSkdmOTI1b1ZCS2k1Sk84aEZBM3REeHk4NWhlZFB1eXNrMV9wd2JrY1VFMHZLSjV3SU9WM3VQelM3d0E4OWk0cHRMNEY2c0g4ZkIyVXBfSlJWTkl0dndEVlljQWlmb2VyYVoyOEdmNXY2X3hUbkc3WEtUeUxLeWVsbWV4VQ?oc=5",
     "outlet": "NewsBreak: Local News & Alerts",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-23T10:56:33Z"
    }
   ],
@@ -7314,7 +7580,7 @@
     "title": "Vehicle crash with person trapped on I-10, Buckeye AZ",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVjFJUlJxZGJPeC1rNS10X2oxYTBObnNPazZ0ZkpPdGRKWnZjSTRJcW1taHhIdG1VSm1tNDZUN09ra3dTLWNsendDRllhTFhDNGNzVEVRMXNQM0MxMk1PTEpuRHo2U1dKNmI2aHV5NldHU1p3SU41M0QxUlV6U3NtSGpHS3VvRVR1NjM0cUJuVUVXeEh1RUQtS3MzX01CejBQZldBdWU3QWJ6cXh3NDRYS3hFTWg?oc=5",
     "outlet": "NewsBreak: Local News & Alerts",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-23T10:53:06Z"
    }
   ],
@@ -7456,7 +7722,7 @@
     "title": "Car rolls over after collision",
     "url": "https://www.msn.com/de-de/nachrichten/other/auto-%C3%BCberschl%C3%A4gt-sich-nach-zusammensto%C3%9F-eine-person-eingeklemmt/ar-AA2kd9HY",
     "outlet": "RP ONLINE on MSN",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-23T09:00:00Z"
    }
   ],
@@ -7489,7 +7755,7 @@
     "title": ": Serious accident on the L424 near Sulz",
     "url": "https://www.swp.de/lokales/horb/feuerwehr-ist-alarmiert-schwerer-unfall-auf-der-l424-bei-sulz-person-eingeklemmt-79893235.html",
     "outlet": "Südwest Presse",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-23T08:48:00Z"
    }
   ],
@@ -7520,7 +7786,7 @@
     "title": "Truck driver gets stuck after an accident: saved by firefighters on the A11",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWVJjVWhvMUF0TzdGQUZEYkxmczJsbTlJX0NCRFMwZFc3NS1uSFNLZnZhUlhIZndYUXk2clJOU2NmeGR6enRXVWVJa0ZBZmJRU1NMSjVncnJhS3M2Q2dJNDZJUXdEYXVWcVFxZFFFRU4xcUh4aVRZU3UwU2RRRnducXJ1WnBmREl0WEw5NXJVRC1JOEdxZjRycFJvdlhYdlU2cDJQSw?oc=5",
     "outlet": "VTrend",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-23T08:07:05Z"
    }
   ],
@@ -7551,7 +7817,7 @@
     "title": "“Practiced civil courage”: Badenova employees free a trapped cyclist in Freiburg",
     "url": "https://www.baden24.de/freiburg/unfall-badenova-mitarbeiter-befreien-eingeklemmten-radfahrer-in-freiburg-zivilcourage-weihnachten-94652982.html",
     "outlet": "baden24",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-23T07:53:00Z"
    }
   ],
@@ -7610,7 +7876,7 @@
     "title": "Police News Freiburg im Breisgau, December 23, 2026: Freiburg: Cyclist injured and trapped after accident, witnesses sought",
     "url": "https://www.news.de/lokales/860294896/blaulicht-news-polizei-einsatz-freiburg-im-breisgau-23-12-26-unfall-und-brand-heute/1/",
     "outlet": "News.de",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-23T07:29:00Z"
    }
   ],
@@ -7640,7 +7906,7 @@
     "title": "Elderly motorcyclist killed after being trapped under car in Daro crash",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVjlrQlJHSVRxeUx6T1ZackRCMDI1dGdxMl8zeWtaWnNwVXhYbjQ4LWZOTzM3cEFENFRPQS1wMEx2ZjlHNkFpcUdvRl9wRFVGaEhQZUJnVDdoVVRrS2lfdG9jZWFWSUZnVE13UjBDVkFjSENhQlJDd3VST3FXMVVnR3dfWFcteXBiUDlNQlRNZFB3SEdKUjlUNkJEQQ?oc=5",
     "outlet": "DayakDaily",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-23T07:22:34Z"
    }
   ],
@@ -7752,7 +8018,7 @@
     "title": "POL-FR: Freiburg: Cyclist injured and trapped after a traffic accident",
     "url": "https://www.presseportal.de/blaulicht/pm/110970/6415944",
     "outlet": "presseportal.de",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-23T06:50:00Z"
    }
   ],
@@ -7785,7 +8051,7 @@
     "title": ": Badenova employees free a trapped cyclist in Freiburg",
     "url": "https://www.schwarzwaelder-bote.de/lokales/freiburg/lob-von-der-feuerwehr-badenova-mitarbeiter-befreien-eingeklemmten-radfahrer-in-freiburg-79892632.html",
     "outlet": "Schwarzwälder Bote",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-23T06:46:00Z"
    }
   ],
@@ -7844,7 +8110,7 @@
     "title": "Driver trapped after car leaves roadway, hits embankment, goes airborne and rolls over in wooded area near Woodstock",
     "url": "https://www.lakemchenryscanner.com/2026/12/23/driver-trapped-after-car-leaves-roadway-hits-embankment-goes-airborne-and-rolls-over-in-wooded-area-near-woodstock/",
     "outlet": "Lake and McHenry County Scanner",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-23T05:34:00Z"
    }
   ],
@@ -8043,7 +8309,7 @@
     "title": "Car lands on its side and occupants become trapped on A27 in Utrecht, air ambulance landed",
     "url": "https://www.ad.nl/112-nieuws-utrecht/auto-belandt-op-zijkant-en-inzittenden-raakten-bekneld-op-a27-in-utrecht-traumahelikopter-geland~af89cfc0/",
     "outlet": "AD.nl",
-    "lang": "nl",
+    "lang": null,
     "published": "2026-12-23T03:29:09Z"
    }
   ],
@@ -8435,7 +8701,7 @@
     "title": "27-year-old driver extricated, hospitalized after SUV veers left, rolls onto its side on bridge in Gurnee",
     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb2lzREhtVjhOTm9jMjFHaXZKWVlGVWtucGQ0aDdhWkJwckJ2NGNEblJjaWc1Rm5ibTRfV0czX3hhbzVIemJGTnQwc1ZlWWFZUFJsZUt3T21sZzYwYWZzZThSWUZMU1d6d3cwR0dMVG9yNXdjbWlERE9ueVUzUmxKRXJXT3ZCN3p4MXBDUVdkb0REa21BUk5JdWUyRDN4Z2haRm45VWF3c3pUVXlJOFRKQnhrNzF1SGVXdlpBMTJQQTgxT2E4OTljN19uTWJoQm92N0V5SFBOMHdyREl4a3hVUFNDb2k?oc=5",
     "outlet": "Lake and McHenry County Scanner",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-23T00:30:00Z"
    }
   ],
@@ -8465,7 +8731,7 @@
     "title": "Upstate man dies after being extricated from vehicle following head-on crash",
     "url": "https://www.msn.com/en-us/news/other/upstate-man-dies-after-being-extricated-from-vehicle-following-head-on-crash/ar-AA2k85so",
     "outlet": "WYFF",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-23T00:02:00Z"
    }
   ],
@@ -8540,7 +8806,7 @@
     "title": "Motorist trapped after collision with tram Loevesteinlaan The Hague",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTzE0eDhaZHRwSzVWTk1YWXVuc1RqTXdUZHpfWEJXXzNQZnZxd2RaZVZYVUloelVVWGFMbElTRVBWekhqakpHb2ZuejNSSVJIU0JMdTNYUG1lazlHcFlpeDZSVkpqQmItbTVXQUdSZzh4SmpXb3JhLTcwUnhyT0hHYlJLRDU4Q0N5MndrSFlVeHJ2MDBkY2c?oc=5",
     "outlet": "District8.net",
-    "lang": "nl",
+    "lang": null,
     "published": "2026-12-22T23:57:58Z"
    }
   ],
@@ -8673,7 +8939,7 @@
     "title": "Serious accident in the Schleswig-Flensburg district: A 23-year-old driver drove his car off the road and hit a tree...",
     "url": "https://www.mopo.de/im-norden/schleswig-holstein/auto-kracht-gegen-baum-feuerwehr-muss-schwerverletzten-aus-wrack-befreien/5152272",
     "outlet": "Hamburger Morgenpost",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-22T21:18:00Z"
    }
   ],
@@ -8703,7 +8969,7 @@
     "title": "A11 motorway: accident with a lorry between east and west Prato. Driver stuck. Traffic at a standstill",
     "url": "https://www.firenzepost.it/2026/12/22/autostrada-a11-incidente-con-un-tir-fra-prato-est-e-ovest-autista-incastrato-traffico-in-tilt/",
     "outlet": "Firenze Post",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-22T21:17:05Z"
    }
   ],
@@ -8810,7 +9076,7 @@
     "title": "Collision on the Firenze Mare motorway, truck driver remains stuck in the passenger compartment. Traffic at a standstill",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpYlVaR1AwZEV1LVZFbG1NMDNjVkFWcWhfS2QwS2x6UGdjV3NfNkEtbDRsY195cDVURVlwUlZwZVFjN3FjODM0Snh1Um1aMklWWmpSYmZHalhOLTAxOVRkZGJFTnhWbnBrSy1MLVlLNmFVUldOWmxMbkxzdlM?oc=5",
     "outlet": "La Nazione",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-22T20:41:58Z"
    }
   ],
@@ -8896,7 +9162,7 @@
     "title": "Car hits a truck on the A31: driver pulled from the wreckage. The highway is closed",
     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWFQ2alNpN2tIQUtkai03ZW1wWUplTkwzWXNsSHZJT1pFSk5CODdhWEdwWldscVFoMjc1Y2s2blVEZzNWUTl4WE9FcTRuWUdMbFZZZDJQZVplZWRzcTJzam9rSW5sY0R6Y2lGc2ctb2ZuWTN2MlZkSVh4T3lmeUVkd2dEdGJlWHMzV1NxTDJPNVhZMXBwOVZuMXozdVBSalVTbkdzTGhXNGpjNlFidUU0MEhyVVlFR2xkYmZqSXdQY0NWNjdpdzFSaUs4LUMtQ18ycFZ0THlmYmVyTlhKdWNpdVhyWDI4YkNWVUZ3Zk1YTHdvcGFk0gH6AUFVX3lxTFBlZlN4SkcyTEJaY1FGN1RNS3N0Q0lCX0M4bUFmQ2RqeEdOU1NnLXItNUUyNUktaXpSNnhOWFlHVEtxa25hN0xNSnFPVmRXUWNtYXdFVGNOTUJTRl9hdXFYemJuQmNOT2dDTzU4N2NBclNBWU1GZFRqZVRlUzFKQzFmb2UwZS1Fb2hZd1N1YnF6MjBoRWNmMll3Y296TmpXZW1McjZ6TTl0UkxlWG9sN3RsNE0wOEpFTWhBUGl5R3ZKdjZPNWhvS3VfcWotZUFZemZEc1p5dEo1ZGpnZ0JMbW5PWDlwSTM3M3U2UU9iZXUwbkt3aWpQcXoxTHc?oc=5",
     "outlet": "Il Giornale di Vicenza",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-22T19:37:43Z"
    }
   ],
@@ -9011,7 +9277,7 @@
     "title": "Scooter rider trapped under car after serious collision in The Hague",
     "url": "https://www.rodi.nl/denhaag/112-nieuws/125234/scooterrijdster-bekneld-onder-auto-na-ernstige-aanrijding-in-den-haag",
     "outlet": "Den Haag",
-    "lang": "nl",
+    "lang": null,
     "published": "2026-12-22T19:17:19Z"
    }
   ],
@@ -9042,7 +9308,7 @@
     "title": "Five people injured after an MZK bus collided with a truck in Opole. The driver was trapped in the vehicle",
     "url": "https://www.ratownictwo.opole.pl/2026/12/piec-osob-rannych-po-zderzeniu-autobusu-mzk-z-ciezarowka-w-opolu-kierowca-zakleszczony/",
     "outlet": "O!Polskie Ratownictwo - www.ratownictwo.opole.pl",
-    "lang": "pl",
+    "lang": null,
     "published": "2026-12-22T18:55:36Z"
    }
   ],
@@ -9163,7 +9429,7 @@
     "title": "Scooter rider trapped under car after serious accident in The Hague",
     "url": "https://www.ad.nl/112-nieuws-den-haag/scooterrijdster-bekneld-onder-auto-na-ernstig-ongeval-in-den-haag-met-spoed-naar-ziekenhuis~a5853147/",
     "outlet": "AD.nl",
-    "lang": "nl",
+    "lang": null,
     "published": "2026-12-22T18:17:05Z"
    }
   ],
@@ -9239,7 +9505,7 @@
     "title": "Scooter rider trapped under car in Rijswijkse Waterweg accident",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNEowZE1xYXBpMjZLM1hwaDJVYmlDRXBpVlRTZ0FsbXFBNFZ0YW45b0MyWFRVTGd4clVkcXdYZGhXdjk0RGtDdnJwVGpneVRmZmdBaktoQmN3NDNVeGY1aTBibTJBczJLSk5POEwtazFzcm9hY1l5NWlaTmhMZl83bWpTUGVBQnJzTlY5dldXUVBUN242NGJQaWhZd0M4OGp1SVNsTTVzN280aWs?oc=5",
     "outlet": "Regio15",
-    "lang": "nl",
+    "lang": null,
     "published": "2026-12-22T18:04:34Z"
    }
   ],
@@ -9270,7 +9536,7 @@
     "title": "Scooter rider trapped under car after collision with Rijswijkse Waterweg The Hague",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdC0zUTRhd3V5UGZYYlZoMXR3eGlYd2sxWjNnc1R0Mi1LaUk2eGxsVm9WcFo4eDh5Q2dsTFlSSkt4RHVsTmhuMFFqbVNXcVBRZjZrOXJLMktiWWJoTXRrLW9VQUpZM3g3aHZacE9fVlM3TXYybmhqWUh0dUl6MkpFTlUtaUcwRVFqWVE2TWU4OGphNGJJOHJwNmhWejRKMVNIUXRSQw?oc=5",
     "outlet": "District8.net",
-    "lang": "nl",
+    "lang": null,
     "published": "2026-12-22T17:45:53Z"
    }
   ],
@@ -9329,7 +9595,7 @@
     "title": "Scooter rider trapped under car after serious accident in The Hague, rushed to hospital",
     "url": "https://www.ad.nl/112-nieuws-den-haag/scooterrijdster-bekneld-onder-auto-na-ernstig-ongeval-in-den-haag-met-spoed-naar-ziekenhuis~a5853147/",
     "outlet": "AD.nl",
-    "lang": "nl",
+    "lang": null,
     "published": "2026-12-22T16:47:00Z"
    }
   ],
@@ -9360,7 +9626,7 @@
     "title": "Car leaves the road and crashes into a tree. The injured man had to be extricated",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTjdZSnhUZlJzREFQTUlrS2RQWXBlSGhHb3VKWkh0bnp6U2U4UFYxR2hVVEVMOVhaeWQzS1RoTGpVVFdUZVExYWQ3OHBGaFpuUlBZWmFhUzZGSkRCLVJ0QUk4R3JyV2R2QmNuTkc4WlR3ZWNYaC0zN3p5Q29GaWdoeENFNFM3NVBFVUF2ZmM1XzZqTk5TT0VEVXVlQnFnR3VDdDViVm5peG1Jai1vZ1ZtVkdHa21KOTNhNURTR3l2cldEU00?oc=5",
     "outlet": "contacto.lu",
-    "lang": "pt",
+    "lang": null,
     "published": "2026-12-22T16:31:52Z"
    }
   ],
@@ -9392,7 +9658,7 @@
     "title": "These are the new tools of the Valencia firefighters to free people trapped after an accident",
     "url": "https://www.elperiodicodeaqui.com/valencia/son-nuevas-herramientas-bomberos-valencia-liberar-personas-atrapadas-accidente_100126126_102.html",
     "outlet": "El Periodico de Aquí",
-    "lang": "es",
+    "lang": null,
     "published": "2026-12-22T16:01:00Z"
    }
   ],
@@ -9424,7 +9690,7 @@
     "title": "Accident on the A11, driver remains stuck in the passenger compartment of the truck: firefighters intervene",
     "url": "https://www.tvprato.it/incidente-sulla11-autista-rimane-incastrato-nellabitacolo-del-camion-intervengono-i-vigili-del-fuoco/",
     "outlet": "TV Prato",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-22T16:01:00Z"
    }
   ],
@@ -9481,7 +9747,7 @@
     "title": "Driver extricated after vehicle crashes into Brownsburg building",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSTZubXdvS0JKSGtJXzllMkRSTUE5THVGNVdVV0U3TjNRdGg2X0lEc01Lei1vTVZUS3lsLWF6MXc0OWFxQTdYTl9saGpYMnhmSDFsRE1MUDBFOWYzSUk0QkJSYW8zandWMGFKenRMNGQ0WjVleXctVzFPMnJTY0xWdGwwNmUwUDBSeGUxYVhHczVmLWFqVjNWX01PTlNhbkFkZW5NLQ?oc=5",
     "outlet": "Current Publishing",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-22T15:53:49Z"
    }
   ],
@@ -9511,7 +9777,7 @@
     "title": "Penghu County car crash leaves driver trapped inside wrecked vehicle",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc09lTmFOOG5ZMDYyNnFJZzNQb2pRUUZlY19kWElLdk5ZSGRsVVpVei03Wk00VWsxLXJvaWh4NzIxYXRlQTh0RHlGNnJoNzV4VFIyOFZ2d0dZbEdzNXMtbEp6Q2tpcFZWcWJfdS1UYUpuTkZ5Yi1mRXRqTkh1SHVoV1R3OHVSdmY0NFpmWE9tRENEcV9Ec3VQeGJOeG9ub0phNDZ2V3RJOFY?oc=5",
     "outlet": "The Taiwan Times",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-22T15:52:08Z"
    }
   ],
@@ -9569,7 +9835,7 @@
     "title": "Serious accident of an MZK bus in Opole. Driver stuck in vehicle (VIDEO)",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3J0OS1qS3hrZW5VSjMxUGIwcnlHc1BBbmRHQmF0WnpSOUduVHRlS1c0ZG5DT0doNTh6OUhHNkVsZWFFX09kRFhPYVNjV1lySkx0VEcyekZCZkt3RFk0aElHYm5CQ0IzWl9pMGxtT21jSElrZW9PRWtnc1R1TGN2a29VdHVFZjNvZGZqZG9MeGRudG9ZVGJ4U1NRSnVyY3JXeVVIeGJR?oc=5",
     "outlet": "Prosto z Opolskiego",
-    "lang": "pl",
+    "lang": null,
     "published": "2026-12-22T15:45:00Z"
    }
   ],
@@ -9741,7 +10007,7 @@
     "title": "The bus collided with a truck. The driver was trapped in the vehicle",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSk50MGJSV1lXbmhHQTBrYVBnOWFqaVFVb3lwV2Y4Z3djMWJuV290X1l1amRvd09EbXJrSkFDU2YzUzNhZzBvSDAta1REemVDZHJDWkhYVVdJT0FHclJaZjR6QWFhV0ZNdVZVMTBZWElvM1lQcFdBclg4T3FGVEMxNTQwZVlFZTM2b0Ftd0s4eXhYdXREUkhN?oc=5",
     "outlet": "TVP Info",
-    "lang": "pl",
+    "lang": null,
     "published": "2026-12-22T14:29:00Z"
    }
   ],
@@ -9801,7 +10067,7 @@
     "title": "The Provincial Firefighters Consortium of Valencia invests in extrication tools for traffic accidents",
     "url": "https://www.levante-emv.com/videos/levante-tv/2026/12/23/consorcio-provincial-bomberos-valencia-invierte-137781125.html",
     "outlet": "Levante-EMV",
-    "lang": "es",
+    "lang": null,
     "published": "2026-12-22T13:50:00Z"
    }
   ],
@@ -9831,7 +10097,7 @@
     "title": "Kapolei Crash Pins Woman In Wreckage, Shuts Down H-1 Westbound",
     "url": "https://hoodline.com/2026/12/kapolei-crash-pins-woman-in-wreckage-shuts-down-h-1-westbound/",
     "outlet": "Hoodline",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-22T13:35:00Z"
    }
   ],
@@ -9862,7 +10128,7 @@
     "title": "Serious accident of an MZK bus in Opole. The driver was trapped in the vehicle, five people were injured",
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcHVkZG81ZVpOV2lmSWNwS1FieUNMakJmLXhRMjNacnFCcW5LOVhWSm1RN2ZCMVNhUzllR0xfX19EbEpYNVUwOG14MGpnNkNCaDdhMkpNdWpqZzEzRjdLNHBIRzZJZXNjTGhaSDBvVkhoZE51ak9NVy04SEFTUlpHMlc4Q3Rrb0s0eWlQT3pISF9sRUtFTWlzU3JXTHk2cUlsUWwzcWk1dlJyOEp1d0JMZDJBajV6dDh3Y1ZQc0lGbHFEVXpyRlYyOW1aRmN0UXpFMFJPMURCRHI4NjBWaWFHVg?oc=5",
     "outlet": "Tygodnik Ziemi Opolskiej",
-    "lang": "pl",
+    "lang": null,
     "published": "2026-12-22T13:15:00Z"
    }
   ],
@@ -9930,7 +10196,7 @@
     "title": "Collision on the motorway: driver of a truck stuck in the passenger compartment",
     "url": "https://www.piananotizie.it/tamponamento-sullautostrada-autista-di-un-camion-incastrato-nellabitacolo/",
     "outlet": "Piana Notizie",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-22T13:02:00Z"
    }
   ],
@@ -9960,7 +10226,7 @@
     "title": "Car comes off the road in Cottbus-Döbbrick, driver freed",
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU1JPcjZ3ODNkaHR2eklaM2hIWUI4ZENMdm14WEZ3Q3lpQXdKenpyV19lNzB3NmVCVzJWU0FBQWQ4RHYwckdEQVNHanpYbjBzQ2NsR0NObkVrQWFILWVaSGtWN25YSGZnNm1kOWJwRzJ5S1VweklvcGhOb1AyU09YZTZDdmdYZjc3ZDZ1Vy1rVjB6TTZWcFpjMGYwb0tTdEJWOWxrWnlBVDhkQjNnUlZfOFpvZzhXRGFUQWNfdl9TYVBSVGxjcmRMQjBLZEdJblZXaWM4Vw?oc=5",
     "outlet": "NIEDERLAUSITZ aktuell",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-22T13:00:00Z"
    }
   ],
@@ -10019,7 +10285,7 @@
     "title": "Collision on the Firenze Mare, truck driver stuck in the cab: motorway closed and traffic at a standstill",
     "url": "https://www.versiliatoday.it/2026/12/22/tamponamento-sulla-firenze-mare-camionista-incastrato-nella-cabina-autostrada-chiusa-e-traffico-in-tilt/",
     "outlet": "Notizie in Versilia - Versiliatoday",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-22T12:45:00Z"
    }
   ],
@@ -10049,7 +10315,7 @@
     "title": "Serious accident of an MZK bus in Opole. Driver stuck in the vehicle",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3J0OS1qS3hrZW5VSjMxUGIwcnlHc1BBbmRHQmF0WnpSOUduVHRlS1c0ZG5DT0doNTh6OUhHNkVsZWFFX09kRFhPYVNjV1lySkx0VEcyekZCZkt3RFk0aElHYm5CQ0IzWl9pMGxtT21jSElrZW9PRWtnc1R1TGN2a29VdHVFZjNvZGZqZG9MeGRudG9ZVGJ4U1NRSnVyY3JXeVVIeGJR?oc=5",
     "outlet": "Prosto z Opolskiego",
-    "lang": "pl",
+    "lang": null,
     "published": "2026-12-22T12:26:57Z"
    }
   ],
@@ -10195,7 +10461,7 @@
     "title": "🚨Crashed into a mound of earth at high speed: Fire brigade frees driver from wreckage Serious accident on the A6 in the direction of Heilbronn: A...",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FcWVyMFdXNXNrR3hNSnVmWE9vWk1CU2ZkQV9lUXZ5TGs2SzFwM0c0OGZYWnVSMXNBN0xHckt3eW1IVU9oc1JGbTczQkNuR2tGcnc?oc=5",
     "outlet": "Instagram",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-22T11:19:07Z"
    }
   ],
@@ -10225,7 +10491,7 @@
     "title": "MZK bus accident on ul. Sosnkowski in Opole. Four people injured, the driver stuck",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQajh1b2V1S0MxRklxTlVqOEYtZDQ2OHZNbVdTS1djSGFoNDZLcVU4U3N3bnVsbmJTcDVMT1VHZThMZjdXUUJnbDRzOG8yc25NekxZWm4yZlRLTWYydEU4NTc3eVNQanJnTGlsLU1uRnNzVF9VWUFwTUlqaFMydmJlZU8wSGNPREdxUDB5enFGNWFiQVNpamdhVjdhaVJNM3JYbEVDZlQ2WnNRamN3M1lfdFlaVzVESms5UXN4cjQwc3ZlbFhCaUxOUjRSc0lULXNC?oc=5",
     "outlet": "24Opole",
-    "lang": "pl",
+    "lang": null,
     "published": "2026-12-22T11:17:56Z"
    }
   ],
@@ -10256,7 +10522,7 @@
     "title": "Accident between two trucks closes two lanes of the Rodoanel in SP; driver gets stuck in the wreckage and is rescued by firefighters",
     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQc1Q1YXFrNmNXLTl0cllJdHl1Z0JtSDBRUFRKdDEtOHV1NzF2S1k3SFJPVktYalpGajZOSXVhdVBGUVhkUTlOUnhlQTBVT1RXTzN0aUZZQlp5VjNmMGdfbmJ1UTNLNm41M1pmdU40WEtzU0R5Y1dkTGRRVndKLU9GbTBLRHppQUUzWHBpd0pGM1MyNG1pMDdTRVRjbU03NG02R0lxbmVlQUtGWjJGUVU2Y3BWbDFadk8zOGJvajd1aXdscDhDMi1DOUFXeWxhUjRTQklHOFAwYWZKYmwwcW4zeEd0YUJKT3dPV0sybVFCbTlhOWlTN0twa2F2bm1XOHI2MUN2c3lPVFpjdE9RTXlNaWtzR080V0dLMkJZ0gGqAkFVX3lxTE1XbFdNNUZRY3UyTi1nUFNDQm9Mb2tEMDd3UUFWMWVQalU1djlHbUg3aFpYT094RW85WnE5bTVsYXRCVVM3ZlBBY0F4a0dsN0gzTk5jRGl3RnpaUDk3bUQtUlJJSTMtQWlheFNaZ1JzMUhxS2prVjhCM1R2Q18zbURYM3VQYi1wV0VfYzM4WVh0Si04bExpS0tVeHRLU2lZSWdHanVuSmlXQnRXZDZxcVQ0dC1XWFpHVUxrMjdITjZFVlAyck00b3lQVmFwSXNTbFI3c0poWVctcV9lUnh0bGpmbHZ1VTlnZXlFTVk1UFZhbWhNa2VBaklQVG9hcnRpWHF2c0lIdWpkZGlFQXJ2UUFsWEVSR1pRMTAzWEpmV0U1Szl2NkNFNHlleHc?oc=5",
     "outlet": "G1",
-    "lang": "pt",
+    "lang": null,
     "published": "2026-12-22T11:12:12Z"
    }
   ],
@@ -10287,7 +10553,7 @@
     "title": "The bus collided with a truck. The driver was stuck and there were injured",
     "url": "https://tvn24.pl/opole/opole-zderzenie-ciezarowki-z-autobusem-sa-ranni-st9400737",
     "outlet": "TVN24",
-    "lang": "pl",
+    "lang": null,
     "published": "2026-12-22T11:10:42Z"
    }
   ],
@@ -10345,7 +10611,7 @@
     "title": "Trapped under truck tires: 22-year-old woman has to be freed with special tools",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
     "outlet": "SWR",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-22T11:00:00Z"
    }
   ],
@@ -10377,7 +10643,7 @@
     "title": "Serious accident near Nerchau: Fire brigade frees trapped man - LVZ",
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVkMzNUZYZTItYnQ2dk0yU1Vfdjl5OVpLT3VYM1VaLUVBZFBUSXB0aTZ6eWJjYng1VmZMazIyd3Y4cWVlTDR5RlVmSEFwcmxHdXBGdVBYY3pKSWUyRXI1bkR6SFNkQUhuaUJOVHhzZENqSm1TYjFYV3lNdEhNbmhmanl4M3BRRll4MXU0d0ozN3BJc3hVV0N1Sm9qRkJNejJFd2I1R1h3NjJnQ09KYmdCdlVGdFR4SUJtRlZaRVpRNV9iTEZ3YW9SQ1NydzdSb1ZkdWZ2aE5pdUTSAfQBQVVfeXFMT2xPckZweTJ4YXlVWDd0VTZRQjNEUzBWWWJ3V1NYbk9GRW5hLWVPaDlzYmxPQlNjNy1kZXRkLU13ajNhaVRnN05DY25WcGJyTUtPZ1ZZU3ByenN2T3pURmJuaXZPRUp4bjhzS1JZMXFhLVFjREhWdG1ETldCRk4yRjBiVThNdHR6b1A3amhueGUzbHY3enN3N3NIZEo4c3JUYV84enNVZDh1TThkSGlEcHBtR3ItOFdlbXRNOGMzRHpSZzU4aXIzME5McWFLNy1COGFCVjZmWk9BU0RxYXYtN3l4QUNNMmdTUzBQX1BkVE1RRzlNSA?oc=5",
     "outlet": "LVZ - Leipziger Volkszeitung",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-22T10:58:04Z"
    }
   ],
@@ -10408,7 +10674,7 @@
     "title": "Firefighters rescue trapped driver after two-car crash north of New Church",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX3Y4VkJ2cXNvY2xSeG4wYkwxUkVzOGNJQVRhYWpwSHhTYmJPYmRmUVBMV0ljY0Rtc0cwM2dJcDNSaXR1M0Zra05KSnVYMmJFMnRDYUpxODVmLWpRdUZjMklNVW9LV2xUOXdlUW1SWmJmN0p4T0dFV0RCXzNwUzUyQXU1aGFCUktncmc1MFdIQVJ5djJsWTBKNjFpd3FYWDBidW1GUFU4a1NtLVZ4eElQOGtJY3k3dFFHNlhtSXRMaHB6UUc0ZjFqcXlaeGltbDFWU0JzYWN4NXR4cFk?oc=5",
     "outlet": "Shore Daily News",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-22T10:36:14Z"
    }
   ],
@@ -10553,7 +10819,7 @@
     "title": "Accident between car and truck: two people stuck between the sheets of metal",
     "url": "https://www.oggitreviso.it/auto-e-camion-si-scontrano-sulla-a31-23-12-2026",
     "outlet": "Oggi Treviso",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-22T10:21:00Z"
    }
   ],
@@ -10612,7 +10878,7 @@
     "title": "Violent accident near Grimma: BMW crashes into a tree, driver trapped in the car - was alcohol involved?",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSUFpUWhiYUNTYWVnY2N5T2FJWmtmUHRpMEEyQkpacHhvU0Utb2VCdm1nalo5N3JsS2Vwb0JHanNjbkJJQ2tubElrWVdaeTluNkU5LU1uZTFTNnk1UGNfWWZjcXI4SzdubmhKcE9tbmkwb2F4UnNSMEFRYmNXcXlOaTRVT2N1Wm1WMXlBckNfLVVtcGdjYTRreUdWMTY5ckxNSHZWY2JxWWZKRERCUDlqQWl4M2QySm9KSmt2QXlR?oc=5",
     "outlet": "TAG24",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-22T09:45:05Z"
    }
   ],
@@ -10644,7 +10910,7 @@
     "title": "Firefighters and police attend Chalfont St Giles crash",
     "url": "https://www.bucksfreepress.co.uk/news/26841236.firefighters-police-attend-chalfont-st-giles-crash/",
     "outlet": "Bucks Free Press",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-22T09:34:00Z"
    }
   ],
@@ -10816,7 +11082,7 @@
     "title": "A driver was rescued after being trapped in his vehicle in an accident on the A-31 as it passed through Villena",
     "url": "https://www.intercomarcal.com/villena/rescatado-un-conductor-tras-quedar-atrapado-en-su-vehiculo-en-un-accidente-en-la-a-31-a-su-paso-por-villena/",
     "outlet": "Actualitat de l´Alt Vinalopó, el Vinalopó Mitjà, l´Alcoià, El Comtat i l´Alacantí",
-    "lang": "es",
+    "lang": null,
     "published": "2026-12-22T08:49:55Z"
    }
   ],
@@ -10847,7 +11113,7 @@
     "title": "The Valencia Provincial Firefighters Consortium invests 1.1 million euros in extrication tools for traffic accidents",
     "url": "https://www.elperiodic.com/pvalencia/consorcio-provincial-bomberos-valencia-invierte-millones-euros-herramientas-excarcelacion-para-accidentes-trafico_1108643",
     "outlet": "El Periódico de Alicante",
-    "lang": "es",
+    "lang": null,
     "published": "2026-12-22T08:41:00Z"
    }
   ],
@@ -10933,7 +11199,7 @@
     "title": "Overturned vehicle with person pinned in Brooklyn, Brooklyn NY",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbHdJc09KRVUxVHNuYzAxT2RkUHRYcUFHTXBEMmtQcmpRd2lwdkU3YW9sTGVjTm5Vc3hXaHhzS0x3YW5yWW5Da2NsblRNYV9kQjV4REVOeHBuZzBub1Zlb3NxeW1nVWwtb19iRGdvaHdndmNBVG1URTNUUkw1QUJicEphVnFac1dCYjhLeWRMdk0yZDBvaVc4V2JEa0ZhM3RIOFRHUzhSdUVlLTlyYS1TU1ZJa0ZTXzZCQVlZ?oc=5",
     "outlet": "NewsBreak: Local News & Alerts",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-22T08:10:45Z"
    }
   ],
@@ -11021,7 +11287,7 @@
     "title": "Valencia firefighters invest 1.1 million in new equipment to rescue people trapped in accidents",
     "url": "https://valencianews.es/comunidad-valenciana/bomberos-valencia-equipos-excarcelacion-rescate-accidentes/",
     "outlet": "Valencia News: Últimas noticias de Valencia",
-    "lang": "es",
+    "lang": null,
     "published": "2026-12-22T07:31:00Z"
    }
   ],
@@ -11081,7 +11347,7 @@
     "title": "Ferrol Firefighters free a person trapped in their vehicle",
     "url": "https://ferrol360.es/los-bomberos-de-ferrol-liberan-a-una-persona-atrapada-en-su-vehiculo/",
     "outlet": "Ferrol 360",
-    "lang": "es",
+    "lang": null,
     "published": "2026-12-22T07:05:26Z"
    }
   ],
@@ -11250,7 +11516,7 @@
     "title": "Accident: young woman trapped between car and house wall - injured",
     "url": "https://www.tagesspiegel.de/berlin/dpa-unfall-zwischen-auto-und-hauswand-eingeklemmt-junge-frau-verletzt-16442826.html",
     "outlet": "Tagesspiegel",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-22T06:26:27Z"
    }
   ],
@@ -11281,7 +11547,7 @@
     "title": "Serious accident in Saxony: BMW crashes into tree, driver trapped in car",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONEh0Yzh5OENVdmNNUHUtdUhhRThLUTYxYTVjNkRnSUJJdlRvRnNadXRLT3lWcHh1MUVGTVRUOW1QbGF2UWtxcl8zZnl5X3VhSEFwVTZjRUo1a3R4dGRwdy1XZTlkQjQ2SnNSNWI1WThpRDRRTll1akZmOHVCbXFpOWFIMFFuZUJ3dmcydFF3ak5RQzJpSmpVTWEtSFBQclpDSmhLYmlWNUFyQnpZNXczazU2R0dEcUZCc05WblUzNTRFSXN6clE?oc=5",
     "outlet": "TAG24",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-22T06:19:00Z"
    }
   ],
@@ -11313,7 +11579,7 @@
     "title": "Los Angeles, CA – 2 People Injured in Crash with Extrication at Burbank and Balboa BoulevardsAccording to the Los Angeles Fire Department, the wreck…",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTVV4cTU4VDYzdFBpcndKM1NOSUVOVUowcmRkYXlJTHVIb2h3Y0t5dHpzNTRjbDduSWphVWs0aXRtMzB5aFJUVVNCVkExeEFjMmJURDRjdlQzT2ZfUEV6MmVkanpIUl9xbGg5REdsYXU2TnlKU1FmNEJ2TlY4ZkRmNl82aE1SVzE2eGp5U1NjbnBsRlB4ZDUzWXc3SlZBOWRxNk1OOVNDNDFMMGRvOWlzWVFlaWYzckdVYmdaRnE1QVFrWWhpZXVfaTNxalItNXkzVkI2bWdjZERBVkJZdnhz?oc=5",
     "outlet": "Facebook",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-22T06:17:17Z"
    }
   ],
@@ -11344,7 +11610,7 @@
     "title": "Drivers freed from car after tree accident on B65",
     "url": "https://deister-echo.de/autofahrer-nach-baumunfall-auf-der-b65-aus-pkw-befreit/",
     "outlet": "deister-echo",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-22T06:13:00Z"
    }
   ],
@@ -11470,7 +11736,7 @@
     "title": "Valencia firefighters incorporate 22 release teams for 1.1 million",
     "url": "https://actualidadvalencia.com/valencia-equipos-excarcelacion-bomberos/",
     "outlet": "Actualidad Valencia",
-    "lang": "es",
+    "lang": null,
     "published": "2026-12-22T05:09:00Z"
    }
   ],
@@ -11502,7 +11768,7 @@
     "title": "OCCUPANT EXTRICATED FROM A MOTOR VEHICLE COLLISION IN KAPOLEI",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMV94eTlxVVlPbnEtV3BVU2gxSUppblB1aVBtS041ZF9SU1lsVHRUVWlHQ2lyT1VBMVZzUko4U3FPTVhFMVFiY1RYaVNENmh3c3BmakFJcjRNdjNrVkR1emplbGZ4R0lvcjdlU2VILVNBdlVBVk1kaEJHVkdDamRjdnRFTUxHcFliQ2RCZGhQU0FjalJ6UV9iVWZTeFY0MXlw?oc=5",
     "outlet": "Honolulu Fire Department (.gov)",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-22T05:06:46Z"
    }
   ],
@@ -11607,7 +11873,7 @@
     "title": "Fornovo, truck stuck in an alley - The photo",
     "url": "https://www.gazzettadiparma.it/fornovo/2026/12/22/news/fornovo-camion-incastrato-in-un-vicolo-la-foto-989148/",
     "outlet": "Gazzetta di Parma",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-22T04:54:00Z"
    }
   ],
@@ -11638,7 +11904,7 @@
     "title": "Man trapped in van on its side after crash near Bodmin",
     "url": "https://www.cornwalllive.com/news/cornwall-news/man-trapped-van-side-after-11289651",
     "outlet": "Cornwall Live",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-22T04:47:00Z"
    }
   ],
@@ -11696,7 +11962,7 @@
     "title": "Crash leaves driver pinned underneath vehicle, pronounced dead at the scene",
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd3B4Z1lFOWNxb2FCeC1hc3RocHJEaHI2eDlOVlItY3FpY3FRVmxrNmVKUHEwUHRrYTVmdUpWMHFkRVNlbnhabXptUDBDeDB5eG1XcXNSUmZVMWVhOXB5N3c0RjVzcENJZ2kwZzNYSmdIQUl2RkJ4bFMyTHVkc3JIXzVaaWI0YjJOblc3bGNjOUpJTmRyOVVPR1N3M05rVjRrWjZlRk1XMVZBby1PMHE5Nm9OTlJIRDFRcFdnWV95X0RIX2dMdkVvSlRtU2RmOHd3SVNZWmJIUWpvb1loeGc?oc=5",
     "outlet": "WKOW",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-22T03:09:00Z"
    }
   ],
@@ -11727,7 +11993,7 @@
     "title": "B65: Serious traffic accident",
     "url": "https://www.schaumburger-wochenblatt.de/b65-schwerer-verkehrsunfall-fahrer-aus-pkw-befreit/cnt-id-ps-f5b462c1-66c7-4912-ad6f-36402ea4bf70",
     "outlet": "Schaumburger Wochenblatt",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-22T03:00:00Z"
    }
   ],
@@ -11787,7 +12053,7 @@
     "title": "Serious accident near Nerchau: Fire brigade frees trapped man",
     "url": "https://www.msn.com/de-de/auto/allgemein/schwerer-unfall-bei-nerchau-feuerwehr-befreit-eingeklemmten-mann/ar-AA2k7sZw",
     "outlet": "Leipziger Volkszeitung on MSN",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-22T02:58:04Z"
    }
   ],
@@ -11817,7 +12083,7 @@
     "title": "Driver pinned in serious 2-car crash on Outville Road SW, Pataskala OH",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVU9IU1J6d2RqSThjS1p5UUIyUW9Pek1hckNTbTNiMFkzMmxyYTVDTHYwRnRudnRmVXd4N3h4SVlIUDNnc3hrSEhOc1E0LWEweDFNMVZnT3ZMazVkYVlmNmRVR3p5RkpsRklxMTdCYWplc2ZNMjhXRVE2UVFzUkV3Y3ZNdE83eHdrNDE1VDh3RkJ4UGczbG5TRHZuYnVHNmVtNFI0VWk0SXN0Uk1PRTBtQUM1eEkxUmdFV0xlbVZhTWI?oc=5",
     "outlet": "NewsBreak: Local News & Alerts",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-22T02:44:08Z"
    }
   ],
@@ -11847,7 +12113,7 @@
     "title": "Serious accident in Teltow: 20-year-old trapped in car against house wall",
     "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-in-teltow-20-j%C3%A4hrige-von-auto-an-hauswand-eingeklemmt/ar-AA2k4yaG",
     "outlet": "Märkische Allgemeine Zeitung on MSN",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-22T02:34:14Z"
    }
   ],
@@ -11960,7 +12226,7 @@
     "title": "Serious accident in Teltow: Woman trapped by car against house wall",
     "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-in-teltow-frau-von-auto-an-hauswand-eingeklemmt/ar-AA2k4yaG",
     "outlet": "Märkische Allgemeine Zeitung on MSN",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-22T01:37:25Z"
    }
   ],
@@ -12045,7 +12311,7 @@
     "title": "Traffic crash with person trapped in vehicle, Concord NC",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMXF3S0JkQTV0VTE4d281OThvVzlCYV9wcm96dmNCbFMwZURjN2I3S3RNd0h6RlNVSkRac1E4SlVVY1RnQlY3T0F4N2lPbU5VRDdCc3E1bmhudEZWZjJGSnI1alNfZmt3a1VZczZoZVRpLVpsbUtUVUM0V3J2eGlNNl9mOFUwR3B3WDltcWhwY3ctSWt4UWNneVJzUFlwVXhuX1ZLU2Q5S294V0JuaG1rbzJRSmVDampr?oc=5",
     "outlet": "NewsBreak: Local News & Alerts",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-22T00:24:15Z"
    }
   ],
@@ -12183,7 +12449,7 @@
     "title": "Driver found dead, pinned underneath vehicle following crash in Richland County",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMFk0Z2J1WkF4a0ZwOVVteHBnSE5FMFRic1hrT216a0F4bVNIZE9QaWFHOUFyUDVIalZnTlN5V19uV1JKVGptTWhsNlRnSHpPMUFMRThPX1VUNmFMakNfNW9OS054Q3VRdHMtdDk1U3BkaUJTMWlJTFVXSkUwOGJZaVJYYUlsU3RNaTdsaWJKZTdnM08yZl9pMFJxME9vNWg5Q2l1cVZMQ2M5UGJEemtF0gHDAUFVX3lxTE82b2ltZFB6Q0tTUERad0dpUGJjdl9pUUhtakJxdDA3N1VqeU5LZGphQWlvRFV4NDVSZjFDOGdQSEpFMGVzdms3NzhGVHhycjNtOVFESmg4SG1JNGZZdGtRa3N5S0dhZmd6djQzWG83Mk1vT2tJdXRlVzIta216M2FWZFA1Z3JpV1lYSE5PM01WeXk5Z28zYjhva2lnMG05ZThqZ2NqNVg5XzRiSTBJemR2SkE2RkkzWXdSdHNya2JkSjdWdw?oc=5",
     "outlet": "WMTV 15 NEWS",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-22T00:09:00Z"
    }
   ],
@@ -12362,7 +12628,7 @@
     "title": "Accident: trapped between car and house wall",
     "url": "https://www.zeit.de/news/2026-12/22/zwischen-auto-und-hauswand-eingeklemmt-junge-frau-verletzt",
     "outlet": "ZEIT ONLINE",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-21T23:24:00Z"
    }
   ],
@@ -12392,7 +12658,7 @@
     "title": "Accident in Teltow: Woman trapped between car and house wall",
     "url": "https://www.msn.com/de-de/nachrichten/other/unfall-in-teltow-frau-zwischen-auto-und-hauswand-eingeklemmt/ar-AA2k6tmN",
     "outlet": "Märkische Onlinezeitung on MSN",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-21T22:36:08Z"
    }
   ],
@@ -12423,7 +12689,7 @@
     "title": "Caught between the car and the wall of the house",
     "url": "https://www.welt.de/regionales/berlin/article6b2a185e369371d2290f146e/zwischen-auto-und-hauswand-eingeklemmt-junge-frau-verletzt.html",
     "outlet": "DIE WELT",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-21T22:27:00Z"
    }
   ],
@@ -12453,7 +12719,7 @@
     "title": "Serious accident in Bottrop - trapped driver dies in ambulance",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaUcxVkdLYWNPOVB2eWJIRTd5bE1CSFE1RHQ0VUhEZFhaS0ZtUlEwTnJCOW90Tlp0cHY1ZW1CV3RXLUVoalJvb1M5OXh5Y2NpWk56dzdwWEQ1MDVrSDhXNHozZmxla1lmSFhwSnJfVHRPMVhIcVZTS3UzRXlKQl9aWnE5bFpEY09uRW1uNUcxaW1yV1dMLWVDNktkU29QOWpWSEt3TGZVSWxnWHJLbE84NUZoZEdZcmZvMFN4UFE1SjJvdnpYclk3cUxWa1Q?oc=5",
     "outlet": "WAZ",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-21T21:04:00Z"
    }
   ],
@@ -12624,7 +12890,7 @@
     "title": "Driver is trapped in wreckage after accident between car and truck",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZkxkQmlickg0SG56NUVDOXFSaFlUcFJ3LVlCQUVqckhLYWVvRkZYMklGazlJUDhMSWh2U09nR1pVZm1PTGhSM3BkRUVJdjdpbTVJc0FBYXdPR0FHR1kyRGpTaTlSbmxUaHFnb0VwbElPNXQzVUpvMjNlY1d2TVVMZGRpOHJqRXE2U05CMURPOXR0WUwwWkN2ZHQ2em11cTRwTUZ0LUkzRW9fT3gwLWc?oc=5",
     "outlet": "Mídia Sudoeste",
-    "lang": "pt",
+    "lang": null,
     "published": "2026-12-21T19:47:49Z"
    }
   ],
@@ -12684,7 +12950,7 @@
     "title": "Hemet, CA – Adam Brown, 49, Killed in Motorcycle Crash on Sage RoadThe collision occurred at approximately 5:08 p.m. on Sage Road near Riverside…",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdFlWS3JwckhMcjFSanMzUHJqbGFJVkJtckY1T0xxeTk3RlQxNjNaNU5qdUE4bWpiM2hjX3drMEFrTGExZTRYOVdtdHVaeVJvNUhQMWM1M3BOTnhaUTUyNDIzcW50LTY0RS1IUDVJYWs3NnExT0VjZlBzdmpOZTNOMEpWMk02QlBnc1FjYmVUZzdabzFiTmxjc3kwY2tnWmZ1czBPcWI3NDU3dkh0ZHBkdVUwdU5HZ2pVYjJxME9UUVJJZ2N0Qm4tWWkybk9CZEFRWE1FS1hvR3BQcEdJd3F3?oc=5",
     "outlet": "Facebook",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-21T19:31:02Z"
    }
   ],
@@ -13431,7 +13697,7 @@
     "title": "Vehicle Rolls Over In Shelton, Firefighters Free Trapped Driver: FD",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOG52WWpjaGJ2NHhzSjJaWDZWLTRXVWhQLVl2NFBvSG5jdDVnNHU2UFV6dGZPUUlvX09qTjRqZFJCdXE2ZlpjRnJqYkRvTUZWSkVoREJBck55UVkzVGxyUXY2VHJVSk9SWGcwR04zRmwxN3N0aGpLNFQxZmY5YXhjWjhKNHIzRWFCc0Fhbk9yd3RpUFBYZ2JJ0gG3AUFVX3lxTE1aZ1B2c3AtRWsxaWNhNG9TcldXNTNvNG5Fbm1QY2xjNk9LQ2ZZamh6UXFqU2w1U2ZMbVM0YXB4QlBvc0F5Umx0WGZ5bXlCWDg5Zkllb21SeHd4dm1qQnJjMm1UdEFFaWlGdHZXcFRVSFdUOTFmV1NuZkFaTWhwS0RLYzFheV85WWpDR0ZZNXF1UG9PUlJnM2NZZ0pDUjhpY213SDI2T09Ud0lJdmxWRjRlWGV4WkkzTQ?oc=5",
     "outlet": "Patch",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-21T18:31:57Z"
    }
   ],
@@ -13463,7 +13729,7 @@
     "title": "The Provincial Council of Valencia invests 1.1 million euros in release tools for traffic accidents",
     "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261222/diputacion-valencia-invierte-11-millones-euros-herramientas-excarcelacion-accidentes-trafico_494543.html",
     "outlet": "El Debate",
-    "lang": "es",
+    "lang": null,
     "published": "2026-12-21T18:16:00Z"
    }
   ],
@@ -13694,7 +13960,7 @@
     "title": "The Firefighters Consortium invests 1.1 million in extrication tools for traffic accidents",
     "url": "https://valenciaplaza.com/valenciaplaza/comarca-y-empresa/el-consorcio-de-bomberos-invierte-11-millones-en-herramientas-de-excarcelacion-para-accidentes-de-trafico",
     "outlet": "Valencia Plaza",
-    "lang": "es",
+    "lang": null,
     "published": "2026-12-21T17:37:00Z"
    }
   ],
@@ -13827,7 +14093,7 @@
     "title": "Five in hospital after horror Newcastle Coast Road crash involving bus and lorry leaves people 'trapped'",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZkxhckVYRWEtdkQ4bmZBUlg1ek53MmNvMWlEMkd3enlQTHpCdjdaTlQtVVZwZTI3b2dwdzVmOEJLQnd6S0M2R3Y0bzVtYlYxVjhxYVNjT20yM1ZENzliRmcyRGpfTFhDbUdtX3dld0JZWGQ1Wkw3MEJZNmFmd1pBaldXMlNWNGZHWXpoaExDVDV3Y2poajBhdEIzOWRFam_SAaQBQVVfeXFMTjZQWVl4REptTGF4TzhibkFhbVFRaFAxdWZ0WWxySHNtVTRUbkVSWVVhSnBva1hzYzZWWDE5dV82eWlLd2otZFl3ZkUxalhhVGQ0RVNOc1h4NzE4RV9PMzEwYUhFTUdjM1NTVXk5WWh1VFc5aFF2YUdWVnlpRFFuSlZWNFladkE0c0pQWlJzV2F4X3dTQm5JMUlDTXROQjdIWUI5bFg?oc=5",
     "outlet": "Chronicle Live",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-21T15:54:00Z"
    }
   ],
@@ -13857,7 +14123,7 @@
     "title": "Five taken to hospital as three freed from vehicles after crash with bus and lorry",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DaG5WbE5tOFFxUG5acHhPWkhPelFER2UtazZOUm5jYzZ0RXcydFhaUF9kZVgyenNDTEgzT0JoTGFXYkJFYjRybjZSZ2Fxek9hMVpjSk8wNVBnQXJhZm8tMXR6ZXBPTUxCQlE2MW81NXZTNjM3bHB3Y0tfOVc?oc=5",
     "outlet": "Yahoo News UK",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-21T15:38:32Z"
    }
   ],
@@ -13951,7 +14217,7 @@
     "title": "Middle TN crash leaves car suspended upside down in trees, occupants trapped",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSWdRejRYaTA4Z1U1bmw5aHFxNG53UDNDc0tMNmY2U2JVczZEVmgtd1FrX1ZxQVFfM3JoN3FfTjJkbTFqNk83dGtiOU0zSWdEVTFHTzVoY1F2eXJySnFxX3FiSVMwLTNCT05NTlhSRWE1TDZHOUFZMEQtWlh0b0lVQ0s4Y0ZZQnNqWVBMcWM1ZVFULVdpZ09lLVYxYjF3NFJmMUc4ZlNIdGE?oc=5",
     "outlet": "WSMV",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-21T14:52:00Z"
    }
   ],
@@ -14065,7 +14331,7 @@
     "title": "Serious accident at a private house in Teltow: young woman trapped by car",
     "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-an-privathaus-in-teltow-junge-frau-von-auto-eingeklemmt/ar-AA2k4yaG",
     "outlet": "Märkische Allgemeine Zeitung on MSN",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-21T14:03:23Z"
    }
   ],
@@ -14125,7 +14391,7 @@
     "title": "Driver dies after serious accident despite technical rescue",
     "url": "https://polizei.news/2026/12/21/autofahrer-stirbt-nach-schwerem-unfall-trotz-technischer-rettung/",
     "outlet": "polizei",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-21T13:12:00Z"
    }
   ],
@@ -14182,7 +14448,7 @@
     "title": "Speedometer of car in fatal Charlottesville crash pinned at 100 mph - Culpeper Star-Exponent",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcFowR0d5djVac01lOS1NMUZnT21WRFVhc2JoR2FDVzVNTE93SklPUVZuSTBERGxqMnk1VkpjUGFnTFBxN2lRVldKWDgzRHdfU2d4dmFUS1h3ZmloeVBLbXFjcEdoQXVlb3R1TUpiek84VGlEdWlPZW5IV1RpcUtGemRPWFgzQXlTNnY3R0FDOWFnV2RhY0tmM2h3cmZQcVVUVFMwbG1wQTVMd2c?oc=5",
     "outlet": "Culpeper Star-Exponent",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-21T12:15:00Z"
    }
   ],
@@ -14248,7 +14514,7 @@
     "title": "Truck crash with person pinned under vehicle, Westland MI",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMHBOLWlhelg4aG5Wa2NaY08tdmZQb3JMRENmT2NmejFMOXl1dnJFbjRYam5lWXQzVGg0X1BfV2U2aURKSGd5ZEJRSWI1dl9QcVR5bFdray0wYmI1YjM0VDFSVU5WODdQbEhZVkF2NmFuZWlZTTRPa1kwUllZcGxfZzlmT0Y5ZkZYRkR5clB3RFAwSldHWko2V000Zml5RjRFendtNy1ZZ01aWG90SVNibXlyVjk?oc=5",
     "outlet": "NewsBreak: Local News & Alerts",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-21T12:06:52Z"
    }
   ],
@@ -14343,7 +14609,7 @@
     "title": "Car trapped under box truck; eastbound Cedar Grove closed, Shepherdsville KY",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRXlsa2YwUDNXV1Fsd2R5c0puQXQ3MDdvbG1hWldSOEZlM0lRTmF4UEF6THRfcVlHTElEVFlna2dUN2pkbGlRcmZDeGd2WkdMVXp0NGp3NjV1cjhNbXp2LWdyUEl6d09IVkF0UDVrQUJlaEdZSlR3MFZqa1drMENPNnV1RUFMZmF3M1U4alRZNUNEdnl4VGJnSy1HRmJMRlJmRUdRYlRvMjJpMU1ObGtHREpLN1BSVWtvVnlzb0MxUQ?oc=5",
     "outlet": "NewsBreak: Local News & Alerts",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-21T11:48:05Z"
    }
   ],
@@ -14375,7 +14641,7 @@
     "title": "Driver trapped after crashing head-on into embankment on A-31 in Villena",
     "url": "https://www.todoalicante.es/english/driver-trapped-after-crashing-20261221071214-nt.html",
     "outlet": "TodoAlicante",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-21T11:41:00Z"
    }
   ],
@@ -14408,7 +14674,7 @@
     "title": "A driver is trapped after crashing head-on into a slope on the A-31 in Villena",
     "url": "https://www.todoalicante.es/sucesos/conductor-atrapado-chocar-talud-20261221203121-nt.html",
     "outlet": "TodoAlicante",
-    "lang": "es",
+    "lang": null,
     "published": "2026-12-21T11:34:00Z"
    }
   ],
@@ -14542,7 +14808,7 @@
     "title": "Hands stuck in a machine, 24-year-old injured in Gandino",
     "url": "https://www.ecodibergamo.it/stories/premium/valle-seriana/mani-incastrate-in-un-macchinario-ferito-24enne-a-gandino-o_4020239_11/",
     "outlet": "L'Eco di Bergamo",
-    "lang": "it",
+    "lang": null,
     "published": "2026-12-21T10:18:00Z"
    }
   ],
@@ -14664,7 +14930,7 @@
     "title": "Casualty freed from overturned vehicle on major Birmingham roundabout",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYS1nOVpHUW5Fc0xNTnhOVnN6eEVETlNwc0FCdUVGSXRMNE5mbEM3M04yVWFkdTljeF9YWGpkTDBnSVJfVndvd2Q5XzloOFFXdVBJY3Q0clItS1VHRVVNWnZXNTRkUG9sLUVIYkZmMl9ucjZZMHNRSVhMekpNSjN0b28xZWdQaVJ2SWZSRS1zWXFTd045anVDSkRUckFab1Z4d2xnRUhfdEMyZldSZzFsV3lHZw?oc=5",
     "outlet": "Express and Star",
-    "lang": "en",
+    "lang": null,
     "published": "2026-12-21T09:58:00Z"
    }
   ],
@@ -14834,7 +15100,7 @@
     "title": "Serious accident near Grimma: BMW crashes into tree, driver trapped in car",
     "url": "https://www.tag24.de/sachsen/unfall-sachsen/heftiger-unfall-in-sachsen-bmw-kracht-gegen-baum-fahrer-im-auto-eingeklemmt-3559319",
     "outlet": "TAG24",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-21T09:18:00Z"
    }
   ],
@@ -14865,7 +15131,7 @@
     "title": "Accident in Finistère: four vehicles involved, one person extricated and three injured hospitalized",
     "url": "https://www.ouest-france.fr/societe/faits-divers/accident-dans-le-finistere-quatre-vehicules-impliques-une-personne-desincarceree-et-trois-blesses-hospitalises-313959d8-fd5e-11f1-ac39-07ca3283b1bc",
     "outlet": "Ouest-France",
-    "lang": "fr",
+    "lang": null,
     "published": "2026-12-21T09:16:00Z"
    }
   ],
@@ -14924,7 +15190,7 @@
     "title": "25-year-old trapped in car after accident near Wewer",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYkx3UmNGZW9SZFdlbEg1OWhiSkk3eGduUV9MQ2s0R2NxWUVOYU9iWVM1WFZVbTRXYVdBRXFpakxNTUJxNTlMektGWEl4eTlFM2p0LVRJTVFDbFJNbV95b0FkUmplUGlzNkkzZ0lJMkc3X1M4eUVuaXlSYkJrZENmNVB2c1VnZ1l5akJZaV9YcU12U2drclp4YWhwTGkyX2FZR0h5ZW12VGNjU3o1dk41ZmlSSlA5UHJOSGc?oc=5",
     "outlet": "Radio Hochstift",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-21T08:53:19Z"
    }
   ],
@@ -15199,7 +15465,7 @@
     "title": "Crash on A1: Handlebar (42) was trapped in the wreckage",
     "url": "https://www.msn.com/de-at/nachrichten/other/crash-auf-a1-lenker-42-war-in-wrack-eingeklemmt/ar-AA2k3ZpJ",
     "outlet": "Heute on MSN",
-    "lang": "de",
+    "lang": null,
     "published": "2026-12-21T08:02:34Z"
    }
   ],
@@ -15396,7 +15662,7 @@
     "title": "A driver is trapped in his van after colliding with a truck on the AP-7 in El Campello",
     "url": "https://www.elperiodic.com/elcampello/conductor-queda-atrapado-furgoneta-tras-chocar-contra-camion-campello_1108258",
     "outlet": "El Periódico de Alicante",
-    "lang": "es",
+    "lang": null,
     "published": "2026-12-21T07:13:00Z"
    }
   ],
