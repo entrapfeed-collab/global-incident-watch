@@ -1,5 +1,69 @@
 [
  {
+  "id": "e-429",
+  "title": "因起火風險 法國雷諾要求逾千輛電動汽車停駛",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PaGxVc3dwdHJFcUFKR0g1X2FlX3laeDRSclo0NVNTay1OTkVLNXVscWlQRWZlVXBjWUdfcWZIUmRjVzFjX3BYRVpMSC1PZ3FKRTFzLTRDejVZbG1yZVdzSVZB?oc=5",
+  "date": "2026-12-27T04:59:55Z",
+  "last_update": "2026-12-27T04:59:55Z",
+  "country": "Taiwan",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "因起火風險 法國雷諾要求逾千輛電動汽車停駛",
+    "title_original": "因起火風險 法國雷諾要求逾千輛電動汽車停駛",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PaGxVc3dwdHJFcUFKR0g1X2FlX3laeDRSclo0NVNTay1OTkVLNXVscWlQRWZlVXBjWUdfcWZIUmRjVzFjX3BYRVpMSC1PZ3FKRTFzLTRDejVZbG1yZVdzSVZB?oc=5",
+    "outlet": "中國評論新聞",
+    "lang": "zh",
+    "published": "2026-12-27T04:59:55Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-27T07:38:06Z",
+  "ingested": "2026-12-27T07:38:06Z"
+ },
+ {
+  "id": "e-430",
+  "title": "驚悚撞！運將撞死逆向翁 名車擦撞攔車譙1／三重大都會公園旁車禍 8旬翁騎電動車逆向遭撞亡",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1eEdVREpYQkZVQUYwM1JCYVJxdERLMm5NektyQU5VeE1sNDF5YTNWV1FqQVgxbk44aG5YQ0hpcGsydW9Fa0hSMThGQmx5Q1ZBajBFaWlhcXU?oc=5",
+  "date": "2026-12-27T04:32:00Z",
+  "last_update": "2026-12-27T05:53:19Z",
+  "country": "Taiwan",
+  "category": "micromobility",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "驚悚撞！運將撞死逆向翁 名車擦撞攔車譙1／三重大都會公園旁車禍 8旬翁騎電動車逆向遭撞亡",
+    "title_original": "驚悚撞！運將撞死逆向翁 名車擦撞攔車譙1／三重大都會公園旁車禍 8旬翁騎電動車逆向遭撞亡",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1eEdVREpYQkZVQUYwM1JCYVJxdERLMm5NektyQU5VeE1sNDF5YTNWV1FqQVgxbk44aG5YQ0hpcGsydW9Fa0hSMThGQmx5Q1ZBajBFaWlhcXU?oc=5",
+    "outlet": "鏡新聞",
+    "lang": "zh",
+    "published": "2026-12-27T04:32:00Z"
+   },
+   {
+    "title": "三重大都會公園旁車禍 8旬翁騎電動車逆向遭撞亡｜#鏡新聞",
+    "title_original": "三重大都會公園旁車禍 8旬翁騎電動車逆向遭撞亡｜#鏡新聞",
+    "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPdmNLNHQzWUQ4Zm1sTC1oOXp5c1c2cW1qNDc5T181alJIelZFMWxIYWJIUkI3QWp5NlhaelNkcld5bmhDaGlOQnNSRXpiUVpkQmZCTHFSRDJYcGJCWGs4N1B2R1FsZTdtdWJaZHAtWE9NNXVIajV2ZFVERnVlelV0Ul9nVTBZalJKVlFTX2kydWtkOF9MeWhoVzFOQXJYNnBKdlNNTlBXd3J4RlZMRkdZN1JWejVGbGRIZE5pRGV2c2d2R05KV0xWdjc0OEdJQnlFZzJwS1g0TTAtalkxZmd1MXFrQUZTcS1xTU9QNkNfY21JblJVUlFaaldSbFcwMGprdHFTOWxoaVlxNzlkd19YRzZMVllDSnVndVEzRy10Wml4Z2pXX0NtX19aQUJjdW1KYWhYTDVZbTdhM2VVN2gzVzVtZ0xGUl9GVlRJaGpaVjk1VXkxcDl2TXRlMk43QlRLdjIzdDRMSnJTaEdsR3hLMEFMTWl6NDQ?oc=5",
+    "outlet": "Yahoo新聞",
+    "lang": "zh",
+    "published": "2026-12-27T05:53:19Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-27T07:38:06Z",
+  "ingested": "2026-12-27T07:38:06Z"
+ },
+ {
   "id": "x-5d2d6a4cdbc79cca",
   "title": "TRAFFIC ADVISORY - HIGHWAY 76 Please avoid the area of Highway 76 and Highway 9 in Nichols, as lanes of traffic are currently blocked due to response…",
   "summary": "TRAFFIC ADVISORY - HIGHWAY 76 Please avoid the area of Highway 76 and Highway 9 in Nichols, as lanes of traffic are currently blocked due to response to a crash incident with reported entrapment in which one of the involved vehicles overturned off a bridge. Horry County Fire Rescue crews deployed extrication operations to remove the entrapped. One person is being transported to the hospital with injuries at this time. Horry County Fire Rescue HCFR was dispatched at 10:35 p.m. South Carolina Highway Patrol is investigating. Horry County Police Department is assisting. Please avoid the area to a",
@@ -30,6 +94,35 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-27T06:20:43Z"
+ },
+ {
+  "id": "e-432",
+  "title": "Xe điện Jaguar I-Pace bốc cháy khi đang sạc, chủ nhà thiệt hại nặng nề",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUmhqQ0xDVEl4c2VCRlNuSjB3eTNNMTUzaC0xQ2ZmMUo5OGp2dG5iQTVneFBKRmlsZHd4TmtlS2JEYnVWRnpjWWlFNzYycUoyeTVLaERkYUNnaGRlVHBuVEhZQVJVWVFLWThPUUgzeC1teTc3dWdYV2Q0Z21WeGtUWjMzX1Y?oc=5",
+  "date": "2026-12-27T04:18:00Z",
+  "last_update": "2026-12-27T04:18:00Z",
+  "country": "Vietnam",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Jaguar I-Pace",
+  "lang": "vi",
+  "sources": [
+   {
+    "title": "Xe điện Jaguar I-Pace bốc cháy khi đang sạc, chủ nhà thiệt hại nặng nề",
+    "title_original": "Xe điện Jaguar I-Pace bốc cháy khi đang sạc, chủ nhà thiệt hại nặng nề",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUmhqQ0xDVEl4c2VCRlNuSjB3eTNNMTUzaC0xQ2ZmMUo5OGp2dG5iQTVneFBKRmlsZHd4TmtlS2JEYnVWRnpjWWlFNzYycUoyeTVLaERkYUNnaGRlVHBuVEhZQVJVWVFLWThPUUgzeC1teTc3dWdYV2Q0Z21WeGtUWjMzX1Y?oc=5",
+    "outlet": "Báo VietNamNet",
+    "lang": "vi",
+    "published": "2026-12-27T04:18:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-27T07:38:06Z",
+  "ingested": "2026-12-27T07:38:06Z"
  },
  {
   "id": "x-5a1be61484f9f1e9",
@@ -117,6 +210,62 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-27T01:43:15Z",
   "ingested": "2026-12-27T01:43:15Z"
+ },
+ {
+  "id": "e-431",
+  "title": "[칼럼] 사고의 책임 주체도 없는 테슬라 '감독형 FSD'...원칙과 책임부터 명확해야",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PYXU4QTZEaWNyMW14ZXpFNHlKbjNNdlJVaHMzX0dHRkZYa2FYWE5WSmZPakcyYUxSaEFIUmhNRFpTU2RkdVBfdm9WRGtxZ2pqWkR1cWNsaGhSYXVRT3N1TWlHTXktbDR1SWdrbzdR0gFyQVVfeXFMTkhhMl9ybkc5ZTVLZG54a1BiZDRUNE5Ha0I0czg3TldlZ0dPZkU3dlEwSC1qUEhFZkhmamRSOVl6RVdYbm1CVnBxTGVvVllUd1NuOEtUTDVlMDVoTHdCWXBfam1JOU13emFHZENFODg3T3ln?oc=5",
+  "date": "2026-12-26T23:31:00Z",
+  "last_update": "2026-12-26T23:31:00Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "[칼럼] 사고의 책임 주체도 없는 테슬라 '감독형 FSD'...원칙과 책임부터 명확해야",
+    "title_original": "[칼럼] 사고의 책임 주체도 없는 테슬라 '감독형 FSD'...원칙과 책임부터 명확해야",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PYXU4QTZEaWNyMW14ZXpFNHlKbjNNdlJVaHMzX0dHRkZYa2FYWE5WSmZPakcyYUxSaEFIUmhNRFpTU2RkdVBfdm9WRGtxZ2pqWkR1cWNsaGhSYXVRT3N1TWlHTXktbDR1SWdrbzdR0gFyQVVfeXFMTkhhMl9ybkc5ZTVLZG54a1BiZDRUNE5Ha0I0czg3TldlZ0dPZkU3dlEwSC1qUEhFZkhmamRSOVl6RVdYbm1CVnBxTGVvVllUd1NuOEtUTDVlMDVoTHdCWXBfam1JOU13emFHZENFODg3T3ln?oc=5",
+    "outlet": "오토헤럴드",
+    "lang": "ko",
+    "published": "2026-12-26T23:31:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-27T07:38:06Z",
+  "ingested": "2026-12-27T07:38:06Z"
+ },
+ {
+  "id": "t-322",
+  "title": "Five escape as SUV catches fire inside tunnel on Himachal's Kiratpur-Manali highway",
+  "url": "https://www.newindianexpress.com/india/2026/Dec/27/five-escape-as-suv-catches-fire-inside-tunnel-on-himachals-kiratpur-manali-highway",
+  "date": "2026-12-26T22:34:00Z",
+  "last_update": "2026-12-26T22:34:00Z",
+  "country": "India",
+  "tunnel": "Bindrabani Tunnel",
+  "types": [
+   "fire"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Five escape as SUV catches fire inside tunnel on Himachal's Kiratpur-Manali highway",
+    "title_original": "Five escape as SUV catches fire inside tunnel on Himachal's Kiratpur-Manali highway",
+    "url": "https://www.newindianexpress.com/india/2026/Dec/27/five-escape-as-suv-catches-fire-inside-tunnel-on-himachals-kiratpur-manali-highway",
+    "outlet": "The New Indian Express",
+    "lang": "en",
+    "published": "2026-12-26T22:34:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-27T07:38:06Z",
+  "ingested": "2026-12-27T07:38:06Z"
  },
  {
   "id": "x-1ab1f7856a105898",
@@ -363,6 +512,33 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-26T19:21:45Z"
+ },
+ {
+  "id": "t-323",
+  "title": "Motorcyclist turns part-time traffic marshal after van skids and crashes near Woodsville Tunnel",
+  "url": "https://www.asiaone.com/singapore/woodsville-tunnel-van-accident-motorcycle-traffic-marshal",
+  "date": "2026-12-26T15:30:00Z",
+  "last_update": "2026-12-26T15:30:00Z",
+  "country": "Singapore",
+  "tunnel": "Woodsville Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Motorcyclist turns part-time traffic marshal after van skids and crashes near Woodsville Tunnel",
+    "title_original": "Motorcyclist turns part-time traffic marshal after van skids and crashes near Woodsville Tunnel",
+    "url": "https://www.asiaone.com/singapore/woodsville-tunnel-van-accident-motorcycle-traffic-marshal",
+    "outlet": "AsiaOne",
+    "lang": "en",
+    "published": "2026-12-26T15:30:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-27T07:38:06Z",
+  "ingested": "2026-12-27T07:38:06Z"
  },
  {
   "id": "e-416",
@@ -740,6 +916,35 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-26T22:14:38Z",
   "ingested": "2026-12-26T22:14:38Z"
+ },
+ {
+  "id": "t-321",
+  "title": "Tanker truck crashes near Samcheok Wolcheon Tunnel… Driver in his 20s killed",
+  "title_original": "삼척 월천터널 인근서 탱크로리 추돌…20대 운전자 숨져",
+  "url": "https://news.jkn.co.kr/post/1199836",
+  "date": "2026-12-26T13:00:00Z",
+  "last_update": "2026-12-26T13:00:00Z",
+  "country": "South Korea",
+  "tunnel": "Samcheok Wolcheon Tunnel",
+  "types": [
+   "hazmat",
+   "crash"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "Tanker truck crashes near Samcheok Wolcheon Tunnel… Driver in his 20s killed",
+    "title_original": "삼척 월천터널 인근서 탱크로리 추돌…20대 운전자 숨져",
+    "url": "https://news.jkn.co.kr/post/1199836",
+    "outlet": "재경일보",
+    "lang": "ko",
+    "published": "2026-12-26T13:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-27T07:38:06Z",
+  "ingested": "2026-12-27T07:38:06Z"
  },
  {
   "id": "x-d75f3d0b2e5b50f7",
@@ -4281,11 +4486,12 @@
   "title": "Christmas Morning Fire Destroys Tesla, Shed on El Sueno Road",
   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPalBfOERxbE5HRTNVX2dna3RLUHl0aGRlUFFDYWNTN1pKUXlEM2pCM2dVLTNsTk9STXJqcTFSdERiUjUzdDVDS1cxS2NWT2pIc3NncV9UWjhlNmc4TXJLN3MxbHZfVmVEZFZod2xOODVsX2FkQldMNnR1emFBUl9zU2FqZ05ORld2R3YyQmU5cWQ?oc=5",
   "date": "2026-12-24T08:00:00Z",
-  "last_update": "2026-12-24T08:00:00Z",
+  "last_update": "2026-12-26T20:54:24Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
-   "fire (unspecified)"
+   "fire (unspecified)",
+   "crash (no fire reported)"
   ],
   "primary_type": "fire (unspecified)",
   "vehicle": "Tesla",
@@ -4298,6 +4504,14 @@
     "outlet": "edhat",
     "lang": "en",
     "published": "2026-12-24T08:00:00Z"
+   },
+   {
+    "title": "Man unconscious after Tesla crash on Kwai Chung Road",
+    "title_original": "Man unconscious after Tesla crash on Kwai Chung Road",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU1I2VDJxLWcxOWZmSWxJTlREOHo4TWdFb3pNWUZQTVY5V2FSdnRTb0hWckdIa0Z4b1g5NFZyVkUzNWZJTThFekU2dXNMVEN4d2k3T3VhUXJuV1JoeGprUzAzdWU4QVpIeFdrczR2YlVFSldiWEMtMElJaTl6elFubDZNT0VkVnRsTkVRbTJZV0x5Z0ZIRHc?oc=5",
+    "outlet": "China Labour Bulletin",
+    "lang": "en",
+    "published": "2026-12-26T20:54:24Z"
    }
   ],
   "feed": "ev",
@@ -15446,11 +15660,11 @@
  },
  {
   "id": "t-216",
-  "title": "Defilade Patch v0.1.261 Adds Tank Direct Fire and Tunnel Barracks",
+  "title": "Car catches fire inside tunnel in Himachal Pradesh’s Mandi",
   "title_original": "सूडान की अल-वहश सोना खदान में सुरंग ढही, 43 मजदूरों की मौत; 47 घायल",
   "url": "https://peoplesupdate.com/sudan-gold-mine-accident-202136",
   "date": "2026-12-20T22:33:00Z",
-  "last_update": "2026-12-26T18:10:00Z",
+  "last_update": "2026-12-26T22:01:01Z",
   "country": "India",
   "types": [
    "fire",
@@ -15617,12 +15831,52 @@
     "published": "2026-12-26T11:03:00Z"
    },
    {
+    "title": "SUV catches fire inside tunnel in Himachal’s Mandi, occupants leap out to escape",
+    "title_original": "SUV catches fire inside tunnel in Himachal’s Mandi, occupants leap out to escape",
+    "url": "https://telanganatoday.com/suv-catches-fire-inside-tunnel-in-himachal-s-mandi-occupants-leap-out-to-escape",
+    "outlet": "Telangana Today",
+    "lang": "en",
+    "published": "2026-12-26T12:51:00Z"
+   },
+   {
+    "title": "Car catches fire inside tunnel in Himachal Pradesh’s Mandi",
+    "title_original": "Car catches fire inside tunnel in Himachal Pradesh’s Mandi",
+    "url": "https://www.thestatesman.com/india/car-catches-fire-inside-tunnel-in-himachal-pradeshs-mandi-1503679081.html",
+    "outlet": "The Statesman",
+    "lang": "en",
+    "published": "2026-12-26T13:31:00Z"
+   },
+   {
+    "title": "Fire breaks out in SUV inside tunnel; passengers jump out to save their lives",
+    "title_original": "सुरंग के अंदर SUV में लगी आग, यात्रियों ने कूदकर बचाई जान",
+    "url": "https://jantaserishta.com/local/himachal-pradesh/himachal-pradesh-suv-catches-fire-inside-a-tunnel-in-mandi-passengers-escape-by-jumping-out-4970242",
+    "outlet": "जनता से रिश्ता",
+    "lang": "hi",
+    "published": "2026-12-26T16:00:00Z"
+   },
+   {
     "title": "Woman killed, bus driver injured in accident at Missing Link tunnel",
     "title_original": "Woman killed, bus driver injured in accident at Missing Link tunnel",
     "url": "https://www.hindustantimes.com/cities/pune-news/woman-killed-bus-driver-injured-in-accident-at-missing-link-tunnel-101798311899580.html",
     "outlet": "Hindustan Times",
     "lang": "en",
     "published": "2026-12-26T18:10:00Z"
+   },
+   {
+    "title": "Fire breaks out in an SUV inside a tunnel in Mandi, Himachal Pradesh. Passengers…",
+    "title_original": "हिमाचल प्रदेश मंडी में सुरंग के अंदर एसयूवी में लगी आग, यात्रियों ...",
+    "url": "https://www.bhaskarhindi.com/other/hindi-suv-catches-fire-inside-tunnel-in-himachals-mandi-occupants-leap-out-to-escape-20261227103231-1412944",
+    "outlet": "दैनिक भास्कर हिंदी",
+    "lang": "hi",
+    "published": "2026-12-26T21:33:00Z"
+   },
+   {
+    "title": "Car catches fire inside tunnel in Himachal Pradesh's Mandi",
+    "title_original": "Car catches fire inside tunnel in Himachal Pradesh's Mandi",
+    "url": "https://www.msn.com/en-in/autos/suvs/car-catches-fire-inside-tunnel-in-himachal-pradesh-s-mandi/ar-AA2kpkHx",
+    "outlet": "The Statesman on MSN",
+    "lang": "en",
+    "published": "2026-12-26T22:01:01Z"
    }
   ],
   "feed": "tunnel",
@@ -19663,7 +19917,7 @@
   "title": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY1NESWxXRndkX3pUMWdwaGFIcHR5YmdlWmxoYndCdWMzZF80YnY4MVZOZGE3ek9wenU4WE1ZeEYtZXc5dmNnR2lmS3NvbWNwbkE4TGhzT0F3Sm1Xc1dWTnFZNDBJS2hCT0s5cnJyZFF4c1lMeEdWcmZLVV9yMXBMLUZ5Q0VrZndEWUxQMWV0WUY5TjNOdml0ZlJPNG9vVTZ1U0c5M0t5U0NRQQ?oc=5",
   "date": "2026-12-19T06:00:00Z",
-  "last_update": "2026-12-24T18:14:00Z",
+  "last_update": "2026-12-27T05:44:41Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -19778,6 +20032,14 @@
     "outlet": "cwibc.co.id",
     "lang": "en",
     "published": "2026-12-24T18:14:00Z"
+   },
+   {
+    "title": "A Jaguar I-Pace electric car caught fire while charging, causing significant damage to the homeowner.",
+    "title_original": "A Jaguar I-Pace electric car caught fire while charging, causing significant damage to the homeowner.",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObjM2RGxpUDg0cGU1MTZtOHh5YTk4RTZUQ0hoZzFFV1BucmhQY1hvdlFzdUFYNzVHaUZNZl9Jb0hKeVZqRGs3c2EydUZldWpIR3VIQkFWVG9QUU5FQnpHczhSRFFQNHRWMTRxNU5GNEV3T2xmZWlaLVdQYm15MDItWjJNNUdQSGExQjhOMUpLOVVLNEtrS3ZOMmtpNA?oc=5",
+    "outlet": "Vietnam.vn",
+    "lang": "en",
+    "published": "2026-12-27T05:44:41Z"
    }
   ],
   "feed": "ev",
@@ -25585,7 +25847,7 @@
   "title": "Snakeheads in flooded tunnel puddles",
   "url": "https://www.msn.com/en-in/news/other/tunnel-experts-warn-of-2nd-blast-at-asansol-mine-cite-damaged-ventilation-system-fire-hazard/ar-AA2jMyIw",
   "date": "2026-12-17T07:05:25Z",
-  "last_update": "2026-12-26T08:14:40Z",
+  "last_update": "2026-12-26T21:28:19Z",
   "country": "United States",
   "types": [
    "fire",
@@ -25692,6 +25954,14 @@
     "outlet": "Bass Fishing Productions on MSN",
     "lang": "en",
     "published": "2026-12-26T08:14:40Z"
+   },
+   {
+    "title": "Mandi tunnel fire: Moving SUV goes up in flames, occupants jump to safety",
+    "title_original": "Mandi tunnel fire: Moving SUV goes up in flames, occupants jump to safety",
+    "url": "https://www.msn.com/en-in/news/other/mandi-tunnel-fire-moving-suv-goes-up-in-flames-occupants-jump-to-safety/ar-AA2kpagD",
+    "outlet": "The Tribune on MSN",
+    "lang": "en",
+    "published": "2026-12-26T21:28:19Z"
    }
   ],
   "feed": "tunnel",
