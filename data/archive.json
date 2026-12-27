@@ -1,5 +1,92 @@
 [
  {
+  "id": "x-5a1be61484f9f1e9",
+  "title": "Driver trapped after accident, road closed and tram blocked Parallelweg The Hague",
+  "summary": "Driver trapped after accident, road closed and tram blocked Parallelweg The Hague District8.net",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOazNVcDBFTjdPYk5YSWhiWWNkbWx3TS1zRHhQcnFHbjF1MDEzc1pVWXVsYjdxbElmT0VSbjFTOGpZODlPXzJjTGNCUG4tV19CakxsbVRVUmptbkU5aENIZVBLQXdsZ2p1Mm1qVnVlampES29GX0EyZDBMUEJjZUFnMWpnUGR4Z1NaZVIwZmVrYUcyZFBxUTU2LWQ5VTJRdW9jVVh3bjFUSQ?oc=5",
+  "date": "2026-12-27T01:00:29Z",
+  "first_seen": "2026-12-27T01:05:33Z",
+  "country": "Netherlands",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "lang": "nl",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Driver trapped after accident, road closed and tram blocked Parallelweg The Hague",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOazNVcDBFTjdPYk5YSWhiWWNkbWx3TS1zRHhQcnFHbjF1MDEzc1pVWXVsYjdxbElmT0VSbjFTOGpZODlPXzJjTGNCUG4tV19CakxsbVRVUmptbkU5aENIZVBLQXdsZ2p1Mm1qVnVlampES29GX0EyZDBMUEJjZUFnMWpnUGR4Z1NaZVIwZmVrYUcyZFBxUTU2LWQ5VTJRdW9jVVh3bjFUSQ?oc=5",
+    "outlet": "District8.net",
+    "lang": "nl",
+    "published": "2026-12-27T01:00:29Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-27T01:43:15Z"
+ },
+ {
+  "id": "e-424",
+  "title": "Feuerwehr zu Brand eines Elektroautos auf die Westautobahn bei Sipbachzell alarmiert",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcmdoVUlSSEdUbGhMcXFDWmQzVDZyQjJQMjAzc056Nnl6R05jVHU0bjBzZTlYcU9Zd2tUdzJFRHQ3VmJEUklZOTRnTWN5T2U5SXBWQ1h2YUpFZVJvVFBKOUQ2X0V6ejlaS1N4TGJZdXMyVFlSUU9QZDR0cXRFRXk1aGVyUUlxSFI5RlEyTVhfbnYzcTJRQW94SFhaUHY5VG1BaHU1NXRZNGcyZGVlX3c?oc=5",
+  "date": "2026-12-27T00:49:00Z",
+  "last_update": "2026-12-27T00:49:00Z",
+  "country": "Germany",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Feuerwehr zu Brand eines Elektroautos auf die Westautobahn bei Sipbachzell alarmiert",
+    "title_original": "Feuerwehr zu Brand eines Elektroautos auf die Westautobahn bei Sipbachzell alarmiert",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcmdoVUlSSEdUbGhMcXFDWmQzVDZyQjJQMjAzc056Nnl6R05jVHU0bjBzZTlYcU9Zd2tUdzJFRHQ3VmJEUklZOTRnTWN5T2U5SXBWQ1h2YUpFZVJvVFBKOUQ2X0V6ejlaS1N4TGJZdXMyVFlSUU9QZDR0cXRFRXk1aGVyUUlxSFI5RlEyTVhfbnYzcTJRQW94SFhaUHY5VG1BaHU1NXRZNGcyZGVlX3c?oc=5",
+    "outlet": "WT1",
+    "lang": "de",
+    "published": "2026-12-27T00:49:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-27T01:43:15Z",
+  "ingested": "2026-12-27T01:43:15Z"
+ },
+ {
+  "id": "e-423",
+  "title": "Electric car bursts into flames on Mallorca motorway, setting pine forest alight",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRV9KNVlUR3F5MG5pTzdBR3BwWm1lSXdQVnJCUG1DQVFaZXU1ckJLa0dBQ2o5eDJOTlJ0TEJPeXpzUWNsRVdEbFVOR0pSUDVra2FKTUtRTlBGdGxIQVl5QkRIVU00MDBtdy1yaDhQaTdDdXVwd2E2VU1LcmhMR29keUVTcmMtZWgtUURubW9CQnNoVFpGYUpXMWhyaFdIZ2psbGJ4VW9BZmRQQjV6bHRMcUhrLVhaWU5NV21oVWV6Mk96Zk9vV3hkVHJYdjhOYnFkbmVXb2taZ0lsOUpzRXlNYdIB4AFBVV95cUxQNm5TQVcxY1VZLWUyNC1IT3lVRTl2OVNYSF9tNks3Ny0zMnNaYVJpWDNwcHR0THItQnEwMmg4VHF0WVNLR0EwWmZYbkJWcEktLTV3QXlCbHByOTZJMmhLVHJXeEwzSWpIOEltTDVHSWR4UmMwR3ZsWmFmWHBObG1wNTBKeTI0ejkyVFg0aU81Y2dIOFlKbXNFc3U4VWRDQ19PaGk4THNPSC1wWkhMdHVsY09icFhGVU9kX0JDMXlCWndOY1IzUWY2anlRdGxkbUhoZGRfVlh6S19sQ3BmM25feA?oc=5",
+  "date": "2026-12-26T23:32:14Z",
+  "last_update": "2026-12-26T23:32:14Z",
+  "country": "Singapore",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Electric car bursts into flames on Mallorca motorway, setting pine forest alight",
+    "title_original": "Electric car bursts into flames on Mallorca motorway, setting pine forest alight",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRV9KNVlUR3F5MG5pTzdBR3BwWm1lSXdQVnJCUG1DQVFaZXU1ckJLa0dBQ2o5eDJOTlJ0TEJPeXpzUWNsRVdEbFVOR0pSUDVra2FKTUtRTlBGdGxIQVl5QkRIVU00MDBtdy1yaDhQaTdDdXVwd2E2VU1LcmhMR29keUVTcmMtZWgtUURubW9CQnNoVFpGYUpXMWhyaFdIZ2psbGJ4VW9BZmRQQjV6bHRMcUhrLVhaWU5NV21oVWV6Mk96Zk9vV3hkVHJYdjhOYnFkbmVXb2taZ0lsOUpzRXlNYdIB4AFBVV95cUxQNm5TQVcxY1VZLWUyNC1IT3lVRTl2OVNYSF9tNks3Ny0zMnNaYVJpWDNwcHR0THItQnEwMmg4VHF0WVNLR0EwWmZYbkJWcEktLTV3QXlCbHByOTZJMmhLVHJXeEwzSWpIOEltTDVHSWR4UmMwR3ZsWmFmWHBObG1wNTBKeTI0ejkyVFg0aU81Y2dIOFlKbXNFc3U4VWRDQ19PaGk4THNPSC1wWkhMdHVsY09icFhGVU9kX0JDMXlCWndOY1IzUWY2anlRdGxkbUhoZGRfVlh6S19sQ3BmM25feA?oc=5",
+    "outlet": "Majorca Daily Bulletin",
+    "lang": "en",
+    "published": "2026-12-26T23:32:14Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-27T01:43:15Z",
+  "ingested": "2026-12-27T01:43:15Z"
+ },
+ {
   "id": "x-1ab1f7856a105898",
   "title": "St. Petersburg Christmas Crash: Woman Extricated, Truck Probed",
   "summary": "St. Petersburg Christmas Crash: Woman Extricated, Truck Probed Hoodline",
@@ -59,6 +146,35 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-26T21:13:41Z"
+ },
+ {
+  "id": "e-425",
+  "title": "Volvo XC40 híbrido: piden no cargarlo por riesgo de incendio",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03NnFyUkFRbVI4LW5nRTNhNzNXV3hLV1A3NkFVNlNzYzNJRWU0R1ZwWTZJYXFjNllhcVR1RFVBa2VGSmExa2pkVWlDVDN0VHZHU2tSVDZtRlJVWTZFVmQwSjJjLVE0b0tMTWhyV2s5dlE2Y0hw?oc=5",
+  "date": "2026-12-26T17:55:00Z",
+  "last_update": "2026-12-26T17:55:00Z",
+  "country": "Spain",
+  "category": "hybrid/PHEV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Volvo",
+  "lang": "es",
+  "sources": [
+   {
+    "title": "Volvo XC40 híbrido: piden no cargarlo por riesgo de incendio",
+    "title_original": "Volvo XC40 híbrido: piden no cargarlo por riesgo de incendio",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03NnFyUkFRbVI4LW5nRTNhNzNXV3hLV1A3NkFVNlNzYzNJRWU0R1ZwWTZJYXFjNllhcVR1RFVBa2VGSmExa2pkVWlDVDN0VHZHU2tSVDZtRlJVWTZFVmQwSjJjLVE0b0tMTWhyV2s5dlE2Y0hw?oc=5",
+    "outlet": "Ruptura360",
+    "lang": "es",
+    "published": "2026-12-26T17:55:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-27T01:43:15Z",
+  "ingested": "2026-12-27T01:43:15Z"
  },
  {
   "id": "x-62c5b6c3277dd001",
@@ -245,6 +361,62 @@
   "ingested": "2026-12-26T19:21:45Z"
  },
  {
+  "id": "t-320",
+  "title": "An accident during a race? A car and a road bike collided in a tunnel, resulting in a man...",
+  "title_original": "レース参加中に事故か トンネル内で車とロードバイク衝突し男性 ...",
+  "url": "https://www.asahi.co.jp/webnews/pages/abc_64385.html",
+  "date": "2026-12-26T14:59:00Z",
+  "last_update": "2026-12-26T14:59:00Z",
+  "country": "Japan",
+  "types": [
+   "crash"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "An accident during a race? A car and a road bike collided in a tunnel, resulting in a man...",
+    "title_original": "レース参加中に事故か トンネル内で車とロードバイク衝突し男性 ...",
+    "url": "https://www.asahi.co.jp/webnews/pages/abc_64385.html",
+    "outlet": "朝日放送テレビ",
+    "lang": "ja",
+    "published": "2026-12-26T14:59:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-27T01:43:15Z",
+  "ingested": "2026-12-27T01:43:15Z"
+ },
+ {
+  "id": "e-427",
+  "title": "테슬라와 웨이모, 캘리포니아 로보택시 규제 놓고 충돌",
+  "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNYjZuU0J5U1lMZDBuUHVranNjcWJBUllpUDVjRUZ5enpaSG1GTlB1TW0tc3J3dWxocEYxTGdKU01BNDJqcEZkWHp1aHNadlNJZEpGNm1CMjFrY0R6SU1Gb2JIeWF6ZlJDT2UtNUVVU09Zd19oWDhZd0VVTGhlM0ZGazFmNmtmTTFUNm5yN0xkanZtY29TaGdudlJHMmU0NGhEdTJQaUljYm4yTm1kZFVGNDQtOTFHb19SM3FMUWdJNGd2YkdZSk9kSGNZRm9hc096dF9sTldhTnQ5V3NfMW9ZdTkzUXI5NDVHbUJ4NXpkUE9feXVyenJSMHA0VkdEdkotVXNTQnhR?oc=5",
+  "date": "2026-12-26T14:56:53Z",
+  "last_update": "2026-12-26T14:56:53Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "테슬라와 웨이모, 캘리포니아 로보택시 규제 놓고 충돌",
+    "title_original": "테슬라와 웨이모, 캘리포니아 로보택시 규제 놓고 충돌",
+    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNYjZuU0J5U1lMZDBuUHVranNjcWJBUllpUDVjRUZ5enpaSG1GTlB1TW0tc3J3dWxocEYxTGdKU01BNDJqcEZkWHp1aHNadlNJZEpGNm1CMjFrY0R6SU1Gb2JIeWF6ZlJDT2UtNUVVU09Zd19oWDhZd0VVTGhlM0ZGazFmNmtmTTFUNm5yN0xkanZtY29TaGdudlJHMmU0NGhEdTJQaUljYm4yTm1kZFVGNDQtOTFHb19SM3FMUWdJNGd2YkdZSk9kSGNZRm9hc096dF9sTldhTnQ5V3NfMW9ZdTkzUXI5NDVHbUJ4NXpkUE9feXVyenJSMHA0VkdEdkotVXNTQnhR?oc=5",
+    "outlet": "다나와 자동차",
+    "lang": "ko",
+    "published": "2026-12-26T14:56:53Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-27T01:43:15Z",
+  "ingested": "2026-12-27T01:43:15Z"
+ },
+ {
   "id": "x-9a0d982fcf9be203",
   "title": "Scooter driver trapped under car",
   "summary": "A young scooter driver was trapped under a car and seriously injured in a traffic accident in Tailfingen on Saturday evening.",
@@ -303,6 +475,33 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-26T15:14:50Z"
+ },
+ {
+  "id": "t-318",
+  "title": "Pair exits without injury after car fire in Fort McHenry tunnel",
+  "url": "https://www.cbsnews.com/baltimore/news/pair-exits-without-injury-after-car-fire-in-fort-mchenry-tunnel/",
+  "date": "2026-12-26T14:37:00Z",
+  "last_update": "2026-12-26T14:37:00Z",
+  "country": "United States",
+  "tunnel": "Fort McHenry Tunnel",
+  "types": [
+   "fire"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Pair exits without injury after car fire in Fort McHenry tunnel",
+    "title_original": "Pair exits without injury after car fire in Fort McHenry tunnel",
+    "url": "https://www.cbsnews.com/baltimore/news/pair-exits-without-injury-after-car-fire-in-fort-mchenry-tunnel/",
+    "outlet": "CBS News",
+    "lang": "en",
+    "published": "2026-12-26T14:37:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-27T01:43:15Z",
+  "ingested": "2026-12-27T01:43:15Z"
  },
  {
   "id": "x-c63f2dfb5323397c",
@@ -459,11 +658,11 @@
  },
  {
   "id": "t-317",
-  "title": "One person killed in a traffic accident in the Cerrado de Calderón tunnel in the city of Málaga",
-  "title_original": "Un muerto en un accidente de tráfico en el túnel de Cerrado de Calderón, en Málaga capital",
+  "title": "A man dies after being hit by a car following an accident in an A-7 tunnel in Málaga",
+  "title_original": "Un hombre muere atropellado tras sufrir un accidente en un túnel de la A-7 en Málaga",
   "url": "https://www.diariosur.es/sucesos/fallecido-grave-accidente-trafico-entrada-tunel-cerrado-20261226220347-nt.html",
   "date": "2026-12-26T13:03:00Z",
-  "last_update": "2026-12-26T13:39:00Z",
+  "last_update": "2026-12-26T14:18:39Z",
   "country": "Spain",
   "tunnel": "Túnel Cerrado",
   "types": [
@@ -495,6 +694,14 @@
     "outlet": "Málaga Hoy",
     "lang": "es",
     "published": "2026-12-26T13:39:00Z"
+   },
+   {
+    "title": "A man dies after being hit by a car following an accident in an A-7 tunnel in Málaga",
+    "title_original": "Un hombre muere atropellado tras sufrir un accidente en un túnel de la A-7 en Málaga",
+    "url": "https://www.msn.com/es-es/noticias/otras/un-hombre-muere-atropellado-tras-sufrir-un-accidente-en-un-t%C3%BAnel-de-la-a-7-en-m%C3%A1laga/ar-AA2ko8kX",
+    "outlet": "20 minutos on MSN",
+    "lang": "es",
+    "published": "2026-12-26T14:18:39Z"
    }
   ],
   "feed": "tunnel",
@@ -805,6 +1012,32 @@
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-26T10:16:11Z",
   "lang": "it"
+ },
+ {
+  "id": "t-319",
+  "title": "SLBC tunnel deaths: KTR questions Rahul Gandhi’s silence",
+  "url": "https://hyderabadmail.com/ktr-rahul-gandhi-meghalaya-mine-deaths-slbc-collapse/",
+  "date": "2026-12-26T07:47:00Z",
+  "last_update": "2026-12-26T07:47:00Z",
+  "country": "United Kingdom",
+  "types": [
+   "collapse"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "SLBC tunnel deaths: KTR questions Rahul Gandhi’s silence",
+    "title_original": "SLBC tunnel deaths: KTR questions Rahul Gandhi’s silence",
+    "url": "https://hyderabadmail.com/ktr-rahul-gandhi-meghalaya-mine-deaths-slbc-collapse/",
+    "outlet": "hyderabadmail",
+    "lang": "en",
+    "published": "2026-12-26T07:47:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-27T01:43:15Z",
+  "ingested": "2026-12-27T01:43:15Z"
  },
  {
   "id": "x-7512828298e7f4b1",
@@ -2371,6 +2604,35 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-25T13:38:03Z"
+ },
+ {
+  "id": "e-426",
+  "title": "테슬라, 중국에서 화재 발생한 모델S와 X 소프트웨어 업데이트",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DdzhvS3hMQVBSRzVmZ1RxLXJ2T3hrbnU2X3VoWDF4c0xMM2lLdHBJODBOVWVQUFpFbVNhUXljM1dDMEhMQVA3UW5tTEhvQ3doeEw3NGw4aThyR2xxd0E?oc=5",
+  "date": "2026-12-25T03:22:56Z",
+  "last_update": "2026-12-25T03:22:56Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Tesla",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "테슬라, 중국에서 화재 발생한 모델S와 X 소프트웨어 업데이트",
+    "title_original": "테슬라, 중국에서 화재 발생한 모델S와 X 소프트웨어 업데이트",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DdzhvS3hMQVBSRzVmZ1RxLXJ2T3hrbnU2X3VoWDF4c0xMM2lLdHBJODBOVWVQUFpFbVNhUXljM1dDMEhMQVA3UW5tTEhvQ3doeEw3NGw4aThyR2xxd0E?oc=5",
+    "outlet": "다나와 자동차",
+    "lang": "ko",
+    "published": "2026-12-25T03:22:56Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-27T01:43:15Z",
+  "ingested": "2026-12-27T01:43:15Z"
  },
  {
   "id": "t-298",
@@ -11624,6 +11886,14 @@
     "published": "2026-12-25T01:50:35Z"
    },
    {
+    "title": "Tesla faces lawsuit over fatal crash involving driver assistance technology",
+    "title_original": "Tesla faces lawsuit over fatal crash involving driver assistance technology",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObFdONnc3cXAydW1sdDliR0R5ejlHcFB2d2JUMmRkWlpFYkRBTlFQdlNVSnE0QVptQmgwdGY3UkozWUpJM1F2SWQxWVBDSXZrS05iNXdsRHpfc2xvMEJQcFdqU240SWUyQ2dwX1JlS21DeEszOU0yTkd4OXNHR3NIT2pQY2tBRkNsd3dWRFJmTlRGU3NlLVppSTBDNDZJSE90RGNBcGtLLW4zbWJyemI1eDNBSdIBuAFBVV95cUxQNjZfb2JULTRZX1pxa1k1dTRkdVhzTldFVDQ0Y0NZcGF6WS1jN2JwMkdadXhPZUZQbldJVHRmV1Q2R2xvOTdVRkJ4WUZvZ2w0NnNSV24xNWlDbmRYaklUaVJnMlJ2Y0FoRy1kdFN4OG05V2RiZnRvenRLNW52VVQxaDhyMHZzcW9KZFdrdzVJMzNDaFpZOXZHdHI0SXZHWmV5VFpZQ1o3VnFEQTFaYm5Va2RjMFVuMUJ5?oc=5",
+    "outlet": "NEWS10 ABC",
+    "lang": "en",
+    "published": "2026-12-25T02:28:54Z"
+   },
+   {
     "title": "Tesla Sued Over Fatal 2025 Autopilot Crash That Decapitated Illinois Doctor, Lawsuit Says Elon Musk Misrepresented Safety Of Autopilot Technology",
     "title_original": "Tesla Sued Over Fatal 2025 Autopilot Crash That Decapitated Illinois Doctor, Lawsuit Says Elon Musk Misrepresented Safety Of Autopilot Technology",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGLXd5Qy04TjJJNS1Ob001cjdvdnZtQ0JxTFR6UVA3Qy1hUTE3Wk1fQkp2bElDcktiY1ZxSUVEZ2dIbHFzU3A3RVh0Z3lrSE9kSUxUcDNVS2lMLTU0VHoxeFl6OFhoY1k?oc=5",
@@ -11638,6 +11908,14 @@
     "outlet": "JFeed",
     "lang": "en",
     "published": "2026-12-25T13:00:00Z"
+   },
+   {
+    "title": "Tesla faces lawsuit over fatal Autopilot crash",
+    "title_original": "Tesla faces lawsuit over fatal Autopilot crash",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NUFlTUXgzRmZIV25xYkg0OHRSYW45ZHdGZVh4WU8zdE1LczNPR09VM0pCUEY5Rml4Tld2UVZvTnBMNXY1dkNXaDJjMlVSY1R3a3NtV3BVVnIwenFVZ2IxNUg4VXVrdVVETXfSAW9BVV95cUxOclU2T0dUMDFsN2dIUW01UUxHWnJNcElGbXVONU5qVWxYM2lOdTB1M3JVSXhXN3daV1hCRnlYR2JKdV81bGY0aVhLdDVqTzltRzVrbXRKdGRMQ3lNanRGLXVIazNNdjRWeUM4dk00ajQ?oc=5",
+    "outlet": "KTLA",
+    "lang": "en",
+    "published": "2026-12-25T19:51:43Z"
    },
    {
     "title": "Tesla cameras saw semi 11.2 seconds before fatal Autopilot crash, lawsuit says",
