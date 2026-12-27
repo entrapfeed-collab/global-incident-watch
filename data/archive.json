@@ -156,6 +156,32 @@
   "ingested": "2026-12-27T01:43:15Z"
  },
  {
+  "id": "t-327",
+  "title": "Car catches fire inside Mandi tunnel, all passengers escape safely",
+  "url": "https://www.msn.com/en-in/news/other/car-catches-fire-inside-mandi-tunnel-all-passengers-escape-safely/ar-AA2kpqCL",
+  "date": "2026-12-27T01:00:02Z",
+  "last_update": "2026-12-27T01:00:02Z",
+  "country": "United Kingdom",
+  "types": [
+   "fire"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Car catches fire inside Mandi tunnel, all passengers escape safely",
+    "title_original": "Car catches fire inside Mandi tunnel, all passengers escape safely",
+    "url": "https://www.msn.com/en-in/news/other/car-catches-fire-inside-mandi-tunnel-all-passengers-escape-safely/ar-AA2kpqCL",
+    "outlet": "Asianet Newsable on MSN",
+    "lang": "en",
+    "published": "2026-12-27T01:00:02Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-27T10:16:30Z",
+  "ingested": "2026-12-27T10:16:30Z"
+ },
+ {
   "id": "e-424",
   "title": "Feuerwehr zu Brand eines Elektroautos auf die Westautobahn bei Sipbachzell alarmiert",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcmdoVUlSSEdUbGhMcXFDWmQzVDZyQjJQMjAzc056Nnl6R05jVHU0bjBzZTlYcU9Zd2tUdzJFRHQ3VmJEUklZOTRnTWN5T2U5SXBWQ1h2YUpFZVJvVFBKOUQ2X0V6ejlaS1N4TGJZdXMyVFlSUU9QZDR0cXRFRXk1aGVyUUlxSFI5RlEyTVhfbnYzcTJRQW94SFhaUHY5VG1BaHU1NXRZNGcyZGVlX3c?oc=5",
@@ -215,6 +241,37 @@
   "lang": "de"
  },
  {
+  "id": "x-34d16ca0893ec1a7",
+  "title": "Horror accident involving a young scooter driver: In the thick fog, every minute counts for the fire department",
+  "summary": "A young scooter driver was trapped under a car and seriously injured in a traffic accident on Saturday evening.",
+  "url": "https://www.msn.com/de-ch/autos/allgemein/horror-unfall-mit-jungem-rollerfahrer-im-dichten-nebel-z%C3%A4hlt-f%C3%BCr-die-feuerwehr-jede-minute/ar-AA2knMdD",
+  "date": "2026-12-26T23:35:00Z",
+  "first_seen": "2026-12-27T09:46:04Z",
+  "country": "Switzerland",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Horror accident involving a young scooter driver: In the thick fog, every minute counts for the fire department",
+    "url": "https://www.msn.com/de-ch/autos/allgemein/horror-unfall-mit-jungem-rollerfahrer-im-dichten-nebel-z%C3%A4hlt-f%C3%BCr-die-feuerwehr-jede-minute/ar-AA2knMdD",
+    "outlet": "Schwäbische Zeitung on MSN",
+    "lang": "de",
+    "published": "2026-12-26T23:35:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-27T10:16:30Z"
+ },
+ {
   "id": "e-423",
   "title": "Electric car bursts into flames on Mallorca motorway, setting pine forest alight",
   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRV9KNVlUR3F5MG5pTzdBR3BwWm1lSXdQVnJCUG1DQVFaZXU1ckJLa0dBQ2o5eDJOTlJ0TEJPeXpzUWNsRVdEbFVOR0pSUDVra2FKTUtRTlBGdGxIQVl5QkRIVU00MDBtdy1yaDhQaTdDdXVwd2E2VU1LcmhMR29keUVTcmMtZWgtUURubW9CQnNoVFpGYUpXMWhyaFdIZ2psbGJ4VW9BZmRQQjV6bHRMcUhrLVhaWU5NV21oVWV6Mk96Zk9vV3hkVHJYdjhOYnFkbmVXb2taZ0lsOUpzRXlNYdIB4AFBVV95cUxQNm5TQVcxY1VZLWUyNC1IT3lVRTl2OVNYSF9tNks3Ny0zMnNaYVJpWDNwcHR0THItQnEwMmg4VHF0WVNLR0EwWmZYbkJWcEktLTV3QXlCbHByOTZJMmhLVHJXeEwzSWpIOEltTDVHSWR4UmMwR3ZsWmFmWHBObG1wNTBKeTI0ejkyVFg0aU81Y2dIOFlKbXNFc3U4VWRDQ19PaGk4THNPSC1wWkhMdHVsY09icFhGVU9kX0JDMXlCWndOY1IzUWY2anlRdGxkbUhoZGRfVlh6S19sQ3BmM25feA?oc=5",
@@ -272,31 +329,57 @@
   "ingested": "2026-12-27T07:38:06Z"
  },
  {
-  "id": "t-322",
-  "title": "Five escape as SUV catches fire inside tunnel on Himachal's Kiratpur-Manali highway",
-  "url": "https://www.newindianexpress.com/india/2026/Dec/27/five-escape-as-suv-catches-fire-inside-tunnel-on-himachals-kiratpur-manali-highway",
-  "date": "2026-12-26T22:34:00Z",
-  "last_update": "2026-12-26T22:34:00Z",
+  "id": "t-325",
+  "title": "HP: Vehicle catches fire inside Mandi tunnel, no injuries reported",
+  "url": "https://theprint.in/india/hp-vehicle-catches-fire-inside-mandi-tunnel-no-injuries-reported/3137424/",
+  "date": "2026-12-26T23:18:00Z",
+  "last_update": "2026-12-26T23:18:00Z",
   "country": "India",
-  "tunnel": "Bindrabani Tunnel",
+  "tunnel": "Bindravani Tunnel",
   "types": [
    "fire"
   ],
   "lang": "en",
   "sources": [
    {
-    "title": "Five escape as SUV catches fire inside tunnel on Himachal's Kiratpur-Manali highway",
-    "title_original": "Five escape as SUV catches fire inside tunnel on Himachal's Kiratpur-Manali highway",
-    "url": "https://www.newindianexpress.com/india/2026/Dec/27/five-escape-as-suv-catches-fire-inside-tunnel-on-himachals-kiratpur-manali-highway",
-    "outlet": "The New Indian Express",
+    "title": "HP: Vehicle catches fire inside Mandi tunnel, no injuries reported",
+    "title_original": "HP: Vehicle catches fire inside Mandi tunnel, no injuries reported",
+    "url": "https://theprint.in/india/hp-vehicle-catches-fire-inside-mandi-tunnel-no-injuries-reported/3137424/",
+    "outlet": "The Print",
     "lang": "en",
-    "published": "2026-12-26T22:34:00Z"
+    "published": "2026-12-26T23:18:00Z"
    }
   ],
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
-  "first_seen": "2026-12-27T07:38:06Z",
-  "ingested": "2026-12-27T07:38:06Z"
+  "first_seen": "2026-12-27T10:16:30Z",
+  "ingested": "2026-12-27T10:16:30Z"
+ },
+ {
+  "id": "t-326",
+  "title": "Fortuner catches fire inside tunnel en route to Manali, tourists panic",
+  "url": "https://www.theuttamhindu.com/himachal/fortuner-catches-fire-565999",
+  "date": "2026-12-26T22:24:00Z",
+  "last_update": "2026-12-26T22:24:00Z",
+  "country": "New Zealand",
+  "types": [
+   "fire"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Fortuner catches fire inside tunnel en route to Manali, tourists panic",
+    "title_original": "Fortuner catches fire inside tunnel en route to Manali, tourists panic",
+    "url": "https://www.theuttamhindu.com/himachal/fortuner-catches-fire-565999",
+    "outlet": "theuttamhindu",
+    "lang": "en",
+    "published": "2026-12-26T22:24:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-27T10:16:30Z",
+  "ingested": "2026-12-27T10:16:30Z"
  },
  {
   "id": "x-1ab1f7856a105898",
@@ -452,6 +535,34 @@
   "ingested": "2026-12-26T22:14:38Z"
  },
  {
+  "id": "t-324",
+  "title": "Chaos due to fire in the Mandi Bypass Tunnel; fire brigade team brings it under control",
+  "title_original": "मंडी बाईपास की सुरंग में आग से अफरातफरी, दमकल टीम ने पाया काबू",
+  "url": "https://jantaserishta.com/local/himachal-pradesh/panic-ensues-following-a-fire-in-the-mandi-bypass-tunnel-fire-brigade-brings-it-under-control-4970440",
+  "date": "2026-12-26T17:13:00Z",
+  "last_update": "2026-12-26T17:13:00Z",
+  "country": "India",
+  "tunnel": "Mandi Bypass Tunnel",
+  "types": [
+   "fire"
+  ],
+  "lang": "hi",
+  "sources": [
+   {
+    "title": "Chaos due to fire in the Mandi Bypass Tunnel; fire brigade team brings it under control",
+    "title_original": "मंडी बाईपास की सुरंग में आग से अफरातफरी, दमकल टीम ने पाया काबू",
+    "url": "https://jantaserishta.com/local/himachal-pradesh/panic-ensues-following-a-fire-in-the-mandi-bypass-tunnel-fire-brigade-brings-it-under-control-4970440",
+    "outlet": "जनता से रिश्ता",
+    "lang": "hi",
+    "published": "2026-12-26T17:13:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-27T10:16:30Z",
+  "ingested": "2026-12-27T10:16:30Z"
+ },
+ {
   "id": "x-04ef1c0a512b9d86",
   "title": "Santo Stefano, he loses control of the car and overturns: driver stuck in the passenger compartment",
   "summary": "Santo Stefano, loses control of the car and overturns: driver stuck in the cockpit Città della Spezia",
@@ -544,6 +655,36 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-26T18:12:23Z"
+ },
+ {
+  "id": "x-5d6dd13de98a10b2",
+  "title": "Serious accident in Albstadt-Tailfingen: motorcyclist trapped under car - Hechinger Straße closed",
+  "summary": "Serious accident in Albstadt-Tailfingen: Motorcyclist trapped under car - Hechinger Straße closed Schwarzwälder Bote",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVlRTS1dVcEpva1ZudXFybDdKZElUY0laeGNGVnVWa2RHTXRLSUNQQjJ4RUgzdTZEZGZhX3pNaVBHMjFQcnVxYjBKZDNKc09IUHl0X01PSjJ4blB1QXlWSUhUb2c1c1VUVEFrdmdVR1J0QXRqeU13WjdNeDRVbGJXcGFJNE5aclAwRzhlZVFUT25JSmM3WVhxR1o4b2xBNzZ1ekEtOUVwc1BTMW83QnowU29FVEI4R2MzRHRVTFVnQVA1RVpIMWFjdi1VeWtFZ1RPc1NMOENzUzRQQQ?oc=5",
+  "date": "2026-12-26T16:51:23Z",
+  "first_seen": "2026-12-27T09:46:03Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Serious accident in Albstadt-Tailfingen: motorcyclist trapped under car - Hechinger Straße closed",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVlRTS1dVcEpva1ZudXFybDdKZElUY0laeGNGVnVWa2RHTXRLSUNQQjJ4RUgzdTZEZGZhX3pNaVBHMjFQcnVxYjBKZDNKc09IUHl0X01PSjJ4blB1QXlWSUhUb2c1c1VUVEFrdmdVR1J0QXRqeU13WjdNeDRVbGJXcGFJNE5aclAwRzhlZVFUT25JSmM3WVhxR1o4b2xBNzZ1ekEtOUVwc1BTMW83QnowU29FVEI4R2MzRHRVTFVnQVA1RVpIMWFjdi1VeWtFZ1RPc1NMOENzUzRQQQ?oc=5",
+    "outlet": "Schwarzwälder Bote",
+    "lang": "de",
+    "published": "2026-12-26T16:51:23Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-27T10:16:30Z"
  },
  {
   "id": "x-6b33c0f44eae4312",
@@ -959,59 +1100,6 @@
   "ingested": "2026-12-26T19:21:45Z"
  },
  {
-  "id": "t-317",
-  "title": "A man dies after being hit by a car following an accident in an A-7 tunnel in Málaga",
-  "title_original": "Un hombre muere atropellado tras sufrir un accidente en un túnel de la A-7 en Málaga",
-  "url": "https://www.diariosur.es/sucesos/fallecido-grave-accidente-trafico-entrada-tunel-cerrado-20261226220347-nt.html",
-  "date": "2026-12-26T13:03:00Z",
-  "last_update": "2026-12-26T14:18:39Z",
-  "country": "Spain",
-  "tunnel": "Túnel Cerrado",
-  "types": [
-   "crash"
-  ],
-  "dead": 1,
-  "lang": "es",
-  "sources": [
-   {
-    "title": "One person killed in a serious traffic accident at the entrance to the Cerrado de Calderón tunnel in Málaga",
-    "title_original": "Un fallecido en un grave accidente de tráfico en la entrada del túnel de Cerrado de Calderón de Málaga",
-    "url": "https://www.diariosur.es/sucesos/fallecido-grave-accidente-trafico-entrada-tunel-cerrado-20261226220347-nt.html",
-    "outlet": "Diario Sur",
-    "lang": "es",
-    "published": "2026-12-26T13:03:00Z"
-   },
-   {
-    "title": "Man dies in a collision between two vehicles on the A-7 at the entrance to the Cerrado de Calderón tunnel",
-    "title_original": "Un hombre fallece en un accidente entre dos vehículos en la A-7 a la entrada del túnel de Cerrado de Calderón",
-    "url": "https://www.axarquiaplus.es/un-hombre-fallece-en-un-accidente-entre-dos-vehiculos-en-la-a-7-a-la-entrada-del-tunel-de-cerrado-de-calderon/",
-    "outlet": "AxarquiaPlus",
-    "lang": "es",
-    "published": "2026-12-26T13:17:00Z"
-   },
-   {
-    "title": "One person killed in a traffic accident in the Cerrado de Calderón tunnel in the city of Málaga",
-    "title_original": "Un muerto en un accidente de tráfico en el túnel de Cerrado de Calderón, en Málaga capital",
-    "url": "https://www.malagahoy.es/malaga/muerto-accidente-trafico-tunel-cerrado-calderon-malaga-capital_0_2008823175.html",
-    "outlet": "Málaga Hoy",
-    "lang": "es",
-    "published": "2026-12-26T13:39:00Z"
-   },
-   {
-    "title": "A man dies after being hit by a car following an accident in an A-7 tunnel in Málaga",
-    "title_original": "Un hombre muere atropellado tras sufrir un accidente en un túnel de la A-7 en Málaga",
-    "url": "https://www.msn.com/es-es/noticias/otras/un-hombre-muere-atropellado-tras-sufrir-un-accidente-en-un-t%C3%BAnel-de-la-a-7-en-m%C3%A1laga/ar-AA2ko8kX",
-    "outlet": "20 minutos on MSN",
-    "lang": "es",
-    "published": "2026-12-26T14:18:39Z"
-   }
-  ],
-  "feed": "tunnel",
-  "source_name": "Tunnel Incident Monitor",
-  "first_seen": "2026-12-26T22:14:38Z",
-  "ingested": "2026-12-26T22:14:38Z"
- },
- {
   "id": "t-321",
   "title": "Tanker truck crashes near Samcheok Wolcheon Tunnel… Driver in his 20s killed",
   "title_original": "삼척 월천터널 인근서 탱크로리 추돌…20대 운전자 숨져",
@@ -1102,6 +1190,58 @@
   "ingested": "2026-12-26T13:28:49Z"
  },
  {
+  "id": "t-322",
+  "title": "SUV catches fire inside tunnel in Himachal's Mandi, occupants leap out to escape",
+  "url": "https://www.larazon.es/andalucia/malaga/muere-accidente-trafico-tunel-malaga_202612276b30d938ca3ee244ee0cf9f7.html",
+  "date": "2026-12-26T12:24:00Z",
+  "last_update": "2026-12-27T01:19:27Z",
+  "country": "India",
+  "tunnel": "Bindrabani Tunnel",
+  "types": [
+   "fire",
+   "crash"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Man dies in a traffic accident in an A-7 tunnel in Málaga",
+    "title_original": "Muere en un accidente de tráfico en un túnel de la A-7 en Málaga",
+    "url": "https://www.larazon.es/andalucia/malaga/muere-accidente-trafico-tunel-malaga_202612276b30d938ca3ee244ee0cf9f7.html",
+    "outlet": "La Razón",
+    "lang": "es",
+    "published": "2026-12-26T12:24:00Z"
+   },
+   {
+    "title": "SUV catches fire inside tunnel in Himachal's Mandi, occupants leap out to escape",
+    "title_original": "SUV catches fire inside tunnel in Himachal's Mandi, occupants leap out to escape",
+    "url": "https://www.thehawk.in/news/states-and-uts/himachal-pradesh/suv-catches-fire-inside-tunnel-in-himachals-mandi-occupants-leap-out-to-escape",
+    "outlet": "thehawk",
+    "lang": "en",
+    "published": "2026-12-26T21:07:00Z"
+   },
+   {
+    "title": "Five escape as SUV catches fire inside tunnel on Himachal's Kiratpur-Manali highway",
+    "title_original": "Five escape as SUV catches fire inside tunnel on Himachal's Kiratpur-Manali highway",
+    "url": "https://www.newindianexpress.com/india/2026/Dec/27/five-escape-as-suv-catches-fire-inside-tunnel-on-himachals-kiratpur-manali-highway",
+    "outlet": "The New Indian Express",
+    "lang": "en",
+    "published": "2026-12-26T22:34:00Z"
+   },
+   {
+    "title": "Himachal Pradesh: Tourists' SUV catches fire in Mandi tunnel, no...",
+    "title_original": "हिमाचल प्रदेश: मंडी सुरंग में पर्यटकों की एसयूवी में आग लगी, कोई ...",
+    "url": "https://www.msn.com/hi-in/news/other/%E0%A4%B9-%E0%A4%AE-%E0%A4%9A%E0%A4%B2-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%87%E0%A4%B6-%E0%A4%AE%E0%A4%82%E0%A4%A1-%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%82%E0%A4%97-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%9F%E0%A4%95-%E0%A4%82-%E0%A4%95-%E0%A4%8F%E0%A4%B8%E0%A4%AF%E0%A5%82%E0%A4%B5-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%86%E0%A4%97-%E0%A4%B2%E0%A4%97-%E0%A4%95-%E0%A4%88-%E0%A4%B9%E0%A4%A4-%E0%A4%B9%E0%A4%A4-%E0%A4%A8%E0%A4%B9-%E0%A4%82/ar-AA2kp7DE",
+    "outlet": "ThePrint हिंदी on MSN",
+    "lang": "hi",
+    "published": "2026-12-27T01:19:27Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-27T07:38:06Z",
+  "ingested": "2026-12-27T07:38:06Z"
+ },
+ {
   "id": "x-2dd7fb8e5591f8e6",
   "title": "Woman Trapped, Extricated After Christmas Morning Crash in St. Petersburg",
   "summary": "St. Petersburg crews freed a trapped woman from a wrecked car early Christmas morning. Police are still untangling what happened.",
@@ -1132,6 +1272,99 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-26T23:12:47Z"
+ },
+ {
+  "id": "t-317",
+  "title": "One person killed in a traffic accident in a tunnel on the A-7 in Málaga",
+  "title_original": "Un fallecido en un accidente de tráfico en un túnel de la A-7 en Málaga",
+  "url": "https://www.msn.com/es-es/noticias/otras/sucesos-fallece-un-hombre-en-un-accidente-de-tr%C3%A1fico-en-el-t%C3%BAnel-del-cerrado-de-calder%C3%B3n-en-la-autov%C3%ADa-a-7/ar-AA2kpqII",
+  "date": "2026-12-26T12:15:00Z",
+  "last_update": "2026-12-27T01:18:00Z",
+  "country": "Spain",
+  "tunnel": "Túnel Cerrado",
+  "types": [
+   "crash"
+  ],
+  "dead": 1,
+  "lang": "es",
+  "sources": [
+   {
+    "title": "News.- Man dies in a traffic accident in the Cerrado de Calderón tunnel on the A-7 highway",
+    "title_original": "Sucesos.- Fallece un hombre en un accidente de tráfico en el túnel del Cerrado de Calderón en la autovía A-7",
+    "url": "https://www.msn.com/es-es/noticias/otras/sucesos-fallece-un-hombre-en-un-accidente-de-tr%C3%A1fico-en-el-t%C3%BAnel-del-cerrado-de-calder%C3%B3n-en-la-autov%C3%ADa-a-7/ar-AA2kpqII",
+    "outlet": "Europa Press on MSN",
+    "lang": "es",
+    "published": "2026-12-26T12:15:00Z"
+   },
+   {
+    "title": "Man dies in traffic accident in the Cerrado de Calderón tunnel in Málaga",
+    "title_original": "Muere un hombre en accidente de tráfico en el túnel del Cerrado de Calderón en Mñ",
+    "url": "https://www.andaluciainformacion.es/malaga/malaga-sucesos/andalucia-malaga-sucesos-fallece-hombre-accidente-trafico-tunel-cerrado-calderon-autovia-7/202612271044283575603.html",
+    "outlet": "Andalucía Información",
+    "lang": "es",
+    "published": "2026-12-26T12:44:00Z"
+   },
+   {
+    "title": "One person killed in a serious traffic accident at the entrance to the Cerrado de Calderón tunnel in Málaga",
+    "title_original": "Un fallecido en un grave accidente de tráfico en la entrada del túnel de Cerrado de Calderón de Málaga",
+    "url": "https://www.diariosur.es/sucesos/fallecido-grave-accidente-trafico-entrada-tunel-cerrado-20261226220347-nt.html",
+    "outlet": "Diario Sur",
+    "lang": "es",
+    "published": "2026-12-26T13:03:00Z"
+   },
+   {
+    "title": "Man dies in a collision between two vehicles on the A-7 at the entrance to the Cerrado de Calderón tunnel",
+    "title_original": "Un hombre fallece en un accidente entre dos vehículos en la A-7 a la entrada del túnel de Cerrado de Calderón",
+    "url": "https://www.axarquiaplus.es/un-hombre-fallece-en-un-accidente-entre-dos-vehiculos-en-la-a-7-a-la-entrada-del-tunel-de-cerrado-de-calderon/",
+    "outlet": "AxarquiaPlus",
+    "lang": "es",
+    "published": "2026-12-26T13:17:00Z"
+   },
+   {
+    "title": "One person killed in a traffic accident in the Cerrado de Calderón tunnel in the city of Málaga",
+    "title_original": "Un muerto en un accidente de tráfico en el túnel de Cerrado de Calderón, en Málaga capital",
+    "url": "https://www.malagahoy.es/malaga/muerto-accidente-trafico-tunel-cerrado-calderon-malaga-capital_0_2008823175.html",
+    "outlet": "Málaga Hoy",
+    "lang": "es",
+    "published": "2026-12-26T13:39:00Z"
+   },
+   {
+    "title": "A man dies after being hit by a car following an accident in an A-7 tunnel in Málaga",
+    "title_original": "Un hombre muere atropellado tras sufrir un accidente en un túnel de la A-7 en Málaga",
+    "url": "https://www.msn.com/es-es/noticias/otras/un-hombre-muere-atropellado-tras-sufrir-un-accidente-en-un-t%C3%BAnel-de-la-a-7-en-m%C3%A1laga/ar-AA2ko8kX",
+    "outlet": "20 minutos on MSN",
+    "lang": "es",
+    "published": "2026-12-26T14:18:39Z"
+   },
+   {
+    "title": "One person killed in a traffic accident in a tunnel on the A-7 in Málaga",
+    "title_original": "Un fallecido en un accidente de tráfico en un túnel de la A-7 en Málaga",
+    "url": "https://www.diariodecadiz.es/andalucia/fallecido-accidente-trafico-tunel-malaga_0_2008825530.html",
+    "outlet": "Diario de Cádiz",
+    "lang": "es",
+    "published": "2026-12-27T01:14:00Z"
+   },
+   {
+    "title": "Man dies in a traffic accident in the Cerrado de Calderón tunnel on the A-7 highway",
+    "title_original": "Fallece un hombre en un accidente de tráfico en el túnel del Cerrado de Calderón en la autovía A-7",
+    "url": "https://www.teleprensa.com/andalucia/malaga/fallece-hombre-accidente-trafico-tunel-cerrado-calderon-autovia-7/202612270917262589121.html",
+    "outlet": "Teleprensa",
+    "lang": "es",
+    "published": "2026-12-27T01:16:00Z"
+   },
+   {
+    "title": "One person killed in a traffic accident in the Cerrado de Calderón tunnel on the A-7 highway in Málaga",
+    "title_original": "Un fallecido en un accidente de tráfico en el túnel del Cerrado de Calderón en la autovía A-7 en Málaga",
+    "url": "https://www.azcostadelsol.com/ciudad-de-malaga/un-fallecido-en-un-accidente-de-trafico-en-el-tunel-del-cerrado-de-calderon-en-la-autovia-a-7-en-malaga/",
+    "outlet": "AZ Costa del Sol",
+    "lang": "es",
+    "published": "2026-12-27T01:18:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-26T22:14:38Z",
+  "ingested": "2026-12-26T22:14:38Z"
  },
  {
   "id": "e-418",
@@ -1863,11 +2096,11 @@
  },
  {
   "id": "t-309",
-  "title": "Accident and fire near the Genpei Tunnel on National Route 8, resulting in a complete road closure. Oyabe, Anrakuji.",
-  "title_original": "国道8号源平トンネル付近で事故、出火 全面通行止め 小矢部・安楽寺",
+  "title": "Accident at the Toyama Prefecture border, Route 8 closed near the entrance to the Genpei Tunnel",
+  "title_original": "富山県境で事故、8号通行止め 源平トンネル口付近",
   "url": "https://www.hokkoku.co.jp/articles/-/2334045",
   "date": "2026-12-25T23:01:00Z",
-  "last_update": "2026-12-25T23:01:00Z",
+  "last_update": "2026-12-26T21:00:00Z",
   "country": "Japan",
   "tunnel": "Genpei Tunnel",
   "types": [
@@ -1883,6 +2116,14 @@
     "outlet": "北國新聞",
     "lang": "ja",
     "published": "2026-12-25T23:01:00Z"
+   },
+   {
+    "title": "Accident at the Toyama Prefecture border, Route 8 closed near the entrance to the Genpei Tunnel",
+    "title_original": "富山県境で事故、8号通行止め 源平トンネル口付近",
+    "url": "https://www.hokkoku.co.jp/articles/-/2334329",
+    "outlet": "北國新聞",
+    "lang": "ja",
+    "published": "2026-12-26T21:00:00Z"
    }
   ],
   "feed": "tunnel",
@@ -15758,7 +15999,7 @@
   "title_original": "सूडान की अल-वहश सोना खदान में सुरंग ढही, 43 मजदूरों की मौत; 47 घायल",
   "url": "https://peoplesupdate.com/sudan-gold-mine-accident-202136",
   "date": "2026-12-20T22:33:00Z",
-  "last_update": "2026-12-26T22:01:01Z",
+  "last_update": "2026-12-27T00:56:00Z",
   "country": "India",
   "types": [
    "fire",
@@ -15971,6 +16212,14 @@
     "outlet": "The Statesman on MSN",
     "lang": "en",
     "published": "2026-12-26T22:01:01Z"
+   },
+   {
+    "title": "SUV caught fire inside a tunnel on the Mandi-Manali Highway; youths jumped out...",
+    "title_original": "मंडी-मनाली हाईवे पर सुरंग के अंदर धू-धू कर जली SUV; युवकों ने कूदकर ...",
+    "url": "https://himachaldastak.com/mandi-manali-highway-car-fire-bindrabani-tunnel-youths-escape/",
+    "outlet": "himachaldastak",
+    "lang": "hi",
+    "published": "2026-12-27T00:56:00Z"
    }
   ],
   "feed": "tunnel",
@@ -25941,7 +26190,7 @@
   "title": "Snakeheads in flooded tunnel puddles",
   "url": "https://www.msn.com/en-in/news/other/tunnel-experts-warn-of-2nd-blast-at-asansol-mine-cite-damaged-ventilation-system-fire-hazard/ar-AA2jMyIw",
   "date": "2026-12-17T07:05:25Z",
-  "last_update": "2026-12-26T21:28:19Z",
+  "last_update": "2026-12-27T01:34:00Z",
   "country": "United States",
   "types": [
    "fire",
@@ -26056,6 +26305,14 @@
     "outlet": "The Tribune on MSN",
     "lang": "en",
     "published": "2026-12-26T21:28:19Z"
+   },
+   {
+    "title": "Man dies after being hit by vehicle in Malaga motorway tunnel",
+    "title_original": "Man dies after being hit by vehicle in Malaga motorway tunnel",
+    "url": "https://www.surinenglish.com/malaga/malaga-city/person-died-after-20261227000500-nt.html",
+    "outlet": "SUR in English",
+    "lang": "en",
+    "published": "2026-12-27T01:34:00Z"
    }
   ],
   "feed": "tunnel",
@@ -33314,7 +33571,7 @@
   "title_original": "隧道火灾联合应急演练",
   "url": "https://www.sohu.com/a/1114989283_122475294",
   "date": "2026-12-14T13:15:00Z",
-  "last_update": "2026-12-25T16:07:00Z",
+  "last_update": "2026-12-27T01:08:00Z",
   "country": "Taiwan",
   "tunnel": "Fenghuangling Tunnel",
   "types": [
@@ -33501,6 +33758,14 @@
     "outlet": "腾讯网",
     "lang": "zh",
     "published": "2026-12-25T16:07:00Z"
+   },
+   {
+    "title": "Man returns to accident tunnel for rescue. A car accident occurred at the tunnel exit. He was stopped beforehand. The man is out of danger...",
+    "title_original": "男子折返事故隧道救援 隧道出口发生车祸 他被人提前拦下 男子脱险 ...",
+    "url": "https://v.qq.com/x/page/w1428gu1f9h.html",
+    "outlet": "腾讯视频",
+    "lang": "zh",
+    "published": "2026-12-27T01:08:00Z"
    }
   ],
   "feed": "tunnel",
