@@ -16604,6 +16604,37 @@
   "ingested": "2026-12-21T10:33:57Z"
  },
  {
+  "id": "x-ffdc7a670abee79c",
+  "title": "Driver extricated after serious rollover crash on Route 8 in Shelton",
+  "summary": "Driver extricated after serious rollover crash on Route 8 in Shelton Greenwich Time",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTGVHNGNXdzdtTHRZUVQtaWowT19fd182SFg1UWgxTkhoVFFvTU51cHpRMGlhelBZN05CUGxOejZHYXJXZW9Fa3JKb2JCME01d20zemFzdWRYTnlzT1hFVFhpaGM1SVRoNUJHRnRlUTFiblJMNlNBVWppRDUtVkRlZFVuSmZXTFZLb29DVHZ3ZDl3RGFsb1NheWJaWW1VWGJ3eHBRbXMyazFGWWdSTUZzcWpB?oc=5",
+  "date": "2026-12-20T15:59:21Z",
+  "first_seen": "2026-12-20T15:43:40Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "lang": "en",
+  "score": 10,
+  "sources": [
+   {
+    "title": "Driver extricated after serious rollover crash on Route 8 in Shelton",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTGVHNGNXdzdtTHRZUVQtaWowT19fd182SFg1UWgxTkhoVFFvTU51cHpRMGlhelBZN05CUGxOejZHYXJXZW9Fa3JKb2JCME01d20zemFzdWRYTnlzT1hFVFhpaGM1SVRoNUJHRnRlUTFiblJMNlNBVWppRDUtVkRlZFVuSmZXTFZLb29DVHZ3ZDl3RGFsb1NheWJaWW1VWGJ3eHBRbXMyazFGWWdSTUZzcWpB?oc=5",
+    "outlet": "Greenwich Time",
+    "lang": "en",
+    "published": "2026-12-20T15:59:21Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T16:35:32Z"
+ },
+ {
   "id": "x-33ce33f58928d031",
   "title": "The Volkswagen hit a tree and fell into a ditch. Firefighters freed the stuck driver",
   "summary": "On Sunday, December 20, at 12:31, a serious road accident occurred in Nowe Trzepowo in the Stara Biała commune (Płock poviat). The passenger car hit a tree and then went off the road.",
@@ -16664,37 +16695,6 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-20T17:34:58Z"
- },
- {
-  "id": "x-ffdc7a670abee79c",
-  "title": "Driver extricated after serious rollover crash on Route 8 in Shelton",
-  "summary": "Driver extricated after serious rollover crash on Route 8 in Shelton New Haven Register",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2dmVUNZX0NrNFpsS2MzZGlvQTk5empzYUkycTRPSk1HQ0pMOVlCR3pDQno1eGh5UEhxblNQMnduLVk2TEFkbHFSZmNOQnBMOHd1V1Z4QTFtR0hNbm1QSHEzQU10UTg0TlVUT0p3anlQU1dtbXA4YmV4T0UzZTk5TlB4SzJuT3JRUzBkX3g2ZkVlVmJoZXZ5Vk02LWRtS2NLVEc2SlRqb0x4OF82aUE?oc=5",
-  "date": "2026-12-20T15:27:59Z",
-  "first_seen": "2026-12-20T15:43:40Z",
-  "country": "United States",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "extricate",
-   "extricated"
-  ],
-  "lang": "en",
-  "score": 11,
-  "sources": [
-   {
-    "title": "Driver extricated after serious rollover crash on Route 8 in Shelton",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2dmVUNZX0NrNFpsS2MzZGlvQTk5empzYUkycTRPSk1HQ0pMOVlCR3pDQno1eGh5UEhxblNQMnduLVk2TEFkbHFSZmNOQnBMOHd1V1Z4QTFtR0hNbm1QSHEzQU10UTg0TlVUT0p3anlQU1dtbXA4YmV4T0UzZTk5TlB4SzJuT3JRUzBkX3g2ZkVlVmJoZXZ5Vk02LWRtS2NLVEc2SlRqb0x4OF82aUE?oc=5",
-    "outlet": "New Haven Register",
-    "lang": "en",
-    "published": "2026-12-20T15:27:59Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-20T16:35:32Z"
  },
  {
   "id": "x-c3d867815e704fcd",
