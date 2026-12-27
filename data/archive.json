@@ -1144,6 +1144,34 @@
   "ingested": "2026-12-27T09:18:46Z"
  },
  {
+  "id": "t-332",
+  "title": "Car and bicycle collide in prefectural road tunnel, one person killed/Wakayama",
+  "title_original": "県道トンネルで、車と自転車が衝突、1人死亡／和歌山",
+  "url": "https://news.wbs.co.jp/222782",
+  "date": "2026-12-26T16:00:00Z",
+  "last_update": "2026-12-26T16:00:00Z",
+  "country": "Japan",
+  "types": [
+   "crash"
+  ],
+  "dead": 1,
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "Car and bicycle collide in prefectural road tunnel, one person killed/Wakayama",
+    "title_original": "県道トンネルで、車と自転車が衝突、1人死亡／和歌山",
+    "url": "https://news.wbs.co.jp/222782",
+    "outlet": "news.wbs",
+    "lang": "ja",
+    "published": "2026-12-26T16:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-27T16:16:05Z",
+  "ingested": "2026-12-27T16:16:05Z"
+ },
+ {
   "id": "t-323",
   "title": "Motorcyclist turns part-time traffic marshal after van skids and crashes near Woodsville Tunnel",
   "url": "https://www.asiaone.com/singapore/woodsville-tunnel-van-accident-motorcycle-traffic-marshal",
@@ -1533,7 +1561,7 @@
   "title_original": "삼척 월천터널 인근서 탱크로리 추돌…20대 운전자 숨져",
   "url": "https://news.jkn.co.kr/post/1199836",
   "date": "2026-12-26T13:00:00Z",
-  "last_update": "2026-12-26T13:00:00Z",
+  "last_update": "2026-12-26T19:59:00Z",
   "country": "South Korea",
   "tunnel": "Samcheok Wolcheon Tunnel",
   "types": [
@@ -1549,6 +1577,14 @@
     "outlet": "재경일보",
     "lang": "ko",
     "published": "2026-12-26T13:00:00Z"
+   },
+   {
+    "title": "A stopped car after an accident near the Samcheok Wolcheon Tunnel was hit by a tanker truck... A person in their 20s died.",
+    "title_original": "삼척 월천터널 인근 사고 후 정차 승용차, 탱크로리에 들이받혀...20대 숨져",
+    "url": "https://www.kado.net/news/articleView.html?idxno=2093865",
+    "outlet": "강원도민일보",
+    "lang": "ko",
+    "published": "2026-12-26T19:59:00Z"
    }
   ],
   "feed": "tunnel",
@@ -2606,6 +2642,14 @@
     "url": "https://news.jkn.co.kr/editions/spanish/post/1200965",
     "outlet": "JKN News",
     "lang": "es",
+    "published": "2026-12-26T22:41:00Z"
+   },
+   {
+    "title": "Car fire in the Banggok Tunnel in Jangsu... extinguished in 15 minutes",
+    "title_original": "Incendie d'une voiture dans le tunnel de Banggok à Jangsu... éteint en 15 minutes",
+    "url": "https://news.jkn.co.kr/editions/french/post/1200966",
+    "outlet": "JKN News",
+    "lang": "fr",
     "published": "2026-12-26T22:41:00Z"
    }
   ],
@@ -9550,6 +9594,36 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-23T01:46:34Z",
   "ingested": "2026-12-23T01:46:34Z"
+ },
+ {
+  "id": "x-9111b75b5952a6ca",
+  "title": "The bus collided with a truck. The driver was trapped in the vehicle",
+  "summary": "The bus collided with a truck. The driver was stuck in the TVP Info vehicle",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSk50MGJSV1lXbmhHQTBrYVBnOWFqaVFVb3lwV2Y4Z3djMWJuV290X1l1amRvd09EbXJrSkFDU2YzUzNhZzBvSDAta1REemVDZHJDWkhYVVdJT0FHclJaZjR6QWFhV0ZNdVZVMTBZWElvM1lQcFdBclg4T3FGVEMxNTQwZVlFZTM2b0Ftd0s4eXhYdXREUkhN?oc=5",
+  "date": "2026-12-22T14:29:00Z",
+  "first_seen": "2026-12-27T15:40:47Z",
+  "country": "Poland",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "zakleszcz"
+  ],
+  "lang": "pl",
+  "score": 7,
+  "sources": [
+   {
+    "title": "The bus collided with a truck. The driver was trapped in the vehicle",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSk50MGJSV1lXbmhHQTBrYVBnOWFqaVFVb3lwV2Y4Z3djMWJuV290X1l1amRvd09EbXJrSkFDU2YzUzNhZzBvSDAta1REemVDZHJDWkhYVVdJT0FHclJaZjR6QWFhV0ZNdVZVMTBZWElvM1lQcFdBclg4T3FGVEMxNTQwZVlFZTM2b0Ftd0s4eXhYdXREUkhN?oc=5",
+    "outlet": "TVP Info",
+    "lang": "pl",
+    "published": "2026-12-22T14:29:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-27T16:16:05Z"
  },
  {
   "id": "e-389",
