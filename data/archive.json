@@ -1746,6 +1746,39 @@
   "ingested": "2026-12-26T15:14:50Z"
  },
  {
+  "id": "x-fcc8cd4922444dcf",
+  "title": "Driver extricated from overturned vehicle after early morning crash in Menifee",
+  "summary": "A driver was extricated from an overturned vehicle and hospitalized with injuries of unknown severity following a two-vehicle collision early Saturday morning.Cal Fire crews responded around 2 a.m. Dec. 19 to reports of a traffic collision with a person trapped.Upon arrival, firefighters fou",
+  "url": "https://myvalleynews.com/blog/2026/12/25/driver-extricated-from-overturned-vehicle-after-early-morning-crash-in-menifee-2/",
+  "date": "2026-12-25T17:04:00Z",
+  "first_seen": "2026-12-20T19:44:10Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "extricated",
+   "fire crews"
+  ],
+  "lang": "en",
+  "score": 13,
+  "sources": [
+   {
+    "title": "Driver extricated from overturned vehicle after early morning crash in Menifee",
+    "url": "https://myvalleynews.com/blog/2026/12/25/driver-extricated-from-overturned-vehicle-after-early-morning-crash-in-menifee-2/",
+    "outlet": "Valley News",
+    "lang": "en",
+    "published": "2026-12-25T17:04:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-20T19:44:39Z",
+  "image": "https://myvalleynews.com/wp-content/uploads/2026/12/12-25-26-Driver-extricated-from-overturned-vehicle-RC.jpeg"
+ },
+ {
   "id": "t-306",
   "title": "Four-Vehicle and Six-Vehicle Collisions Occur Sequentially in Seongnam's Yeosu Tunnel, Leaving Four Injured",
   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910463",
@@ -16989,38 +17022,6 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-20T22:23:31Z",
   "ingested": "2026-12-20T22:23:31Z"
- },
- {
-  "id": "x-fcc8cd4922444dcf",
-  "title": "Driver extricated from overturned vehicle after early morning crash in Menifee",
-  "summary": "A driver was extricated from an overturned vehicle and hospitalized with injuries of unknown severity following a two-vehicle collision early Saturday morning. Cal Fire crews responded around 2 a.m.",
-  "url": "https://myvalleynews.com/blog/2026/12/20/driver-extricated-from-overturned-vehicle-after-early-morning-crash-in-menifee/",
-  "date": "2026-12-20T11:38:00Z",
-  "first_seen": "2026-12-20T19:44:10Z",
-  "country": "Canada",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "extricate",
-   "extricated",
-   "fire crews"
-  ],
-  "lang": "en",
-  "score": 13,
-  "sources": [
-   {
-    "title": "Driver extricated from overturned vehicle after early morning crash in Menifee",
-    "url": "https://myvalleynews.com/blog/2026/12/20/driver-extricated-from-overturned-vehicle-after-early-morning-crash-in-menifee/",
-    "outlet": "Valley News",
-    "lang": "en",
-    "published": "2026-12-20T11:38:00Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-20T19:44:39Z"
  },
  {
   "id": "x-4f27d3d716efc995",
