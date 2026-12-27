@@ -48,13 +48,14 @@
     "title": "Crews rescue driver trapped in car after crash in Ross Co.",
     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPSVhvNEVsY2JkSnM3QWdGRUtsYktwa3NEMmRndDF2eWh4Zmc3T2ZxbmpvNTVHMU5SZzRZWVFDdHZ1NTNLZ3dJa3FaMWhjMTBTUTQ0UXk0YWg0bTM4d0h4WklvTUtOanlXd3pVajUweVJsblRZTzg5OWdVelpySFNwSjcwRDFtOWF5X2xDRE5QVjBHbnhBSndNemFZQVpvcUx3VlJDdDYzbjNNMWhINUJPMEh1NVZUaU0xSlVXUEk5Sk80SWFGMVQ5NUU4MFBkMTN0NWZtbHFXVHJkSGdBcW90eTNRSHdHUTN3eG1kb1BFdTJSZFFmblRoYjhXTHgyS1kzNUJLUmNTUHRPMGRwcWM0?oc=5",
     "outlet": "Fox 28",
-    "lang": null,
+    "lang": "en",
     "published": "2026-12-27T16:03:13Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-27T20:12:16Z"
+  "ingested": "2026-12-27T20:12:16Z",
+  "lang": "en"
  },
  {
   "id": "e-445",
@@ -117,8 +118,8 @@
  },
  {
   "id": "x-8ce69b9dff79718f",
-  "title": "Condutora sofre ferimentos graves após embater com viatura contra parede na Marinheira",
-  "summary": "Mulher de 49 anos ficou encarcerada no interior do automóvel, após uma colisão na Rua da Marinheira, no Estreito de Câmara de Lobos. A vítima sofreu vários ferimentos, um deles muito grave na cabeça e foi transportada para o hospital.",
+  "title": "Driver suffers serious injuries after crashing car into wall in Marinheira",
+  "summary": "A 49-year-old woman was trapped inside the car after a collision on Rua da Marinheira, in Estreito de Câmara de Lobos. The victim suffered several injuries, one of them very serious to the head, and was transported to the hospital.",
   "url": "https://www.jm-madeira.pt/not%C3%ADcias/in-cio/30012069/condutora-sofre-ferimentos-graves-apos-embater-com-viatura-contra-parede-na-marinheira.html",
   "date": "2026-12-27T10:54:00Z",
   "first_seen": "2026-12-27T19:43:36Z",
@@ -134,16 +135,17 @@
   "score": 7,
   "sources": [
    {
-    "title": "Condutora sofre ferimentos graves após embater com viatura contra parede na Marinheira",
+    "title": "Driver suffers serious injuries after crashing car into wall in Marinheira",
     "url": "https://www.jm-madeira.pt/not%C3%ADcias/in-cio/30012069/condutora-sofre-ferimentos-graves-apos-embater-com-viatura-contra-parede-na-marinheira.html",
     "outlet": "JM Madeira",
-    "lang": null,
+    "lang": "pt",
     "published": "2026-12-27T10:54:00Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-27T20:12:16Z"
+  "ingested": "2026-12-27T20:12:16Z",
+  "lang": "pt"
  },
  {
   "id": "x-91433abfacd26075",
