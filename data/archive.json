@@ -185,8 +185,8 @@
  },
  {
   "id": "x-8a0b861f19ac9204",
-  "title": "Horror-Unfall mit jungem Rollerfahrer: Im dichten Neben zählt für die Feuerwehr jede Minute",
-  "summary": "Ein junger Rollerfahrer ist bei einem Verkehrsunfall am Samstagabend unter einem Auto eingeklemmt und schwer verletzt worden.",
+  "title": "Horror accident involving a young scooter driver: Every minute counts for the fire department in the dense neighborhood",
+  "summary": "A young scooter driver was trapped under a car and seriously injured in a traffic accident on Saturday evening.",
   "url": "https://www.msn.com/de-ch/nachrichten/other/horror-unfall-mit-jungem-rollerfahrer-im-dichten-neben-z%C3%A4hlt-f%C3%BCr-die-feuerwehr-jede-minute/ar-AA2knbY2",
   "date": "2026-12-26T23:35:00Z",
   "first_seen": "2026-12-27T07:57:53Z",
@@ -202,16 +202,17 @@
   "score": 9,
   "sources": [
    {
-    "title": "Horror-Unfall mit jungem Rollerfahrer: Im dichten Neben zählt für die Feuerwehr jede Minute",
+    "title": "Horror accident involving a young scooter driver: Every minute counts for the fire department in the dense neighborhood",
     "url": "https://www.msn.com/de-ch/nachrichten/other/horror-unfall-mit-jungem-rollerfahrer-im-dichten-neben-z%C3%A4hlt-f%C3%BCr-die-feuerwehr-jede-minute/ar-AA2knbY2",
     "outlet": "Schwäbische Zeitung on MSN",
-    "lang": null,
+    "lang": "de",
     "published": "2026-12-26T23:35:00Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-27T08:26:22Z"
+  "ingested": "2026-12-27T08:26:22Z",
+  "lang": "de"
  },
  {
   "id": "e-423",
@@ -481,6 +482,38 @@
   "ingested": "2026-12-26T18:12:23Z"
  },
  {
+  "id": "x-8198fec5dba3c13b",
+  "title": "Firefighters free person trapped in car after crash at Livadia motorway exit",
+  "summary": "Firefighters freed a person trapped in a car following a crash at the Livadia exit of the Larnaca–Famagusta motorway on Saturday evening. The Fire Service said it received the emergency call at 7.26 ...",
+  "url": "https://en.philenews.com/local/livadia-motorway-exit-crash-firefighters-rescue-person/",
+  "date": "2026-12-26T17:08:00Z",
+  "first_seen": "2026-12-27T08:49:48Z",
+  "country": "Australia",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "image": "https://en.philenews.com/wp-content/uploads/2024/07/Cyprus-Delays-Decision-on-National-Ambulance-Authority-Amidst-Mounting-Concerns.jpg",
+  "lang": "en",
+  "score": 11,
+  "sources": [
+   {
+    "title": "Firefighters free person trapped in car after crash at Livadia motorway exit",
+    "url": "https://en.philenews.com/local/livadia-motorway-exit-crash-firefighters-rescue-person/",
+    "outlet": "en.philenews",
+    "lang": "en",
+    "published": "2026-12-26T17:08:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-27T09:18:46Z"
+ },
+ {
   "id": "x-b28952d0be9d0e1b",
   "title": "Firefighters rescue two injured people trapped in a car after an accident in Sarrión",
   "summary": "Firefighters rescue two injured people trapped in a car after an accident in Sarrión Heraldo de Aragón",
@@ -542,6 +575,37 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-26T19:21:45Z"
+ },
+ {
+  "id": "x-f668a9ec831e81ea",
+  "title": "Larnaca: firefighters free person trapped after car leaves motorway at Livadia",
+  "summary": "Larnaca: firefighters free person trapped after car leaves motorway at Livadia. A private vehicle ended up in roadside bushes on Saturday evening at the Livadia exit towards Famagusta, and one person ...",
+  "url": "https://www.kiprinform.com/en/news/larnaca-firefighters-free-person-trapped-after-car-leaves-motorway-at-livadia/",
+  "date": "2026-12-26T16:00:00Z",
+  "first_seen": "2026-12-27T08:49:48Z",
+  "country": "Australia",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Larnaca: firefighters free person trapped after car leaves motorway at Livadia",
+    "url": "https://www.kiprinform.com/en/news/larnaca-firefighters-free-person-trapped-after-car-leaves-motorway-at-livadia/",
+    "outlet": "kiprinform",
+    "lang": "en",
+    "published": "2026-12-26T16:00:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-27T09:18:46Z"
  },
  {
   "id": "t-323",
