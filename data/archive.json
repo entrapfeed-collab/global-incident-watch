@@ -1487,15 +1487,16 @@
  },
  {
   "id": "t-310",
-  "title": "Car fire in Banggok Tunnel on the Iksan-Jangsu Expressway… No casualties",
-  "title_original": "익산장수고속도로 방곡터널 승용차 화재…인명피해 없어",
+  "title": "Vehicle fire in Banggok Tunnel on the Iksan-Jangsu Expressway… Traffic was temporarily congested",
+  "title_original": "익산장수고속도로 방곡터널서 차량 화재…한때 정체",
   "url": "https://www.fnnews.com/news/202612262107392811",
   "date": "2026-12-25T23:07:00Z",
-  "last_update": "2026-12-26T00:16:00Z",
+  "last_update": "2026-12-26T09:16:00Z",
   "country": "South Korea",
   "tunnel": "Banggok Tunnel",
   "types": [
-   "fire"
+   "fire",
+   "crash"
   ],
   "lang": "ko",
   "sources": [
@@ -1514,6 +1515,14 @@
     "outlet": "전북일보",
     "lang": "ko",
     "published": "2026-12-26T00:16:00Z"
+   },
+   {
+    "title": "Vehicle fire in Banggok Tunnel on the Iksan-Jangsu Expressway… Traffic was temporarily congested",
+    "title_original": "익산장수고속도로 방곡터널서 차량 화재…한때 정체",
+    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748837",
+    "outlet": "KBS 뉴스",
+    "lang": "ko",
+    "published": "2026-12-26T09:16:00Z"
    }
   ],
   "feed": "tunnel",
@@ -15376,7 +15385,7 @@
   "title_original": "सूडान की अल-वहश सोना खदान में सुरंग ढही, 43 मजदूरों की मौत; 47 घायल",
   "url": "https://peoplesupdate.com/sudan-gold-mine-accident-202136",
   "date": "2026-12-20T22:33:00Z",
-  "last_update": "2026-12-26T00:59:00Z",
+  "last_update": "2026-12-26T18:10:00Z",
   "country": "India",
   "types": [
    "fire",
@@ -15533,6 +15542,22 @@
     "outlet": "The Indian Express",
     "lang": "en",
     "published": "2026-12-26T00:59:00Z"
+   },
+   {
+    "title": "Fire breaks out inside a tunnel in a Fortuner going to Manali, 5 youths from Aligarh...",
+    "title_original": "मनाली जा रही फार्च्यूनर में सुरंग के अंदर लगी आग, अलीगढ़ के 5 युवकों ...",
+    "url": "https://www.jagran.com/himachal-pradesh/shimla-manali-malori-tunnel-fortuner-car-fire-mandi-5-youth-safe-traffic-closed-40482601.html",
+    "outlet": "दैनिक जागरण",
+    "lang": "hi",
+    "published": "2026-12-26T11:03:00Z"
+   },
+   {
+    "title": "Woman killed, bus driver injured in accident at Missing Link tunnel",
+    "title_original": "Woman killed, bus driver injured in accident at Missing Link tunnel",
+    "url": "https://www.hindustantimes.com/cities/pune-news/woman-killed-bus-driver-injured-in-accident-at-missing-link-tunnel-101798311899580.html",
+    "outlet": "Hindustan Times",
+    "lang": "en",
+    "published": "2026-12-26T18:10:00Z"
    }
   ],
   "feed": "tunnel",
