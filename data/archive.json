@@ -1,5 +1,36 @@
 [
  {
+  "id": "x-91433abfacd26075",
+  "title": "Country road closed: Serious accident near Spiesen – fire brigade frees injured driver from car",
+  "summary": "Country road closed: Serious accident near Spiesen – fire brigade frees injured driver from car Saarbrücker Zeitung",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT3diMGFQc0NKZXF6OXdYUUVlYmVNdF9xbmNmdlNjTmtJTHN0VHJvUmY5U19ZaEFxVEk3RjQ4ZlpoOHFtd3VCLVBvZkNaSldkWG9tc0pNY1NEOVN4Q1I0ckFuWk16QjFuVWlQYkVDdTVuSkl4UDlVc29VbkN1UTE4aXBLcnZGWG5Td203T0VWYTJHNUdNTXMzYzdfYVF5d0laTFR0a1lxaWdzSUtPVDdaQ0pDQzNMLWFx?oc=5",
+  "date": "2026-12-27T10:45:00Z",
+  "first_seen": "2026-12-27T11:45:25Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Country road closed: Serious accident near Spiesen – fire brigade frees injured driver from car",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT3diMGFQc0NKZXF6OXdYUUVlYmVNdF9xbmNmdlNjTmtJTHN0VHJvUmY5U19ZaEFxVEk3RjQ4ZlpoOHFtd3VCLVBvZkNaSldkWG9tc0pNY1NEOVN4Q1I0ckFuWk16QjFuVWlQYkVDdTVuSkl4UDlVc29VbkN1UTE4aXBLcnZGWG5Td203T0VWYTJHNUdNTXMzYzdfYVF5d0laTFR0a1lxaWdzSUtPVDdaQ0pDQzNMLWFx?oc=5",
+    "outlet": "Saarbrücker Zeitung",
+    "lang": "de",
+    "published": "2026-12-27T10:45:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-27T12:16:13Z"
+ },
+ {
   "id": "e-429",
   "title": "因起火風險 法國雷諾要求逾千輛電動汽車停駛",
   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PaGxVc3dwdHJFcUFKR0g1X2FlX3laeDRSclo0NVNTay1OTkVLNXVscWlQRWZlVXBjWUdfcWZIUmRjVzFjX3BYRVpMSC1PZ3FKRTFzLTRDejVZbG1yZVdzSVZB?oc=5",
@@ -123,6 +154,38 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-27T07:38:06Z",
   "ingested": "2026-12-27T07:38:06Z"
+ },
+ {
+  "id": "x-dd071c39298de650",
+  "title": "Serious accident near Spiesen",
+  "summary": "Spiesen-Elversberg. In a serious accident near Spiesen-Elversberg, a car ended up in a ditch - the driver was trapped inside. The police have initial clues as to how the accident occurred.",
+  "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-bei-spiesen-feuerwehr-befreit-verletzten-fahrer-aus-auto/ar-AA2kpNIY",
+  "date": "2026-12-27T02:46:00Z",
+  "first_seen": "2026-12-27T11:45:24Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 13,
+  "sources": [
+   {
+    "title": "Serious accident near Spiesen",
+    "url": "https://www.msn.com/de-de/nachrichten/other/schwerer-unfall-bei-spiesen-feuerwehr-befreit-verletzten-fahrer-aus-auto/ar-AA2kpNIY",
+    "outlet": "Saarbrücker Zeitung on MSN",
+    "lang": "de",
+    "published": "2026-12-27T02:46:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-27T12:16:13Z"
  },
  {
   "id": "x-5a1be61484f9f1e9",
@@ -1693,6 +1756,36 @@
   "ingested": "2026-12-26T19:21:45Z"
  },
  {
+  "id": "x-5dff11a8ef3168e2",
+  "title": "Vehicle crash with people trapped at N 72nd and Congress, Milwaukee WI",
+  "summary": "Vehicle crash with people trapped at N 72nd and Congress, Milwaukee WI NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcm9URGJWMjFocHozd2JoTkVzaVdvRkJFQmpYLVJLajFWSjRRRXUybzI2RmFreDQ4N3dxYzhOMGZ2Yk91UFBTcVdFZ21aNmg2VG5DUVdJc09id21YZTlQM2ZKNzNXeG5SeFFPcjJ3MGJKc05aT1pDaUszQXJaSHZVeXVLT3FpVWYzZFJ6bzRCSVpGY3dCQTRsNVJmUDRCZVJfTnc0MWFiWEI0NUZ0R1FNOHpQc0dwVWxlbW0xUF9lMG1XMFQ5LVE?oc=5",
+  "date": "2026-12-26T04:30:35Z",
+  "first_seen": "2026-12-27T11:45:20Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Vehicle crash with people trapped at N 72nd and Congress, Milwaukee WI",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcm9URGJWMjFocHozd2JoTkVzaVdvRkJFQmpYLVJLajFWSjRRRXUybzI2RmFreDQ4N3dxYzhOMGZ2Yk91UFBTcVdFZ21aNmg2VG5DUVdJc09id21YZTlQM2ZKNzNXeG5SeFFPcjJ3MGJKc05aT1pDaUszQXJaSHZVeXVLT3FpVWYzZFJ6bzRCSVpGY3dCQTRsNVJmUDRCZVJfTnc0MWFiWEI0NUZ0R1FNOHpQc0dwVWxlbW0xUF9lMG1XMFQ5LVE?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-26T04:30:35Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-27T12:16:13Z"
+ },
+ {
   "id": "t-311",
   "title": "ANAS awards the contract for the widening of the Colle di Tenda Tunnel; a €109.4 million contract to the consortium led by Amplia",
   "title_original": "Anas aggiudica l'allargamento del Tunnel del Colle di Tenda; appalto da €109,4 milioni al gruppo guidato da Amplia",
@@ -1719,6 +1812,36 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-26T13:28:49Z",
   "ingested": "2026-12-26T13:28:49Z"
+ },
+ {
+  "id": "x-d4a120fdb44aee0c",
+  "title": "Two-vehicle crash with one person trapped in Waldorf, Waldorf MD",
+  "summary": "Two-vehicle crash with one person trapped in Waldorf, Waldorf MD NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSktDQ2s2dmkwTXB6UXFYdklvR2JoTDBlWGlwcUpjV05vOVZyZVRpNlVYSEIwUmphZHBiaHR3cXJMU0NLcmk4ZVJpblo1Q0xDX3J1UlgtYzRYQVZXUkdWeWtwc3RNVlBsdzhqeXFkdWhJNnU1Um9Ta0VxSU1IbjJtajNKVDdyQmU4T3lEaUhMTUEtYXo3c2I0SWRGb3BtYVR1T0xiYldubkR1eVRYQU00UUJKQnNLazBQZ2FtSzRn?oc=5",
+  "date": "2026-12-26T02:43:28Z",
+  "first_seen": "2026-12-27T11:45:20Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Two-vehicle crash with one person trapped in Waldorf, Waldorf MD",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSktDQ2s2dmkwTXB6UXFYdklvR2JoTDBlWGlwcUpjV05vOVZyZVRpNlVYSEIwUmphZHBiaHR3cXJMU0NLcmk4ZVJpblo1Q0xDX3J1UlgtYzRYQVZXUkdWeWtwc3RNVlBsdzhqeXFkdWhJNnU1Um9Ta0VxSU1IbjJtajNKVDdyQmU4T3lEaUhMTUEtYXo3c2I0SWRGb3BtYVR1T0xiYldubkR1eVRYQU00UUJKQnNLazBQZ2FtSzRn?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-26T02:43:28Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-27T12:16:13Z"
  },
  {
   "id": "e-420",
@@ -3955,6 +4078,36 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-24T19:28:14Z",
   "ingested": "2026-12-24T19:28:14Z"
+ },
+ {
+  "id": "x-548a2fbb55665521",
+  "title": "Vehicle crash with person trapped on Bethlehem Pike, Coopersburg PA",
+  "summary": "Vehicle crash with person trapped on Bethlehem Pike, Coopersburg PA NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOUx1T09RaGY0SmEzZGpMcW9sS05ZcmZIS1FST1FhWFFlTnowTEpnekNRNFExZU5aMkN0aGlMZEdRc2lWOTNSazJjdmxTUjlzbUhNTWN2SG11Q29Rc3BKaW9GS0ZaWU9PUHU4Y1dJZDJaZ1B3YW5wMHFmdDE3YS1qdE5kRFF1MFNvR2VGR25id3RldEw0ZGNfdkhpbHJZX2FqXzJtZWxNaFBqRERXelVYYlpzM05pVXJEWVA1UWh3c2E?oc=5",
+  "date": "2026-12-24T17:44:30Z",
+  "first_seen": "2026-12-27T11:45:20Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Vehicle crash with person trapped on Bethlehem Pike, Coopersburg PA",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOUx1T09RaGY0SmEzZGpMcW9sS05ZcmZIS1FST1FhWFFlTnowTEpnekNRNFExZU5aMkN0aGlMZEdRc2lWOTNSazJjdmxTUjlzbUhNTWN2SG11Q29Rc3BKaW9GS0ZaWU9PUHU4Y1dJZDJaZ1B3YW5wMHFmdDE3YS1qdE5kRFF1MFNvR2VGR25id3RldEw0ZGNfdkhpbHJZX2FqXzJtZWxNaFBqRERXelVYYlpzM05pVXJEWVA1UWh3c2E?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-24T17:44:30Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-27T12:16:13Z"
  },
  {
   "id": "x-9cf937b5cca7cf64",
