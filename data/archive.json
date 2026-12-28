@@ -1,5 +1,36 @@
 [
  {
+  "id": "x-46522daf20e1cf06",
+  "title": "Firefighters rescue truck driver trapped in vehicle after accident on BR-163",
+  "summary": "Firefighters rescue truck driver trapped in vehicle after accident on BR-163 passaalimpomt.com.br",
+  "url": "https://nx1.com.br/2026/12/28/corpo-de-bombeiros-resgata-motorista-de-caminhao-preso-as-ferragens-de-veiculo-apos-acidente-na-br-163/",
+  "date": "2026-12-28T15:37:01Z",
+  "first_seen": "2026-12-28T15:55:15Z",
+  "country": "Brazil",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "bombeiros",
+   "preso às ferragens"
+  ],
+  "lang": "pt",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Firefighters rescue truck driver trapped in vehicle after accident on BR-163",
+    "url": "https://nx1.com.br/2026/12/28/corpo-de-bombeiros-resgata-motorista-de-caminhao-preso-as-ferragens-de-veiculo-apos-acidente-na-br-163/",
+    "outlet": "passandoalimpomt.com.br",
+    "lang": "pt",
+    "published": "2026-12-28T15:37:01Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T16:32:00Z"
+ },
+ {
   "id": "x-b50eef7cdb189dc6",
   "title": "Jerome Idaho Crash: Person Extricated, Airlifted Sunday",
   "summary": "Jerome Idaho Crash: Person Extricated, Airlifted Sunday Hoodline",
@@ -527,7 +558,7 @@
   "title_original": "札樽道・張碓トンネルで80代女性運転の車が追突事故、30代〜90代の ...",
   "url": "https://news.yahoo.co.jp/articles/021346c323193eee5f99fecf656e0745c1499850",
   "date": "2026-12-28T01:39:00Z",
-  "last_update": "2026-12-28T01:56:00Z",
+  "last_update": "2026-12-28T05:56:22Z",
   "country": "Japan",
   "tunnel": "Sapporo-Otaru Expressway's Hariusu Tunnel",
   "types": [
@@ -550,6 +581,14 @@
     "outlet": "楽天Infoseek",
     "lang": "ja",
     "published": "2026-12-28T01:56:00Z"
+   },
+   {
+    "title": "A car driven by a woman in her 30s was involved in a rear-end collision in the Sapporo-Otaru Expressway's Hariusu Tunnel, involving people in their 30s to 80s...",
+    "title_original": "札樽道・張碓トンネルで30代女性運転の車が追突事故、30代～80代の ...",
+    "url": "https://www.msn.com/ja-jp/news/other/%E6%9C%AD%E6%A8%BD%E9%81%93-%E5%BC%B5%E7%A2%93%E3%83%88%E3%83%B3%E3%83%8D%E3%83%AB%E3%81%A730%E4%BB%A3%E5%A5%B3%E6%80%A7%E9%81%8B%E8%BB%A2%E3%81%AE%E8%BB%8A%E3%81%8C%E8%BF%BD%E7%AA%81%E4%BA%8B%E6%95%85-30%E4%BB%A3-80%E4%BB%A3%E3%81%AE%E5%A5%B3%E6%80%A74%E4%BA%BA%E8%BB%BD%E5%82%B7-%E5%88%A5%E3%81%AE%E5%8D%98%E7%8B%AC%E4%BA%8B%E6%95%85%E3%81%A7%E6%B8%8B%E6%BB%9E%E3%81%97%E3%81%9F%E8%BB%8A%E5%88%97%E3%81%AE%E4%B8%AD-%E5%8C%97%E6%B5%B7%E9%81%93%E5%B0%8F%E6%A8%BD%E5%B8%82/ar-AA2ksPJv",
+    "outlet": "TBS NEWS DIG on MSN",
+    "lang": "ja",
+    "published": "2026-12-28T05:56:22Z"
    }
   ],
   "feed": "tunnel",
@@ -879,10 +918,10 @@
  },
  {
   "id": "t-347",
-  "title": "İstanbul’da tünelde korkunç kaza! TIR’ın çarptığı taksi metrelerce sürüklendi",
+  "title": "The taxi hit by a truck in the Cebeci Tunnel was wrecked, and two people were injured.",
   "url": "https://www.iha.com.tr/istanbul-haberleri/cebeci-tunelinde-feci-kaza-biri-agir-2-kisi-yaralandi-tirin-carptigi-taksi-kagit-gibi-ezildi-1000022349",
   "date": "2026-12-27T17:42:00Z",
-  "last_update": "2026-12-28T04:47:00Z",
+  "last_update": "2026-12-28T13:15:00Z",
   "country": "Turkey",
   "types": [
    "crash"
@@ -912,12 +951,30 @@
     "outlet": "Medya Ege",
     "lang": "tr",
     "published": "2026-12-28T04:47:00Z"
+   },
+   {
+    "title": "Fatal accident in Cebeci Tunnel: Two people injured, one seriously; taxi hit by truck crushed like paper - Istanbul",
+    "title_original": "Cebeci tünelinde feci kaza: Biri ağır 2 kişi yaralandı, tırın çarptığı taksi kağıt gibi ezildi - İstanbul",
+    "url": "https://www.mersinhaber.com/haber-cebeci-tunelinde-feci-kaza-biri-agir-2-kisi-yaralandi-tirin-carptigi-taksi-kagit-gibi-ezildi-istanbul/881788",
+    "outlet": "Mersin Haber",
+    "lang": "tr",
+    "published": "2026-12-28T07:43:00Z"
+   },
+   {
+    "title": "The taxi hit by a truck in the Cebeci Tunnel was wrecked, and two people were injured.",
+    "title_original": "Cebeci Tünelinde tırın çarptığı taksi hurdaya döndü , iki kişi yaralandı",
+    "url": "https://www.haberport.com/haber/cebeci-tunelinde-tirin-carptigi-taksi-hurdaya-dondu-iki-kisi-yaralandi/96539",
+    "outlet": "haberport.com",
+    "lang": "tr",
+    "published": "2026-12-28T13:15:00Z"
    }
   ],
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-28T13:48:20Z",
-  "ingested": "2026-12-28T13:48:20Z"
+  "ingested": "2026-12-28T13:48:20Z",
+  "title_original": "Cebeci Tünelinde tırın çarptığı taksi hurdaya döndü , iki kişi yaralandı",
+  "tunnel": "Cebeci Tunnel"
  },
  {
   "id": "t-339",
@@ -18657,13 +18714,14 @@
   "title_original": "सूडान की अल-वहश सोना खदान में सुरंग ढही, 43 मजदूरों की मौत; 47 घायल",
   "url": "https://peoplesupdate.com/sudan-gold-mine-accident-202136",
   "date": "2026-12-20T22:33:00Z",
-  "last_update": "2026-12-27T05:08:00Z",
+  "last_update": "2026-12-28T06:28:00Z",
   "country": "India",
   "types": [
    "fire",
    "explosion",
    "hazmat",
    "crash",
+   "rail",
    "collapse",
    "flood"
   ],
@@ -18886,6 +18944,14 @@
     "outlet": "Times Now Navbharat",
     "lang": "hi",
     "published": "2026-12-27T05:08:00Z"
+   },
+   {
+    "title": "Delhi Metro's Golden Line hits milestone with simultaneous twin-tunnel breakthrough",
+    "title_original": "Delhi Metro's Golden Line hits milestone with simultaneous twin-tunnel breakthrough",
+    "url": "https://www.indiatoday.in/cities/delhi/story/delhi-metro-golden-line-twin-tunnels-simultaneous-breakthrough-ptag-3070219-2026-12-28",
+    "outlet": "India Today",
+    "lang": "en",
+    "published": "2026-12-28T06:28:00Z"
    }
   ],
   "feed": "tunnel",
