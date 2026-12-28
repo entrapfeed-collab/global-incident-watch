@@ -1,5 +1,91 @@
 [
  {
+  "id": "x-af6fbdf0be60231e",
+  "title": "Two injured in highway rollover, person cut from car",
+  "summary": "Two injured in highway rollover, person cut from car The Cairns Post",
+  "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZE5zWjNxZHlnRmFtMktIc3l2aWVtN1NFeGZLb0Z5V1lhMG5GTGsxME1saXp5VTEybUx5Z1FJYklCNFZVZWQtbXZHY3hXUllXWlZSbjdoX3dEeWRBRWpuVU1keEgwd3EyNmJwNF9GSGp1VVZhakpDcWhhYk1URnZXM1NEbkJHSVRQNnRfR2x1NUVFb0MxT2xXZERMTTc4Mk5zbmN6Ql92cnlQSW5PY25nUlVpWUlZa3pyN0pELTRSTFZBaWFzekt0d2hnaVFlWm9IR3M2dTliZkRSQUJEX1BPbU4wRzZsUHl1blczX05LNUJCSTM3Tk5YekRDMjRBOWgtNDFIbGx3N1EtbGJFOEE?oc=5",
+  "date": "2026-12-28T06:48:52Z",
+  "first_seen": "2026-12-28T07:33:22Z",
+  "country": "Australia",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "cut from"
+  ],
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Two injured in highway rollover, person cut from car",
+    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZE5zWjNxZHlnRmFtMktIc3l2aWVtN1NFeGZLb0Z5V1lhMG5GTGsxME1saXp5VTEybUx5Z1FJYklCNFZVZWQtbXZHY3hXUllXWlZSbjdoX3dEeWRBRWpuVU1keEgwd3EyNmJwNF9GSGp1VVZhakpDcWhhYk1URnZXM1NEbkJHSVRQNnRfR2x1NUVFb0MxT2xXZERMTTc4Mk5zbmN6Ql92cnlQSW5PY25nUlVpWUlZa3pyN0pELTRSTFZBaWFzekt0d2hnaVFlWm9IR3M2dTliZkRSQUJEX1BPbU4wRzZsUHl1blczX05LNUJCSTM3Tk5YekRDMjRBOWgtNDFIbGx3N1EtbGJFOEE?oc=5",
+    "outlet": "The Cairns Post",
+    "lang": "en",
+    "published": "2026-12-28T06:48:52Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T08:08:44Z"
+ },
+ {
+  "id": "t-340",
+  "title": "[Breaking News] Multiple vehicles involved in an accident in the Ariu Tunnel on the Sapporo-Otaru Expressway, leaving three people injured...",
+  "title_original": "【速報】札樽自動車道・張碓トンネルで複数台絡む事故 3人が負傷 ...",
+  "url": "https://news.yahoo.co.jp/articles/42443c93b6ab1cedb472076cc47b5fec1ffd39f0",
+  "date": "2026-12-27T23:48:00Z",
+  "last_update": "2026-12-27T23:48:00Z",
+  "country": "Japan",
+  "tunnel": "Ariu Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "[Breaking News] Multiple vehicles involved in an accident in the Ariu Tunnel on the Sapporo-Otaru Expressway, leaving three people injured...",
+    "title_original": "【速報】札樽自動車道・張碓トンネルで複数台絡む事故 3人が負傷 ...",
+    "url": "https://news.yahoo.co.jp/articles/42443c93b6ab1cedb472076cc47b5fec1ffd39f0",
+    "outlet": "Yahoo!ニュース",
+    "lang": "ja",
+    "published": "2026-12-27T23:48:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-28T08:08:44Z",
+  "ingested": "2026-12-28T08:08:44Z"
+ },
+ {
+  "id": "t-341",
+  "title": "[Sanyo Expressway] Three vehicles involved near the Seiryoku Tunnel in Akaiwa City (southbound)...",
+  "title_original": "【山陽自動車道】赤磐市の勢力トンネル付近（下り）で車3台が絡む ...",
+  "url": "https://news.yahoo.co.jp/articles/31f2980a8cd65cdba00b4b773391e17c04101f67",
+  "date": "2026-12-27T23:48:00Z",
+  "last_update": "2026-12-27T23:48:00Z",
+  "country": "Japan",
+  "tunnel": "Seiryoku Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "[Sanyo Expressway] Three vehicles involved near the Seiryoku Tunnel in Akaiwa City (southbound)...",
+    "title_original": "【山陽自動車道】赤磐市の勢力トンネル付近（下り）で車3台が絡む ...",
+    "url": "https://news.yahoo.co.jp/articles/31f2980a8cd65cdba00b4b773391e17c04101f67",
+    "outlet": "Yahoo!ニュース",
+    "lang": "ja",
+    "published": "2026-12-27T23:48:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-28T08:08:44Z",
+  "ingested": "2026-12-28T08:08:44Z"
+ },
+ {
   "id": "e-450",
   "title": "초고층･전기차 시대 달라진 아파트 화재…‘맞춤형 매뉴얼’ 필수",
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RdkgtSkRqd0JvSGx3OFRIQi1BVUtfR19MLTV5TWNKd2ROUVVMZ2p5ZkczZm1naDNGaUh6TEc4WHNRVV9iMDlvMjdrblJ4UVM1OWRCSlBjLWUzMXdPSE9fRHh3RG1JeTVZ?oc=5",
@@ -89,6 +175,35 @@
   "lang": "en"
  },
  {
+  "id": "e-454",
+  "title": "Colisão entre Fox e BYD na BR-470 deixa mulher e criança feridas em Pouso Redondo",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUkhCeXp5SGhMZFlHVVpOM3YtTFlzOE1uS1p0MFZnR1UyZks0dlN3eEtwMjVVeWt0SkxHamhRYUJXYkFmb296VS1sYlhTNENJTEVQNU9uOVN5T254enZBeFFmQjFBR0VkR2xTVUVtdU1Ydnd2TERmOE1nRmJidF9OdG8tOExsb3BMVkQ2YXpoS21QN0M3bE0zNzZJYTN5Qk1ST2JxNU1qR1pFM01IWUFueA?oc=5",
+  "date": "2026-12-27T20:16:00Z",
+  "last_update": "2026-12-27T20:16:00Z",
+  "country": "Brazil",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "BYD",
+  "lang": "pt",
+  "sources": [
+   {
+    "title": "Colisão entre Fox e BYD na BR-470 deixa mulher e criança feridas em Pouso Redondo",
+    "title_original": "Colisão entre Fox e BYD na BR-470 deixa mulher e criança feridas em Pouso Redondo",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUkhCeXp5SGhMZFlHVVpOM3YtTFlzOE1uS1p0MFZnR1UyZks0dlN3eEtwMjVVeWt0SkxHamhRYUJXYkFmb296VS1sYlhTNENJTEVQNU9uOVN5T254enZBeFFmQjFBR0VkR2xTVUVtdU1Ydnd2TERmOE1nRmJidF9OdG8tOExsb3BMVkQ2YXpoS21QN0M3bE0zNzZJYTN5Qk1ST2JxNU1qR1pFM01IWUFueA?oc=5",
+    "outlet": "RWTV",
+    "lang": "pt",
+    "published": "2026-12-27T20:16:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-28T08:08:44Z",
+  "ingested": "2026-12-28T08:08:44Z"
+ },
+ {
   "id": "e-446",
   "title": "Choque entre una camioneta y un auto eléctrico en Punta del Este obligó a la intervención de Bomberos",
   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdEtoVDR1Mld1OG9BdHdsU08zN0J4Uk15eGlWZHY2QWJYc09WbjhxaTk5Z3FqM1lfa1N4SFdfYjJxaEhMeDh4c3dPV2dsUGVwRXRtaExsTTdvMTg4RHdWUHVNX3JwRVZPaDgzcUN6bVotV3N3SzZlTjJ3NkF3THhjTkNGUGU3a2JQZGcwRA?oc=5",
@@ -119,16 +234,25 @@
  {
   "id": "t-338",
   "title": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
-  "url": "https://www.msn.com/en-in/weather/general/himachal-tourists-stranded-in-snow-near-atal-tunnel-rescued/ar-AA2kr7AD",
-  "date": "2026-12-27T18:13:00Z",
+  "url": "https://economictimes.indiatimes.com/news/short-videos/nhai-reports-car-fire-inside-tunnel-7-on-mandi-bypass-confirms-all-passengers-safe/videoshow/137098182.cms",
+  "date": "2026-12-27T17:55:00Z",
   "last_update": "2026-12-27T18:13:00Z",
   "country": "India",
   "tunnel": "Atal Tunnel",
   "types": [
+   "fire",
    "other"
   ],
   "lang": "en",
   "sources": [
+   {
+    "title": "NHAI reports car fire inside Tunnel-7 on Mandi Bypass, confirms all passengers safe",
+    "title_original": "NHAI reports car fire inside Tunnel-7 on Mandi Bypass, confirms all passengers safe",
+    "url": "https://economictimes.indiatimes.com/news/short-videos/nhai-reports-car-fire-inside-tunnel-7-on-mandi-bypass-confirms-all-passengers-safe/videoshow/137098182.cms",
+    "outlet": "The Economic Times",
+    "lang": "en",
+    "published": "2026-12-27T17:55:00Z"
+   },
    {
     "title": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
     "title_original": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
@@ -142,6 +266,63 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-28T04:49:16Z",
   "ingested": "2026-12-28T04:49:16Z"
+ },
+ {
+  "id": "t-339",
+  "title": "[Breaking News] Accident in the Ariue Tunnel on the Sapporo-Otaru Expressway from Sapporo to Otaru...",
+  "title_original": "【速報】札樽自動車道・張碓トンネル内で事故 札幌から小樽に ...",
+  "url": "https://newsdig.tbs.co.jp/articles/-/3188606",
+  "date": "2026-12-27T17:31:00Z",
+  "last_update": "2026-12-27T17:31:00Z",
+  "country": "Japan",
+  "tunnel": "Ariue Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "[Breaking News] Accident in the Ariue Tunnel on the Sapporo-Otaru Expressway from Sapporo to Otaru...",
+    "title_original": "【速報】札樽自動車道・張碓トンネル内で事故 札幌から小樽に ...",
+    "url": "https://newsdig.tbs.co.jp/articles/-/3188606",
+    "outlet": "TBS NEWS DIG",
+    "lang": "ja",
+    "published": "2026-12-27T17:31:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-28T08:08:44Z",
+  "ingested": "2026-12-28T08:08:44Z"
+ },
+ {
+  "id": "e-453",
+  "title": "Tesla and truck crash injures child near Safeway, Dixon CA",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRWpKZFZqTzB2T21xSThHWGNNVmI0NTBRNWw4dE5fRnZnaVJmb3pCeTEzMHQ4WVh2YUdpM3FoNjhVd2prd0xBUGhzUWxIYjV2ZTlrdnRpMkI1TFh5dGhLa2VFNmxHUVhENXVpSkN4bjhxYlpsX0lVZjQ0QXNkM0pJNGd5MnU5ZzF3OVNEX01zVWh4S2JMV2xmSHFGbC1uWHpxNVEzeDVqcDVENEM2a1VaTGxrU1E?oc=5",
+  "date": "2026-12-27T17:21:24Z",
+  "last_update": "2026-12-27T17:21:24Z",
+  "country": "Canada",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Tesla and truck crash injures child near Safeway, Dixon CA",
+    "title_original": "Tesla and truck crash injures child near Safeway, Dixon CA",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRWpKZFZqTzB2T21xSThHWGNNVmI0NTBRNWw4dE5fRnZnaVJmb3pCeTEzMHQ4WVh2YUdpM3FoNjhVd2prd0xBUGhzUWxIYjV2ZTlrdnRpMkI1TFh5dGhLa2VFNmxHUVhENXVpSkN4bjhxYlpsX0lVZjQ0QXNkM0pJNGd5MnU5ZzF3OVNEX01zVWh4S2JMV2xmSHFGbC1uWHpxNVEzeDVqcDVENEM2a1VaTGxrU1E?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-27T17:21:24Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-28T08:08:44Z",
+  "ingested": "2026-12-28T08:08:44Z"
  },
  {
   "id": "x-d62538ff8dfb64ba",
@@ -172,6 +353,35 @@
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-27T20:12:16Z",
   "lang": "en"
+ },
+ {
+  "id": "e-455",
+  "title": "현대차 아이오닉 6 N '침묵의 폭발' 고성능 전기차의 새로운 기준",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RX2VfRW1CeVNIWHM0T1VMMVFvRlR0VzZocG5ZaF9QZmpnMzhTQ1R0QVJuZmU2VHFKQWNDenVGenpMT2hOSHNsdzFabExBZF91QVhJUWtaSXpFUHQzaGc?oc=5",
+  "date": "2026-12-27T15:49:37Z",
+  "last_update": "2026-12-27T15:49:37Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Hyundai",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "현대차 아이오닉 6 N '침묵의 폭발' 고성능 전기차의 새로운 기준",
+    "title_original": "현대차 아이오닉 6 N '침묵의 폭발' 고성능 전기차의 새로운 기준",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RX2VfRW1CeVNIWHM0T1VMMVFvRlR0VzZocG5ZaF9QZmpnMzhTQ1R0QVJuZmU2VHFKQWNDenVGenpMT2hOSHNsdzFabExBZF91QVhJUWtaSXpFUHQzaGc?oc=5",
+    "outlet": "다나와 자동차",
+    "lang": "ko",
+    "published": "2026-12-27T15:49:37Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-28T08:08:44Z",
+  "ingested": "2026-12-28T08:08:44Z"
  },
  {
   "id": "e-445",
@@ -237,13 +447,13 @@
   "title": "2 workers killed in pickup van accident inside Karnaphuli Tunnel",
   "url": "https://tob.news/two-workers-killed-as-pickup-truck-overturns-inside-karnaphuli-tunnel/",
   "date": "2026-12-27T13:36:00Z",
-  "last_update": "2026-12-27T13:47:00Z",
+  "last_update": "2026-12-27T18:00:00Z",
   "country": "India",
   "tunnel": "Karnaphuli Tunnel",
   "types": [
    "crash"
   ],
-  "lang": "en",
+  "lang": "be",
   "sources": [
    {
     "title": "Two workers killed as pickup truck overturns inside Karnaphuli Tunnel",
@@ -260,12 +470,21 @@
     "outlet": "The Daily Observer",
     "lang": "en",
     "published": "2026-12-27T13:47:00Z"
+   },
+   {
+    "title": "2 killed in a pickup truck overturning in the Karnaphuli Tunnel",
+    "title_original": "কর্ণফুলী টানেলে পিকআপ উল্টে নিহত ২",
+    "url": "https://www.ntvbd.com/bangladesh/news-1858857",
+    "outlet": "ntvbd.com",
+    "lang": "be",
+    "published": "2026-12-27T18:00:00Z"
    }
   ],
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-27T22:15:18Z",
-  "ingested": "2026-12-27T22:15:18Z"
+  "ingested": "2026-12-27T22:15:18Z",
+  "dead": 2
  },
  {
   "id": "x-8ce69b9dff79718f",
@@ -371,7 +590,7 @@
   "title_original": "Un mort et quatre blessés graves dans une collision frontale au tunnel du Siaix",
   "url": "https://www.ici.fr/auvergne-rhone-alpes/savoie-73/savoie-pres-de-40-pompiers-mobilises-pour-un-accident-mortel-dans-le-tunnel-du-siaix-1038169",
   "date": "2026-12-27T09:47:00Z",
-  "last_update": "2026-12-27T11:41:00Z",
+  "last_update": "2026-12-27T23:15:00Z",
   "country": "France",
   "tunnel": "Siaix Tunnel",
   "types": [
@@ -394,6 +613,14 @@
     "outlet": "savoie-news",
     "lang": "fr",
     "published": "2026-12-27T11:41:00Z"
+   },
+   {
+    "title": "Savoie: The Siaix Tunnel on the RN90 closed after an accident, detour via the RD88 · Libnanews France",
+    "title_original": "Savoie : le tunnel du Siaix fermé sur la RN90 après un accident , déviation par la RD88 · Libnanews France",
+    "url": "https://france.libnanews.com/savoie-tunnel-siaix-rn90-ferme-accident-deviation-27-decembre-2026/",
+    "outlet": "france.libnanews.com",
+    "lang": "fr",
+    "published": "2026-12-27T23:15:00Z"
    }
   ],
   "feed": "tunnel",
@@ -662,6 +889,14 @@
     "outlet": "Yahoo新聞",
     "lang": "zh",
     "published": "2026-12-27T05:53:19Z"
+   },
+   {
+    "title": "討論牆 | 三重大都會公園旁車禍 8旬翁騎電動車逆向遭撞亡",
+    "title_original": "討論牆 | 三重大都會公園旁車禍 8旬翁騎電動車逆向遭撞亡",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55MDJqa0dYczdIbTJ4NWdEOUxrQ3VmeUsxSGg5aGstcjNkTlMwQjlDNDhnUzBybTRrbmh1QnItVlJ3T29UYldEM0pJeDdYNU9ocm1QQXQ5THljZ2F3aFF3M0UyOTQ?oc=5",
+    "outlet": "LINE TODAY",
+    "lang": "zh",
+    "published": "2026-12-27T09:49:58Z"
    },
    {
     "title": "三重大都會公園旁車禍！男騎士逆騎遭撞噴8旬翁騎電動車逆向遭撞亡",
@@ -980,11 +1215,11 @@
  },
  {
   "id": "t-335",
-  "title": "Car on fire in tunnel: fear on the A26 and highway closed. At least 3 people overcome by fumes.",
-  "title_original": "Auto a fuoco in galleria: paura sull’A26 e autostrada chiusa. Almeno 3 intossicati",
+  "title": "Car on fire in A26 tunnel, people overcome by fumes rescued",
+  "title_original": "Auto a fuoco in galleria dell'A26, soccorse persone intossicate",
   "url": "https://www.ilsecoloxix.it/genova/news/auto-fuoco-galleria-paura-a26-k9h3necc/",
   "date": "2026-12-27T00:37:00Z",
-  "last_update": "2026-12-27T16:00:00Z",
+  "last_update": "2026-12-27T23:31:00Z",
   "country": "Italy",
   "tunnel": "Galleria Bertè",
   "types": [
@@ -1015,6 +1250,22 @@
     "outlet": "LiguriaNotizie.it",
     "lang": "it",
     "published": "2026-12-27T16:00:00Z"
+   },
+   {
+    "title": "Car on fire in A26 tunnel, people overcome by fumes rescued",
+    "title_original": "Auto a fuoco in galleria dell'A26, soccorse persone intossicate",
+    "url": "https://www.rainews.it/tgr/liguria/articoli/2026/12/auto-a-fuoco-in-galleria-della26-soccorse-persone-intossicate-444522e9-aaec-431b-ab0c-65181f2ff664.html",
+    "outlet": "Rai News",
+    "lang": "it",
+    "published": "2026-12-27T16:00:00Z"
+   },
+   {
+    "title": "LPG car on fire in tunnel: highway closed and several people overcome by fumes",
+    "title_original": "Auto a Gpl in fiamme in galleria: autostrada chiusa e diversi intossicati",
+    "url": "https://www.primocanale.it/cronaca/75192-auto-gpl-fiamme-galleria-a26-masone.html",
+    "outlet": "Primocanale",
+    "lang": "it",
+    "published": "2026-12-27T23:31:00Z"
    }
   ],
   "feed": "tunnel",
@@ -3650,11 +3901,11 @@
  },
  {
   "id": "t-305",
-  "title": "A passenger car and a road bike collided in a tunnel. A man in his 50s was unconscious...",
-  "title_original": "トンネル内で乗用車とロードバイクが衝突 50代くらいの男性が意識 ...",
+  "title": "A man in his 50s riding a road bike died in an accident in a tunnel while driving a car...",
+  "title_original": "トンネル内事故でロードバイクの50代男性が死亡、車を運転してい ...",
   "url": "https://www.fnn.jp/articles/-/1179394",
   "date": "2026-12-25T16:01:00Z",
-  "last_update": "2026-12-25T16:01:00Z",
+  "last_update": "2026-12-27T14:52:00Z",
   "country": "Japan",
   "types": [
    "crash"
@@ -3668,6 +3919,14 @@
     "outlet": "FNNプライムオンライン",
     "lang": "ja",
     "published": "2026-12-25T16:01:00Z"
+   },
+   {
+    "title": "A man in his 50s riding a road bike died in an accident in a tunnel while driving a car...",
+    "title_original": "トンネル内事故でロードバイクの50代男性が死亡、車を運転してい ...",
+    "url": "https://www.yomiuri.co.jp/local/kansai/incident/20261228-GYO1T00046/",
+    "outlet": "読売新聞オンライン",
+    "lang": "ja",
+    "published": "2026-12-27T14:52:00Z"
    }
   ],
   "feed": "tunnel",
@@ -8726,7 +8985,7 @@
   "title": "Tesla detected truck 11 seconds before crash that killed Indian American doctor, lawsuit alleges",
   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNc0hxbXhjbmt5dFlKSm5Td2p6ellBcE9OUUVtSDFBeEwyN0N5NW4tQldzYzlHLUphd1JxSWlUVVg1Um1qR1ZVRkVPNW8tY2ZFVzNFSDlnYTg4SE1jMURIY2kyNGZ2eDZsMExWV0NsSWFYQ3lkaWI5d3p1aFp3NzBTQUxOYlBJUzU1ekJ3Zzh6MFN5Vnd5el9DM3FLMmN0T0RLSU9XNE9ZYkxhVnhsM3pDWkYtTWdfWWVEdS1oX3RQY2NIYU5hNmRiOEJTUkJRM3c4aHFESFlQOVF1dlVRLTQzQ0FqUDhrbnJPdk1KRnVFd25DSlF2WF9uOGgxc9IBgAJBVV95cUxPaFE3dWxZd212dnZGTWxGN0NMbWM1d1k1eWFTX2FEQUpJc0wyR1IwellFOUNHSVA2RTBLYk1aV21ZX2UwME10Z0RnZU9RWUEyTHpiMEtCSmY2ZG9oTURremtLRTMtSEJmQTB0amYxUFlTRFJlYWc5VXZreU9ZdWkxVW9fbGRIRGl6QmItYzJubzBVYy1yWUItN083VzFoUEh0bnpUZmhva1UxaFRYekQyTXdwdWpnVFl4NHdIUWFLc1JzRTk4amljU2tVbGMzMHJvVWFubGpGSVBGbDhqNTVENHRqaVltc2NlNmlyMUtkWTlTVkpESjJNMHVBVWNTamo5?oc=5",
   "date": "2026-12-23T03:01:21Z",
-  "last_update": "2026-12-24T12:44:29Z",
+  "last_update": "2026-12-27T15:19:02Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -8776,6 +9035,14 @@
     "outlet": "CTV News",
     "lang": "en",
     "published": "2026-12-24T12:44:29Z"
+   },
+   {
+    "title": "Tesla Autopilot Detected Truck 11 Seconds Before Crash but Failed to React, Lawsuit Claims",
+    "title_original": "Tesla Autopilot Detected Truck 11 Seconds Before Crash but Failed to React, Lawsuit Claims",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV1JPbmhRQ3U5SHUwVnJRd19zajdhSzNEWDJaeExUanBxNHd2MUMxZnYwdXZka0gtRmd6QzhLWmpVMHFZbWsxQ1B1WWN1UHlIMWZjbXg4RWVYSjlPSFQ1eFFZalFtYjlXYk5HemxWVy1FaXp4TjFZRlVPMENNY3dqTHNIZXFVSnpuWU1ndHRhcWk2N3ljYXI0ZmUyM3pwSlFWVEZsR0Itb1ZvYmM3SzdqUWxpQjZMS1hubUE?oc=5",
+    "outlet": "Pakistan Matters",
+    "lang": "en",
+    "published": "2026-12-27T15:19:02Z"
    }
   ],
   "feed": "ev",
@@ -13943,6 +14210,14 @@
    {
     "title": "Widow Sues Tesla Over Fatal Illinois Truck Crash",
     "title_original": "Widow Sues Tesla Over Fatal Illinois Truck Crash",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaldEQlBxVjU5LXdLQXZQUEY3UGlxR05FN2tYQ0MxVl9tZTQyM21mU3NZdkdqazllUVF1T0Jvck5MaHp6MTJKcnBtcThIQndsWFRFNFNLalNyZndHQjJDMGYyXzdXSUF4RmhVazZkeGtkNlpKUDhKYkljVzBZSDBvTmlyNHg?oc=5",
+    "outlet": "JFeed",
+    "lang": "en",
+    "published": "2026-12-25T13:00:00Z"
+   },
+   {
+    "title": "Tesla Sued Over Doctor's Fatal Illinois Truck Crash",
+    "title_original": "Tesla Sued Over Doctor's Fatal Illinois Truck Crash",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaldEQlBxVjU5LXdLQXZQUEY3UGlxR05FN2tYQ0MxVl9tZTQyM21mU3NZdkdqazllUVF1T0Jvck5MaHp6MTJKcnBtcThIQndsWFRFNFNLalNyZndHQjJDMGYyXzdXSUF4RmhVazZkeGtkNlpKUDhKYkljVzBZSDBvTmlyNHg?oc=5",
     "outlet": "JFeed",
     "lang": "en",
