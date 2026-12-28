@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-bd4103f8236ce611",
+  "title": "A violent road accident required the extrication of the victims by emergency services",
+  "summary": "A violent road accident required the extrication of the victims by emergency services France 3 Regions",
+  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMEZBTVc5TGZkdl9NdndodlV0dDVNSVhlVE53NHh1MEhWV21TNlI4SUxQeXNxS0JqQlRfSHhNbWwtMDNqLXkwa0xUWG1JLXl2RHNuMTdGS0dZSW9ybS1KVnAyY1piV3NJc044dDNHQWV5c29uVjFwOVo5V21QTFFZWmZFMjctZTB0amd4RFhyVExOMnpxWGRYVnY5MURmVmdNWktRZzJXMXA5MWd3NkNCbVZJRG5QMExQQkNCNEMwenJ3RWY0dHNSX0FwZFd1Z1dKN2MtRm5RNmM0OUlmMnlpamNJcEFJMThWenZVRTFBY3VLUEpINzQ2b1ZWTHpXWE1DTDRLUGJCSQ?oc=5",
+  "date": "2026-12-28T11:51:38Z",
+  "first_seen": "2026-12-28T11:54:22Z",
+  "country": "France",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "désincarcér"
+  ],
+  "lang": "fr",
+  "score": 6,
+  "sources": [
+   {
+    "title": "A violent road accident required the extrication of the victims by emergency services",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMEZBTVc5TGZkdl9NdndodlV0dDVNSVhlVE53NHh1MEhWV21TNlI4SUxQeXNxS0JqQlRfSHhNbWwtMDNqLXkwa0xUWG1JLXl2RHNuMTdGS0dZSW9ybS1KVnAyY1piV3NJc044dDNHQWV5c29uVjFwOVo5V21QTFFZWmZFMjctZTB0amd4RFhyVExOMnpxWGRYVnY5MURmVmdNWktRZzJXMXA5MWd3NkNCbVZJRG5QMExQQkNCNEMwenJ3RWY0dHNSX0FwZFd1Z1dKN2MtRm5RNmM0OUlmMnlpamNJcEFJMThWenZVRTFBY3VLUEpINzQ2b1ZWTHpXWE1DTDRLUGJCSQ?oc=5",
+    "outlet": "France 3 Régions",
+    "lang": "fr",
+    "published": "2026-12-28T11:51:38Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T12:31:14Z"
+ },
+ {
   "id": "x-2934fd2c6e268618",
   "title": "Sedico, car goes off the road: an injured person stuck in the passenger compartment",
   "summary": "Sedico, car goes off the road: an injured person stuck in the passenger compartment La Piazza Web",
@@ -565,6 +595,39 @@
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-27T20:12:16Z",
   "lang": "en"
+ },
+ {
+  "id": "x-ed3396af241007bc",
+  "title": "Tomelloso firefighters rescue a driver trapped after an accident in Argamasilla de Alba",
+  "summary": "The accident occurred this Monday on La Solana Street and forced the use of extrication tools to free the occupant of a vehicle from a bakery...",
+  "url": "https://lavozdetomelloso.com/77693/bomberos_tomelloso_rescatan_conductor_atrapado_tras_accidente_argamasilla_alba",
+  "date": "2026-12-27T16:00:00Z",
+  "first_seen": "2026-12-28T11:54:25Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad",
+   "bomberos",
+   "excarcel"
+  ],
+  "image": "https://lavozdetomelloso.com/api/mediafiles/a1fbb867-e63b-42a8-bdcd-a1d9205d2491",
+  "lang": "es",
+  "score": 13,
+  "sources": [
+   {
+    "title": "Tomelloso firefighters rescue a driver trapped after an accident in Argamasilla de Alba",
+    "url": "https://lavozdetomelloso.com/77693/bomberos_tomelloso_rescatan_conductor_atrapado_tras_accidente_argamasilla_alba",
+    "outlet": "El siniestro se ha producido este lunes en la calle La Solana y ha obligado a utilizar herramientas de excarcelación para liberar al ocupante de un vehículo de una panadería",
+    "lang": "es",
+    "published": "2026-12-27T16:00:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T12:31:14Z"
  },
  {
   "id": "e-455",
