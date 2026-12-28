@@ -275,6 +275,38 @@
   "ingested": "2026-12-28T15:29:24Z"
  },
  {
+  "id": "x-06e5ea73daa09c0e",
+  "title": "Car crashes into the roundabout in Via Emilio Lepido. A 24-year-old stuck in the passenger compartment was seriously injured, a 37-year-old was also…",
+  "summary": "The accident occurred on the evening of Monday 28 December, with the 118 rescuers and firefighters on site - UPDATING ...",
+  "url": "https://www.parmatoday.it/cronaca/incidente-stradale/auto-schiantata-rotatoria-via-emilio-lepido-24enne-feriti-gravi.html",
+  "date": "2026-12-28T13:26:00Z",
+  "first_seen": "2026-12-28T22:48:33Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "image": "https://www.parmatoday.it/~media/horizontal-hi/39488087086461/img-20261228-wa0174.jpg",
+  "lang": "it",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Car crashes into the roundabout in Via Emilio Lepido. A 24-year-old stuck in the passenger compartment was seriously injured, a 37-year-old was also…",
+    "url": "https://www.parmatoday.it/cronaca/incidente-stradale/auto-schiantata-rotatoria-via-emilio-lepido-24enne-feriti-gravi.html",
+    "outlet": "ParmaToday",
+    "lang": "it",
+    "published": "2026-12-28T13:26:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T23:24:32Z"
+ },
+ {
   "id": "e-458",
   "title": "Polizei-News Lüneburg, 28.12.26: Einbrüche in Lüneburg, Elektrofahrzeug brennt in Oetzen, 27-Jähriger betrunken in Uelzen",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdWIwQlJsNW1WSzZQeVhoRU12OXJJSHp5ZjdLeXlMTXAxZmpWRTgyMzViTVlLTmZpUzQ1OWpoYXNvM2NDSkZYRG5Da05UcWk1WjFsSHlzb1F0OUNuZ2FuTHJ4aWtzbnY4VVlqUUtydUZSd0ZrYy1FYW82ekRZUGZLMlVjd09BSmd4QmtVTjdONzVJbTlkLWdqMzZVOE9qb3VONDhDa1E5Qk9tTGl2RlY0a0hmOA?oc=5",
