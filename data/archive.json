@@ -1,5 +1,67 @@
 [
  {
+  "id": "x-2b61e917241a7776",
+  "title": "Three-vehicle crash leaves one person trapped",
+  "summary": "A three-vehicle crash leaves one person trapped La Tribuna de Ciudad Real",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcF81dlV5S1VwdldfQnpjMFQ0UDNyYUJkNF9RcEFXaFVpV2ViV0FHeGpMOG5lZ29rajdheUxCOFRxZDBuQU9KRURPdDJVMXRiYTBkTEtKVkY3d2h5ajNJZGllU280LUlyWENUUVYxVkZTdlZIQ2lWdW45TVVobUt6T0ZqLWhtNU9IdHlqUm1tbUVicTVvalhndVVhQVFFbE93c3kxMzQ0Y0VhYXlMRzFDZ09ET2QxVU00dFk1SEhiUlVQTGo3R0xwRUwtMG5RSUpTVTlUUmRPU1RlMlo3?oc=5",
+  "date": "2026-12-28T16:09:00Z",
+  "first_seen": "2026-12-28T16:57:52Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad"
+  ],
+  "lang": "es",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Three-vehicle crash leaves one person trapped",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcF81dlV5S1VwdldfQnpjMFQ0UDNyYUJkNF9RcEFXaFVpV2ViV0FHeGpMOG5lZ29rajdheUxCOFRxZDBuQU9KRURPdDJVMXRiYTBkTEtKVkY3d2h5ajNJZGllU280LUlyWENUUVYxVkZTdlZIQ2lWdW45TVVobUt6T0ZqLWhtNU9IdHlqUm1tbUVicTVvalhndVVhQVFFbE93c3kxMzQ0Y0VhYXlMRzFDZ09ET2QxVU00dFk1SEhiUlVQTGo3R0xwRUwtMG5RSUpTVTlUUmRPU1RlMlo3?oc=5",
+    "outlet": "La Tribuna de Ciudad Real",
+    "lang": "es",
+    "published": "2026-12-28T16:09:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T17:29:02Z"
+ },
+ {
+  "id": "x-4dc9da2bcc3f7a02",
+  "title": "Firefighters free a person trapped in an accident with three vehicles in Argamasilla de Alba",
+  "summary": "Firefighters free a person trapped in an accident with three vehicles in Argamasilla de Alba MiCiudadReal.es",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTFNfdld4ZzVQdXppWlRWd2w1VE14aml6UU1EX2FiVDdCVzVlck9VZjk3Nk5CcGl0OVEyeXpERUZwaEpMcTByRm00MWVuNG54V3V3ejE1cEdINjlCU2VMalY4VkpWTVlyQUtQQkpYVExVTzNMUWJfUjlPYWdXdUJ4OGNtU3BabkdmcmZWWEt5NzVkV2RTVkRjWWRGV2dSMmdlaHl0eUZXbTdqR3hqaTRfOGRTQWpGd1IyNVUtNHk0eFFfdmtiVllNaXRGRGhhQVJkM05DR2IxTQ?oc=5",
+  "date": "2026-12-28T16:06:54Z",
+  "first_seen": "2026-12-28T16:57:52Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad",
+   "bomberos",
+   "excarcel"
+  ],
+  "lang": "es",
+  "score": 13,
+  "sources": [
+   {
+    "title": "Firefighters free a person trapped in an accident with three vehicles in Argamasilla de Alba",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTFNfdld4ZzVQdXppWlRWd2w1VE14aml6UU1EX2FiVDdCVzVlck9VZjk3Nk5CcGl0OVEyeXpERUZwaEpMcTByRm00MWVuNG54V3V3ejE1cEdINjlCU2VMalY4VkpWTVlyQUtQQkpYVExVTzNMUWJfUjlPYWdXdUJ4OGNtU3BabkdmcmZWWEt5NzVkV2RTVkRjWWRGV2dSMmdlaHl0eUZXbTdqR3hqaTRfOGRTQWpGd1IyNVUtNHk0eFFfdmtiVllNaXRGRGhhQVJkM05DR2IxTQ?oc=5",
+    "outlet": "MiCiudadReal.es",
+    "lang": "es",
+    "published": "2026-12-28T16:06:54Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T17:29:02Z"
+ },
+ {
   "id": "x-46522daf20e1cf06",
   "title": "Firefighters rescue truck driver trapped in vehicle after accident on BR-163",
   "summary": "Firefighters rescue truck driver trapped in vehicle after accident on BR-163 passaalimpomt.com.br",
@@ -118,6 +180,37 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-28T12:31:14Z"
+ },
+ {
+  "id": "x-890c38a4e8c0c407",
+  "title": "Firefighters rescue truck driver trapped in wreckage after accident on BR-163",
+  "summary": "Firefighters rescue truck driver trapped in wreckage after accident on BR-163 PORTAL MATO GROSSO",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc29ENlkzcHdZam9hM1NHN3J4ckRQejRsZ0FSdW16Vll5c0FRb1RmZ3BNbUtPMndVQ1BSQ3hSbmFlQTFPcW9xcXd5ay1mdG9LaE04VXhRZkNNcERId1Y2aHB6alZwdHFGRlVybTgtUjZueGNkaEFzWUcxQUUxRm5BeU5ZWGp1eWd6aGJielNPLWRDUU96cHpEVlFJdG5BbHpBYzlySFJKaVlaRkRzbWc4Zk5jdHJ0ekk?oc=5",
+  "date": "2026-12-28T11:28:00Z",
+  "first_seen": "2026-12-28T16:57:56Z",
+  "country": "Brazil",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "bombeiros",
+   "preso às ferragens"
+  ],
+  "lang": "pt",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Firefighters rescue truck driver trapped in wreckage after accident on BR-163",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc29ENlkzcHdZam9hM1NHN3J4ckRQejRsZ0FSdW16Vll5c0FRb1RmZ3BNbUtPMndVQ1BSQ3hSbmFlQTFPcW9xcXd5ay1mdG9LaE04VXhRZkNNcERId1Y2aHB6alZwdHFGRlVybTgtUjZueGNkaEFzWUcxQUUxRm5BeU5ZWGp1eWd6aGJielNPLWRDUU96cHpEVlFJdG5BbHpBYzlySFJKaVlaRkRzbWc4Zk5jdHJ0ekk?oc=5",
+    "outlet": "PORTAL MATO GROSSO",
+    "lang": "pt",
+    "published": "2026-12-28T11:28:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T17:29:02Z"
  },
  {
   "id": "e-459",
@@ -3785,6 +3878,37 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-26T23:12:47Z"
+ },
+ {
+  "id": "x-f2148801e10fd7a9",
+  "title": ": 16-year-old motorcyclist trapped under car",
+  "summary": "A 16-year-old motorcyclist was seriously injured in a traffic accident in Tailfingen. The police suspect that a driver involved in the accident was influenced by medication that he or she had previously taken.",
+  "url": "https://www.swp.de/lokales/albstadt/unfall-in-albstadt-tailfingen-hechinger-strasse-am-netto-markt-voll-gesperrt-79896217.html",
+  "date": "2026-12-26T09:51:00Z",
+  "first_seen": "2026-12-28T16:57:45Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "image": "https://cdn.swp.de/2026/12/26/cd043582-313c-4544-9454-d2004793a126.jpg?width=1200&crop=4779%2C2688%2C191%2C974&format=webp&token=938117c6773466449571409a078e76a07c84b478a27d785cee8d919dc6029f51",
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": ": 16-year-old motorcyclist trapped under car",
+    "url": "https://www.swp.de/lokales/albstadt/unfall-in-albstadt-tailfingen-hechinger-strasse-am-netto-markt-voll-gesperrt-79896217.html",
+    "outlet": "Südwest Presse",
+    "lang": "de",
+    "published": "2026-12-26T09:51:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T17:29:02Z"
  },
  {
   "id": "x-800b753c7cd10192",
