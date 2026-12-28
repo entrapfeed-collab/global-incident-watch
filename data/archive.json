@@ -655,6 +655,32 @@
   "ingested": "2026-12-28T15:29:24Z"
  },
  {
+  "id": "t-352",
+  "title": "[단독] 5명 숨진 방음터널 참사 4년…제2경인고속도로 '초동조치 미흡'",
+  "url": "https://www.fnnews.com/news/202612290501088653",
+  "date": "2026-12-28T07:00:00Z",
+  "last_update": "2026-12-28T07:00:00Z",
+  "country": "South Korea",
+  "types": [
+   "fire"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "[단독] 5명 숨진 방음터널 참사 4년…제2경인고속도로 '초동조치 미흡'",
+    "title_original": "[단독] 5명 숨진 방음터널 참사 4년…제2경인고속도로 '초동조치 미흡'",
+    "url": "https://www.fnnews.com/news/202612290501088653",
+    "outlet": "파이낸셜뉴스",
+    "lang": "ko",
+    "published": "2026-12-28T07:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-28T22:22:20Z",
+  "ingested": "2026-12-28T22:22:20Z"
+ },
+ {
   "id": "x-af6fbdf0be60231e",
   "title": "Two injured in highway rollover, person cut from car",
   "summary": "Two injured in highway rollover, person cut from car The Cairns Post",
