@@ -117,6 +117,33 @@
   "ingested": "2026-12-27T19:22:40Z"
  },
  {
+  "id": "t-338",
+  "title": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
+  "url": "https://www.msn.com/en-in/weather/general/himachal-tourists-stranded-in-snow-near-atal-tunnel-rescued/ar-AA2kr7AD",
+  "date": "2026-12-27T18:13:00Z",
+  "last_update": "2026-12-27T18:13:00Z",
+  "country": "India",
+  "tunnel": "Atal Tunnel",
+  "types": [
+   "other"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
+    "title_original": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
+    "url": "https://www.msn.com/en-in/weather/general/himachal-tourists-stranded-in-snow-near-atal-tunnel-rescued/ar-AA2kr7AD",
+    "outlet": "Hindustan Times on MSN",
+    "lang": "en",
+    "published": "2026-12-27T18:13:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-28T04:49:16Z",
+  "ingested": "2026-12-28T04:49:16Z"
+ },
+ {
   "id": "x-d62538ff8dfb64ba",
   "title": "Crews rescue driver trapped in car after crash in Ross Co.",
   "summary": "Crews rescue driver trapped in car after crash in Ross Co. Fox 28",
@@ -208,16 +235,24 @@
  {
   "id": "t-337",
   "title": "2 workers killed in pickup van accident inside Karnaphuli Tunnel",
-  "url": "https://www.observerbd.com/news/616698",
-  "date": "2026-12-27T13:47:00Z",
+  "url": "https://tob.news/two-workers-killed-as-pickup-truck-overturns-inside-karnaphuli-tunnel/",
+  "date": "2026-12-27T13:36:00Z",
   "last_update": "2026-12-27T13:47:00Z",
-  "country": "Canada",
+  "country": "India",
   "tunnel": "Karnaphuli Tunnel",
   "types": [
    "crash"
   ],
   "lang": "en",
   "sources": [
+   {
+    "title": "Two workers killed as pickup truck overturns inside Karnaphuli Tunnel",
+    "title_original": "Two workers killed as pickup truck overturns inside Karnaphuli Tunnel",
+    "url": "https://tob.news/two-workers-killed-as-pickup-truck-overturns-inside-karnaphuli-tunnel/",
+    "outlet": "tob",
+    "lang": "en",
+    "published": "2026-12-27T13:36:00Z"
+   },
    {
     "title": "2 workers killed in pickup van accident inside Karnaphuli Tunnel",
     "title_original": "2 workers killed in pickup van accident inside Karnaphuli Tunnel",
@@ -27627,7 +27662,7 @@
   "title": "Snakeheads in flooded tunnel puddles",
   "url": "https://www.msn.com/en-in/news/other/tunnel-experts-warn-of-2nd-blast-at-asansol-mine-cite-damaged-ventilation-system-fire-hazard/ar-AA2jMyIw",
   "date": "2026-12-17T07:05:25Z",
-  "last_update": "2026-12-27T16:13:55Z",
+  "last_update": "2026-12-27T18:57:00Z",
   "country": "United States",
   "types": [
    "fire",
@@ -27774,6 +27809,22 @@
     "outlet": "CarSpotterQVS on MSN",
     "lang": "en",
     "published": "2026-12-27T16:13:55Z"
+   },
+   {
+    "title": "SUV catches fire inside Mandi tunnel",
+    "title_original": "SUV catches fire inside Mandi tunnel",
+    "url": "https://www.hindustantimes.com/cities/chandigarh-news/suv-catches-fire-inside-mandi-tunnel-101798397717761.html",
+    "outlet": "Hindustan Times",
+    "lang": "en",
+    "published": "2026-12-27T18:12:00Z"
+   },
+   {
+    "title": "Occupants escape unhurt as SUV catches fire inside Mandi tunnel",
+    "title_original": "Occupants escape unhurt as SUV catches fire inside Mandi tunnel",
+    "url": "https://www.tribuneindia.com/news/himachal/occupants-escape-unhurt-as-suv-catches-fire-inside-mandi-tunnel/",
+    "outlet": "The Tribune",
+    "lang": "en",
+    "published": "2026-12-27T18:57:00Z"
    }
   ],
   "feed": "tunnel",
