@@ -79,13 +79,14 @@
     "title": "Horror crash leaves police car without roof as trapped officers are desperately cut free from mangled wreck",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2T0M5S2VMZHo5anc5YU45ZmFKTlV5RnBsUG93SFA0Mzh4a2JETXpZeTIxd3hzZ1B5ZFNWbFNRUmtKNVdTT1BpLVZQYkVRcS1xVG5BNFZlSEZ0Y29FQjROeXZySGdCQ2tLdWdkdDJCREdtUllqZWo1RGRTOXVtZGs?oc=5",
     "outlet": "The Sun",
-    "lang": null,
+    "lang": "en",
     "published": "2026-12-27T22:22:00Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-28T00:15:41Z"
+  "ingested": "2026-12-28T00:15:41Z",
+  "lang": "en"
  },
  {
   "id": "e-446",
