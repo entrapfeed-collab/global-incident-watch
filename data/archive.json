@@ -15,7 +15,7 @@
    "incastrat"
   ],
   "lang": "it",
-  "score": 6,
+  "score": 9,
   "sources": [
    {
     "title": "Sedico, car goes off the road: an injured person stuck in the passenger compartment",
@@ -60,6 +60,70 @@
   "ingested": "2026-12-28T08:08:44Z"
  },
  {
+  "id": "t-343",
+  "title": ": Engelberg Tunnel: The fire that paralyzed an entire region",
+  "title_original": ": Engelbergtunnel: Das Feuer, das eine ganze Region lahmlegte",
+  "url": "https://www.stuttgarter-zeitung.de/lokales/leonberg/geschichten-des-jahres-engelbergtunnel-das-feuer-das-eine-ganze-region-lahmlegte-79842218.html",
+  "date": "2026-12-28T02:11:00Z",
+  "last_update": "2026-12-28T02:11:00Z",
+  "country": "Germany",
+  "tunnel": "Engelberg Tunnel",
+  "types": [
+   "fire"
+  ],
+  "lang": "de",
+  "sources": [
+   {
+    "title": ": Engelberg Tunnel: The fire that paralyzed an entire region",
+    "title_original": ": Engelbergtunnel: Das Feuer, das eine ganze Region lahmlegte",
+    "url": "https://www.stuttgarter-zeitung.de/lokales/leonberg/geschichten-des-jahres-engelbergtunnel-das-feuer-das-eine-ganze-region-lahmlegte-79842218.html",
+    "outlet": "Stuttgarter Zeitung",
+    "lang": "de",
+    "published": "2026-12-28T02:11:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-28T10:33:44Z",
+  "ingested": "2026-12-28T10:33:44Z"
+ },
+ {
+  "id": "t-342",
+  "title": "A car driven by a woman in her 80s was involved in a rear-end collision in the Sapporo-Otaru Expressway's Hariusu Tunnel, resulting in injuries to passengers aged between 30 and 90...",
+  "title_original": "札樽道・張碓トンネルで80代女性運転の車が追突事故、30代〜90代の ...",
+  "url": "https://news.yahoo.co.jp/articles/021346c323193eee5f99fecf656e0745c1499850",
+  "date": "2026-12-28T01:39:00Z",
+  "last_update": "2026-12-28T01:56:00Z",
+  "country": "Japan",
+  "tunnel": "Sapporo-Otaru Expressway's Hariusu Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "A car driven by a woman in her 80s was involved in a rear-end collision in the Sapporo-Otaru Expressway's Hariusu Tunnel, resulting in injuries to passengers aged between 30 and 90...",
+    "title_original": "札樽道・張碓トンネルで80代女性運転の車が追突事故、30代〜90代の ...",
+    "url": "https://news.yahoo.co.jp/articles/021346c323193eee5f99fecf656e0745c1499850",
+    "outlet": "Yahoo!ニュース",
+    "lang": "ja",
+    "published": "2026-12-28T01:39:00Z"
+   },
+   {
+    "title": "A car driven by a woman in her 80s was involved in a rear-end collision in the Sapporo-Otaru Expressway's Hariusu Tunnel, involving people in their 30s to 90s...",
+    "title_original": "札樽道・張碓トンネルで80代女性運転の車が追突事故、30代～90代の ...",
+    "url": "https://news.infoseek.co.jp/article/hbc_1510220310553870867/",
+    "outlet": "楽天Infoseek",
+    "lang": "ja",
+    "published": "2026-12-28T01:56:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-28T10:33:44Z",
+  "ingested": "2026-12-28T10:33:44Z"
+ },
+ {
   "id": "x-9af41a01e9c92062",
   "title": "22-year-old dies in accident in North Rhine-Westphalia",
   "summary": "Four young men are traveling together, but the journey ends in tragedy.",
@@ -88,6 +152,33 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-28T09:41:21Z"
+ },
+ {
+  "id": "t-345",
+  "title": "Lamborghini Aventador under the Monaco tunnel lights",
+  "title_original": "Lamborghini Aventador under Monaco tunnel lights",
+  "url": "https://www.msn.com/en-gb/cars/performance-cars/lamborghini-aventador-under-monaco-tunnel-lights/vi-AA2ksMsQ",
+  "date": "2026-12-28T00:58:47Z",
+  "last_update": "2026-12-28T00:58:47Z",
+  "country": "Monaco",
+  "types": [
+   "fire"
+  ],
+  "lang": "sv",
+  "sources": [
+   {
+    "title": "Lamborghini Aventador under the Monaco tunnel lights",
+    "title_original": "Lamborghini Aventador under Monaco tunnel lights",
+    "url": "https://www.msn.com/en-gb/cars/performance-cars/lamborghini-aventador-under-monaco-tunnel-lights/vi-AA2ksMsQ",
+    "outlet": "SOL - Supercars of London on MSN",
+    "lang": "sv",
+    "published": "2026-12-28T00:58:47Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-28T10:33:44Z",
+  "ingested": "2026-12-28T10:33:44Z"
  },
  {
   "id": "x-cef4bf4bf739085e",
@@ -264,6 +355,36 @@
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-28T00:15:41Z",
   "lang": "en"
+ },
+ {
+  "id": "t-344",
+  "title": "Namhae Fire Station Conducts Joint Fire Drill at the Namhae–Yeosu Underwater Tunnel Construction Site",
+  "title_original": "남해소방서, 남해~여수 해저터널 공사현장 합동소방훈련 진행",
+  "url": "https://www.todayscs.com/news/articleView.html?idxno=20396",
+  "date": "2026-12-27T20:41:00Z",
+  "last_update": "2026-12-27T20:41:00Z",
+  "country": "South Korea",
+  "tunnel": "Yeosu Underwater Tunnel",
+  "types": [
+   "fire",
+   "crash",
+   "drill"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "Namhae Fire Station Conducts Joint Fire Drill at the Namhae–Yeosu Underwater Tunnel Construction Site",
+    "title_original": "남해소방서, 남해~여수 해저터널 공사현장 합동소방훈련 진행",
+    "url": "https://www.todayscs.com/news/articleView.html?idxno=20396",
+    "outlet": "todayscs",
+    "lang": "ko",
+    "published": "2026-12-27T20:41:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-28T10:33:44Z",
+  "ingested": "2026-12-28T10:33:44Z"
  },
  {
   "id": "e-454",
@@ -681,7 +802,7 @@
   "title_original": "Un mort et quatre blessés graves dans une collision frontale au tunnel du Siaix",
   "url": "https://www.ici.fr/auvergne-rhone-alpes/savoie-73/savoie-pres-de-40-pompiers-mobilises-pour-un-accident-mortel-dans-le-tunnel-du-siaix-1038169",
   "date": "2026-12-27T09:47:00Z",
-  "last_update": "2026-12-27T23:15:00Z",
+  "last_update": "2026-12-28T00:26:00Z",
   "country": "France",
   "tunnel": "Siaix Tunnel",
   "types": [
@@ -712,6 +833,14 @@
     "outlet": "france.libnanews.com",
     "lang": "fr",
     "published": "2026-12-27T23:15:00Z"
+   },
+   {
+    "title": "One person dead and four seriously injured in an accident in the Siaix Tunnel in Savoie",
+    "title_original": "Un mort et quatre blessés graves dans un accident sous le tunnel de Siaix en Savoie",
+    "url": "https://www.bfmtv.com/police-justice/faits-divers/un-mort-et-quatre-blesses-graves-dans-un-accident-sous-le-tunnel-de-siaix-en-savoie_AN-202612280170.html",
+    "outlet": "BFMTV",
+    "lang": "fr",
+    "published": "2026-12-28T00:26:00Z"
    }
   ],
   "feed": "tunnel",
@@ -35449,7 +35578,7 @@
   "title_original": "隧道火灾联合应急演练",
   "url": "https://www.sohu.com/a/1114989283_122475294",
   "date": "2026-12-14T13:15:00Z",
-  "last_update": "2026-12-27T01:08:00Z",
+  "last_update": "2026-12-27T18:50:00Z",
   "country": "Taiwan",
   "tunnel": "Fenghuangling Tunnel",
   "types": [
@@ -35644,6 +35773,14 @@
     "outlet": "腾讯视频",
     "lang": "zh",
     "published": "2026-12-27T01:08:00Z"
+   },
+   {
+    "title": "Training in real-life scenarios to build defenses! The Shangyu Fire Department, in collaboration with multiple agencies, conducted a firefighting exercise for tunnel vehicle accidents...",
+    "title_original": "实景砺兵，以练筑防！上虞消防联合多部门开展隧道车辆事故灭火 ...",
+    "url": "https://www.sohu.com/a/1120969144_121106994",
+    "outlet": "搜狐",
+    "lang": "zh",
+    "published": "2026-12-27T18:50:00Z"
    }
   ],
   "feed": "tunnel",
