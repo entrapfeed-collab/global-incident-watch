@@ -1,5 +1,36 @@
 [
  {
+  "id": "x-b50eef7cdb189dc6",
+  "title": "Jerome Idaho Crash: Person Extricated, Airlifted Sunday",
+  "summary": "Jerome Idaho Crash: Person Extricated, Airlifted Sunday Hoodline",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR1NPWkJkV2RDZ2h3a1BuMnVJdlFNYXdNaFFhcllKTGJucWdFSG9WQlpWUHpXMUpHT01iZk9BcTQwTHd1Si1vMzhyVm5TeEN6a1FJUE9IMXUtMDdXdlZMeXp6NUxSeXNjdS1NR3FnOFdmcTlaeXAxUHA4cFpWVko0cDIzX0tvaDdOU2c4elBHLUlVcTVHeF8zWjg4ME5EaEREUU1ieTZpMA?oc=5",
+  "date": "2026-12-28T13:54:50Z",
+  "first_seen": "2026-12-28T14:59:53Z",
+  "country": "United Kingdom",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "lang": "en",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Jerome Idaho Crash: Person Extricated, Airlifted Sunday",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR1NPWkJkV2RDZ2h3a1BuMnVJdlFNYXdNaFFhcllKTGJucWdFSG9WQlpWUHpXMUpHT01iZk9BcTQwTHd1Si1vMzhyVm5TeEN6a1FJUE9IMXUtMDdXdlZMeXp6NUxSeXNjdS1NR3FnOFdmcTlaeXAxUHA4cFpWVko0cDIzX0tvaDdOU2c4elBHLUlVcTVHeF8zWjg4ME5EaEREUU1ieTZpMA?oc=5",
+    "outlet": "Hoodline",
+    "lang": "en",
+    "published": "2026-12-28T13:54:50Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T15:29:24Z"
+ },
+ {
   "id": "e-458",
   "title": "Polizei-News Lüneburg, 28.12.26: Einbrüche in Lüneburg, Elektrofahrzeug brennt in Oetzen, 27-Jähriger betrunken in Uelzen",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdWIwQlJsNW1WSzZQeVhoRU12OXJJSHp5ZjdLeXlMTXAxZmpWRTgyMzViTVlLTmZpUzQ1OWpoYXNvM2NDSkZYRG5Da05UcWk1WjFsSHlzb1F0OUNuZ2FuTHJ4aWtzbnY4VVlqUUtydUZSd0ZrYy1FYW82ekRZUGZLMlVjd09BSmd4QmtVTjdONzVJbTlkLWdqMzZVOE9qb3VONDhDa1E5Qk9tTGl2RlY0a0hmOA?oc=5",
@@ -168,6 +199,66 @@
   "ingested": "2026-12-28T13:48:20Z"
  },
  {
+  "id": "x-2cb50ed09cff2fe9",
+  "title": "22-year-old dies in accident in North Rhine-Westphalia - three men trapped in wrecked car",
+  "summary": "22-year-old dies in accident in North Rhine-Westphalia - three men trapped in wrecked car Ruhr24",
+  "url": "https://www.msn.com/de-de/nachrichten/other/22-j%C3%A4hriger-stirbt-bei-unfall-in-nrw-drei-m%C3%A4nner-in-autowrack-eingeklemmt/ar-AA2ksivB",
+  "date": "2026-12-28T08:03:00Z",
+  "first_seen": "2026-12-28T14:15:39Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "22-year-old dies in accident in North Rhine-Westphalia - three men trapped in wrecked car",
+    "url": "https://www.msn.com/de-de/nachrichten/other/22-j%C3%A4hriger-stirbt-bei-unfall-in-nrw-drei-m%C3%A4nner-in-autowrack-eingeklemmt/ar-AA2ksivB",
+    "outlet": "Ruhr24",
+    "lang": "de",
+    "published": "2026-12-28T08:03:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T15:29:24Z"
+ },
+ {
+  "id": "x-1ed59c0c58441885",
+  "title": "Car crash with occupant trapped at Express and Coit, Dallas TX",
+  "summary": "Car crash with occupant trapped at Express and Coit, Dallas TX NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeDNHUXFpOTBXemx5LVpfbEZhQVJRckdPNzllQUxUYVFmdmhFbmk0U2RHbTJhOXh0V3BTdm5sQlJwZEQ2WTcySWdnbjY5OEt1Y2tHWnlqUjB6NnFhWmpkTFl0ZjFWbndmNjMwSElIcVpwV1hCZ2JhVjRYUm9IZVhUMmRMZDFadEllSWN4QWVyZXl6eUcwaDJfa0RjLU9KNVhjbkUwYlBJYnZiREYzSV8wejZqQjY5R2hORDNHbjZUQzJrUQ?oc=5",
+  "date": "2026-12-28T07:44:43Z",
+  "first_seen": "2026-12-28T14:59:48Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Car crash with occupant trapped at Express and Coit, Dallas TX",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeDNHUXFpOTBXemx5LVpfbEZhQVJRckdPNzllQUxUYVFmdmhFbmk0U2RHbTJhOXh0V3BTdm5sQlJwZEQ2WTcySWdnbjY5OEt1Y2tHWnlqUjB6NnFhWmpkTFl0ZjFWbndmNjMwSElIcVpwV1hCZ2JhVjRYUm9IZVhUMmRMZDFadEllSWN4QWVyZXl6eUcwaDJfa0RjLU9KNVhjbkUwYlBJYnZiREYzSV8wejZqQjY5R2hORDNHbjZUQzJrUQ?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-28T07:44:43Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T15:29:24Z"
+ },
+ {
   "id": "x-af6fbdf0be60231e",
   "title": "Two injured in highway rollover, person cut from car",
   "summary": "Two injured in highway rollover, person cut from car The Cairns Post",
@@ -196,6 +287,36 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-28T08:08:44Z"
+ },
+ {
+  "id": "x-3bc5c2262d797de8",
+  "title": "Firefighter arrives at an accident at IC2 and discovers that the victims are his in-laws and son",
+  "summary": "Benedita's firefighter came across her in-laws and son trapped in the crashed car on the IC2. Listen to this article: Firefighter arrives at an accident at IC2 and discovers that the victims are his in-laws and son ...",
+  "url": "https://www.novagente.pt/bombeiro-chega-a-acidente-no-ic2-e-descobre-que-as-vitimas-sao-os-sogros-e-o-filho/",
+  "date": "2026-12-28T06:00:00Z",
+  "first_seen": "2026-12-28T15:00:11Z",
+  "country": "Portugal",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "encarcerad"
+  ],
+  "lang": "pt",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Firefighter arrives at an accident at IC2 and discovers that the victims are his in-laws and son",
+    "url": "https://www.novagente.pt/bombeiro-chega-a-acidente-no-ic2-e-descobre-que-as-vitimas-sao-os-sogros-e-o-filho/",
+    "outlet": "Nova Gente",
+    "lang": "pt",
+    "published": "2026-12-28T06:00:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T15:29:24Z"
  },
  {
   "id": "t-346",
@@ -1408,6 +1529,36 @@
   "ingested": "2026-12-27T17:14:08Z",
   "lang": "en",
   "score": 6
+ },
+ {
+  "id": "x-6c440ee80c1249dc",
+  "title": "Vehicle crash with trapped driver in Kingsland, Kingsland TX",
+  "summary": "Vehicle crash with trapped driver in Kingsland, Kingsland TX NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdGtaRHRXTGthdW1weV9yMjUwWVlQOHNNejFub3EtUWlKMS01R1FqcFdHUXhmdnpwajhDbnFFVENhbXBiMTNnLTFMeTlNeDlES2l0cGd3ZFB4UXZwVlBUUkxlZFNVcUFMdk0yeHJkZV82c2tkWWhWemdHbUFnX1lFdnhoZXFYYk9xWVZHaGxhU3NKcDNSWU5rXzVmckE1OVhhTE5xYk9KX2VFcjJLTEcyX0JyOEp2QTZQLWc?oc=5",
+  "date": "2026-12-27T05:38:34Z",
+  "first_seen": "2026-12-28T14:15:32Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Vehicle crash with trapped driver in Kingsland, Kingsland TX",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdGtaRHRXTGthdW1weV9yMjUwWVlQOHNNejFub3EtUWlKMS01R1FqcFdHUXhmdnpwajhDbnFFVENhbXBiMTNnLTFMeTlNeDlES2l0cGd3ZFB4UXZwVlBUUkxlZFNVcUFMdk0yeHJkZV82c2tkWWhWemdHbUFnX1lFdnhoZXFYYk9xWVZHaGxhU3NKcDNSWU5rXzVmckE1OVhhTE5xYk9KX2VFcjJLTEcyX0JyOEp2QTZQLWc?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-27T05:38:34Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T15:29:24Z"
  },
  {
   "id": "e-434",
