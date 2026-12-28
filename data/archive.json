@@ -1,5 +1,33 @@
 [
  {
+  "id": "e-465",
+  "title": "Baden-Württemberg, News, Regional: Pedelec-Fahrerin bei Unfall in Bietigheim-Bissingen schwer verletzt",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZGtUTEtmV0VBSENxazdsS3RSLWdtY19YX2g1ZjJjWlFsX3V4SDJ3cEUzOEJ6RHhlVzVMQ3BuXzJsWU8yM3R1eGlDdlptQ2hkUVBEcWxPVWFDNEpseGo3bVR6cTBrRzFYZ2RwVzJFZkRoS3ZLcVpoQ2RnMG9Gd2NDaU40SjBRRklvQVFLNlVnREgxbDQzSzMtYXNBdk9iT09DTVdB?oc=5",
+  "date": "2026-12-28T19:01:33Z",
+  "last_update": "2026-12-28T19:01:33Z",
+  "country": "Austria",
+  "category": "micromobility",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Baden-Württemberg, News, Regional: Pedelec-Fahrerin bei Unfall in Bietigheim-Bissingen schwer verletzt",
+    "title_original": "Baden-Württemberg, News, Regional: Pedelec-Fahrerin bei Unfall in Bietigheim-Bissingen schwer verletzt",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZGtUTEtmV0VBSENxazdsS3RSLWdtY19YX2g1ZjJjWlFsX3V4SDJ3cEUzOEJ6RHhlVzVMQ3BuXzJsWU8yM3R1eGlDdlptQ2hkUVBEcWxPVWFDNEpseGo3bVR6cTBrRzFYZ2RwVzJFZkRoS3ZLcVpoQ2RnMG9Gd2NDaU40SjBRRklvQVFLNlVnREgxbDQzSzMtYXNBdk9iT09DTVdB?oc=5",
+    "outlet": "tixio - Nachrichten",
+    "lang": "de",
+    "published": "2026-12-28T19:01:33Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-28T19:30:41Z",
+  "ingested": "2026-12-28T19:30:41Z"
+ },
+ {
   "id": "x-95de47b61659eead",
   "title": "Traffic accident with three vehicles involved and one person trapped in Argamasilla de Alba",
   "summary": "Traffic accident with three vehicles involved and one person trapped in Argamasilla de Alba La Comarca de Puertollano",
@@ -29,6 +57,36 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-28T18:24:56Z"
+ },
+ {
+  "id": "x-3e91c1f167e256a4",
+  "title": "They rescue a person trapped in an accident with three vehicles in Argamasilla de Alba",
+  "summary": "They rescue a person trapped in an accident with three vehicles in Argamasilla de Alba El Semanal de La Mancha",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRmVueTNHcWN2REJmVFBvVm91WlZFaFltcEh6d0RWT0M5NlVITVlTY1pVQnhEYmkzbk56bmJYMmJIUzI1U29VMW5sQnZpcV9SYTlCTUpvQXdxUDNWQ19yME5VRWM5RVkxTlRRSElWVjdEWHhQd1RxeFAyVFV3NWxJeDVQR1V0c3VFOEhKV21lNUNxNUJjWVR4d2I0S3JHZzBEMGJwbGgxQUdISFVEWVpxcGEyeHZGeWpZQUhqem9GUWdNT2Y3Q3dxd1FBeTFCeFViRC1MaDFFMjN5Z9IB3wFBVV95cUxPTW4zMWo4T2FXYjVWbXpGdkVrTVJKQmxrQ1ZtVllrelpuRlhidmxhVDg3aWRXZjBhU256cnRlUzdEQzlVcWozWF9uNnFkRVg4c200aERMT0RwUkk4ZmlwS3N6S3p0cFh5dlVSc1F2c0FnMjZjek52b2NrVDVBYmxILWZ1LVlLZFpfUkVTS1pKSExQY2c3bm5jU2JQNUdTaUtDVUJjOVl2d3YtUk1fZkxDemhrV0RZZmR3UU94SjViem9HMEFBVUJNVVg3SDl3QlhOcXRxQ0luMXhOa0ZRUnpZ?oc=5",
+  "date": "2026-12-28T17:04:57Z",
+  "first_seen": "2026-12-28T18:56:44Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad"
+  ],
+  "lang": "es",
+  "score": 7,
+  "sources": [
+   {
+    "title": "They rescue a person trapped in an accident with three vehicles in Argamasilla de Alba",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRmVueTNHcWN2REJmVFBvVm91WlZFaFltcEh6d0RWT0M5NlVITVlTY1pVQnhEYmkzbk56bmJYMmJIUzI1U29VMW5sQnZpcV9SYTlCTUpvQXdxUDNWQ19yME5VRWM5RVkxTlRRSElWVjdEWHhQd1RxeFAyVFV3NWxJeDVQR1V0c3VFOEhKV21lNUNxNUJjWVR4d2I0S3JHZzBEMGJwbGgxQUdISFVEWVpxcGEyeHZGeWpZQUhqem9GUWdNT2Y3Q3dxd1FBeTFCeFViRC1MaDFFMjN5Z9IB3wFBVV95cUxPTW4zMWo4T2FXYjVWbXpGdkVrTVJKQmxrQ1ZtVllrelpuRlhidmxhVDg3aWRXZjBhU256cnRlUzdEQzlVcWozWF9uNnFkRVg4c200aERMT0RwUkk4ZmlwS3N6S3p0cFh5dlVSc1F2c0FnMjZjek52b2NrVDVBYmxILWZ1LVlLZFpfUkVTS1pKSExQY2c3bm5jU2JQNUdTaUtDVUJjOVl2d3YtUk1fZkxDemhrV0RZZmR3UU94SjViem9HMEFBVUJNVVg3SDl3QlhOcXRxQ0luMXhOa0ZRUnpZ?oc=5",
+    "outlet": "El Semanal de La Mancha",
+    "lang": "es",
+    "published": "2026-12-28T17:04:57Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T19:30:41Z"
  },
  {
   "id": "x-2b61e917241a7776",
@@ -91,6 +149,37 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-28T17:29:02Z"
+ },
+ {
+  "id": "x-93429e203eb4f599",
+  "title": "Firefighters rescue driver trapped in wreckage after accident between trucks on BR-163",
+  "summary": "Firefighters rescue driver trapped in wreckage after accident between trucks on BR-163 rdmonline.com.br",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQXBTbFBlVC1KTW9pXzdpcDQtaExtTEt3VTJ4LTZwOEJIaDhCOHFBMTRBVzd4STBPajJfb3VON3NvTEU4bUlWY0hkRkJWUmxRMjJJSzdfYi02TGJLd1FGVGFlbmZEQmZleExXd1lGanB0WXlKXy1aZWlfcFF4SGoxcjhzR1VYbkZfYWhTaVlpT0NlZ2VhTzN6ejhqTXc3bnMtN09XMDB4UVl1Y0V6eEtCd3Rtaw?oc=5",
+  "date": "2026-12-28T15:38:00Z",
+  "first_seen": "2026-12-28T18:56:47Z",
+  "country": "Brazil",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "bombeiros",
+   "preso às ferragens"
+  ],
+  "lang": "pt",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Firefighters rescue driver trapped in wreckage after accident between trucks on BR-163",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQXBTbFBlVC1KTW9pXzdpcDQtaExtTEt3VTJ4LTZwOEJIaDhCOHFBMTRBVzd4STBPajJfb3VON3NvTEU4bUlWY0hkRkJWUmxRMjJJSzdfYi02TGJLd1FGVGFlbmZEQmZleExXd1lGanB0WXlKXy1aZWlfcFF4SGoxcjhzR1VYbkZfYWhTaVlpT0NlZ2VhTzN6ejhqTXc3bnMtN09XMDB4UVl1Y0V6eEtCd3Rtaw?oc=5",
+    "outlet": "rdmonline.com.br",
+    "lang": "pt",
+    "published": "2026-12-28T15:38:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T19:30:41Z"
  },
  {
   "id": "x-46522daf20e1cf06",
@@ -270,6 +359,65 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-28T13:48:20Z",
   "ingested": "2026-12-28T13:48:20Z"
+ },
+ {
+  "id": "x-b615ad0763682c7c",
+  "title": "Police officers trapped in car after horror crash with Mercedes in London",
+  "summary": "Police officers trapped in car after horror crash with Mercedes in London The Mirror",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc25Vaks3TlpJT1plOGF3RVUtN2d2ZGlCZ0YzOXdwb1RobHJuNVNRcVZKc2ZpQlJKbmhvT2I5dHlnQ0txUUJyV2FwWExJTm1KVE1na2xELVhkNkh1dG9WNWRlbGdqbFBxc3JmeHV2bS1HanJzQVVycEh3MV81WERJTjNnN2LSAYoBQVVfeXFMT3VuNXRDQmR0alhlWVR2V1UzbzlUR09xUDl2SzRaaXJ2MWlWbWlwVGpSMi1oVDVteDlWYko2azNHUEZWY29DOEpJUlk2TGxxRFZuM1hlczd2bEotbm1MZ1E5WEdkaFR4OWFWSmhlUzNhOTZxbWJQbm5FLV91RkxLVmhObnpDWEREMWdR?oc=5",
+  "date": "2026-12-28T10:37:10Z",
+  "first_seen": "2026-12-28T18:56:23Z",
+  "country": "United Kingdom",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Police officers trapped in car after horror crash with Mercedes in London",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc25Vaks3TlpJT1plOGF3RVUtN2d2ZGlCZ0YzOXdwb1RobHJuNVNRcVZKc2ZpQlJKbmhvT2I5dHlnQ0txUUJyV2FwWExJTm1KVE1na2xELVhkNkh1dG9WNWRlbGdqbFBxc3JmeHV2bS1HanJzQVVycEh3MV81WERJTjNnN2LSAYoBQVVfeXFMT3VuNXRDQmR0alhlWVR2V1UzbzlUR09xUDl2SzRaaXJ2MWlWbWlwVGpSMi1oVDVteDlWYko2azNHUEZWY29DOEpJUlk2TGxxRFZuM1hlczd2bEotbm1MZ1E5WEdkaFR4OWFWSmhlUzNhOTZxbWJQbm5FLV91RkxLVmhObnpDWEREMWdR?oc=5",
+    "outlet": "The Mirror",
+    "lang": "en",
+    "published": "2026-12-28T10:37:10Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T19:30:41Z"
+ },
+ {
+  "id": "e-464",
+  "title": "Renault-Konzern: E-Auto wegen Brandgefahr nicht mehr fahrbar",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeWVvSkQ1YkozNnhKNWR4STllSldleDYwWjUwNXM2VmZBMllzWGpTM2syMzZkWGsxcTNPMkkyS243WUZHQktCZTdkLS1FUGppbWlSQXYxa1FJVndXcHVRa1pWclZyTTFHaVdadl84YUUzTzFIVXBIdFdCa0JuRDVLa1ZmcURaZDNrRmNmLURwZ0hqVUZJelN5aXA0eExaaUE3enRGSDRCVjQ5WGc4clFQc0xkZnYwVVl5VWtqbkV5MmhxZjBBU2c?oc=5",
+  "date": "2026-12-28T09:05:00Z",
+  "last_update": "2026-12-28T09:05:00Z",
+  "country": "Germany",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Renault",
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Renault-Konzern: E-Auto wegen Brandgefahr nicht mehr fahrbar",
+    "title_original": "Renault-Konzern: E-Auto wegen Brandgefahr nicht mehr fahrbar",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeWVvSkQ1YkozNnhKNWR4STllSldleDYwWjUwNXM2VmZBMllzWGpTM2syMzZkWGsxcTNPMkkyS243WUZHQktCZTdkLS1FUGppbWlSQXYxa1FJVndXcHVRa1pWclZyTTFHaVdadl84YUUzTzFIVXBIdFdCa0JuRDVLa1ZmcURaZDNrRmNmLURwZ0hqVUZJelN5aXA0eExaaUE3enRGSDRCVjQ5WGc4clFQc0xkZnYwVVl5VWtqbkV5MmhxZjBBU2c?oc=5",
+    "outlet": "FOCUS online",
+    "lang": "de",
+    "published": "2026-12-28T09:05:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-28T19:30:41Z",
+  "ingested": "2026-12-28T19:30:41Z"
  },
  {
   "id": "x-2934fd2c6e268618",
@@ -532,32 +680,6 @@
   "ingested": "2026-12-28T13:48:20Z"
  },
  {
-  "id": "t-349",
-  "title": "VDOT: I-664N at Monitor-Merrimac Memorial Bridge-Tunnel reopens following incident",
-  "url": "https://www.msn.com/en-us/news/other/vdot-i-664n-at-monitor-merrimac-memorial-bridge-tunnel-reopens-following-incident/ar-AA2ktxiW",
-  "date": "2026-12-28T04:17:58Z",
-  "last_update": "2026-12-28T04:17:58Z",
-  "country": "New Zealand",
-  "types": [
-   "other"
-  ],
-  "lang": "en",
-  "sources": [
-   {
-    "title": "VDOT: I-664N at Monitor-Merrimac Memorial Bridge-Tunnel reopens following incident",
-    "title_original": "VDOT: I-664N at Monitor-Merrimac Memorial Bridge-Tunnel reopens following incident",
-    "url": "https://www.msn.com/en-us/news/other/vdot-i-664n-at-monitor-merrimac-memorial-bridge-tunnel-reopens-following-incident/ar-AA2ktxiW",
-    "outlet": "WAVY.com on MSN",
-    "lang": "en",
-    "published": "2026-12-28T04:17:58Z"
-   }
-  ],
-  "feed": "tunnel",
-  "source_name": "Tunnel Incident Monitor",
-  "first_seen": "2026-12-28T13:48:20Z",
-  "ingested": "2026-12-28T13:48:20Z"
- },
- {
   "id": "e-461",
   "title": "[연말기획/BYD 1년②] 사고 수리 9.8일…판금 5곳뿐",
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82QWpmM2J1NEZ6amdZRFVFRk9oZjl0aFZHZHUzRGZGQzI5Q1dPZUZMS00wZmpmUmg2VXJneGxPeU91dXNkX3E2dWRJVUoycDViT3cwNXVzZ21NeDQ2NWtDSmx2Sk11NV9M?oc=5",
@@ -606,6 +728,40 @@
     "outlet": "La Ciutat",
     "lang": "es",
     "published": "2026-12-28T03:37:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-28T13:48:20Z",
+  "ingested": "2026-12-28T13:48:20Z"
+ },
+ {
+  "id": "t-349",
+  "title": "VDOT: I-664N at Monitor-Merrimac Memorial Bridge-Tunnel reopens following incident",
+  "url": "https://www.wavy.com/traffic/vdot-i-664n-closed-at-monitor-merrimac-memorial-bridge-tunnel-due-to-incident/",
+  "date": "2026-12-28T03:34:00Z",
+  "last_update": "2026-12-28T04:17:58Z",
+  "country": "United States",
+  "types": [
+   "other"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "VDOT: I-664N at Monitor-Merrimac Memorial Bridge-Tunnel reopens following ‘incident’",
+    "title_original": "VDOT: I-664N at Monitor-Merrimac Memorial Bridge-Tunnel reopens following ‘incident’",
+    "url": "https://www.wavy.com/traffic/vdot-i-664n-closed-at-monitor-merrimac-memorial-bridge-tunnel-due-to-incident/",
+    "outlet": "WAVY.com",
+    "lang": "en",
+    "published": "2026-12-28T03:34:00Z"
+   },
+   {
+    "title": "VDOT: I-664N at Monitor-Merrimac Memorial Bridge-Tunnel reopens following incident",
+    "title_original": "VDOT: I-664N at Monitor-Merrimac Memorial Bridge-Tunnel reopens following incident",
+    "url": "https://www.msn.com/en-us/news/other/vdot-i-664n-at-monitor-merrimac-memorial-bridge-tunnel-reopens-following-incident/ar-AA2ktxiW",
+    "outlet": "WAVY.com on MSN",
+    "lang": "en",
+    "published": "2026-12-28T04:17:58Z"
    }
   ],
   "feed": "tunnel",
@@ -954,6 +1110,34 @@
   "lang": "en"
  },
  {
+  "id": "t-351",
+  "title": "Six-car pileup due to drunk driving in the Daegu Apsan Circular Road Tunnel… 15-car chain-reaction accident",
+  "title_original": "대구 앞산순환도로 터널서 음주운전 6중 추돌…15대 연쇄 사고",
+  "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=503276",
+  "date": "2026-12-27T22:00:00Z",
+  "last_update": "2026-12-27T22:00:00Z",
+  "country": "South Korea",
+  "tunnel": "Daegu Apsan Circular Road Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "Six-car pileup due to drunk driving in the Daegu Apsan Circular Road Tunnel… 15-car chain-reaction accident",
+    "title_original": "대구 앞산순환도로 터널서 음주운전 6중 추돌…15대 연쇄 사고",
+    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=503276",
+    "outlet": "스페셜타임스",
+    "lang": "ko",
+    "published": "2026-12-27T22:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-28T19:30:41Z",
+  "ingested": "2026-12-28T19:30:41Z"
+ },
+ {
   "id": "t-344",
   "title": "Namhae Fire Station Conducts Joint Fire Drill at the Namhae–Yeosu Underwater Tunnel Construction Site",
   "title_original": "남해소방서, 남해~여수 해저터널 공사현장 합동소방훈련 진행",
@@ -1042,7 +1226,7 @@
  },
  {
   "id": "t-347",
-  "title": "The taxi hit by a truck in the Cebeci Tunnel was wrecked, and two people were injured.",
+  "title": "Fatal accident in the tunnel: A taxi hit by a truck was crushed like paper",
   "url": "https://www.iha.com.tr/istanbul-haberleri/cebeci-tunelinde-feci-kaza-biri-agir-2-kisi-yaralandi-tirin-carptigi-taksi-kagit-gibi-ezildi-1000022349",
   "date": "2026-12-27T17:42:00Z",
   "last_update": "2026-12-28T13:15:00Z",
@@ -1085,6 +1269,14 @@
     "published": "2026-12-28T07:43:00Z"
    },
    {
+    "title": "Fatal accident in the tunnel: A taxi hit by a truck was crushed like paper",
+    "title_original": "Tünelde feci kaza: Tırın çarptığı taksi kağıt gibi ezildi",
+    "url": "https://www.memleket.com.tr/tunelde-feci-kaza-tirin-carptigi-taksi-kagit-gibi-ezildi-2369304h.htm",
+    "outlet": "Memleket Gazetesi",
+    "lang": "tr",
+    "published": "2026-12-28T10:52:00Z"
+   },
+   {
     "title": "The taxi hit by a truck in the Cebeci Tunnel was wrecked, and two people were injured.",
     "title_original": "Cebeci Tünelinde tırın çarptığı taksi hurdaya döndü , iki kişi yaralandı",
     "url": "https://www.haberport.com/haber/cebeci-tunelinde-tirin-carptigi-taksi-hurdaya-dondu-iki-kisi-yaralandi/96539",
@@ -1097,7 +1289,7 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-28T13:48:20Z",
   "ingested": "2026-12-28T13:48:20Z",
-  "title_original": "Cebeci Tünelinde tırın çarptığı taksi hurdaya döndü , iki kişi yaralandı",
+  "title_original": "Tünelde feci kaza: Tırın çarptığı taksi kağıt gibi ezildi",
   "tunnel": "Cebeci Tunnel"
  },
  {
@@ -15409,6 +15601,14 @@
     "outlet": "CentralBatam",
     "lang": "id",
     "published": "2026-12-27T07:52:36Z"
+   },
+   {
+    "title": "Keluarga Gugat Tesla atas Kecelakaan Fatal Model 3 di Illinois",
+    "title_original": "Keluarga Gugat Tesla atas Kecelakaan Fatal Model 3 di Illinois",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MMEpkQ0NxOEhWcFd1enU0N0o0YlREUTQ1UGktSzVESlVoeWFhaVJhWXpTYUwwbzZaZlhlSm1FblR4QUt5XzZUV0JZZXFLOXI0aVVNSjRGdWI2QnVlWHYyLXRxblRKaS15ZVY2OS00dVVJUFJNLXpDVHVn?oc=5",
+    "outlet": "Limapagi",
+    "lang": "id",
+    "published": "2026-12-27T07:57:25Z"
    },
    {
     "title": "사이버트럭 사망 사고 유가족, 테슬라 상대 소송 제기",
