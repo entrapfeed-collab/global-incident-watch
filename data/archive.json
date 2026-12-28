@@ -1,5 +1,36 @@
 [
  {
+  "id": "x-95de47b61659eead",
+  "title": "Traffic accident with three vehicles involved and one person trapped in Argamasilla de Alba",
+  "summary": "Traffic accident with three vehicles involved and one person trapped in Argamasilla de Alba La Comarca de Puertollano",
+  "url": "https://www.lacomarcadepuertollano.com/provincia/accidente-trafico-tres-vehiculos-implicados-persona-atrapada-argamasilla-alba/20261228183113660595.html",
+  "date": "2026-12-28T17:31:13Z",
+  "first_seen": "2026-12-28T17:52:28Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad"
+  ],
+  "image": "https://www.lacomarcadepuertollano.com/media/lacomarcadepuertollano/images/2026/12/28/2026122818264857171.jpg",
+  "lang": "es",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Traffic accident with three vehicles involved and one person trapped in Argamasilla de Alba",
+    "url": "https://www.lacomarcadepuertollano.com/provincia/accidente-trafico-tres-vehiculos-implicados-persona-atrapada-argamasilla-alba/20261228183113660595.html",
+    "outlet": "La Comarca de Puertollano",
+    "lang": "es",
+    "published": "2026-12-28T17:31:13Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T18:24:56Z"
+ },
+ {
   "id": "x-2b61e917241a7776",
   "title": "Three-vehicle crash leaves one person trapped",
   "summary": "A three-vehicle crash leaves one person trapped La Tribuna de Ciudad Real",
