@@ -1,5 +1,33 @@
 [
  {
+  "id": "e-450",
+  "title": "초고층･전기차 시대 달라진 아파트 화재…‘맞춤형 매뉴얼’ 필수",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RdkgtSkRqd0JvSGx3OFRIQi1BVUtfR19MLTV5TWNKd2ROUVVMZ2p5ZkczZm1naDNGaUh6TEc4WHNRVV9iMDlvMjdrblJ4UVM1OWRCSlBjLWUzMXdPSE9fRHh3RG1JeTVZ?oc=5",
+  "date": "2026-12-27T23:05:16Z",
+  "last_update": "2026-12-27T23:05:16Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "초고층･전기차 시대 달라진 아파트 화재…‘맞춤형 매뉴얼’ 필수",
+    "title_original": "초고층･전기차 시대 달라진 아파트 화재…‘맞춤형 매뉴얼’ 필수",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RdkgtSkRqd0JvSGx3OFRIQi1BVUtfR19MLTV5TWNKd2ROUVVMZ2p5ZkczZm1naDNGaUh6TEc4WHNRVV9iMDlvMjdrblJ4UVM1OWRCSlBjLWUzMXdPSE9fRHh3RG1JeTVZ?oc=5",
+    "outlet": "한국아파트신문",
+    "lang": "ko",
+    "published": "2026-12-27T23:05:16Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-28T01:52:41Z",
+  "ingested": "2026-12-28T01:52:41Z"
+ },
+ {
   "id": "x-cb45275ad917a417",
   "title": "Crash leaves cop car without roof as officers are cut free from mangled wreck",
   "summary": "Crash leaves cop car without roof as officers are cut free from mangled wreck The Sun",
@@ -920,7 +948,7 @@
   "title_original": "Auto a fuoco in galleria: paura sull’A26 e autostrada chiusa. Almeno 3 intossicati",
   "url": "https://www.ilsecoloxix.it/genova/news/auto-fuoco-galleria-paura-a26-k9h3necc/",
   "date": "2026-12-27T00:37:00Z",
-  "last_update": "2026-12-27T05:30:00Z",
+  "last_update": "2026-12-27T16:00:00Z",
   "country": "Italy",
   "tunnel": "Galleria Bertè",
   "types": [
@@ -943,6 +971,14 @@
     "outlet": "GenovaQuotidiana",
     "lang": "it",
     "published": "2026-12-27T05:30:00Z"
+   },
+   {
+    "title": "LPG car on fire in the Bertè tunnel on the A26, people overcome by fumes and highway blocked",
+    "title_original": "Auto a GPL in fiamme nella galleria Bertè sull’A26, intossicati e autostrada bloccata",
+    "url": "https://www.ligurianotizie.it/auto-a-gpl-in-fiamme-nella-galleria-berte-sulla26-intossicati-e-autostrada-bloccata/2026/12/28/1292426/",
+    "outlet": "LiguriaNotizie.it",
+    "lang": "it",
+    "published": "2026-12-27T16:00:00Z"
    }
   ],
   "feed": "tunnel",
@@ -1341,7 +1377,7 @@
   "title": "Volvo XC40 híbrido: piden no cargarlo por riesgo de incendio",
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03NnFyUkFRbVI4LW5nRTNhNzNXV3hLV1A3NkFVNlNzYzNJRWU0R1ZwWTZJYXFjNllhcVR1RFVBa2VGSmExa2pkVWlDVDN0VHZHU2tSVDZtRlJVWTZFVmQwSjJjLVE0b0tMTWhyV2s5dlE2Y0hw?oc=5",
   "date": "2026-12-26T17:55:00Z",
-  "last_update": "2026-12-26T17:55:00Z",
+  "last_update": "2026-12-27T18:31:43Z",
   "country": "Spain",
   "category": "hybrid/PHEV",
   "types": [
@@ -1358,6 +1394,14 @@
     "outlet": "Ruptura360",
     "lang": "es",
     "published": "2026-12-26T17:55:00Z"
+   },
+   {
+    "title": "Volvo XC40: Profeco alerta por posible riesgo de incendio en 253 vehículos híbridos",
+    "title_original": "Volvo XC40: Profeco alerta por posible riesgo de incendio en 253 vehículos híbridos",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdlNVajQzS0Z2TXZCRW1Nd3B2V3FzM1I4OTVOdnlMZG45OXVGRXhVNVF2Nm5zZGRmbkdWNW5WRFFLcDlyNXpPaGhLTXdJcDVsbWM1UnhQbEF2Q2hGWlRkM0l0UEVWeF9VMFgzRENia2xlZ1NCWG1QWWhoM2pGNGVhZ19Bci1tWlcxRzJ1WGFjS0JiVk51R1hBM2JOZWtrNzFaMmpEZEI1U0Q4Uk0xWWRpdk1KRENUeDBhVVhVdGlQQ1VHci1K?oc=5",
+    "outlet": "Criterio Hidalgo",
+    "lang": "es",
+    "published": "2026-12-27T18:31:43Z"
    }
   ],
   "feed": "ev",
@@ -2549,6 +2593,35 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-26T18:12:23Z"
+ },
+ {
+  "id": "e-449",
+  "title": "Næstved Tesla Crash: 7 Teens Injured, Cause Unknown",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOEtnS2FjdDl1U05Pd0xtSVp2bUVBdE5vc282eVk4UkxrWEV0N2dkZTQ4R3QzVmxkQ3NpM0NuNERsdGxYZldJalJfVXZEaVNkNnhMenNhYzV0azVJWmlDSnJoRkRFRXFtVEw2MGlwTk5sd1pZM1ZBMHJiS0FTelRlR0YxTmdJcWZabmV3?oc=5",
+  "date": "2026-12-26T08:38:39Z",
+  "last_update": "2026-12-26T08:38:39Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Næstved Tesla Crash: 7 Teens Injured, Cause Unknown",
+    "title_original": "Næstved Tesla Crash: 7 Teens Injured, Cause Unknown",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOEtnS2FjdDl1U05Pd0xtSVp2bUVBdE5vc282eVk4UkxrWEV0N2dkZTQ4R3QzVmxkQ3NpM0NuNERsdGxYZldJalJfVXZEaVNkNnhMenNhYzV0azVJWmlDSnJoRkRFRXFtVEw2MGlwTk5sd1pZM1ZBMHJiS0FTelRlR0YxTmdJcWZabmV3?oc=5",
+    "outlet": "shattered.io",
+    "lang": "en",
+    "published": "2026-12-26T08:38:39Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-28T01:52:41Z",
+  "ingested": "2026-12-28T01:52:41Z"
  },
  {
   "id": "x-7a1b1589ab4b73ba",
@@ -13229,7 +13302,7 @@
   "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzlkWnVINTlFWTJMVTVlVHk5Y1Vtb0V4eHVKVTBwN1RsaGVUNUt0YUVHLWxOSEZkSEh4U05zRWswNzd3ZXNWQ0VtLVI0VmZaeHNQall0a2NZTjBkdUVNREhYZ1Zvd1B2OUNDX2Rkby1KSEJnUkRBUkJkT2NsbVlyWTVvUHJPYTJDVnVHOFNMZTZfRDlxdXY4anN3VWVmd0ZELTNOSmJ4YVFkUFJyUTV3NGlJRzhETzhrZUFz?oc=5",
   "date": "2026-12-21T19:10:31Z",
-  "last_update": "2026-12-27T07:52:36Z",
+  "last_update": "2026-12-27T20:18:29Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -13878,6 +13951,14 @@
     "outlet": "CentralBatam",
     "lang": "id",
     "published": "2026-12-27T07:52:36Z"
+   },
+   {
+    "title": "사이버트럭 사망 사고 유가족, 테슬라 상대 소송 제기",
+    "title_original": "사이버트럭 사망 사고 유가족, 테슬라 상대 소송 제기",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE94UUExNUlWZzhxZTQteFloM2swODREaE9uZGdjNFJ3dUNzSG5pRTRIQkVJX0lrNWM3U2IwT09GcUtaTnBLSFBXSW00Zi0?oc=5",
+    "outlet": "다나와 자동차",
+    "lang": "ko",
+    "published": "2026-12-27T20:18:29Z"
    }
   ],
   "feed": "ev",
@@ -27545,7 +27626,7 @@
   "title": "Snakeheads in flooded tunnel puddles",
   "url": "https://www.msn.com/en-in/news/other/tunnel-experts-warn-of-2nd-blast-at-asansol-mine-cite-damaged-ventilation-system-fire-hazard/ar-AA2jMyIw",
   "date": "2026-12-17T07:05:25Z",
-  "last_update": "2026-12-27T01:34:00Z",
+  "last_update": "2026-12-27T16:13:55Z",
   "country": "United States",
   "types": [
    "fire",
@@ -27676,6 +27757,22 @@
     "outlet": "SUR in English",
     "lang": "en",
     "published": "2026-12-27T01:34:00Z"
+   },
+   {
+    "title": "SUV catches fire inside tunnel on Kiratpur-Manali highway",
+    "title_original": "SUV catches fire inside tunnel on Kiratpur-Manali highway",
+    "url": "https://timesofindia.indiatimes.com/city/chandigarh/suv-catches-fire-inside-tunnel-on-kiratpur-manali-highway/articleshow/137089605.cms",
+    "outlet": "The Times of India",
+    "lang": "en",
+    "published": "2026-12-27T13:36:00Z"
+   },
+   {
+    "title": "Midnight purple Nissan GT-R Spec-V flames and tunnel sounds",
+    "title_original": "Midnight purple Nissan GT-R Spec-V flames and tunnel sounds",
+    "url": "https://www.msn.com/en-us/news/other/midnight-purple-nissan-gt-r-spec-v-flames-and-tunnel-sounds/vi-AA2kqIuT",
+    "outlet": "CarSpotterQVS on MSN",
+    "lang": "en",
+    "published": "2026-12-27T16:13:55Z"
    }
   ],
   "feed": "tunnel",
