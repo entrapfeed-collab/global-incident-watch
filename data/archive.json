@@ -30,6 +30,36 @@
   "ingested": "2026-12-27T23:13:52Z"
  },
  {
+  "id": "x-3fc13e242be16329",
+  "title": "Horror crash leaves police car without roof as trapped officers are desperately cut free from mangled wreck",
+  "summary": "Horror crash leaves police car without roof as trapped officers are desperately cut free from mangled wreck The Sun",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2T0M5S2VMZHo5anc5YU45ZmFKTlV5RnBsUG93SFA0Mzh4a2JETXpZeTIxd3hzZ1B5ZFNWbFNRUmtKNVdTT1BpLVZQYkVRcS1xVG5BNFZlSEZ0Y29FQjROeXZySGdCQ2tLdWdkdDJCREdtUllqZWo1RGRTOXVtZGs?oc=5",
+  "date": "2026-12-27T22:22:00Z",
+  "first_seen": "2026-12-27T23:39:09Z",
+  "country": "United Kingdom",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "cut free",
+   "trapped"
+  ],
+  "score": 11,
+  "sources": [
+   {
+    "title": "Horror crash leaves police car without roof as trapped officers are desperately cut free from mangled wreck",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2T0M5S2VMZHo5anc5YU45ZmFKTlV5RnBsUG93SFA0Mzh4a2JETXpZeTIxd3hzZ1B5ZFNWbFNRUmtKNVdTT1BpLVZQYkVRcS1xVG5BNFZlSEZ0Y29FQjROeXZySGdCQ2tLdWdkdDJCREdtUllqZWo1RGRTOXVtZGs?oc=5",
+    "outlet": "The Sun",
+    "lang": null,
+    "published": "2026-12-27T22:22:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T00:15:41Z"
+ },
+ {
   "id": "e-446",
   "title": "Choque entre una camioneta y un auto eléctrico en Punta del Este obligó a la intervención de Bomberos",
   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdEtoVDR1Mld1OG9BdHdsU08zN0J4Uk15eGlWZHY2QWJYc09WbjhxaTk5Z3FqM1lfa1N4SFdfYjJxaEhMeDh4c3dPV2dsUGVwRXRtaExsTTdvMTg4RHdWUHVNX3JwRVZPaDgzcUN6bVotV3N3SzZlTjJ3NkF3THhjTkNGUGU3a2JQZGcwRA?oc=5",
