@@ -396,6 +396,36 @@
   "ingested": "2026-12-28T17:29:02Z"
  },
  {
+  "id": "x-988da1a3d0494902",
+  "title": "Head-on between car and truck, driver stuck between the sheets of metal",
+  "summary": "Head-on collision between car and truck, driver stuck between the sheets of metal La Voce Vercellese",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZUhhYmp4VTNfenZENVhQWkhiMnJIdGNzWHliOFZCc2FDNWtvTXBHbC1mX2hTU3NQR1lGemlnUVJoLXE3Z01kbkUwaGtUYnFzdl9rUlVEb3hGcFgyUmxNQjVHdXp2WktzaGVQMjN3aUlkQXNGX2cyZElsYUlIb3pTU1pqS2dWZkQwSWFhVEdlUjRseWhGc0xLNEU2TVRkcm81eVdlRGRUS1BsN1U?oc=5",
+  "date": "2026-12-28T11:00:05Z",
+  "first_seen": "2026-12-28T20:49:22Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat"
+  ],
+  "lang": "it",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Head-on between car and truck, driver stuck between the sheets of metal",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZUhhYmp4VTNfenZENVhQWkhiMnJIdGNzWHliOFZCc2FDNWtvTXBHbC1mX2hTU3NQR1lGemlnUVJoLXE3Z01kbkUwaGtUYnFzdl9rUlVEb3hGcFgyUmxNQjVHdXp2WktzaGVQMjN3aUlkQXNGX2cyZElsYUlIb3pTU1pqS2dWZkQwSWFhVEdlUjRseWhGc0xLNEU2TVRkcm81eVdlRGRUS1BsN1U?oc=5",
+    "outlet": "La Voce Vercellese",
+    "lang": "it",
+    "published": "2026-12-28T11:00:05Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T21:20:42Z"
+ },
+ {
   "id": "e-459",
   "title": "München: Elektrofahrzeug brennt in Garage in Großhadern",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTDYyM05NSVdSM1dMcE82V0FUcXNHTDRrMVJyU2Jsa3VsWUJYcUNkbzE1NzUyUWdXYjg2bG9WM3BSOWpSamJvallSRnRSMkZjazBhaFRPOHpaejNLM2h1WWNSd2JiLUxzMjVhemF4azRmQmtLb2ZvbklsNGJIVmY1SjlhQTlHZnhFX29TeG5zdjMtdVFScjM1VzhpUGJxZw?oc=5",
@@ -1427,7 +1457,7 @@
   "tags": [
    "trapped"
   ],
-  "score": 6,
+  "score": 7,
   "sources": [
    {
     "title": "Crews rescue driver trapped in car after crash in Ross Co.",
