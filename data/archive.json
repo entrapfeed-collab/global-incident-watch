@@ -624,6 +624,37 @@
   "ingested": "2026-12-27T19:22:40Z"
  },
  {
+  "id": "x-46e9a31e956c73dd",
+  "title": "Road accident: a collision between a car and a van causes extrication and paralyzes traffic south of the…",
+  "summary": "A major rescue system was deployed this Monday, December 28 in the morning on a departmental road, near Estancarbon, in Haute-Garonne following a road accident. The event, involving two...",
+  "url": "https://www.ladepeche.fr/2026/12/28/accident-de-la-route-une-collision-entre-une-voiture-et-un-fourgon-provoque-une-desincarceration-et-paralyse-la-circulation-au-sud-de-la-haute-garonne-13722515.php",
+  "date": "2026-12-27T13:53:00Z",
+  "first_seen": "2026-12-28T10:59:40Z",
+  "country": "France",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "désincarcér"
+  ],
+  "image": "https://images.ladepeche.fr/api/v1/images/view/6b323f46def8294f5304d340/hd/image.jpg?v=1",
+  "lang": "fr",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Road accident: a collision between a car and a van causes extrication and paralyzes traffic south of the…",
+    "url": "https://www.ladepeche.fr/2026/12/28/accident-de-la-route-une-collision-entre-une-voiture-et-un-fourgon-provoque-une-desincarceration-et-paralyse-la-circulation-au-sud-de-la-haute-garonne-13722515.php",
+    "outlet": "ladepeche.fr",
+    "lang": "fr",
+    "published": "2026-12-27T13:53:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T11:30:01Z"
+ },
+ {
   "id": "x-a2ac0691f85c8b34",
   "title": "Accident between two cars, he gets stuck: extracted by firefighters",
   "summary": "Accident between two cars, he gets stuck: extracted by the Telefriuli firefighters",
@@ -653,6 +684,37 @@
   "ingested": "2026-12-27T17:14:08Z",
   "lang": "it",
   "score": 11
+ },
+ {
+  "id": "x-d3b1823e2bf5cdea",
+  "title": "Oranienburg: 14-year-old trapped in moped car accident",
+  "summary": "A moped car crashes into a parked car in Oranienburg. The passenger (14) is trapped and is flown to the clinic in a helicopter...",
+  "url": "https://www.bz-berlin.de/brandenburg/oranienburg-14-jaehrige-bei-unfall-mit-mopedauto-eingeklemmt-6b322b225a25007e0a36e0a6",
+  "date": "2026-12-27T13:40:00Z",
+  "first_seen": "2026-12-28T10:59:36Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "image": "https://images.bz-berlin.de/6b322b225a25007e0a36e0a6/e7096857b76f84887916a661e6526190-landscape,f212eb41?w=1280",
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Oranienburg: 14-year-old trapped in moped car accident",
+    "url": "https://www.bz-berlin.de/brandenburg/oranienburg-14-jaehrige-bei-unfall-mit-mopedauto-eingeklemmt-6b322b225a25007e0a36e0a6",
+    "outlet": "bz-berlin.de",
+    "lang": "de",
+    "published": "2026-12-27T13:40:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T11:30:01Z"
  },
  {
   "id": "t-337",
