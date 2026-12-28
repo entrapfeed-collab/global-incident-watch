@@ -119,6 +119,37 @@
   "ingested": "2026-12-28T17:29:02Z"
  },
  {
+  "id": "x-489e02b3aaefe236",
+  "title": "Ciudad Real: Firefighters rescue a person trapped in an accident in Argamasilla de Alba",
+  "summary": "Ciudad Real: Firefighters rescue a person trapped in an accident in Argamasilla de Alba La Tribuna de Ciudad Real",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcF81dlV5S1VwdldfQnpjMFQ0UDNyYUJkNF9RcEFXaFVpV2ViV0FHeGpMOG5lZ29rajdheUxCOFRxZDBuQU9KRURPdDJVMXRiYTBkTEtKVkY3d2h5ajNJZGllU280LUlyWENUUVYxVkZTdlZIQ2lWdW45TVVobUt6T0ZqLWhtNU9IdHlqUm1tbUVicTVvalhndVVhQVFFbE93c3kxMzQ0Y0VhYXlMRzFDZ09ET2QxVU00dFk1SEhiUlVQTGo3R0xwRUwtMG5RSUpTVTlUUmRPU1RlMlo3?oc=5",
+  "date": "2026-12-28T16:09:00Z",
+  "first_seen": "2026-12-28T19:53:40Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad",
+   "bomberos"
+  ],
+  "lang": "es",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Ciudad Real: Firefighters rescue a person trapped in an accident in Argamasilla de Alba",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcF81dlV5S1VwdldfQnpjMFQ0UDNyYUJkNF9RcEFXaFVpV2ViV0FHeGpMOG5lZ29rajdheUxCOFRxZDBuQU9KRURPdDJVMXRiYTBkTEtKVkY3d2h5ajNJZGllU280LUlyWENUUVYxVkZTdlZIQ2lWdW45TVVobUt6T0ZqLWhtNU9IdHlqUm1tbUVicTVvalhndVVhQVFFbE93c3kxMzQ0Y0VhYXlMRzFDZ09ET2QxVU00dFk1SEhiUlVQTGo3R0xwRUwtMG5RSUpTVTlUUmRPU1RlMlo3?oc=5",
+    "outlet": "La Tribuna de Ciudad Real",
+    "lang": "es",
+    "published": "2026-12-28T16:09:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T20:20:42Z"
+ },
+ {
   "id": "x-4dc9da2bcc3f7a02",
   "title": "Firefighters free a person trapped in an accident with three vehicles in Argamasilla de Alba",
   "summary": "Firefighters free a person trapped in an accident with three vehicles in Argamasilla de Alba MiCiudadReal.es",
@@ -300,6 +331,38 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-28T12:31:14Z"
+ },
+ {
+  "id": "x-efdebd0c26580645",
+  "title": "Semi-truck driver transported to hospital after vehicle struck by train car in Cleburne, fire department says",
+  "summary": "Cleburne Fire told CBS News Texas that the driver of the semi was trapped inside the cab and was extricated after about 45 minutes.",
+  "url": "https://www.msn.com/en-us/news/other/semi-truck-driver-transported-to-hospital-after-vehicle-struck-by-train-car-in-cleburne-fire-department-says/ar-AA2kujEm",
+  "date": "2026-12-28T11:37:11Z",
+  "first_seen": "2026-12-28T19:53:29Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "fire department",
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 13,
+  "sources": [
+   {
+    "title": "Semi-truck driver transported to hospital after vehicle struck by train car in Cleburne, fire department says",
+    "url": "https://www.msn.com/en-us/news/other/semi-truck-driver-transported-to-hospital-after-vehicle-struck-by-train-car-in-cleburne-fire-department-says/ar-AA2kujEm",
+    "outlet": "CBS News on MSN",
+    "lang": "en",
+    "published": "2026-12-28T11:37:11Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T20:20:42Z"
  },
  {
   "id": "x-890c38a4e8c0c407",
