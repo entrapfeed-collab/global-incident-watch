@@ -1,5 +1,33 @@
 [
  {
+  "id": "e-458",
+  "title": "Polizei-News Lüneburg, 28.12.26: Einbrüche in Lüneburg, Elektrofahrzeug brennt in Oetzen, 27-Jähriger betrunken in Uelzen",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdWIwQlJsNW1WSzZQeVhoRU12OXJJSHp5ZjdLeXlMTXAxZmpWRTgyMzViTVlLTmZpUzQ1OWpoYXNvM2NDSkZYRG5Da05UcWk1WjFsSHlzb1F0OUNuZ2FuTHJ4aWtzbnY4VVlqUUtydUZSd0ZrYy1FYW82ekRZUGZLMlVjd09BSmd4QmtVTjdONzVJbTlkLWdqMzZVOE9qb3VONDhDa1E5Qk9tTGl2RlY0a0hmOA?oc=5",
+  "date": "2026-12-28T12:40:02Z",
+  "last_update": "2026-12-28T12:40:02Z",
+  "country": "Germany",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Polizei-News Lüneburg, 28.12.26: Einbrüche in Lüneburg, Elektrofahrzeug brennt in Oetzen, 27-Jähriger betrunken in Uelzen",
+    "title_original": "Polizei-News Lüneburg, 28.12.26: Einbrüche in Lüneburg, Elektrofahrzeug brennt in Oetzen, 27-Jähriger betrunken in Uelzen",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdWIwQlJsNW1WSzZQeVhoRU12OXJJSHp5ZjdLeXlMTXAxZmpWRTgyMzViTVlLTmZpUzQ1OWpoYXNvM2NDSkZYRG5Da05UcWk1WjFsSHlzb1F0OUNuZ2FuTHJ4aWtzbnY4VVlqUUtydUZSd0ZrYy1FYW82ekRZUGZLMlVjd09BSmd4QmtVTjdONzVJbTlkLWdqMzZVOE9qb3VONDhDa1E5Qk9tTGl2RlY0a0hmOA?oc=5",
+    "outlet": "News.de",
+    "lang": "de",
+    "published": "2026-12-28T12:40:02Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-28T13:48:20Z",
+  "ingested": "2026-12-28T13:48:20Z"
+ },
+ {
   "id": "x-bd4103f8236ce611",
   "title": "A violent road accident required the extrication of the victims by emergency services",
   "summary": "A violent road accident required the extrication of the victims by emergency services France 3 Regions",
@@ -28,6 +56,34 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-28T12:31:14Z"
+ },
+ {
+  "id": "e-459",
+  "title": "München: Elektrofahrzeug brennt in Garage in Großhadern",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTDYyM05NSVdSM1dMcE82V0FUcXNHTDRrMVJyU2Jsa3VsWUJYcUNkbzE1NzUyUWdXYjg2bG9WM3BSOWpSamJvallSRnRSMkZjazBhaFRPOHpaejNLM2h1WWNSd2JiLUxzMjVhemF4azRmQmtLb2ZvbklsNGJIVmY1SjlhQTlHZnhFX29TeG5zdjMtdVFScjM1VzhpUGJxZw?oc=5",
+  "date": "2026-12-28T10:48:00Z",
+  "last_update": "2026-12-28T10:48:00Z",
+  "country": "Germany",
+  "category": "passenger EV",
+  "types": [
+   "fire in structure/garage"
+  ],
+  "primary_type": "fire in structure/garage",
+  "lang": "de",
+  "sources": [
+   {
+    "title": "München: Elektrofahrzeug brennt in Garage in Großhadern",
+    "title_original": "München: Elektrofahrzeug brennt in Garage in Großhadern",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTDYyM05NSVdSM1dMcE82V0FUcXNHTDRrMVJyU2Jsa3VsWUJYcUNkbzE1NzUyUWdXYjg2bG9WM3BSOWpSamJvallSRnRSMkZjazBhaFRPOHpaejNLM2h1WWNSd2JiLUxzMjVhemF4azRmQmtLb2ZvbklsNGJIVmY1SjlhQTlHZnhFX29TeG5zdjMtdVFScjM1VzhpUGJxZw?oc=5",
+    "outlet": "Newsflash24",
+    "lang": "de",
+    "published": "2026-12-28T10:48:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-28T13:48:20Z",
+  "ingested": "2026-12-28T13:48:20Z"
  },
  {
   "id": "x-2934fd2c6e268618",
@@ -60,6 +116,58 @@
   "ingested": "2026-12-28T09:41:21Z"
  },
  {
+  "id": "e-462",
+  "title": "Mobil Listrik Ngegas Tak Terkontrol di Gedung Parkir: Terjun Lalu Terbakar",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUzZLUmFWbkU4RzgycDcyN1dlOWJ2LTlKM2FHUWxybXlZRk85TWcxTktKQWZIMHZkM0RRdTNPc1dsRjRBU2hLbmVaSFladWphRnkweDNyeWVRZ3lTT3NYcXo0Q2hSVHM3a3N0TlBtUkhHd2VvTnQtR2tGZzh0OVJvSlh6ZHZHa0Yyc3hsWVhucVlzZUhxMjN1dWxLdTQxYkJ4bzhTYmZTMmZnNFVfSmNlWlUydFM4T002M3lZ0gHAAUFVX3lxTFBaREQ2ZXFPejR5eG5wSFdaOFAxcVJZUzJEeXV0TWJmbnBQNlh2OU9DeUxvY0tmQXlQX2pKV01RN0RWNkh2X05YWmlUNkItZEtmVWR4TDhqelJrN01GOXpsLU9mUmE5QWJmWVJ5aUp6NkVRcUdpRzRSZjNRVTNIaUxYZloxY09RQkVLajZncFprUWxTaXdtWkxPUzRDV0tVNnVXamw5R0J4aXNTQ2dZUlR1SS1CZkthQ2pTYUNPTUFsSQ?oc=5",
+  "date": "2026-12-28T08:16:34Z",
+  "last_update": "2026-12-28T09:21:56Z",
+  "country": "Indonesia",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "id",
+  "sources": [
+   {
+    "title": "Mobil Listrik Ngegas Tak Terkontrol di Gedung Parkir: Terjun Lalu Terbakar",
+    "title_original": "Mobil Listrik Ngegas Tak Terkontrol di Gedung Parkir: Terjun Lalu Terbakar",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUzZLUmFWbkU4RzgycDcyN1dlOWJ2LTlKM2FHUWxybXlZRk85TWcxTktKQWZIMHZkM0RRdTNPc1dsRjRBU2hLbmVaSFladWphRnkweDNyeWVRZ3lTT3NYcXo0Q2hSVHM3a3N0TlBtUkhHd2VvTnQtR2tGZzh0OVJvSlh6ZHZHa0Yyc3hsWVhucVlzZUhxMjN1dWxLdTQxYkJ4bzhTYmZTMmZnNFVfSmNlWlUydFM4T002M3lZ0gHAAUFVX3lxTFBaREQ2ZXFPejR5eG5wSFdaOFAxcVJZUzJEeXV0TWJmbnBQNlh2OU9DeUxvY0tmQXlQX2pKV01RN0RWNkh2X05YWmlUNkItZEtmVWR4TDhqelJrN01GOXpsLU9mUmE5QWJmWVJ5aUp6NkVRcUdpRzRSZjNRVTNIaUxYZloxY09RQkVLajZncFprUWxTaXdtWkxPUzRDV0tVNnVXamw5R0J4aXNTQ2dZUlR1SS1CZkthQ2pTYUNPTUFsSQ?oc=5",
+    "outlet": "detikOto",
+    "lang": "id",
+    "published": "2026-12-28T08:16:34Z"
+   },
+   {
+    "title": "Mobil Listrik Maxus Mifa 7 Terjun 20 Meter dan Terbakar di Hong Kong",
+    "title_original": "Mobil Listrik Maxus Mifa 7 Terjun 20 Meter dan Terbakar di Hong Kong",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdXdMa0Zqa2VmQlNJU0ZHc3JoOGlFVTNiVVM0ZUU5TFJUQmR4cjR5VE9CNWVjYTZpbFN4czRES3F5UjBvelFFbWRDNlJkOXMteTh1SjY4QW5WTHpmVU4xTmUxUzNKS2ZoWVhobFZwbGtvb08zeUZtdWZjN3BYTUNPVEN6SXlMVktpbW8zXw?oc=5",
+    "outlet": "gadget.qoo10.co.id",
+    "lang": "id",
+    "published": "2026-12-28T08:36:37Z"
+   },
+   {
+    "title": "Mobil Listrik Maxus Mifa 7 Terjun dan Terbakar di Hong Kong",
+    "title_original": "Mobil Listrik Maxus Mifa 7 Terjun dan Terbakar di Hong Kong",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wdklfUVRWSXFMVlNYTVk0UXR1MEFFOV9SRndnUVdKdU10bjhPMzhpam5zY2t1V0Nxa3JPTW1zQXc2SG9oaEJZYzJTeUhKNGZSR2RQM2p0OVlsQ3NkSXZfWS1iNlpJT1ZkcjR2QWsxUDk?oc=5",
+    "outlet": "www.suaralandak.co.id",
+    "lang": "id",
+    "published": "2026-12-28T09:17:29Z"
+   },
+   {
+    "title": "Mobil Listrik Maxus Mifa 7 Terjun 20 Meter dan Terbakar",
+    "title_original": "Mobil Listrik Maxus Mifa 7 Terjun 20 Meter dan Terbakar",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yeFFIOUxWRC1mb01pbG52QnZkRUxZTEVuYUVoOVBHT2pRbnN2MVA1dXYyVW9FQ3gwUEprYncyYzh2alBQRThZaWRnWWVuRWdnUkxxQU1tdnkwOUtYX3pUR3oxSXVzMi10N0E?oc=5",
+    "outlet": "BeritaJejaring.co.id",
+    "lang": "id",
+    "published": "2026-12-28T09:21:56Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-28T13:48:20Z",
+  "ingested": "2026-12-28T13:48:20Z"
+ },
+ {
   "id": "x-af6fbdf0be60231e",
   "title": "Two injured in highway rollover, person cut from car",
   "summary": "Two injured in highway rollover, person cut from car The Cairns Post",
@@ -88,6 +196,181 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-28T08:08:44Z"
+ },
+ {
+  "id": "t-346",
+  "title": "Unfall in Hamburg: Brille vergessen – Senior (87) prallt mit Auto gegen Lessingtunnel",
+  "url": "https://www.abendblatt.de/hamburg/altona/article414044195/brille-vergessen-senior-87-prallt-mit-auto-gegen-eingang-des-lessingtunnels.html",
+  "date": "2026-12-28T04:55:00Z",
+  "last_update": "2026-12-28T04:55:00Z",
+  "country": "Germany",
+  "tunnel": "Lessingtunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Unfall in Hamburg: Brille vergessen – Senior (87) prallt mit Auto gegen Lessingtunnel",
+    "title_original": "Unfall in Hamburg: Brille vergessen – Senior (87) prallt mit Auto gegen Lessingtunnel",
+    "url": "https://www.abendblatt.de/hamburg/altona/article414044195/brille-vergessen-senior-87-prallt-mit-auto-gegen-eingang-des-lessingtunnels.html",
+    "outlet": "Hamburger Abendblatt",
+    "lang": "de",
+    "published": "2026-12-28T04:55:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-28T13:48:20Z",
+  "ingested": "2026-12-28T13:48:20Z"
+ },
+ {
+  "id": "x-98c94b9eef4e5690",
+  "title": "Headlight shines in the forest: Firefighter finds trapped driver",
+  "summary": "A Ford Fiesta is lying 100 meters off the road in the forest after an accident on the L 3475 near Gießen. Only a still glowing headlight makes the wreck visible.",
+  "url": "https://www.msn.com/de-de/nachrichten/other/scheinwerfer-leuchtet-im-wald-feuerwehrmann-findet-eingeklemmten-fahrer/ar-AA2ktsBe",
+  "date": "2026-12-28T04:50:06Z",
+  "first_seen": "2026-12-28T13:06:37Z",
+  "country": "Switzerland",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Headlight shines in the forest: Firefighter finds trapped driver",
+    "url": "https://www.msn.com/de-de/nachrichten/other/scheinwerfer-leuchtet-im-wald-feuerwehrmann-findet-eingeklemmten-fahrer/ar-AA2ktsBe",
+    "outlet": "Giessener Anzeiger on MSN",
+    "lang": "de",
+    "published": "2026-12-28T04:50:06Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-28T13:48:20Z"
+ },
+ {
+  "id": "t-349",
+  "title": "VDOT: I-664N at Monitor-Merrimac Memorial Bridge-Tunnel reopens following incident",
+  "url": "https://www.msn.com/en-us/news/other/vdot-i-664n-at-monitor-merrimac-memorial-bridge-tunnel-reopens-following-incident/ar-AA2ktxiW",
+  "date": "2026-12-28T04:17:58Z",
+  "last_update": "2026-12-28T04:17:58Z",
+  "country": "New Zealand",
+  "types": [
+   "other"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "VDOT: I-664N at Monitor-Merrimac Memorial Bridge-Tunnel reopens following incident",
+    "title_original": "VDOT: I-664N at Monitor-Merrimac Memorial Bridge-Tunnel reopens following incident",
+    "url": "https://www.msn.com/en-us/news/other/vdot-i-664n-at-monitor-merrimac-memorial-bridge-tunnel-reopens-following-incident/ar-AA2ktxiW",
+    "outlet": "WAVY.com on MSN",
+    "lang": "en",
+    "published": "2026-12-28T04:17:58Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-28T13:48:20Z",
+  "ingested": "2026-12-28T13:48:20Z"
+ },
+ {
+  "id": "e-461",
+  "title": "[연말기획/BYD 1년②] 사고 수리 9.8일…판금 5곳뿐",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82QWpmM2J1NEZ6amdZRFVFRk9oZjl0aFZHZHUzRGZGQzI5Q1dPZUZMS00wZmpmUmg2VXJneGxPeU91dXNkX3E2dWRJVUoycDViT3cwNXVzZ21NeDQ2NWtDSmx2Sk11NV9M?oc=5",
+  "date": "2026-12-28T04:00:00Z",
+  "last_update": "2026-12-28T04:00:00Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "BYD",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "[연말기획/BYD 1년②] 사고 수리 9.8일…판금 5곳뿐",
+    "title_original": "[연말기획/BYD 1년②] 사고 수리 9.8일…판금 5곳뿐",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82QWpmM2J1NEZ6amdZRFVFRk9oZjl0aFZHZHUzRGZGQzI5Q1dPZUZMS00wZmpmUmg2VXJneGxPeU91dXNkX3E2dWRJVUoycDViT3cwNXVzZ21NeDQ2NWtDSmx2Sk11NV9M?oc=5",
+    "outlet": "자본시장뉴스",
+    "lang": "ko",
+    "published": "2026-12-28T04:00:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-28T13:48:20Z",
+  "ingested": "2026-12-28T13:48:20Z"
+ },
+ {
+  "id": "t-350",
+  "title": "Un 2026 complicado en el Penedès entre el accidente de Gelida, el corte de los Túneles del Garraf y el incendio de Carme",
+  "url": "https://laciutat.cat/es/laciutatdelpenedesgarraf/2026-complicado-en-penedes-entre-accidente-gelida-corte-tuneles-garraf-incendio-carme_908789_102.html",
+  "date": "2026-12-28T03:37:00Z",
+  "last_update": "2026-12-28T03:37:00Z",
+  "country": "Spain",
+  "types": [
+   "fire",
+   "crash"
+  ],
+  "lang": "es",
+  "sources": [
+   {
+    "title": "Un 2026 complicado en el Penedès entre el accidente de Gelida, el corte de los Túneles del Garraf y el incendio de Carme",
+    "title_original": "Un 2026 complicado en el Penedès entre el accidente de Gelida, el corte de los Túneles del Garraf y el incendio de Carme",
+    "url": "https://laciutat.cat/es/laciutatdelpenedesgarraf/2026-complicado-en-penedes-entre-accidente-gelida-corte-tuneles-garraf-incendio-carme_908789_102.html",
+    "outlet": "La Ciutat",
+    "lang": "es",
+    "published": "2026-12-28T03:37:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-28T13:48:20Z",
+  "ingested": "2026-12-28T13:48:20Z"
+ },
+ {
+  "id": "t-348",
+  "title": "Unfall im Scheibengipfeltunnel",
+  "url": "https://www.gea.de/blaulicht_artikel,-unfall-im-scheibengipfeltunnel-auto-ger%C3%A4t-auf-gegenfahrbahn-_arid,7180529.html",
+  "date": "2026-12-28T03:32:00Z",
+  "last_update": "2026-12-28T04:05:00Z",
+  "country": "Germany",
+  "tunnel": "Scheibengipfeltunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Unfall im Scheibengipfeltunnel: Auto gerät auf Gegenfahrbahn",
+    "title_original": "Unfall im Scheibengipfeltunnel: Auto gerät auf Gegenfahrbahn",
+    "url": "https://www.gea.de/blaulicht_artikel,-unfall-im-scheibengipfeltunnel-auto-ger%C3%A4t-auf-gegenfahrbahn-_arid,7180529.html",
+    "outlet": "Reutlinger General-Anzeiger",
+    "lang": "de",
+    "published": "2026-12-28T03:32:00Z"
+   },
+   {
+    "title": "Unfall im Scheibengipfeltunnel",
+    "title_original": "Unfall im Scheibengipfeltunnel",
+    "url": "https://www.schwaebische.de/regional/zollernalb/unfall-im-scheibengipfeltunnel-5113797",
+    "outlet": "Schwäbische Zeitung",
+    "lang": "de",
+    "published": "2026-12-28T04:05:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-28T13:48:20Z",
+  "ingested": "2026-12-28T13:48:20Z"
  },
  {
   "id": "t-343",
@@ -474,40 +757,46 @@
   "ingested": "2026-12-27T19:22:40Z"
  },
  {
-  "id": "t-338",
-  "title": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
-  "url": "https://economictimes.indiatimes.com/news/short-videos/nhai-reports-car-fire-inside-tunnel-7-on-mandi-bypass-confirms-all-passengers-safe/videoshow/137098182.cms",
-  "date": "2026-12-27T17:55:00Z",
-  "last_update": "2026-12-27T18:13:00Z",
-  "country": "India",
-  "tunnel": "Atal Tunnel",
+  "id": "t-347",
+  "title": "İstanbul’da tünelde korkunç kaza! TIR’ın çarptığı taksi metrelerce sürüklendi",
+  "url": "https://www.iha.com.tr/istanbul-haberleri/cebeci-tunelinde-feci-kaza-biri-agir-2-kisi-yaralandi-tirin-carptigi-taksi-kagit-gibi-ezildi-1000022349",
+  "date": "2026-12-27T17:42:00Z",
+  "last_update": "2026-12-28T04:47:00Z",
+  "country": "Turkey",
   "types": [
-   "fire",
-   "other"
+   "crash"
   ],
-  "lang": "en",
+  "lang": "tr",
   "sources": [
    {
-    "title": "NHAI reports car fire inside Tunnel-7 on Mandi Bypass, confirms all passengers safe",
-    "title_original": "NHAI reports car fire inside Tunnel-7 on Mandi Bypass, confirms all passengers safe",
-    "url": "https://economictimes.indiatimes.com/news/short-videos/nhai-reports-car-fire-inside-tunnel-7-on-mandi-bypass-confirms-all-passengers-safe/videoshow/137098182.cms",
-    "outlet": "The Economic Times",
-    "lang": "en",
-    "published": "2026-12-27T17:55:00Z"
+    "title": "Cebeci tünelinde feci kaza: Biri ağır 2 kişi yaralandı, tırın çarptığı taksi kağıt gibi ezildi",
+    "title_original": "Cebeci tünelinde feci kaza: Biri ağır 2 kişi yaralandı, tırın çarptığı taksi kağıt gibi ezildi",
+    "url": "https://www.iha.com.tr/istanbul-haberleri/cebeci-tunelinde-feci-kaza-biri-agir-2-kisi-yaralandi-tirin-carptigi-taksi-kagit-gibi-ezildi-1000022349",
+    "outlet": "İhlas Haber Ajansı",
+    "lang": "tr",
+    "published": "2026-12-27T17:42:00Z"
    },
    {
-    "title": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
-    "title_original": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
-    "url": "https://www.msn.com/en-in/weather/general/himachal-tourists-stranded-in-snow-near-atal-tunnel-rescued/ar-AA2kr7AD",
-    "outlet": "Hindustan Times on MSN",
-    "lang": "en",
-    "published": "2026-12-27T18:13:00Z"
+    "title": "İstanbul’da tünelde korkunç kaza! TIR’ın çarptığı taksi metrelerce sürüklendi",
+    "title_original": "İstanbul’da tünelde korkunç kaza! TIR’ın çarptığı taksi metrelerce sürüklendi",
+    "url": "https://www.yeniakit.com.tr/haber/istanbulda-tunelde-korkunc-kaza-tirin-carptigi-taksi-metrelerce-suruklendi-2041304.html",
+    "outlet": "Yeni Akit",
+    "lang": "tr",
+    "published": "2026-12-27T17:43:00Z"
+   },
+   {
+    "title": "Tünelde feci kaza: Biri ağır 2 kişi yaralandı, tırın çarptığı taksi kağıt gibi ezildi",
+    "title_original": "Tünelde feci kaza: Biri ağır 2 kişi yaralandı, tırın çarptığı taksi kağıt gibi ezildi",
+    "url": "https://www.medyaege.com.tr/tunelde-feci-kaza-biri-agir-2-kisi-yaralandi-tirin-carptigi-taksi-kagit-gibi-ezildi-288095h.htm",
+    "outlet": "Medya Ege",
+    "lang": "tr",
+    "published": "2026-12-28T04:47:00Z"
    }
   ],
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
-  "first_seen": "2026-12-28T04:49:16Z",
-  "ingested": "2026-12-28T04:49:16Z"
+  "first_seen": "2026-12-28T13:48:20Z",
+  "ingested": "2026-12-28T13:48:20Z"
  },
  {
   "id": "t-339",
@@ -685,6 +974,34 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-27T19:22:40Z",
   "ingested": "2026-12-27T19:22:40Z"
+ },
+ {
+  "id": "e-460",
+  "title": "法国雷诺逾千电动车涉起火风险需停驶",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZk5ZTWlDWmU5cktXTnliRXpxNHV2SXhVdHVpTnNlMXN4aTRCUHM0NUxoamxLcXdPX1FMbF9wLWl0UE94bDZVRXoxZHhUcVNTV205RDVtaFl0YzFYNk12WWw3dl9RMlJHaFJ0LUlZRThEN1doQjRyVEhxNzRVZ09scG45bmFPLXlQZVlBa0tn?oc=5",
+  "date": "2026-12-27T15:41:48Z",
+  "last_update": "2026-12-27T15:41:48Z",
+  "country": "Hong Kong",
+  "category": "micromobility",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "法国雷诺逾千电动车涉起火风险需停驶",
+    "title_original": "法国雷诺逾千电动车涉起火风险需停驶",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZk5ZTWlDWmU5cktXTnliRXpxNHV2SXhVdHVpTnNlMXN4aTRCUHM0NUxoamxLcXdPX1FMbF9wLWl0UE94bDZVRXoxZHhUcVNTV205RDVtaFl0YzFYNk12WWw3dl9RMlJHaFJ0LUlZRThEN1doQjRyVEhxNzRVZ09scG45bmFPLXlQZVlBa0tn?oc=5",
+    "outlet": "TDM",
+    "lang": "zh",
+    "published": "2026-12-27T15:41:48Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-28T13:48:20Z",
+  "ingested": "2026-12-28T13:48:20Z"
  },
  {
   "id": "x-46e9a31e956c73dd",
@@ -1560,7 +1877,7 @@
  },
  {
   "id": "t-335",
-  "title": "Car on fire in A26 tunnel, people overcome by fumes rescued",
+  "title": "Car on fire in a tunnel on the A26: driver rescued, several people suffering from fume inhalation",
   "title_original": "Auto a fuoco in galleria dell'A26, soccorse persone intossicate",
   "url": "https://www.ilsecoloxix.it/genova/news/auto-fuoco-galleria-paura-a26-k9h3necc/",
   "date": "2026-12-27T00:37:00Z",
@@ -1570,7 +1887,7 @@
   "types": [
    "fire"
   ],
-  "lang": "it",
+  "lang": "en",
   "sources": [
    {
     "title": "Car on fire in tunnel: fear on the A26 and highway closed. At least 3 people overcome by fumes.",
@@ -1587,6 +1904,14 @@
     "outlet": "GenovaQuotidiana",
     "lang": "it",
     "published": "2026-12-27T05:30:00Z"
+   },
+   {
+    "title": "Car on fire in a tunnel on the A26: driver rescued, several people suffering from fume inhalation",
+    "title_original": "Car on fire in a tunnel on the A26: driver rescued, several people suffering from fume inhalation",
+    "url": "https://genova.repubblica.it/en/news/2026/12/27/news/car_on_fire_in_a_tunnel_on_the_a26_driver_rescued_several_people_suffering_from_fume_inhalation-425829429/",
+    "outlet": "la Repubblica - Genova",
+    "lang": "en",
+    "published": "2026-12-27T14:52:00Z"
    },
    {
     "title": "LPG car on fire in the Bertè tunnel on the A26, people overcome by fumes and highway blocked",
@@ -1617,6 +1942,58 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-27T22:15:18Z",
   "ingested": "2026-12-27T22:15:18Z"
+ },
+ {
+  "id": "t-338",
+  "title": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
+  "url": "https://www.msn.com/en-in/news/other/himachal-car-catches-fire-inside-tunnel-7-on-mandi-bypass-all-occupants-safe/ar-AA2kp7gY",
+  "date": "2026-12-27T00:30:04Z",
+  "last_update": "2026-12-27T18:13:00Z",
+  "country": "India",
+  "tunnel": "Atal Tunnel",
+  "types": [
+   "fire",
+   "other"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Himachal: Car catches fire inside Tunnel-7 on Mandi bypass, all occupants safe",
+    "title_original": "Himachal: Car catches fire inside Tunnel-7 on Mandi bypass, all occupants safe",
+    "url": "https://www.msn.com/en-in/news/other/himachal-car-catches-fire-inside-tunnel-7-on-mandi-bypass-all-occupants-safe/ar-AA2kp7gY",
+    "outlet": "News18 on MSN",
+    "lang": "en",
+    "published": "2026-12-27T00:30:04Z"
+   },
+   {
+    "title": "NHAI reports car fire inside Tunnel-7 on Mandi Bypass, confirms all passengers safe",
+    "title_original": "NHAI reports car fire inside Tunnel-7 on Mandi Bypass, confirms all passengers safe",
+    "url": "https://economictimes.indiatimes.com/news/short-videos/nhai-reports-car-fire-inside-tunnel-7-on-mandi-bypass-confirms-all-passengers-safe/videoshow/137098182.cms",
+    "outlet": "The Economic Times",
+    "lang": "en",
+    "published": "2026-12-27T17:55:00Z"
+   },
+   {
+    "title": "Car catches fire inside Mandi Bypass tunnel, all occupants safe",
+    "title_original": "Car catches fire inside Mandi Bypass tunnel, all occupants safe",
+    "url": "https://himachalscape.com/2026/12/28/car-catches-fire-inside-mandi-bypass-tunnel-all-occupants-safe/",
+    "outlet": "Himachal Scape",
+    "lang": "en",
+    "published": "2026-12-27T17:55:00Z"
+   },
+   {
+    "title": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
+    "title_original": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
+    "url": "https://www.msn.com/en-in/weather/general/himachal-tourists-stranded-in-snow-near-atal-tunnel-rescued/ar-AA2kr7AD",
+    "outlet": "Hindustan Times on MSN",
+    "lang": "en",
+    "published": "2026-12-27T18:13:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-28T04:49:16Z",
+  "ingested": "2026-12-28T04:49:16Z"
  },
  {
   "id": "x-8a0b861f19ac9204",
@@ -3109,7 +3486,7 @@
   "title": "Alpine (Renault) orders to stop 1,800 electric SUVs due to fire risk",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU3ZjU1hJVWotVW5RdmhFU1JmRHpaY2MzYzlPYU9pQUt4UkhybFNyQ0ZTcHFEekFhdS0tYWRpNnFrTDVGVExwWXZpY0JZcDV0d3Z6M1ZNNnMyQXJQT2xEUnJMUGkwMkRHNFZtRkFFMVVRdWJrbThLNXAteFR6dThBWncwckVPWXVKNmg2aURhNGNNNkEtYnVUeWNCeTR1MkxTSFoxUkFFYXNpZw?oc=5",
   "date": "2026-12-26T11:19:28Z",
-  "last_update": "2026-12-26T11:19:28Z",
+  "last_update": "2026-12-28T08:41:58Z",
   "country": "United Kingdom",
   "category": "passenger EV",
   "types": [
@@ -3126,6 +3503,14 @@
     "outlet": "Diari ARA",
     "lang": "en",
     "published": "2026-12-26T11:19:28Z"
+   },
+   {
+    "title": "Renault Grubu'nun Alpine A390 modelinde yangın riski! 2 bin 200 elektrikli otomobil geri çağrılıyor | Otomobil Haberleri",
+    "title_original": "Renault Grubu'nun Alpine A390 modelinde yangın riski! 2 bin 200 elektrikli otomobil geri çağrılıyor | Otomobil Haberleri",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOXhDLVJWSWF1TUhqSUVOS0otN2Z6MllQb2ZlMjQzNW1RM05GVVZQYjlmbkg2NXd6LVdGamhDZVdVOHMxZ2g5MUtyVGRUci1JczFCUks5ZEZubGh4TDVtdDFIX0hra015LVJvdF9kbVVFSFFYWExhYmdFam8zbGM3dUNZLWVDcnZ0RVFibVU2SXI4X1JrcFh2bDh6Qk1xWGhtQXhCcDdHOElORl9VUTJyWjdCallhSm1rUHE2Mkppc3hHNkl3R0k2VXdmSHJ2UDhl?oc=5",
+    "outlet": "GZT",
+    "lang": "tr",
+    "published": "2026-12-28T08:41:58Z"
    }
   ],
   "feed": "ev",
@@ -3227,35 +3612,6 @@
   "ingested": "2026-12-26T18:12:23Z"
  },
  {
-  "id": "e-449",
-  "title": "Næstved Tesla Crash: 7 Teens Injured, Cause Unknown",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOEtnS2FjdDl1U05Pd0xtSVp2bUVBdE5vc282eVk4UkxrWEV0N2dkZTQ4R3QzVmxkQ3NpM0NuNERsdGxYZldJalJfVXZEaVNkNnhMenNhYzV0azVJWmlDSnJoRkRFRXFtVEw2MGlwTk5sd1pZM1ZBMHJiS0FTelRlR0YxTmdJcWZabmV3?oc=5",
-  "date": "2026-12-26T08:38:39Z",
-  "last_update": "2026-12-26T08:38:39Z",
-  "country": "United States",
-  "category": "passenger EV",
-  "types": [
-   "crash (no fire reported)"
-  ],
-  "primary_type": "crash (no fire reported)",
-  "vehicle": "Tesla",
-  "lang": "en",
-  "sources": [
-   {
-    "title": "Næstved Tesla Crash: 7 Teens Injured, Cause Unknown",
-    "title_original": "Næstved Tesla Crash: 7 Teens Injured, Cause Unknown",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOEtnS2FjdDl1U05Pd0xtSVp2bUVBdE5vc282eVk4UkxrWEV0N2dkZTQ4R3QzVmxkQ3NpM0NuNERsdGxYZldJalJfVXZEaVNkNnhMenNhYzV0azVJWmlDSnJoRkRFRXFtVEw2MGlwTk5sd1pZM1ZBMHJiS0FTelRlR0YxTmdJcWZabmV3?oc=5",
-    "outlet": "shattered.io",
-    "lang": "en",
-    "published": "2026-12-26T08:38:39Z"
-   }
-  ],
-  "feed": "ev",
-  "source_name": "EV Incident Monitor",
-  "first_seen": "2026-12-28T01:52:41Z",
-  "ingested": "2026-12-28T01:52:41Z"
- },
- {
   "id": "x-7a1b1589ab4b73ba",
   "title": "Maser, car goes off the road and ends up in a field: driver pulled from the wreckage in serious condition",
   "summary": "Maser, car goes off the road and ends up in a field: driver pulled from the wreckage in serious condition Il Gazzettino",
@@ -3321,6 +3677,43 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-26T19:21:45Z",
   "ingested": "2026-12-26T19:21:45Z"
+ },
+ {
+  "id": "e-449",
+  "title": "Næstved Tesla Crash: 7 Teens Injured, Cause Unknown",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaU1HWmRkT3pUUm94ZzNObDBWa2xxbnVseVduaGJLUGxXYXNveGxuOXVvdWdoQXc2b1l2TjhyN1dRdDRrZVdQeGVGOVlDY1RmWVp4ck16Rmg2dTVodlRxMjRSVjI4ekVON1FJU2JSbWVNRlFELXRpend4eUVGaHpfZ1N4d0xpcFlqX1E5NF9BdjRsUQ?oc=5",
+  "date": "2026-12-26T07:59:28Z",
+  "last_update": "2026-12-26T08:38:39Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Tesla with 7 teens crashes into house in Næstved",
+    "title_original": "Tesla with 7 teens crashes into house in Næstved",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaU1HWmRkT3pUUm94ZzNObDBWa2xxbnVseVduaGJLUGxXYXNveGxuOXVvdWdoQXc2b1l2TjhyN1dRdDRrZVdQeGVGOVlDY1RmWVp4ck16Rmg2dTVodlRxMjRSVjI4ekVON1FJU2JSbWVNRlFELXRpend4eUVGaHpfZ1N4d0xpcFlqX1E5NF9BdjRsUQ?oc=5",
+    "outlet": "The Copenhagen Post",
+    "lang": "en",
+    "published": "2026-12-26T07:59:28Z"
+   },
+   {
+    "title": "Næstved Tesla Crash: 7 Teens Injured, Cause Unknown",
+    "title_original": "Næstved Tesla Crash: 7 Teens Injured, Cause Unknown",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOEtnS2FjdDl1U05Pd0xtSVp2bUVBdE5vc282eVk4UkxrWEV0N2dkZTQ4R3QzVmxkQ3NpM0NuNERsdGxYZldJalJfVXZEaVNkNnhMenNhYzV0azVJWmlDSnJoRkRFRXFtVEw2MGlwTk5sd1pZM1ZBMHJiS0FTelRlR0YxTmdJcWZabmV3?oc=5",
+    "outlet": "shattered.io",
+    "lang": "en",
+    "published": "2026-12-26T08:38:39Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-28T01:52:41Z",
+  "ingested": "2026-12-28T01:52:41Z"
  },
  {
   "id": "x-6414040a65c5098e",
@@ -3651,11 +4044,13 @@
   "title": "26 dead, 10 injured in China highway tunnel fire",
   "url": "https://operativmm.az/en/post/26-dead-10-injured-in-china-highway-tunnel-fire/94339",
   "date": "2026-12-26T01:37:00Z",
-  "last_update": "2026-12-26T01:37:00Z",
+  "last_update": "2026-12-27T20:07:00Z",
   "country": "China",
   "tunnel": "Tsiken Tunnel",
   "types": [
-   "fire"
+   "fire",
+   "crash",
+   "drill"
   ],
   "dead": 26,
   "injured": 10,
@@ -3668,6 +4063,22 @@
     "outlet": "operativmm",
     "lang": "en",
     "published": "2026-12-26T01:37:00Z"
+   },
+   {
+    "title": "舟山消防开展全市隧道火灾处置拉动教学演练",
+    "title_original": "舟山消防开展全市隧道火灾处置拉动教学演练",
+    "url": "https://news.qq.com/rain/a/20261228A0EAH800",
+    "outlet": "腾讯网",
+    "lang": "zh",
+    "published": "2026-12-27T19:29:00Z"
+   },
+   {
+    "title": "26 killed in China after truck catches fire in highway tunnel, police later detain 5 people for investigation",
+    "title_original": "26 killed in China after truck catches fire in highway tunnel, police later detain 5 people for investigation",
+    "url": "https://mustsharenews.com/26-killed-in-china-tunnel/",
+    "outlet": "Must Share News",
+    "lang": "en",
+    "published": "2026-12-27T20:07:00Z"
    }
   ],
   "feed": "tunnel",
@@ -4025,6 +4436,34 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-26T16:15:09Z",
   "ingested": "2026-12-26T16:15:09Z"
+ },
+ {
+  "id": "e-457",
+  "title": "Taxi driver recounts near-miss with Maxus MIFA 7, urges safety checks on mainland EVs after Robinson Road fatal crash",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQU21jYzBVcE1zcGdTei1kT0tkQWI5b0pwQzlSYWhzU3RsWFpLQ0tPNS12cnBhRUFPX1VLSFY4WGRnRGxUVUs4RVJCSTFIRVAtZGhEOFAxcDlqY3p0eVNnWTZOTXhKbUgyYlM4ZmxJcVl3ckl2NnpaS3psRFgxamJJd0RyVjhZNjhUSnhzOTB1V2YwdHV2UVQ2Zk9OWndWRGNfR3I2TlVHcS0zZGtOelhaTWt2UVJNczJMUkZXOTJNTVNwM1hEVGN1THZ1QkZrTjdOeHlxNnVMc2kwaURC?oc=5",
+  "date": "2026-12-25T21:59:48Z",
+  "last_update": "2026-12-25T21:59:48Z",
+  "country": "New Zealand",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Taxi driver recounts near-miss with Maxus MIFA 7, urges safety checks on mainland EVs after Robinson Road fatal crash",
+    "title_original": "Taxi driver recounts near-miss with Maxus MIFA 7, urges safety checks on mainland EVs after Robinson Road fatal crash",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQU21jYzBVcE1zcGdTei1kT0tkQWI5b0pwQzlSYWhzU3RsWFpLQ0tPNS12cnBhRUFPX1VLSFY4WGRnRGxUVUs4RVJCSTFIRVAtZGhEOFAxcDlqY3p0eVNnWTZOTXhKbUgyYlM4ZmxJcVl3ckl2NnpaS3psRFgxamJJd0RyVjhZNjhUSnhzOTB1V2YwdHV2UVQ2Zk9OWndWRGNfR3I2TlVHcS0zZGtOelhaTWt2UVJNczJMUkZXOTJNTVNwM1hEVGN1THZ1QkZrTjdOeHlxNnVMc2kwaURC?oc=5",
+    "outlet": "Dimsum Daily",
+    "lang": "en",
+    "published": "2026-12-25T21:59:48Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-28T13:48:20Z",
+  "ingested": "2026-12-28T13:48:20Z"
  },
  {
   "id": "x-9b0a92d466289242",
@@ -13950,7 +14389,7 @@
   "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzlkWnVINTlFWTJMVTVlVHk5Y1Vtb0V4eHVKVTBwN1RsaGVUNUt0YUVHLWxOSEZkSEh4U05zRWswNzd3ZXNWQ0VtLVI0VmZaeHNQall0a2NZTjBkdUVNREhYZ1Zvd1B2OUNDX2Rkby1KSEJnUkRBUkJkT2NsbVlyWTVvUHJPYTJDVnVHOFNMZTZfRDlxdXY4anN3VWVmd0ZELTNOSmJ4YVFkUFJyUTV3NGlJRzhETzhrZUFz?oc=5",
   "date": "2026-12-21T19:10:31Z",
-  "last_update": "2026-12-27T20:18:29Z",
+  "last_update": "2026-12-28T10:01:13Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -14615,6 +15054,22 @@
     "outlet": "다나와 자동차",
     "lang": "ko",
     "published": "2026-12-27T20:18:29Z"
+   },
+   {
+    "title": "Tesla sued over fatal Autopilot semi-truck crash that killed US doctor",
+    "title_original": "Tesla sued over fatal Autopilot semi-truck crash that killed US doctor",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdXl5alcwNUloamJZcEhNNDBMcmxiU3VJX0V1Yl8xSVZPb3RiNnBGRHhhbFN0UUJEbm9QRDlsdlB3WlQtNm5ncHlXbGNjQzhvSU9Kb1NiUmNjdWQ3ZXEyT3J6czRoOGlhZklhaUxDbXBad05XOUdKOUFOcEdtcDlhRUFZbFJoeDdNRGhJcE9HbmFlRm9DZDlSeGJ6Ykh2VHp4RnZHeXJWTVBjNmdRN09LM20yQWd4WlQ0WU5wcENzTzNRdmdTRVgtdmtkdW9VR1IyOVA2Q2NB?oc=5",
+    "outlet": "Team-BHP",
+    "lang": "en",
+    "published": "2026-12-28T09:21:41Z"
+   },
+   {
+    "title": "Tesla sued over fatal crash tied to driver-assistance technology",
+    "title_original": "Tesla sued over fatal crash tied to driver-assistance technology",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaWdDWm5nM2E4cWxKdC01UE9ZOVNWMWxZOXkxeUQ5ZlBSMXVtSzRXQlMzMXdrUl9ScjBJUUplWF9lc2JkemMzTE1CU1ZuQXBrVURETkY3WmtJa2hCSkN1ZGY1MllQUVM3UHoyR2JHQXlOX3hId1g1dmJpRkpfR21JQUZ2WE01Y3ZjNTh3X3owOWJtY19LSFNZdm1qVlZWQW5IY0lvX3J3?oc=5",
+    "outlet": "Maryland Daily Record",
+    "lang": "en",
+    "published": "2026-12-28T10:01:13Z"
    }
   ],
   "feed": "ev",
@@ -35703,7 +36158,7 @@
   "title_original": "隧道火灾联合应急演练",
   "url": "https://www.sohu.com/a/1114989283_122475294",
   "date": "2026-12-14T13:15:00Z",
-  "last_update": "2026-12-27T18:50:00Z",
+  "last_update": "2026-12-27T22:41:00Z",
   "country": "Taiwan",
   "tunnel": "Fenghuangling Tunnel",
   "types": [
@@ -35906,6 +36361,30 @@
     "outlet": "搜狐",
     "lang": "zh",
     "published": "2026-12-27T18:50:00Z"
+   },
+   {
+    "title": "儋州消防开展隧道火灾灭火救援实战演练",
+    "title_original": "儋州消防开展隧道火灾灭火救援实战演练",
+    "url": "https://www.sohu.com/a/1121007026_121106994",
+    "outlet": "搜狐",
+    "lang": "zh",
+    "published": "2026-12-27T19:30:00Z"
+   },
+   {
+    "title": "尖扎县消防救援大队联合州、县交通局开展隧道消防安全专项检查",
+    "title_original": "尖扎县消防救援大队联合州、县交通局开展隧道消防安全专项检查",
+    "url": "https://www.sohu.com/a/1120983017_121106869",
+    "outlet": "搜狐",
+    "lang": "zh",
+    "published": "2026-12-27T19:55:00Z"
+   },
+   {
+    "title": "多方联动！巴万高速这场隧道火灾应急演练全程“实战化”",
+    "title_original": "多方联动！巴万高速这场隧道火灾应急演练全程“实战化”",
+    "url": "https://bazhong.scol.com.cn/jtlvx/202612/83382803.html",
+    "outlet": "巴中频道",
+    "lang": "zh",
+    "published": "2026-12-27T22:41:00Z"
    }
   ],
   "feed": "tunnel",
