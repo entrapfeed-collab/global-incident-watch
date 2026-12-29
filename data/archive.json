@@ -218,6 +218,36 @@
   "ingested": "2026-12-29T10:32:28Z"
  },
  {
+  "id": "x-04fb92bf13625101",
+  "title": "Major operation on the B1 near Lamme: person trapped in car in accident",
+  "summary": "In an accident involving three cars on Hannoversche Straße/B1, one person is trapped in the vehicle. The B1 is completely closed.",
+  "url": "https://www.msn.com/de-ch/nachrichten/other/gro%C3%9Feinsatz-auf-der-b1-bei-lamme-person-bei-unfall-im-auto-eingeklemmt/ar-AA2kyFpB",
+  "date": "2026-12-29T09:12:17Z",
+  "first_seen": "2026-12-29T17:51:03Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Major operation on the B1 near Lamme: person trapped in car in accident",
+    "url": "https://www.msn.com/de-ch/nachrichten/other/gro%C3%9Feinsatz-auf-der-b1-bei-lamme-person-bei-unfall-im-auto-eingeklemmt/ar-AA2kyFpB",
+    "outlet": "Braunschweiger Zeitung on MSN",
+    "lang": "de",
+    "published": "2026-12-29T09:12:17Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T18:24:01Z"
+ },
+ {
   "id": "e-474",
   "title": "Electric car fire extinguished in Puerto Calero",
   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUllJQ1BIVFZKdXRXcEhKallsVEhWX21peTd2cC1sc1NJMDlyWXBWeEc4U2NYRmZDcmZESXRUclo1OEtEcDFyT0liSTFnRVlwWTEwYUVlRk1nbGZ2bzFSZjNTR0podVlSZ3hfcXpuNVh5cGZGRWQ3WnZrcnFpNjhtR3BlMA?oc=5",
