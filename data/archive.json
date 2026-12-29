@@ -178,6 +178,37 @@
   "ingested": "2026-12-29T15:30:59Z"
  },
  {
+  "id": "x-ed321049abce515b",
+  "title": "Firefighters Rescue Woman Trapped Inside Car After Collision in Santa Clarita",
+  "summary": "Firefighters Rescue Woman Trapped Inside Car After Collision in Santa Clarita MyNewsLA.com",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUF9ZWE5HT09NR1ljT2VzTmtqWGl6ZkZmNWZDd2szcUo0QVNUM3laMThSOG1VWlVfekdqdW5xMU5aZ3h2T3pWdFFQaldoUHZCcGdjdzNuU2NuakNONGYxZFR5RnNmbXJ5bUVPanZjSGN6dHhjNzJ4SjRUUnd4U3BXcHFTQ0djUjBaRjBKbXgwTkFicFBXcHpWaHkwLU5EajVFdEc3M0pRUWJVc1FDNG5XTkJ3MA?oc=5",
+  "date": "2026-12-29T14:27:00Z",
+  "first_seen": "2026-12-29T20:50:40Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Firefighters Rescue Woman Trapped Inside Car After Collision in Santa Clarita",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUF9ZWE5HT09NR1ljT2VzTmtqWGl6ZkZmNWZDd2szcUo0QVNUM3laMThSOG1VWlVfekdqdW5xMU5aZ3h2T3pWdFFQaldoUHZCcGdjdzNuU2NuakNONGYxZFR5RnNmbXJ5bUVPanZjSGN6dHhjNzJ4SjRUUnd4U3BXcHFTQ0djUjBaRjBKbXgwTkFicFBXcHpWaHkwLU5EajVFdEc3M0pRUWJVc1FDNG5XTkJ3MA?oc=5",
+    "outlet": "MyNewsLA.com",
+    "lang": "en",
+    "published": "2026-12-29T14:27:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T21:23:17Z"
+ },
+ {
   "id": "x-f78e5ce33f8fbaeb",
   "title": "Firefighters Free Woman Trapped Inside Car After Collision in Santa Clarita",
   "summary": "Firefighters Free Woman Trapped Inside Car After Collision in Santa Clarita MyNewsLA.com",
@@ -373,6 +404,37 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-29T14:29:42Z"
+ },
+ {
+  "id": "x-842d4c33823f2d2d",
+  "title": "Head-On Crash Near Paincourtville Substation Sends Three to Hospital",
+  "summary": "A head-on collision on La. 70 near the Entergy substation in Paincourtville sent three people to area hospitals Monday with injuries described as non-life-threatening. Extrication was not needed ...",
+  "url": "https://hoodline.com/2026/12/head-on-crash-near-paincourtville-substation-sends-three-to-hospital/",
+  "date": "2026-12-29T11:55:00Z",
+  "first_seen": "2026-12-29T20:50:42Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extrication"
+  ],
+  "image": "https://img.hoodline.com/2026/12/head-on-crash-near-paincourtville-substation-sends-three-to-hospital-1.webp",
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Head-On Crash Near Paincourtville Substation Sends Three to Hospital",
+    "url": "https://hoodline.com/2026/12/head-on-crash-near-paincourtville-substation-sends-three-to-hospital/",
+    "outlet": "Hoodline",
+    "lang": "en",
+    "published": "2026-12-29T11:55:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T21:23:17Z"
  },
  {
   "id": "x-b9a6b14131565a45",
@@ -841,6 +903,38 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-29T09:34:47Z"
+ },
+ {
+  "id": "x-9daf5428f35dd57b",
+  "title": "Drivers freed from cars in multi-vehicle crash on A31",
+  "summary": "POLICE are appealing for witnesses after a Boxing Day crash on the A31 near Ringwood left two people trapped in a vehicle and several casualties needing treatment.",
+  "url": "https://www.dorsetecho.co.uk/news/26852203.drivers-freed-cars-multi-vehicle-crash-a31/",
+  "date": "2026-12-29T06:35:00Z",
+  "first_seen": "2026-12-29T20:50:49Z",
+  "country": "United Kingdom",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "freed from",
+   "trapped"
+  ],
+  "image": "https://www.dorsetecho.co.uk/resources/images/21892395.jpg?type=og-image",
+  "lang": "en",
+  "score": 11,
+  "sources": [
+   {
+    "title": "Drivers freed from cars in multi-vehicle crash on A31",
+    "url": "https://www.dorsetecho.co.uk/news/26852203.drivers-freed-cars-multi-vehicle-crash-a31/",
+    "outlet": "Dorset Echo",
+    "lang": "en",
+    "published": "2026-12-29T06:35:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T21:23:17Z"
  },
  {
   "id": "t-367",
