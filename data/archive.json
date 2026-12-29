@@ -121,6 +121,35 @@
   "ingested": "2026-12-29T08:37:31Z"
  },
  {
+  "id": "x-92ef6a833c5a140c",
+  "title": "Überschlagen und in Wrack eingeklemmt: Mann bei Unfall auf Autobahn in Franken schwer verletzt",
+  "summary": "Am Montagabend ist ein Mann bei einem Verkehrsunfall auf der A93 im Landkreis Hof schwer verletzt worden. Der 29-Jährige kam mit seinem Auto von der Fahrbahn ab, überschlug sich und kam auf dem Dach z ...",
+  "url": "https://www.msn.com/de-de/nachrichten/other/%C3%BCberschlagen-und-in-wrack-eingeklemmt-mann-bei-unfall-auf-autobahn-in-franken-schwer-verletzt/ar-AA2kxmTB",
+  "date": "2026-12-29T02:27:14Z",
+  "first_seen": "2026-12-29T10:57:01Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "score": 7,
+  "sources": [
+   {
+    "title": "Überschlagen und in Wrack eingeklemmt: Mann bei Unfall auf Autobahn in Franken schwer verletzt",
+    "url": "https://www.msn.com/de-de/nachrichten/other/%C3%BCberschlagen-und-in-wrack-eingeklemmt-mann-bei-unfall-auf-autobahn-in-franken-schwer-verletzt/ar-AA2kxmTB",
+    "outlet": "Nordbayern on MSN",
+    "lang": null,
+    "published": "2026-12-29T02:27:14Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T11:30:06Z"
+ },
+ {
   "id": "e-471",
   "title": "Storm Diane Sparks Fire Destroying Hundreds of BYD Electric Vehicles at Spanish Port",
   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd3FQc01OY1ZQR0pHc3NUeFhVbTdhTTFyQnBCV1JmV0g3Sm9rVWlUUHVvSE1oWDFxQTNXRzZWVkcya2NUSk5VQWhYMGVyRUZ0SXBWVnRlTFBKanQyREJGQXNHZzR0UmVHWGd1STR6dTUzOG9kdjVMRW4xRFgyejFKUW0yV2Q5NENnWS1KbWducU9mLWhGYkJJYmVCZmlCdnlrMm9YLUVOVGU2ajljZVBmcFdhRE1KSU8zQm94Zg?oc=5",
@@ -9837,6 +9866,36 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-24T04:35:04Z",
   "ingested": "2026-12-24T04:35:04Z"
+ },
+ {
+  "id": "x-45f5fada55b98f1a",
+  "title": "Vendée : une femme de 55 ans désincarcérée après un accident sur la RD 160 aux Sables-d’Olonne",
+  "summary": "Vendée : une femme de 55 ans désincarcérée après un accident sur la RD 160 aux Sables-d’Olonne Vendée Info",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd3AtbmlUOGstYjJZa2gtcU01bTczSVJ4cWFIaUhLcWZOTXRRejUyNVpsa0Zud25SOG41VHVyb3Z2dUt2ZndsV0lUSkh2c2Rmd0xZRVlYY05IVy0wSnFiME84aHc2UEVoVjBmTEtnN3NiX29la2pTdHVTYkRDMmNvd1FPemQ1dmF4Z0VGdXNkUGM4NWFwT2xGZWZRVUJpV3pheXo4T3FiTWxQMlo5T0FYVGg1ZlhBdmZ3TmRpN2lYM2lmWk0?oc=5",
+  "date": "2026-12-23T14:31:16Z",
+  "first_seen": "2026-12-29T10:57:05Z",
+  "country": "France",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "désincarcér",
+   "incarcéré"
+  ],
+  "score": 10,
+  "sources": [
+   {
+    "title": "Vendée : une femme de 55 ans désincarcérée après un accident sur la RD 160 aux Sables-d’Olonne",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd3AtbmlUOGstYjJZa2gtcU01bTczSVJ4cWFIaUhLcWZOTXRRejUyNVpsa0Zud25SOG41VHVyb3Z2dUt2ZndsV0lUSkh2c2Rmd0xZRVlYY05IVy0wSnFiME84aHc2UEVoVjBmTEtnN3NiX29la2pTdHVTYkRDMmNvd1FPemQ1dmF4Z0VGdXNkUGM4NWFwT2xGZWZRVUJpV3pheXo4T3FiTWxQMlo5T0FYVGg1ZlhBdmZ3TmRpN2lYM2lmWk0?oc=5",
+    "outlet": "Vendée Info",
+    "lang": null,
+    "published": "2026-12-23T14:31:16Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T11:30:06Z"
  },
  {
   "id": "t-276",
