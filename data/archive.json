@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-889cc4734f0c416c",
+  "title": "Person trapped after three vehicles crash in Yorkshire town",
+  "summary": "Person trapped after three vehicles crash in Yorkshire town The York Press",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWmFwc0xvb3JYcWt5SW05SXpySjlXRjBRY1ZfVXlZcTVCdE5qX05HMzFUdG5KMjIzV3dKYmdxQkRQRG9WNF9wajRQdHdVNVJ5eHpUSUxwZlN2bGtlSUZlRWJLdkV2NUxUWGp6bERxVEU3cFdCVE9XeGFzcEptcHItUUZwS3A5b1BqeXBkZWxPYjRndw?oc=5",
+  "date": "2026-12-29T09:25:08Z",
+  "first_seen": "2026-12-29T09:57:12Z",
+  "country": "United Kingdom",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Person trapped after three vehicles crash in Yorkshire town",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWmFwc0xvb3JYcWt5SW05SXpySjlXRjBRY1ZfVXlZcTVCdE5qX05HMzFUdG5KMjIzV3dKYmdxQkRQRG9WNF9wajRQdHdVNVJ5eHpUSUxwZlN2bGtlSUZlRWJLdkV2NUxUWGp6bERxVEU3cFdCVE9XeGFzcEptcHItUUZwS3A5b1BqeXBkZWxPYjRndw?oc=5",
+    "outlet": "The York Press",
+    "lang": "en",
+    "published": "2026-12-29T09:25:08Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T10:32:28Z"
+ },
+ {
   "id": "x-1d2950eaefe5c0a7",
   "title": "Trapped in an accident: Fire brigade frees motorists in Adelebsen - GT/ET Göttinger Tageblatt",
   "summary": "Trapped in an accident: Fire brigade frees motorists in Adelebsen GT/ET Göttinger Tageblatt - Eichsfelder Tageblatt",
@@ -150,6 +180,37 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-29T09:34:47Z"
+ },
+ {
+  "id": "x-ebaeb986174772a8",
+  "title": "Two dead and five injured in a serious multiple accident in Malaga tonight",
+  "summary": "The accident, with several vehicles involved, forced the road towards Malaga to be cut off and several fire stations were mobilized to rescue people who had been trapped in the vehicles.",
+  "url": "https://www.msn.com/es-es/noticias/other/dos-fallecidos-y-cinco-heridos-en-un-grave-accidente-m%C3%BAltiple-en-m%C3%A1laga-esta-noche/ar-AA2kwAtF",
+  "date": "2026-12-29T00:01:25Z",
+  "first_seen": "2026-12-29T09:57:32Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad",
+   "bomberos"
+  ],
+  "lang": "es",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Two dead and five injured in a serious multiple accident in Malaga tonight",
+    "url": "https://www.msn.com/es-es/noticias/other/dos-fallecidos-y-cinco-heridos-en-un-grave-accidente-m%C3%BAltiple-en-m%C3%A1laga-esta-noche/ar-AA2kwAtF",
+    "outlet": "Diario de Mallorca on MSN",
+    "lang": "es",
+    "published": "2026-12-29T00:01:25Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T10:32:28Z"
  },
  {
   "id": "x-86a7de4064dda160",
@@ -638,6 +699,33 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-28T23:24:32Z"
+ },
+ {
+  "id": "t-357",
+  "title": "Major operation on the S 6: Five fire brigades alerted to tunnel",
+  "title_original": "Großeinsatz auf S 6: Fünf Feuerwehren zu Tunnel alarmiert",
+  "url": "https://www.5min.at/steiermark/5202612291059/grosseinsatz-auf-s-6-fuenf-feuerwehren-zu-tunnel-alarmiert/",
+  "date": "2026-12-28T12:59:00Z",
+  "last_update": "2026-12-28T12:59:00Z",
+  "country": "Germany",
+  "types": [
+   "fire"
+  ],
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Major operation on the S 6: Five fire brigades alerted to tunnel",
+    "title_original": "Großeinsatz auf S 6: Fünf Feuerwehren zu Tunnel alarmiert",
+    "url": "https://www.5min.at/steiermark/5202612291059/grosseinsatz-auf-s-6-fuenf-feuerwehren-zu-tunnel-alarmiert/",
+    "outlet": "5 Minuten",
+    "lang": "de",
+    "published": "2026-12-28T12:59:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-29T10:32:28Z",
+  "ingested": "2026-12-29T10:32:28Z"
  },
  {
   "id": "e-458",
@@ -2372,7 +2460,7 @@
   "title_original": "Un mort et quatre blessés graves dans une collision frontale au tunnel du Siaix",
   "url": "https://www.ici.fr/auvergne-rhone-alpes/savoie-73/savoie-pres-de-40-pompiers-mobilises-pour-un-accident-mortel-dans-le-tunnel-du-siaix-1038169",
   "date": "2026-12-27T09:47:00Z",
-  "last_update": "2026-12-28T00:26:00Z",
+  "last_update": "2026-12-29T00:36:00Z",
   "country": "France",
   "tunnel": "Siaix Tunnel",
   "types": [
@@ -2411,6 +2499,14 @@
     "outlet": "BFMTV",
     "lang": "fr",
     "published": "2026-12-28T00:26:00Z"
+   },
+   {
+    "title": "Fatal head-on collision in a tunnel: a 26-year-old woman dies instantly, four people seriously injured",
+    "title_original": "Un choc frontal mortel dans un tunnel : une jeune femme de 26 ans meurt sur le coup, quatre personnes grièvement blessées",
+    "url": "https://www.midilibre.fr/2026/12/29/un-choc-frontal-mortel-dans-un-tunnel-une-jeune-femme-de-26-ans-meurt-sur-le-coup-quatre-personnes-grievement-blesses-13723628.php",
+    "outlet": "Midi Libre",
+    "lang": "fr",
+    "published": "2026-12-29T00:36:00Z"
    }
   ],
   "feed": "tunnel",
@@ -3103,10 +3199,10 @@
  },
  {
   "id": "t-338",
-  "title": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
+  "title": "Snowfall Turns Deadly in Himachal: Two Killed in Kinnaur, Avalanche Traps Feared in Chamba; Tourists Stranded Near Atal Tunnel",
   "url": "https://www.msn.com/en-in/news/other/himachal-car-catches-fire-inside-tunnel-7-on-mandi-bypass-all-occupants-safe/ar-AA2kp7gY",
   "date": "2026-12-27T00:30:04Z",
-  "last_update": "2026-12-27T18:13:00Z",
+  "last_update": "2026-12-29T01:15:10Z",
   "country": "India",
   "tunnel": "Atal Tunnel",
   "types": [
@@ -3146,6 +3242,22 @@
     "outlet": "Hindustan Times on MSN",
     "lang": "en",
     "published": "2026-12-27T18:13:00Z"
+   },
+   {
+    "title": "Snowfall Turns Deadly in Himachal: Two Killed in Kinnaur, Avalanche Traps Feared in Chamba; Tourists Stranded Near Atal Tunnel",
+    "title_original": "Snowfall Turns Deadly in Himachal: Two Killed in Kinnaur, Avalanche Traps Feared in Chamba; Tourists Stranded Near Atal Tunnel",
+    "url": "https://thenewshimachal.com/2026/12/snowfall-turns-deadly-in-himachal-two-killed-in-kinnaur-avalanche-traps-feared-in-chamba-tourists-stranded-near-atal-tunnel/",
+    "outlet": "The News Himachal",
+    "lang": "en",
+    "published": "2026-12-28T15:59:00Z"
+   },
+   {
+    "title": "Brand-new stomach virus: Chandigarh creator's snow-cooked Maggi at Atal Tunnel goes viral, raising food safety concerns",
+    "title_original": "Brand-new stomach virus: Chandigarh creator's snow-cooked Maggi at Atal Tunnel goes viral, raises food safety concerns",
+    "url": "https://www.msn.com/en-in/news/other/brand-new-stomach-virus-chandigarh-creators-snow-cooked-maggi-at-atal-tunnel-goes-viral-raises-food-safety-concerns/ar-AA2kxgIS",
+    "outlet": "The Tribune on MSN",
+    "lang": "sv",
+    "published": "2026-12-29T01:15:10Z"
    }
   ],
   "feed": "tunnel",
@@ -5227,6 +5339,36 @@
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-26T20:11:25Z",
   "lang": "en"
+ },
+ {
+  "id": "x-8dbf78ccc5dcd792",
+  "title": "Auto accident with possible entrapment on Watkins Road, Columbus OH",
+  "summary": "Auto accident with possible entrapment on Watkins Road, Columbus OH NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYXdGcV9LZG9SM0l6Yk44Si04Z2hkNGhFdThmYkgwMkxTeDBtbGViMW9SeUgxLWp5LTIwSHNpQU15X1lCS2YxQXFaR3h1bFFyMkhUTTNuZ3lQclN1Tm1tMk81c2FXUmdtVThGOG1EVHNwUDM5eWhNVnJhZTE4TlhaUnZ1R081czRwcHZ3TWFlNktzUnh1Yjl0eU83eFowcm14Mm5pd0RCeGh3TC14LVIyNFAzUTR3Tk9uMjdwUW5HUHR5QQ?oc=5",
+  "date": "2026-12-26T01:59:49Z",
+  "first_seen": "2026-12-29T09:57:15Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "entrapment"
+  ],
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Auto accident with possible entrapment on Watkins Road, Columbus OH",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYXdGcV9LZG9SM0l6Yk44Si04Z2hkNGhFdThmYkgwMkxTeDBtbGViMW9SeUgxLWp5LTIwSHNpQU15X1lCS2YxQXFaR3h1bFFyMkhUTTNuZ3lQclN1Tm1tMk81c2FXUmdtVThGOG1EVHNwUDM5eWhNVnJhZTE4TlhaUnZ1R081czRwcHZ3TWFlNktzUnh1Yjl0eU83eFowcm14Mm5pd0RCeGh3TC14LVIyNFAzUTR3Tk9uMjdwUW5HUHR5QQ?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-26T01:59:49Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T10:32:28Z"
  },
  {
   "id": "t-314",
