@@ -1,5 +1,34 @@
 [
  {
+  "id": "e-469",
+  "title": "Un automobiliste achète une Tesla Model Y d'occasion directement auprès du constructeur et découvre un ancien accident grâce aux caméras embarquées",
+  "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNclJEdE85QzRfNjAxdjJpbEVjNmJJX1pvX3lHRUJfWGVGYTAyU3JFZ3MxTnUwNVBudTVvY1lBeXZ6Vk5ISkt5LTg0TUNYWDJGZ25wMThkTU1aLWJYOG5LMWMzNUJFNkgzcTZfTmNpNGdmbXFMM2UtcnJuTDh0U05kQUlTbElOY3ZtUDdYLXBlT0laSEVHWEdaa0RkeUVhRDA5VXBkZmNHak5pbnRPMXJSQkFITjJZdVVwWjBXbjNMNGwtb3ZqM1U0aFJaUkFFdUM4UTlIb0JQNFBIZFUzM19CRTcybmlNQ053OXZPY3JPLVdUeXNVLW5OSlpWTTUtZHVld1VUUmxfVktzNm40Y210eUFraHJvOVpkLV9lVjM0cHZWbWxZSktxX0M4T3JnYWVpR2Jn?oc=5",
+  "date": "2026-12-28T19:45:00Z",
+  "last_update": "2026-12-28T19:45:00Z",
+  "country": "France",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla Model Y",
+  "lang": "fr",
+  "sources": [
+   {
+    "title": "Un automobiliste achète une Tesla Model Y d'occasion directement auprès du constructeur et découvre un ancien accident grâce aux caméras embarquées",
+    "title_original": "Un automobiliste achète une Tesla Model Y d'occasion directement auprès du constructeur et découvre un ancien accident grâce aux caméras embarquées",
+    "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNclJEdE85QzRfNjAxdjJpbEVjNmJJX1pvX3lHRUJfWGVGYTAyU3JFZ3MxTnUwNVBudTVvY1lBeXZ6Vk5ISkt5LTg0TUNYWDJGZ25wMThkTU1aLWJYOG5LMWMzNUJFNkgzcTZfTmNpNGdmbXFMM2UtcnJuTDh0U05kQUlTbElOY3ZtUDdYLXBlT0laSEVHWEdaa0RkeUVhRDA5VXBkZmNHak5pbnRPMXJSQkFITjJZdVVwWjBXbjNMNGwtb3ZqM1U0aFJaUkFFdUM4UTlIb0JQNFBIZFUzM19CRTcybmlNQ053OXZPY3JPLVdUeXNVLW5OSlpWTTUtZHVld1VUUmxfVktzNm40Y210eUFraHJvOVpkLV9lVjM0cHZWbWxZSktxX0M4T3JnYWVpR2Jn?oc=5",
+    "outlet": "Les Numériques",
+    "lang": "fr",
+    "published": "2026-12-28T19:45:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-29T02:57:26Z",
+  "ingested": "2026-12-29T02:57:26Z"
+ },
+ {
   "id": "e-465",
   "title": "Baden-Württemberg, News, Regional: Pedelec-Fahrerin bei Unfall in Bietigheim-Bissingen schwer verletzt",
   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZGtUTEtmV0VBSENxazdsS3RSLWdtY19YX2g1ZjJjWlFsX3V4SDJ3cEUzOEJ6RHhlVzVMQ3BuXzJsWU8yM3R1eGlDdlptQ2hkUVBEcWxPVWFDNEpseGo3bVR6cTBrRzFYZ2RwVzJFZkRoS3ZLcVpoQ2RnMG9Gd2NDaU40SjBRRklvQVFLNlVnREgxbDQzSzMtYXNBdk9iT09DTVdB?oc=5",
@@ -26,6 +55,36 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-28T19:30:41Z",
   "ingested": "2026-12-28T19:30:41Z"
+ },
+ {
+  "id": "e-467",
+  "title": "Tesla sued over fatal 2025 crash tied to driver-assistance tech",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd2xzZUdJUXpoekZxVWpHNDJkZWJlZUNzS2dlVl83WXZlNFAweTFuOXRIX3lIQjFaQlNpLW5hSEdlajl4VmJIc3VzQlk5RXhha3NKbExkSWtmb1BPaWtsc1ZCckI2OHcyb1VydFg1VmFxc3NSQ3gtbFJYaWhwMUl4aVMwNDMwVkI5aENhQ3BzVEFEX0VlVm5Ub3owMnBZYUVid0VQZ3RkaE1aZk54ZXVB?oc=5",
+  "date": "2026-12-28T18:29:08Z",
+  "last_update": "2026-12-28T18:29:08Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)",
+   "follow-up: lawsuit/legal"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Tesla sued over fatal 2025 crash tied to driver-assistance tech",
+    "title_original": "Tesla sued over fatal 2025 crash tied to driver-assistance tech",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd2xzZUdJUXpoekZxVWpHNDJkZWJlZUNzS2dlVl83WXZlNFAweTFuOXRIX3lIQjFaQlNpLW5hSEdlajl4VmJIc3VzQlk5RXhha3NKbExkSWtmb1BPaWtsc1ZCckI2OHcyb1VydFg1VmFxc3NSQ3gtbFJYaWhwMUl4aVMwNDMwVkI5aENhQ3BzVEFEX0VlVm5Ub3owMnBZYUVid0VQZ3RkaE1aZk54ZXVB?oc=5",
+    "outlet": "Sowetan",
+    "lang": "en",
+    "published": "2026-12-28T18:29:08Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-29T02:57:26Z",
+  "ingested": "2026-12-29T02:57:26Z"
  },
  {
   "id": "x-95de47b61659eead",
@@ -87,6 +146,38 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-28T19:30:41Z"
+ },
+ {
+  "id": "x-9ec52a050222068a",
+  "title": "Driver Extricated After White SUV Wedged Against Home in Silver Star Foothills",
+  "summary": "VERNON, B.C. - Emergency crews responded to a dramatic crash in the Silver Star foothills on Monday afternoon after a white SUV left the roadway and became wedged against the side of a home.",
+  "url": "https://www.exnews.net/vernon-news/driver-extricated-after-white-suv-wedged-against-home-in-silver-star-foothills",
+  "date": "2026-12-28T16:40:00Z",
+  "first_seen": "2026-12-29T01:53:55Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "image": "https://static.wixstatic.com/media/e30afb_3aee0dccd5c842a99cb90a7edfae70f8~mv2.jpg/v1/fill/w_1549,h_872,al_c,q_85/e30afb_3aee0dccd5c842a99cb90a7edfae70f8~mv2.jpg",
+  "lang": "en",
+  "score": 10,
+  "sources": [
+   {
+    "title": "Driver Extricated After White SUV Wedged Against Home in Silver Star Foothills",
+    "url": "https://www.exnews.net/vernon-news/driver-extricated-after-white-suv-wedged-against-home-in-silver-star-foothills",
+    "outlet": "ExNews.net",
+    "lang": "en",
+    "published": "2026-12-28T16:40:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T02:57:26Z"
  },
  {
   "id": "x-2b61e917241a7776",
@@ -244,6 +335,34 @@
   "ingested": "2026-12-28T16:32:00Z"
  },
  {
+  "id": "e-470",
+  "title": "Okul Önünde Elektrikli Otomobil Yandı: Kısa Süreli Panik Yaşandı",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQakItbVBLeTZpV1VWZW1MMHFfMWJlVnd1ODQxMHFualYtaTllZlJ4Y3p3STRXZENZTnFyRHY0OGNiZEUycjB4Q25QcUd0cGJjUW5SZ2xBNXFLd3h3eE41OEJDcFlrQmZ4cW5LMFlIb2ZBUW4zX1A4dWdzSVFxX2lJcFo4UkpQVlNxWVJGTEplWDI?oc=5",
+  "date": "2026-12-28T14:14:03Z",
+  "last_update": "2026-12-28T14:14:03Z",
+  "country": "Turkey",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Okul Önünde Elektrikli Otomobil Yandı: Kısa Süreli Panik Yaşandı",
+    "title_original": "Okul Önünde Elektrikli Otomobil Yandı: Kısa Süreli Panik Yaşandı",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQakItbVBLeTZpV1VWZW1MMHFfMWJlVnd1ODQxMHFualYtaTllZlJ4Y3p3STRXZENZTnFyRHY0OGNiZEUycjB4Q25QcUd0cGJjUW5SZ2xBNXFLd3h3eE41OEJDcFlrQmZ4cW5LMFlIb2ZBUW4zX1A4dWdzSVFxX2lJcFo4UkpQVlNxWVJGTEplWDI?oc=5",
+    "outlet": "Bodrum Olay Gazetesi",
+    "lang": "tr",
+    "published": "2026-12-28T14:14:03Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-29T02:57:26Z",
+  "ingested": "2026-12-29T02:57:26Z"
+ },
+ {
   "id": "x-b50eef7cdb189dc6",
   "title": "Jerome Idaho Crash: Person Extricated, Airlifted Sunday",
   "summary": "Jerome Idaho Crash: Person Extricated, Airlifted Sunday Hoodline",
@@ -333,6 +452,34 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-28T13:48:20Z",
   "ingested": "2026-12-28T13:48:20Z"
+ },
+ {
+  "id": "t-354",
+  "title": "A truck collided with a taxi that had broken down in the Sultangazi Cebeci Tunnel, injuring two people, one seriously.",
+  "title_original": "Sultangazi Cebeci Tünelinde arızalanan taksiye tır çarptı , 1 i ağır 2 kişi yaralandı",
+  "url": "https://www.haberler.com/guncel/sultangazi-cebeci-tuneli-nde-arizalanan-taksiye-20569030-haberi/",
+  "date": "2026-12-28T12:00:00Z",
+  "last_update": "2026-12-28T12:00:00Z",
+  "country": "Turkey",
+  "tunnel": "Sultangazi Cebeci Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "A truck collided with a taxi that had broken down in the Sultangazi Cebeci Tunnel, injuring two people, one seriously.",
+    "title_original": "Sultangazi Cebeci Tünelinde arızalanan taksiye tır çarptı , 1 i ağır 2 kişi yaralandı",
+    "url": "https://www.haberler.com/guncel/sultangazi-cebeci-tuneli-nde-arizalanan-taksiye-20569030-haberi/",
+    "outlet": "haberler.com",
+    "lang": "tr",
+    "published": "2026-12-28T12:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-29T02:57:26Z",
+  "ingested": "2026-12-29T02:57:26Z"
  },
  {
   "id": "x-bd4103f8236ce611",
@@ -687,6 +834,34 @@
   "ingested": "2026-12-28T15:29:24Z"
  },
  {
+  "id": "t-353",
+  "title": "In Novokuznetsk, an accident above the Novo-Ilyinsky Tunnel blocked traffic (PHOTOS, VIDEOS)",
+  "title_original": "В Новокузнецке ДТП над новоильинским тоннелем перекрыло движение транспорта (ФОТО, ВИДЕО)",
+  "url": "https://www.city-n.ru/view/487753.html",
+  "date": "2026-12-28T07:30:00Z",
+  "last_update": "2026-12-28T07:30:00Z",
+  "country": "Russia",
+  "tunnel": "Novo-Ilyinsky Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "ru",
+  "sources": [
+   {
+    "title": "In Novokuznetsk, an accident above the Novo-Ilyinsky Tunnel blocked traffic (PHOTOS, VIDEOS)",
+    "title_original": "В Новокузнецке ДТП над новоильинским тоннелем перекрыло движение транспорта (ФОТО, ВИДЕО)",
+    "url": "https://www.city-n.ru/view/487753.html",
+    "outlet": "Сити-н",
+    "lang": "ru",
+    "published": "2026-12-28T07:30:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-29T02:57:26Z",
+  "ingested": "2026-12-29T02:57:26Z"
+ },
+ {
   "id": "t-352",
   "title": "[단독] 5명 숨진 방음터널 참사 4년…제2경인고속도로 '초동조치 미흡'",
   "url": "https://www.fnnews.com/news/202612290501088653",
@@ -888,7 +1063,7 @@
  },
  {
   "id": "t-349",
-  "title": "VDOT: I-664N at Monitor-Merrimac Memorial Bridge-Tunnel reopens following incident",
+  "title": "VDOT: I-664N closed at Monitor-Merrimac Memorial Bridge-Tunnel due to 'incident'",
   "url": "https://www.wavy.com/traffic/vdot-i-664n-closed-at-monitor-merrimac-memorial-bridge-tunnel-due-to-incident/",
   "date": "2026-12-28T03:34:00Z",
   "last_update": "2026-12-28T04:17:58Z",
@@ -905,6 +1080,14 @@
     "outlet": "WAVY.com",
     "lang": "en",
     "published": "2026-12-28T03:34:00Z"
+   },
+   {
+    "title": "VDOT: I-664N closed at Monitor-Merrimac Memorial Bridge-Tunnel due to 'incident'",
+    "title_original": "VDOT: I-664N closed at Monitor-Merrimac Memorial Bridge-Tunnel due to 'incident'",
+    "url": "https://www.yahoo.com/news/videos/vdot-664n-closed-monitor-merrimac-120201962.html",
+    "outlet": "Yahoo",
+    "lang": "en",
+    "published": "2026-12-28T04:02:00Z"
    },
    {
     "title": "VDOT: I-664N at Monitor-Merrimac Memorial Bridge-Tunnel reopens following incident",
@@ -1057,6 +1240,34 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-28T10:33:44Z",
   "ingested": "2026-12-28T10:33:44Z"
+ },
+ {
+  "id": "e-468",
+  "title": "Man killed in e-bike crash; driver charged with murder, police say",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNURVT2d4cXp4SkYxT2Y3V3k1dFlnYVJVb3NrNnZ1SXBGSExyQXNSQld5bkV5MHN3b0s1SXVaVTl3dmxyUEt4Y2tOX1QxcVFYMjZzSkRDbWRfMk1VZnMxU0NseVpER3hQWkF3aVdhZFByX3p2Y1V1anJ6bG5HRUp2YWVOQmxXNmFsWkloYkVhY3NYUTR5dGRlRWZB?oc=5",
+  "date": "2026-12-28T01:09:00Z",
+  "last_update": "2026-12-28T01:09:00Z",
+  "country": "United Kingdom",
+  "category": "micromobility",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Man killed in e-bike crash; driver charged with murder, police say",
+    "title_original": "Man killed in e-bike crash; driver charged with murder, police say",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNURVT2d4cXp4SkYxT2Y3V3k1dFlnYVJVb3NrNnZ1SXBGSExyQXNSQld5bkV5MHN3b0s1SXVaVTl3dmxyUEt4Y2tOX1QxcVFYMjZzSkRDbWRfMk1VZnMxU0NseVpER3hQWkF3aVdhZFByX3p2Y1V1anJ6bG5HRUp2YWVOQmxXNmFsWkloYkVhY3NYUTR5dGRlRWZB?oc=5",
+    "outlet": "WBTV",
+    "lang": "en",
+    "published": "2026-12-28T01:09:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-29T02:57:26Z",
+  "ingested": "2026-12-29T02:57:26Z"
  },
  {
   "id": "x-9af41a01e9c92062",
@@ -1290,6 +1501,33 @@
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-28T00:15:41Z",
   "lang": "en"
+ },
+ {
+  "id": "t-355",
+  "title": "What happens when a ski slope enters a tunnel?",
+  "title_original": "Wat gebeurt er als een skipiste een tunnel in loopt?",
+  "url": "https://www.msn.com/nl-nl/reizen/avontuur-reizen/wat-gebeurt-er-als-een-skipiste-een-tunnel-in-loopt/vi-AA2krPn7",
+  "date": "2026-12-27T22:01:01Z",
+  "last_update": "2026-12-27T22:01:01Z",
+  "country": "Netherlands",
+  "types": [
+   "other"
+  ],
+  "lang": "nl",
+  "sources": [
+   {
+    "title": "What happens when a ski slope enters a tunnel?",
+    "title_original": "Wat gebeurt er als een skipiste een tunnel in loopt?",
+    "url": "https://www.msn.com/nl-nl/reizen/avontuur-reizen/wat-gebeurt-er-als-een-skipiste-een-tunnel-in-loopt/vi-AA2krPn7",
+    "outlet": "Wanderlust Travel Videos on MSN",
+    "lang": "nl",
+    "published": "2026-12-27T22:01:01Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-29T02:57:26Z",
+  "ingested": "2026-12-29T02:57:26Z"
  },
  {
   "id": "t-351",
