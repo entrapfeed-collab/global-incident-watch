@@ -1,5 +1,67 @@
 [
  {
+  "id": "x-1d2950eaefe5c0a7",
+  "title": "Trapped in an accident: Fire brigade frees motorists in Adelebsen - GT/ET Göttinger Tageblatt",
+  "summary": "Trapped in an accident: Fire brigade frees motorists in Adelebsen GT/ET Göttinger Tageblatt - Eichsfelder Tageblatt",
+  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRlk5WVJiaUNaSHZXeWdxVEo1dzJEUlNaVXBNUC1NNHUxc2ZLU0RsZTFWbjJ6a3k1TG1LSkVNTTE1eE1qS0VwTWlCNUxMMUJrd245XzRJMnpkLUg2enlhTWszS3ZUYkRIUVdndEVNaDhqdlA1al8zS0NHQkNFb0JWTzhtZWlpVzVsTkc0SXE0NV9zMFBTMzlVLWF3WG40QWRVWUJwelRpOEVNYjBIUHE4NTJxRllBSlNkR1FFTFVlYko4blROVXZILTVCQjFLMnExTXJYdEtoMGRLYlRoRWhtYkdFY3JlZlhmSzRqbnVYR1gzMDJibS1CaWhVNEpkclR6cFFJ?oc=5",
+  "date": "2026-12-29T08:06:27Z",
+  "first_seen": "2026-12-29T09:00:18Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 13,
+  "sources": [
+   {
+    "title": "Trapped in an accident: Fire brigade frees motorists in Adelebsen - GT/ET Göttinger Tageblatt",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRlk5WVJiaUNaSHZXeWdxVEo1dzJEUlNaVXBNUC1NNHUxc2ZLU0RsZTFWbjJ6a3k1TG1LSkVNTTE1eE1qS0VwTWlCNUxMMUJrd245XzRJMnpkLUg2enlhTWszS3ZUYkRIUVdndEVNaDhqdlA1al8zS0NHQkNFb0JWTzhtZWlpVzVsTkc0SXE0NV9zMFBTMzlVLWF3WG40QWRVWUJwelRpOEVNYjBIUHE4NTJxRllBSlNkR1FFTFVlYko4blROVXZILTVCQjFLMnExTXJYdEtoMGRLYlRoRWhtYkdFY3JlZlhmSzRqbnVYR1gzMDJibS1CaWhVNEpkclR6cFFJ?oc=5",
+    "outlet": "GT/ET Göttinger Tageblatt - Eichsfelder Tageblatt",
+    "lang": "de",
+    "published": "2026-12-29T08:06:27Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T09:34:47Z"
+ },
+ {
+  "id": "x-72debe68df8d094e",
+  "title": "Car crashes into tree: two people are trapped",
+  "summary": "Car crashes into tree: two people trapped MOPO",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmNlc0twUEZrNmpMX1JoY2xwWlpXaG5KcElleGduZHJ6NkJEblRJR1VWb0N1WGs5djU5bXBiMHlIQlJRVk9VZFRBYm9nUTVCMmlaQnptb3hBY3ktR3Z2c2xDXzRwYXZLNHVNSVdMMWdRbVB0SHNuQldhUjBDOWpsZXlud2hiSkx6dmRHenFlX1g4LVZPazUyLTF1QWM5ZDJHSUYzeXBlck92MHkybjRHQkRjNHFwUEk?oc=5",
+  "date": "2026-12-29T07:01:03Z",
+  "first_seen": "2026-12-29T09:00:18Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Car crashes into tree: two people are trapped",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmNlc0twUEZrNmpMX1JoY2xwWlpXaG5KcElleGduZHJ6NkJEblRJR1VWb0N1WGs5djU5bXBiMHlIQlJRVk9VZFRBYm9nUTVCMmlaQnptb3hBY3ktR3Z2c2xDXzRwYXZLNHVNSVdMMWdRbVB0SHNuQldhUjBDOWpsZXlud2hiSkx6dmRHenFlX1g4LVZPazUyLTF1QWM5ZDJHSUYzeXBlck92MHkybjRHQkRjNHFwUEk?oc=5",
+    "outlet": "MOPO",
+    "lang": "de",
+    "published": "2026-12-29T07:01:03Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T09:34:47Z"
+ },
+ {
   "id": "e-472",
   "title": "BYD brennt beim Schnellladen: Was steckt dahinter?",
   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOHZSVm4yNlJzNHJPc2hPQkN4OEZsSGZvREFPOFRwaXotdEhNTGpTZDQ4V3hOWnZfMHVBOGdZb05fRGh2YlNaWVBMMk1DXzY2VVFzYWR1WmRXT3pyY0s3TXpJcWh3VGoxbklHMU9hREtwb1JnNVduOU85QkZLaGxCSVJZYkNZemdyOEtfWm9HbWo4NXVPTzdrWnN4UQ?oc=5",
@@ -56,6 +118,70 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-29T08:37:31Z",
   "ingested": "2026-12-29T08:37:31Z"
+ },
+ {
+  "id": "x-a732bff886e59705",
+  "title": "Trapped in an accident: Fire brigade frees motorists in Adelebsen",
+  "summary": "On Monday, a driver left the road on the L554 in the town of Adelebsen and came to a stop in a meadow. The fire department freed the injured man.",
+  "url": "https://www.msn.com/de-de/nachrichten/other/bei-unfall-eingeklemmt-feuerwehr-befreit-autofahrer-in-adelebsen/ar-AA2kvsm9",
+  "date": "2026-12-29T00:06:27Z",
+  "first_seen": "2026-12-29T09:00:19Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 13,
+  "sources": [
+   {
+    "title": "Trapped in an accident: Fire brigade frees motorists in Adelebsen",
+    "url": "https://www.msn.com/de-de/nachrichten/other/bei-unfall-eingeklemmt-feuerwehr-befreit-autofahrer-in-adelebsen/ar-AA2kvsm9",
+    "outlet": "Göttinger Tageblatt on MSN",
+    "lang": "de",
+    "published": "2026-12-29T00:06:27Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T09:34:47Z"
+ },
+ {
+  "id": "x-86a7de4064dda160",
+  "title": "Fire brigade frees car from ditch near Schöningen",
+  "summary": "A car ended up in a ditch near Schöningen. The fire department frees the trapped driver from the vehicle.",
+  "url": "https://newsify-nds.de/feuerwehr-befreit-pkw-aus-graben-bei-schoeningen/",
+  "date": "2026-12-29T00:00:00Z",
+  "first_seen": "2026-12-29T09:00:20Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "image": "https://newsify-nds.de/wp-content/uploads/2026/12/Web_Unfall_Schoeningen.webp",
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Fire brigade frees car from ditch near Schöningen",
+    "url": "https://newsify-nds.de/feuerwehr-befreit-pkw-aus-graben-bei-schoeningen/",
+    "outlet": "NewsifyNDS",
+    "lang": "de",
+    "published": "2026-12-29T00:00:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T09:34:47Z"
  },
  {
   "id": "e-469",
@@ -12762,6 +12888,37 @@
   "ingested": "2026-12-22T14:31:46Z"
  },
  {
+  "id": "x-39efd9f9d319ca6e",
+  "title": "Man trapped in van on its side after crash near Bodmin",
+  "summary": "Man trapped in van on its side after crash near Bodmin Cornwall Live",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMUhrRDFBNkpEYU82ZVBkZWdWRklVODNvZWVnY3l2WU9McXhpVVkxcGd2bXhmeERydl9oX2tWQkpLRlhQUGR3dG9Rb2J6cndFV3hNclhoLW5pc3RRS285X3ptaXN6bFJralZWb3FIQ09CYzFqMHMtbng2Ml82UDAtOEk4MU5jQXBFb2Fn0gGQAUFVX3lxTE1oNDdzQTJ0alpHWmFXUF95TE1FMWs5QzRZM2gwQTFLRGJ4SzNCVWdHdVhDNThkdnp4ZXktZ1FEN2k1NlBSVVpoeFVKd3JCVmRHbzF6ZFM0eFBqT2VuSUdDSklvZUZTdG1nWnU3TnZYV1EtV1BKZHVmaEZrcEFnNUdRZzJqaTluVElGdnZJd3Bpdw?oc=5",
+  "date": "2026-12-22T12:55:54Z",
+  "first_seen": "2026-12-22T13:01:56Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "image": "https://i2-prod.cornwalllive.com/article11289669.ece/ALTERNATES/s1200d/0_Sweetshouse-near-Bodmin.jpg",
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Man trapped in van on its side after crash near Bodmin",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMUhrRDFBNkpEYU82ZVBkZWdWRklVODNvZWVnY3l2WU9McXhpVVkxcGd2bXhmeERydl9oX2tWQkpLRlhQUGR3dG9Rb2J6cndFV3hNclhoLW5pc3RRS285X3ptaXN6bFJralZWb3FIQ09CYzFqMHMtbng2Ml82UDAtOEk4MU5jQXBFb2Fn0gGQAUFVX3lxTE1oNDdzQTJ0alpHWmFXUF95TE1FMWs5QzRZM2gwQTFLRGJ4SzNCVWdHdVhDNThkdnp4ZXktZ1FEN2k1NlBSVVpoeFVKd3JCVmRHbzF6ZFM0eFBqT2VuSUdDSklvZUZTdG1nWnU3TnZYV1EtV1BKZHVmaEZrcEFnNUdRZzJqaTluVElGdnZJd3Bpdw?oc=5",
+    "outlet": "Cornwall Live",
+    "lang": "en",
+    "published": "2026-12-22T12:55:54Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T13:44:23Z"
+ },
+ {
   "id": "e-288",
   "title": "香港驚悚車禍！電動車「撞破圍牆」重砸車道 男駕駛慘死",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SUVhjdjN5U09RZ0ZyYWNmYzc2RU1WVHlLVVI3YVJOWDdGQmtYbDJuSmktS2NzcDVuNm5WWElmNUVLRVhnb1R5RElKLWJJX1E?oc=5",
@@ -14402,37 +14559,6 @@
     "outlet": "Gazzetta di Parma",
     "lang": "it",
     "published": "2026-12-22T04:54:00Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-22T13:44:23Z"
- },
- {
-  "id": "x-39efd9f9d319ca6e",
-  "title": "Man trapped in van on its side after crash near Bodmin",
-  "summary": "A man was left trapped in a van that turned on its side following a crash near Bodmin. Emergency services were called to the scene at Sweetshouse at 10pm on Friday (December 18) following report of a ...",
-  "url": "https://www.cornwalllive.com/news/cornwall-news/man-trapped-van-side-after-11289651",
-  "date": "2026-12-22T04:47:00Z",
-  "first_seen": "2026-12-22T13:01:56Z",
-  "country": "United Kingdom",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "trapped"
-  ],
-  "image": "https://i2-prod.cornwalllive.com/article11289669.ece/ALTERNATES/s1200d/0_Sweetshouse-near-Bodmin.jpg",
-  "lang": "en",
-  "score": 6,
-  "sources": [
-   {
-    "title": "Man trapped in van on its side after crash near Bodmin",
-    "url": "https://www.cornwalllive.com/news/cornwall-news/man-trapped-van-side-after-11289651",
-    "outlet": "Cornwall Live",
-    "lang": "en",
-    "published": "2026-12-22T04:47:00Z"
    }
   ],
   "feed": "extrication",
