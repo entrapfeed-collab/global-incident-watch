@@ -1028,6 +1028,39 @@
   "ingested": "2026-12-29T16:30:09Z"
  },
  {
+  "id": "x-116ff5a85d535e9a",
+  "title": "Leggett Fire Awarded $30,000 Grant for New Jaws of Life",
+  "summary": "New hydraulic rescue equipment will help Leggett firefighters reach and free victims trapped in vehicles following crashes.",
+  "url": "https://kymkemp.com/2026/12/29/leggett-fire-awarded-30000-grant-for-new-jaws-of-life/",
+  "date": "2026-12-29T05:58:00Z",
+  "first_seen": "2026-12-29T22:42:03Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "firefighters",
+   "jaws of life",
+   "trapped"
+  ],
+  "image": "https://kymkemp.com/wp-content/uploads/2023/11/Untitled-59.jpg",
+  "lang": "en",
+  "score": 12,
+  "sources": [
+   {
+    "title": "Leggett Fire Awarded $30,000 Grant for New Jaws of Life",
+    "url": "https://kymkemp.com/2026/12/29/leggett-fire-awarded-30000-grant-for-new-jaws-of-life/",
+    "outlet": "Redheaded Blackbelt",
+    "lang": "en",
+    "published": "2026-12-29T05:58:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T23:15:56Z"
+ },
+ {
   "id": "x-b7b04466b0a138ac",
   "title": "Burgebrach: Worker trapped by tree",
   "summary": "A forest worker had an accident in the Bamberg district. Before the rescue workers arrived, his colleagues acted in an exemplary manner, as the fire department describes.",
