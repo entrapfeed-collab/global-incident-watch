@@ -1,5 +1,41 @@
 [
  {
+  "id": "e-475",
+  "title": "Hamburg & Schleswig-Holstein: E-Auto brennt in Langenhorn - Schaden an Einfamilienhaus",
+  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTUc0dWJaVFhmOUxSWWZlQ0NTZV9mXzVSUU5IVGdwZHBlSjE0NjFuWkU0QmRXUjNISnlkdnRETEwxMEZmcFg3MjlwZU9CeFFHZzFTTXVEeFJVRjR6SVp1Y2hRTXpOWVh0VV9kOW55VVR3SVJLQjBKTjY5bjZfbmZ2LXRrWDRva01oNXJyRW1rajZkeERpMDFlOUl4amlzS0NJVVUwY0tWTVo0c3RTT21WR0R4cDlsMUlrdkpkOVhaVER6ZHF1bWxfZjc0MnNFQklGbl9kM0lBM2t3cWRHX1hKUVBxcFZLZzJDNEVQTG03NmYtZlZnQTFGRHcyTWQ?oc=5",
+  "date": "2026-12-29T10:47:29Z",
+  "last_update": "2026-12-29T10:48:43Z",
+  "country": "Germany",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Sechsstelliger Sachschaden: E-Auto brennt in Langenhorn - Schaden an Einfamilienhaus",
+    "title_original": "Sechsstelliger Sachschaden: E-Auto brennt in Langenhorn - Schaden an Einfamilienhaus",
+    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTUc0dWJaVFhmOUxSWWZlQ0NTZV9mXzVSUU5IVGdwZHBlSjE0NjFuWkU0QmRXUjNISnlkdnRETEwxMEZmcFg3MjlwZU9CeFFHZzFTTXVEeFJVRjR6SVp1Y2hRTXpOWVh0VV9kOW55VVR3SVJLQjBKTjY5bjZfbmZ2LXRrWDRva01oNXJyRW1rajZkeERpMDFlOUl4amlzS0NJVVUwY0tWTVo0c3RTT21WR0R4cDlsMUlrdkpkOVhaVER6ZHF1bWxfZjc0MnNFQklGbl9kM0lBM2t3cWRHX1hKUVBxcFZLZzJDNEVQTG03NmYtZlZnQTFGRHcyTWQ?oc=5",
+    "outlet": "STERN.de",
+    "lang": "de",
+    "published": "2026-12-29T10:47:29Z"
+   },
+   {
+    "title": "Hamburg & Schleswig-Holstein: E-Auto brennt in Langenhorn - Schaden an Einfamilienhaus",
+    "title_original": "Hamburg & Schleswig-Holstein: E-Auto brennt in Langenhorn - Schaden an Einfamilienhaus",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQkdPUk1Zb0trUFhMXzhsME41M1BlLXNITUlVSXRDeGhIc0xZT3VCemZHWWZWMXc2TEItRXRYcy1QRFM1LV9GT2Q4clpzQTNmZTQwTjEyaTdVTTIybHpGanFiMEZYMllnbkZBeUtiRjNrQTAwckk4TlRGcy1PVmJQLUpqb0drT1MwSk1Ld2paV3luVGVXYTdpWmhNUlZ2UTVCYXppZjJsTENDQ1ZzenpOWVkxcEkyek8wWS1aUUthbUlRU3h0djNxb1FmSkY?oc=5",
+    "outlet": "n-tv.de",
+    "lang": "de",
+    "published": "2026-12-29T10:48:43Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-29T13:44:20Z",
+  "ingested": "2026-12-29T13:44:20Z"
+ },
+ {
   "id": "x-889cc4734f0c416c",
   "title": "Person trapped after three vehicles crash in Yorkshire town",
   "summary": "Person trapped after three vehicles crash in Yorkshire town The York Press",
@@ -28,6 +64,62 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-29T10:32:28Z"
+ },
+ {
+  "id": "e-474",
+  "title": "Electric car fire extinguished in Puerto Calero",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUllJQ1BIVFZKdXRXcEhKallsVEhWX21peTd2cC1sc1NJMDlyWXBWeEc4U2NYRmZDcmZESXRUclo1OEtEcDFyT0liSTFnRVlwWTEwYUVlRk1nbGZ2bzFSZjNTR0podVlSZ3hfcXpuNVh5cGZGRWQ3WnZrcnFpNjhtR3BlMA?oc=5",
+  "date": "2026-12-29T09:11:08Z",
+  "last_update": "2026-12-29T09:11:08Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Electric car fire extinguished in Puerto Calero",
+    "title_original": "Electric car fire extinguished in Puerto Calero",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUllJQ1BIVFZKdXRXcEhKallsVEhWX21peTd2cC1sc1NJMDlyWXBWeEc4U2NYRmZDcmZESXRUclo1OEtEcDFyT0liSTFnRVlwWTEwYUVlRk1nbGZ2bzFSZjNTR0podVlSZ3hfcXpuNVh5cGZGRWQ3WnZrcnFpNjhtR3BlMA?oc=5",
+    "outlet": "Gazette Life",
+    "lang": "en",
+    "published": "2026-12-29T09:11:08Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-29T13:44:20Z",
+  "ingested": "2026-12-29T13:44:20Z"
+ },
+ {
+  "id": "e-473",
+  "title": "ASX company grounds EV fleet after truck bursts into flames weeks after government’s $26 million funding",
+  "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNWW9WeXp2M2pqTGZuY09SdzBzeXkxZjMwUVY5REdrSzB1aENmR2pYSlp2N25QM2pqeXk0ZEZDT3FRY2NEd1JmWEFQdlNCSF9JY2VReTJWMWJOVUZ1aFM1NE03LVl1ZHBZNFJJdzJqS284bjNtSmRRLWhsbXd5c09DdUZDTHZkWk84N1VpdW1HT3daeGdHSTJ1ZmxyX3FhVUhhVEZIeGNXYnRmVmJqR25GaHczQUVIYnBZbWNQYXlQaFNjYWFwaFRxQkFJaFI4NFFHMG13aXBjMWpwOHJyMERybzdENTJlUE9NWlJ4S0NJMTBhckozSTFUT2ZtM050OUhfR1lwcUtwekthTWZ6OUc5ZEgtcFJHNzhOYXM4NFA0TkxLYUJCc0l1Z2Q3dVRPcmlBVmUxSUFLcVpmeThfMktaMzB2WURPS2xLVmxF0gHQAkFVX3lxTFBqVUx2bEVpX1VTTEJHaU9xZUtBVEVXNHJvb1JTQnB1NXpRekhFY2huVVQzYl9NRzBXYzYxTHZmUTZQQzVJdDZhRGpmQnY4M0pHZ2hqSHAzSWJjb2t6eTN6S2FheVR1TzgwNm5RbV9jVDMtczVCRnViV3FpbFEyeGFyN0dBOXdiVFViVmg3S0J4ZW91VVhqem9SQzEzbWU2bVJuNGh1NmNZcnB0VVhPcTNCVWpncENoemlmSXVNYUNtUDB0VFFwMlY2Snhxb1ByYndIbmFnQm8zOTlIUDRYSFBPcnM2M2Q1QWthQU9LaHpiZzktZ2Z4UmhvQUozZjVCdENUZm1icThWcXEyel9yeWNZVzI3T1dxeUk5VWtZY1N3c1hMdm1oaUpGVXdzMG9kdXA1VEprZkM2ZFJ4R3htRVFhUnZVajI1R21OUXJqVlFZRA?oc=5",
+  "date": "2026-12-29T08:52:30Z",
+  "last_update": "2026-12-29T08:52:30Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "ASX company grounds EV fleet after truck bursts into flames weeks after government’s $26 million funding",
+    "title_original": "ASX company grounds EV fleet after truck bursts into flames weeks after government’s $26 million funding",
+    "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNWW9WeXp2M2pqTGZuY09SdzBzeXkxZjMwUVY5REdrSzB1aENmR2pYSlp2N25QM2pqeXk0ZEZDT3FRY2NEd1JmWEFQdlNCSF9JY2VReTJWMWJOVUZ1aFM1NE03LVl1ZHBZNFJJdzJqS284bjNtSmRRLWhsbXd5c09DdUZDTHZkWk84N1VpdW1HT3daeGdHSTJ1ZmxyX3FhVUhhVEZIeGNXYnRmVmJqR25GaHczQUVIYnBZbWNQYXlQaFNjYWFwaFRxQkFJaFI4NFFHMG13aXBjMWpwOHJyMERybzdENTJlUE9NWlJ4S0NJMTBhckozSTFUT2ZtM050OUhfR1lwcUtwekthTWZ6OUc5ZEgtcFJHNzhOYXM4NFA0TkxLYUJCc0l1Z2Q3dVRPcmlBVmUxSUFLcVpmeThfMktaMzB2WURPS2xLVmxF0gHQAkFVX3lxTFBqVUx2bEVpX1VTTEJHaU9xZUtBVEVXNHJvb1JTQnB1NXpRekhFY2huVVQzYl9NRzBXYzYxTHZmUTZQQzVJdDZhRGpmQnY4M0pHZ2hqSHAzSWJjb2t6eTN6S2FheVR1TzgwNm5RbV9jVDMtczVCRnViV3FpbFEyeGFyN0dBOXdiVFViVmg3S0J4ZW91VVhqem9SQzEzbWU2bVJuNGh1NmNZcnB0VVhPcTNCVWpncENoemlmSXVNYUNtUDB0VFFwMlY2Snhxb1ByYndIbmFnQm8zOTlIUDRYSFBPcnM2M2Q1QWthQU9LaHpiZzktZ2Z4UmhvQUozZjVCdENUZm1icThWcXEyel9yeWNZVzI3T1dxeUk5VWtZY1N3c1hMdm1oaUpGVXdzMG9kdXA1VEprZkM2ZFJ4R3htRVFhUnZVajI1R21OUXJqVlFZRA?oc=5",
+    "outlet": "News24",
+    "lang": "en",
+    "published": "2026-12-29T08:52:30Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-29T13:44:20Z",
+  "ingested": "2026-12-29T13:44:20Z"
  },
  {
   "id": "x-1d2950eaefe5c0a7",
@@ -92,6 +184,34 @@
   "ingested": "2026-12-29T09:34:47Z"
  },
  {
+  "id": "t-359",
+  "title": "Three children killed after being hit by a transport vehicle west of the Martyr Ahmed Hamdi Tunnel",
+  "title_original": "مصرع 3 أطفال صدمتهم سيارة نقل غرب نفق الشهيد أحمد حمدي",
+  "url": "https://www.sada-elarab.com/586518",
+  "date": "2026-12-29T04:48:00Z",
+  "last_update": "2026-12-29T04:48:00Z",
+  "country": "Egypt",
+  "tunnel": "Martyr Ahmed Hamdi Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "ar",
+  "sources": [
+   {
+    "title": "Three children killed after being hit by a transport vehicle west of the Martyr Ahmed Hamdi Tunnel",
+    "title_original": "مصرع 3 أطفال صدمتهم سيارة نقل غرب نفق الشهيد أحمد حمدي",
+    "url": "https://www.sada-elarab.com/586518",
+    "outlet": "صدى العرب",
+    "lang": "ar",
+    "published": "2026-12-29T04:48:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-29T13:44:20Z",
+  "ingested": "2026-12-29T13:44:20Z"
+ },
+ {
   "id": "x-9de39e2adcf873f7",
   "title": "Nope: field of rubble and trapped person after car accident in Aschbach",
   "summary": "ASCHBACH (Lower Austria): Later on Monday evening, December 28th, 2026, the Aschbach (Amstetten district), Sindelburg and Aukental fire departments were called to rescue people after ...",
@@ -128,7 +248,7 @@
   "title": "BYD brennt beim Schnellladen: Was steckt dahinter?",
   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOHZSVm4yNlJzNHJPc2hPQkN4OEZsSGZvREFPOFRwaXotdEhNTGpTZDQ4V3hOWnZfMHVBOGdZb05fRGh2YlNaWVBMMk1DXzY2VVFzYWR1WmRXT3pyY0s3TXpJcWh3VGoxbklHMU9hREtwb1JnNVduOU85QkZLaGxCSVJZYkNZemdyOEtfWm9HbWo4NXVPTzdrWnN4UQ?oc=5",
   "date": "2026-12-29T03:10:00Z",
-  "last_update": "2026-12-29T03:10:00Z",
+  "last_update": "2026-12-29T06:45:00Z",
   "country": "Germany",
   "category": "passenger EV",
   "types": [
@@ -145,6 +265,14 @@
     "outlet": "Autobild.de",
     "lang": "de",
     "published": "2026-12-29T03:10:00Z"
+   },
+   {
+    "title": "BYD brennt beim Schnellladen : Was steckt dahinter ?",
+    "title_original": "BYD brennt beim Schnellladen : Was steckt dahinter ?",
+    "url": "https://www.autobild.de/artikel/byd-brennt-beim-schnellladen-was-steckt-dahinter--28949767.html",
+    "outlet": "autobild.de",
+    "lang": "de",
+    "published": "2026-12-29T06:45:00Z"
    }
   ],
   "feed": "ev",
@@ -183,6 +311,33 @@
   "lang": "de"
  },
  {
+  "id": "t-361",
+  "title": "Styria: Car smoking in tunnel (S 6 Spital am Semmering)",
+  "title_original": "Stmk: Qualmender Pkw im Tunnel (S 6 Spital am Semmering)",
+  "url": "https://www.fireworld.at/2026/12/29/stmk-qualmender-pkw-im-tunnel-s-6-spital-am-semmering/",
+  "date": "2026-12-29T02:23:00Z",
+  "last_update": "2026-12-29T02:23:00Z",
+  "country": "Germany",
+  "types": [
+   "fire"
+  ],
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Styria: Car smoking in tunnel (S 6 Spital am Semmering)",
+    "title_original": "Stmk: Qualmender Pkw im Tunnel (S 6 Spital am Semmering)",
+    "url": "https://www.fireworld.at/2026/12/29/stmk-qualmender-pkw-im-tunnel-s-6-spital-am-semmering/",
+    "outlet": "Fireworld.at",
+    "lang": "de",
+    "published": "2026-12-29T02:23:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-29T13:44:20Z",
+  "ingested": "2026-12-29T13:44:20Z"
+ },
+ {
   "id": "e-471",
   "title": "Storm Diane Sparks Fire Destroying Hundreds of BYD Electric Vehicles at Spanish Port",
   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd3FQc01OY1ZQR0pHc3NUeFhVbTdhTTFyQnBCV1JmV0g3Sm9rVWlUUHVvSE1oWDFxQTNXRzZWVkcya2NUSk5VQWhYMGVyRUZ0SXBWVnRlTFBKanQyREJGQXNHZzR0UmVHWGd1STR6dTUzOG9kdjVMRW4xRFgyejFKUW0yV2Q5NENnWS1KbWducU9mLWhGYkJJYmVCZmlCdnlrMm9YLUVOVGU2ajljZVBmcFdhRE1KSU8zQm94Zg?oc=5",
@@ -210,6 +365,33 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-29T08:37:31Z",
   "ingested": "2026-12-29T08:37:31Z"
+ },
+ {
+  "id": "t-360",
+  "title": "GDDKiA couldn't hold back and showed the video. Now everyone knows what this guy did in the tunnel.",
+  "title_original": "GDDKIA nie wytrzymała i pokazała film. Teraz wszyscy wiedzą, co ten facet zrobił w tunelu",
+  "url": "https://www.msn.com/pl-pl/wiadomosci/other/gddkia-nie-wytrzyma%C5%82a-i-pokaza%C5%82a-film-teraz-wszyscy-wiedz%C4%85-co-ten-facet-zrobi%C5%82-w-tunelu/ar-AA2kxeo3",
+  "date": "2026-12-29T01:36:00Z",
+  "last_update": "2026-12-29T01:36:00Z",
+  "country": "Poland",
+  "types": [
+   "crash"
+  ],
+  "lang": "pl",
+  "sources": [
+   {
+    "title": "GDDKiA couldn't hold back and showed the video. Now everyone knows what this guy did in the tunnel.",
+    "title_original": "GDDKIA nie wytrzymała i pokazała film. Teraz wszyscy wiedzą, co ten facet zrobił w tunelu",
+    "url": "https://www.msn.com/pl-pl/wiadomosci/other/gddkia-nie-wytrzyma%C5%82a-i-pokaza%C5%82a-film-teraz-wszyscy-wiedz%C4%85-co-ten-facet-zrobi%C5%82-w-tunelu/ar-AA2kxeo3",
+    "outlet": "MSN",
+    "lang": "pl",
+    "published": "2026-12-29T01:36:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-29T13:44:20Z",
+  "ingested": "2026-12-29T13:44:20Z"
  },
  {
   "id": "x-a732bff886e59705",
@@ -305,6 +487,34 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-29T09:34:47Z"
+ },
+ {
+  "id": "t-358",
+  "title": "Three Measures to Enhance Tunnel Emergency Response Capabilities on Xuzhou Highways",
+  "title_original": "徐州公路三项措施提升隧道应急能力",
+  "url": "https://news.qq.com/rain/a/20261229A0FE0500",
+  "date": "2026-12-28T19:50:00Z",
+  "last_update": "2026-12-28T19:50:00Z",
+  "country": "Taiwan",
+  "tunnel": "Enhance Tunnel",
+  "types": [
+   "fire"
+  ],
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "Three Measures to Enhance Tunnel Emergency Response Capabilities on Xuzhou Highways",
+    "title_original": "徐州公路三项措施提升隧道应急能力",
+    "url": "https://news.qq.com/rain/a/20261229A0FE0500",
+    "outlet": "腾讯网",
+    "lang": "zh",
+    "published": "2026-12-28T19:50:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-29T13:44:20Z",
+  "ingested": "2026-12-29T13:44:20Z"
  },
  {
   "id": "e-469",
@@ -6729,7 +6939,7 @@
   "title": "美 교통 당국, 테슬라 돌진사고에 관",
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rVi00WVFLQTBNLUlVRXRZYVk0bnVNbzNsOXVseE5BaktpQTB5eTVlc2RmSTJBSGNIYzVRY1VpRlJfWDBXTFdPajd0a3REMEpFRmdGbnZlbWhLQkNuM0o4N3RQNHNiSXV0?oc=5",
   "date": "2026-12-25T11:13:59Z",
-  "last_update": "2026-12-25T11:13:59Z",
+  "last_update": "2026-12-29T10:40:00Z",
   "country": "South Korea",
   "category": "passenger EV",
   "types": [
@@ -6746,6 +6956,14 @@
     "outlet": "이투데이",
     "lang": "ko",
     "published": "2026-12-25T11:13:59Z"
+   },
+   {
+    "title": "트럭 오는데 그대로 ‘쾅’…테슬라, 또 사망 사고",
+    "title_original": "트럭 오는데 그대로 ‘쾅’…테슬라, 또 사망 사고",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vMUhSdHpzRzllQnVqWGlGVVdlYjhCZC1VNEt1QWFXU1FUeWVzY0xPT3FGc01STEp4T1E5YllGcEQtcHJiNXZja3BfXzd2dFU5eDU3UWtxOUpwZlQ3X3fSAWNBVV95cUxNU0J3ajBIWVVrdDlteGttSDZwci05M3dDNlVnOWVpT0E5TUktVW16X1dROE5UazcwQnFZYnZ5aDFPRmhCcWlKaGZhUVRvNjNMUEFIZHdDSUVYNzFkdzVDdlgtYTg?oc=5",
+    "outlet": "채널A",
+    "lang": "ko",
+    "published": "2026-12-29T10:40:00Z"
    }
   ],
   "feed": "ev",
@@ -15914,7 +16132,7 @@
   "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzlkWnVINTlFWTJMVTVlVHk5Y1Vtb0V4eHVKVTBwN1RsaGVUNUt0YUVHLWxOSEZkSEh4U05zRWswNzd3ZXNWQ0VtLVI0VmZaeHNQall0a2NZTjBkdUVNREhYZ1Zvd1B2OUNDX2Rkby1KSEJnUkRBUkJkT2NsbVlyWTVvUHJPYTJDVnVHOFNMZTZfRDlxdXY4anN3VWVmd0ZELTNOSmJ4YVFkUFJyUTV3NGlJRzhETzhrZUFz?oc=5",
   "date": "2026-12-21T19:10:31Z",
-  "last_update": "2026-12-28T10:01:13Z",
+  "last_update": "2026-12-29T01:35:33Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -16597,12 +16815,36 @@
     "published": "2026-12-28T09:21:41Z"
    },
    {
+    "title": "Tesla sued over fatal crash tied to driver-assistance tec...",
+    "title_original": "Tesla sued over fatal crash tied to driver-assistance tec...",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTZ4MHgyR0FlN1NZNFJXM0VyUWptTGNzNEpTQjhLbFN0emk5YTR1Ykhob013OUhtWmZRM2sxZzhxbktCUFhXODZMS0tPakZMbTNYaHExc3hFckhrOTYtSWozUF9NcGJKNzdua1BmX1J1eW1mOThkZE9tcV9hQlZIdk5UdEswNUVNNTFwQzZvMmpLcFE?oc=5",
+    "outlet": "London School of Business and Research (LSBR)",
+    "lang": "en",
+    "published": "2026-12-28T10:01:00Z"
+   },
+   {
     "title": "Tesla sued over fatal crash tied to driver-assistance technology",
     "title_original": "Tesla sued over fatal crash tied to driver-assistance technology",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaWdDWm5nM2E4cWxKdC01UE9ZOVNWMWxZOXkxeUQ5ZlBSMXVtSzRXQlMzMXdrUl9ScjBJUUplWF9lc2JkemMzTE1CU1ZuQXBrVURETkY3WmtJa2hCSkN1ZGY1MllQUVM3UHoyR2JHQXlOX3hId1g1dmJpRkpfR21JQUZ2WE01Y3ZjNTh3X3owOWJtY19LSFNZdm1qVlZWQW5IY0lvX3J3?oc=5",
     "outlet": "Maryland Daily Record",
     "lang": "en",
     "published": "2026-12-28T10:01:13Z"
+   },
+   {
+    "title": "Tesla sued over fatal 2025 crash tied to driver-assistance tech",
+    "title_original": "Tesla sued over fatal 2025 crash tied to driver-assistance tech",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd2xzZUdJUXpoekZxVWpHNDJkZWJlZUNzS2dlVl83WXZlNFAweTFuOXRIX3lIQjFaQlNpLW5hSEdlajl4VmJIc3VzQlk5RXhha3NKbExkSWtmb1BPaWtsc1ZCckI2OHcyb1VydFg1VmFxc3NSQ3gtbFJYaWhwMUl4aVMwNDMwVkI5aENhQ3BzVEFEX0VlVm5Ub3owMnBZYUVid0VQZ3RkaE1aZk54ZXVB?oc=5",
+    "outlet": "Sowetan",
+    "lang": "en",
+    "published": "2026-12-28T18:29:08Z"
+   },
+   {
+    "title": "Tesla Sued Over Fatal Illinois Crash Allegedly Tied to Autopilot Detection Failure",
+    "title_original": "Tesla Sued Over Fatal Illinois Crash Allegedly Tied to Autopilot Detection Failure",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMGNXUl9BMVpua3dzejh1Ykxob2c3U2M3WkFtcmc4bXlRblV1dzFIUnlIRFFnQkxoTl9OVzhmcHpyMFgyazYzOE9tZmQxd1VncmhIS0k2OEhSTVFGY2haTEFCdXY0WjZEc1I2dUs5ZEF1VGF5UGVPUlIzcl83WU1Fa2g2c1RkU2pPUnRpbEF6azRTM1M2dndsN1h4RndmZzZLWUVCNWRlb3FPY0pURnlWNUhyMFZPYXZ0aVFZb0cweHNhOFFMYXc?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-29T01:35:33Z"
    }
   ],
   "feed": "ev",
@@ -20039,7 +20281,7 @@
   "title_original": "सूडान की अल-वहश सोना खदान में सुरंग ढही, 43 मजदूरों की मौत; 47 घायल",
   "url": "https://peoplesupdate.com/sudan-gold-mine-accident-202136",
   "date": "2026-12-20T22:33:00Z",
-  "last_update": "2026-12-28T06:28:00Z",
+  "last_update": "2026-12-29T03:05:49Z",
   "country": "India",
   "types": [
    "fire",
@@ -20277,6 +20519,14 @@
     "outlet": "India Today",
     "lang": "en",
     "published": "2026-12-28T06:28:00Z"
+   },
+   {
+    "title": "Meghalaya mine accident: Rescue team enters 250-meter-deep tunnel; yet...",
+    "title_original": "मेघालय खदान हादसा: 250 मीटर गहरी सुरंग में उतरी रेस्क्यू टीम; फिर भी ...",
+    "url": "https://www.msn.com/hi-in/news/other/%E0%A4%AE%E0%A5%87%E0%A4%98-%E0%A4%B2%E0%A4%AF-%E0%A4%96%E0%A4%A6-%E0%A4%A8-%E0%A4%B9-%E0%A4%A6%E0%A4%B8-250-%E0%A4%AE-%E0%A4%9F%E0%A4%B0-%E0%A4%97%E0%A4%B9%E0%A4%B0-%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%82%E0%A4%97-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%89%E0%A4%A4%E0%A4%B0-%E0%A4%B0%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A5%82-%E0%A4%9F-%E0%A4%AE-%E0%A4%AB-%E0%A4%B0-%E0%A4%AD-%E0%A4%A8%E0%A4%B9-%E0%A4%82-%E0%A4%AE-%E0%A4%B2%E0%A5%87-%E0%A4%B2-%E0%A4%AA%E0%A4%A4-%E0%A4%AE%E0%A4%9C%E0%A4%A6%E0%A5%82%E0%A4%B0-%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%9A-%E0%A4%91%E0%A4%AA%E0%A4%B0%E0%A5%87%E0%A4%B6%E0%A4%A8-%E0%A4%9C-%E0%A4%B0/ar-AA2kwNBp",
+    "outlet": "प्रभात खबर on MSN",
+    "lang": "hi",
+    "published": "2026-12-29T03:05:49Z"
    }
   ],
   "feed": "tunnel",
@@ -37700,7 +37950,7 @@
   "title_original": "隧道火灾联合应急演练",
   "url": "https://www.sohu.com/a/1114989283_122475294",
   "date": "2026-12-14T13:15:00Z",
-  "last_update": "2026-12-27T22:41:00Z",
+  "last_update": "2026-12-29T04:39:26Z",
   "country": "Taiwan",
   "tunnel": "Fenghuangling Tunnel",
   "types": [
@@ -37927,6 +38177,14 @@
     "outlet": "巴中频道",
     "lang": "zh",
     "published": "2026-12-27T22:41:00Z"
+   },
+   {
+    "title": "A young man from Wuzhou extinguished a fire and rescued people in a tunnel, and the Zhaoqing police went to the scene to commend him! An interview with the individual involved.",
+    "title_original": "梧州小伙在隧道内灭火救人，肇庆警方赴当地表彰!对话当事人",
+    "url": "https://www.msn.cn/zh-cn/news/other/%E6%A2%A7%E5%B7%9E%E5%B0%8F%E4%BC%99%E5%9C%A8%E9%9A%A7%E9%81%93%E5%86%85%E7%81%AD%E7%81%AB%E6%95%91%E4%BA%BA-%E8%82%87%E5%BA%86%E8%AD%A6%E6%96%B9%E8%B5%B4%E5%BD%93%E5%9C%B0%E8%A1%A8%E5%BD%B0-%E5%AF%B9%E8%AF%9D%E5%BD%93%E4%BA%8B%E4%BA%BA/ar-AA2kxaE4",
+    "outlet": "南方都市报 on MSN",
+    "lang": "zh",
+    "published": "2026-12-29T04:39:26Z"
    }
   ],
   "feed": "tunnel",
