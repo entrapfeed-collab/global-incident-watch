@@ -5019,7 +5019,7 @@
   "title": "26 dead, 10 injured in China highway tunnel fire",
   "url": "https://operativmm.az/en/post/26-dead-10-injured-in-china-highway-tunnel-fire/94339",
   "date": "2026-12-26T01:37:00Z",
-  "last_update": "2026-12-27T20:07:00Z",
+  "last_update": "2026-12-28T13:41:00Z",
   "country": "China",
   "tunnel": "Tsiken Tunnel",
   "types": [
@@ -5054,6 +5054,14 @@
     "outlet": "Must Share News",
     "lang": "en",
     "published": "2026-12-27T20:07:00Z"
+   },
+   {
+    "title": "沈海高速隧道事故致26人遇难事件舆情分析报告",
+    "title_original": "沈海高速隧道事故致26人遇难事件舆情分析报告",
+    "url": "https://www.sohu.com/a/1121296091_716901",
+    "outlet": "搜狐",
+    "lang": "zh",
+    "published": "2026-12-28T13:41:00Z"
    }
   ],
   "feed": "tunnel",
