@@ -1,5 +1,36 @@
 [
  {
+  "id": "x-3f0f5ea48e7970e1",
+  "title": "Driver is trapped in wreckage after collision between trucks in Nova Santa Helena and is rescued by firefighters",
+  "summary": "Driver is trapped in wreckage after collision between trucks in Nova Santa Helena and is rescued by firefighters Cliquef5",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOd3RBWHMwU2xVM2NLbDdrUzk3bHNtb0YwVHpoeW8wR3RMeWI4cVgwU01nM3BtTWtZdVkzS002ckszQWpFbklYR2x2Z2FYd0paRU91bUM0NnhDR09JOF95VWcxdGU0bGFXNjZSdjNkWU1PTFl4SEJ1dDNMa2tmdW5PYkpJMS1PLUFkbDExeGNIZ3puOGFqTjNLSGxWekJLYWRLVVFtMVZLV1R6ZzZ2cndZcVRyTWNWa25SSnpfZGRiTkQzbUV3LVpmbTRkSzRwN2tsVVhrVm8tMlBHQjd6RFYtYUZ6Wlh4dmVtcEFIZ0Q4RQ?oc=5",
+  "date": "2026-12-29T12:18:00Z",
+  "first_seen": "2026-12-29T14:05:04Z",
+  "country": "Brazil",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "bombeiros",
+   "preso às ferragens"
+  ],
+  "lang": "pt",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Driver is trapped in wreckage after collision between trucks in Nova Santa Helena and is rescued by firefighters",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOd3RBWHMwU2xVM2NLbDdrUzk3bHNtb0YwVHpoeW8wR3RMeWI4cVgwU01nM3BtTWtZdVkzS002ckszQWpFbklYR2x2Z2FYd0paRU91bUM0NnhDR09JOF95VWcxdGU0bGFXNjZSdjNkWU1PTFl4SEJ1dDNMa2tmdW5PYkpJMS1PLUFkbDExeGNIZ3puOGFqTjNLSGxWekJLYWRLVVFtMVZLV1R6ZzZ2cndZcVRyTWNWa25SSnpfZGRiTkQzbUV3LVpmbTRkSzRwN2tsVVhrVm8tMlBHQjd6RFYtYUZ6Wlh4dmVtcEFIZ0Q4RQ?oc=5",
+    "outlet": "Cliquef5",
+    "lang": "pt",
+    "published": "2026-12-29T12:18:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T14:29:42Z"
+ },
+ {
   "id": "e-475",
   "title": "Hamburg & Schleswig-Holstein: E-Auto brennt in Langenhorn - Schaden an Einfamilienhaus",
   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTUc0dWJaVFhmOUxSWWZlQ0NTZV9mXzVSUU5IVGdwZHBlSjE0NjFuWkU0QmRXUjNISnlkdnRETEwxMEZmcFg3MjlwZU9CeFFHZzFTTXVEeFJVRjR6SVp1Y2hRTXpOWVh0VV9kOW55VVR3SVJLQjBKTjY5bjZfbmZ2LXRrWDRva01oNXJyRW1rajZkeERpMDFlOUl4amlzS0NJVVUwY0tWTVo0c3RTT21WR0R4cDlsMUlrdkpkOVhaVER6ZHF1bWxfZjc0MnNFQklGbl9kM0lBM2t3cWRHX1hKUVBxcFZLZzJDNEVQTG03NmYtZlZnQTFGRHcyTWQ?oc=5",
@@ -154,6 +185,37 @@
   "ingested": "2026-12-29T09:34:47Z"
  },
  {
+  "id": "x-5abe1a8ed99c38ec",
+  "title": "Injured in an accident: Fire brigade frees motorist in Adelebsen - GT/ET Göttinger Tageblatt",
+  "summary": "Injured in an accident: Fire brigade frees motorist in Adelebsen GT/ET Göttinger Tageblatt - Eichsfelder Tageblatt",
+  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRlk5WVJiaUNaSHZXeWdxVEo1dzJEUlNaVXBNUC1NNHUxc2ZLU0RsZTFWbjJ6a3k1TG1LSkVNTTE1eE1qS0VwTWlCNUxMMUJrd245XzRJMnpkLUg2enlhTWszS3ZUYkRIUVdndEVNaDhqdlA1al8zS0NHQkNFb0JWTzhtZWlpVzVsTkc0SXE0NV9zMFBTMzlVLWF3WG40QWRVWUJwelRpOEVNYjBIUHE4NTJxRllBSlNkR1FFTFVlYko4blROVXZILTVCQjFLMnExTXJYdEtoMGRLYlRoRWhtYkdFY3JlZlhmSzRqbnVYR1gzMDJibS1CaWhVNEpkclR6cFFJ?oc=5",
+  "date": "2026-12-29T08:06:27Z",
+  "first_seen": "2026-12-29T14:04:55Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Injured in an accident: Fire brigade frees motorist in Adelebsen - GT/ET Göttinger Tageblatt",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRlk5WVJiaUNaSHZXeWdxVEo1dzJEUlNaVXBNUC1NNHUxc2ZLU0RsZTFWbjJ6a3k1TG1LSkVNTTE1eE1qS0VwTWlCNUxMMUJrd245XzRJMnpkLUg2enlhTWszS3ZUYkRIUVdndEVNaDhqdlA1al8zS0NHQkNFb0JWTzhtZWlpVzVsTkc0SXE0NV9zMFBTMzlVLWF3WG40QWRVWUJwelRpOEVNYjBIUHE4NTJxRllBSlNkR1FFTFVlYko4blROVXZILTVCQjFLMnExTXJYdEtoMGRLYlRoRWhtYkdFY3JlZlhmSzRqbnVYR1gzMDJibS1CaWhVNEpkclR6cFFJ?oc=5",
+    "outlet": "GT/ET Göttinger Tageblatt - Eichsfelder Tageblatt",
+    "lang": "de",
+    "published": "2026-12-29T08:06:27Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T14:29:42Z"
+ },
+ {
   "id": "x-72debe68df8d094e",
   "title": "Car crashes into tree: two people are trapped",
   "summary": "Car crashes into tree: two people trapped MOPO",
@@ -182,6 +244,38 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-29T09:34:47Z"
+ },
+ {
+  "id": "x-b7b04466b0a138ac",
+  "title": "Burgebrach: Worker trapped by tree",
+  "summary": "A forest worker had an accident in the Bamberg district. Before the rescue workers arrived, his colleagues acted in an exemplary manner, as the fire department describes.",
+  "url": "https://www.infranken.de/lk/bamberg/blaulicht/burgebrach-arbeiter-von-baum-eingeklemmt-feuerwehr-schildert-rettung-art-6421722",
+  "date": "2026-12-29T04:59:00Z",
+  "first_seen": "2026-12-29T14:04:58Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://www.infranken.de/storage/image/6/5/2/1/4631256_splitimage-1798549036_ogimage_1HcWXT_r9lups.jpg",
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Burgebrach: Worker trapped by tree",
+    "url": "https://www.infranken.de/lk/bamberg/blaulicht/burgebrach-arbeiter-von-baum-eingeklemmt-feuerwehr-schildert-rettung-art-6421722",
+    "outlet": "inFranken.de",
+    "lang": "de",
+    "published": "2026-12-29T04:59:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T14:29:42Z"
  },
  {
   "id": "t-359",
@@ -2107,6 +2201,37 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-28T01:52:41Z",
   "ingested": "2026-12-28T01:52:41Z"
+ },
+ {
+  "id": "x-2fee4dd4a920c7c7",
+  "title": "Accident on A5 Malsch: person was trapped and had to be freed",
+  "summary": "Accident on A5 Malsch: Person was trapped and had to be freed SWR",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUjc2MGJkdnZ4cnRkZlVhYXVOb3NlVGhna3JVTWRCYXJ3eTNLN0psdm15T2VKUkszcDBDNk5OV2IzaHJ5Nm9yVnZUd2NfMkZrR2xhQmZMTnlfOUJtbkxiLUp0c3hDYl9LelJ6ZGJpMmU2NVhXcnNWSEVHOUE2aXZCLUxaR29yNWw3WVlmNDFSOHNFaEhfcXlDMVJuajJOanBm?oc=5",
+  "date": "2026-12-27T23:00:00Z",
+  "first_seen": "2026-12-13T16:21:51Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Accident on A5 Malsch: person was trapped and had to be freed",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUjc2MGJkdnZ4cnRkZlVhYXVOb3NlVGhna3JVTWRCYXJ3eTNLN0psdm15T2VKUkszcDBDNk5OV2IzaHJ5Nm9yVnZUd2NfMkZrR2xhQmZMTnlfOUJtbkxiLUp0c3hDYl9LelJ6ZGJpMmU2NVhXcnNWSEVHOUE2aXZCLUxaR29yNWw3WVlmNDFSOHNFaEhfcXlDMVJuajJOanBm?oc=5",
+    "outlet": "SWR",
+    "lang": "de",
+    "published": "2026-12-27T23:00:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-16T12:14:30Z"
  },
  {
   "id": "x-cb45275ad917a417",
@@ -44879,37 +45004,6 @@
    {
     "title": "Two drivers trapped after a frontal crash: Fire brigade on duty for three hours",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMFdPNF8yWm9ELWVLX092Y2FfMDE1ZC1kcjJST2c0cGRJaXlld0VtOWJSQzN1YkFCbk9USjhOZG9pSmNpNGNQcGI1bXlFb0lKcHlGOFlUQWVRNmxTaF9mV3FWYjcycUIwQjhuMFlPVEhBZklWZ3JVS3BPQ1kwVGlKdUp4YkxvcVZvVW42ZHNTQV8xRThKYlVjNzgzNlR1cXhXV3pUME1QRUx4QzNFRnhvOVBodEVHR1RHZ24xaEhremt1Qk0?oc=5",
-    "outlet": "SWR",
-    "lang": "de",
-    "published": "2026-12-11T05:00:00Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-16T12:14:30Z"
- },
- {
-  "id": "x-2fee4dd4a920c7c7",
-  "title": "Accident on A5 Malsch: person was trapped and had to be freed",
-  "summary": "Accident on A5 Malsch: person was trapped and had to be freed SWR",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUjc2MGJkdnZ4cnRkZlVhYXVOb3NlVGhna3JVTWRCYXJ3eTNLN0psdm15T2VKUkszcDBDNk5OV2IzaHJ5Nm9yVnZUd2NfMkZrR2xhQmZMTnlfOUJtbkxiLUp0c3hDYl9LelJ6ZGJpMmU2NVhXcnNWSEVHOUE2aXZCLUxaR29yNWw3WVlmNDFSOHNFaEhfcXlDMVJuajJOanBm?oc=5",
-  "date": "2026-12-11T05:00:00Z",
-  "first_seen": "2026-12-13T16:21:51Z",
-  "country": "Germany",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "befreit",
-   "eingeklemmt"
-  ],
-  "lang": "de",
-  "score": 9,
-  "sources": [
-   {
-    "title": "Accident on A5 Malsch: person was trapped and had to be freed",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUjc2MGJkdnZ4cnRkZlVhYXVOb3NlVGhna3JVTWRCYXJ3eTNLN0psdm15T2VKUkszcDBDNk5OV2IzaHJ5Nm9yVnZUd2NfMkZrR2xhQmZMTnlfOUJtbkxiLUp0c3hDYl9LelJ6ZGJpMmU2NVhXcnNWSEVHOUE2aXZCLUxaR29yNWw3WVlmNDFSOHNFaEhfcXlDMVJuajJOanBm?oc=5",
     "outlet": "SWR",
     "lang": "de",
     "published": "2026-12-11T05:00:00Z"
