@@ -1,5 +1,63 @@
 [
  {
+  "id": "e-472",
+  "title": "BYD brennt beim Schnellladen: Was steckt dahinter?",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOHZSVm4yNlJzNHJPc2hPQkN4OEZsSGZvREFPOFRwaXotdEhNTGpTZDQ4V3hOWnZfMHVBOGdZb05fRGh2YlNaWVBMMk1DXzY2VVFzYWR1WmRXT3pyY0s3TXpJcWh3VGoxbklHMU9hREtwb1JnNVduOU85QkZLaGxCSVJZYkNZemdyOEtfWm9HbWo4NXVPTzdrWnN4UQ?oc=5",
+  "date": "2026-12-29T03:10:00Z",
+  "last_update": "2026-12-29T03:10:00Z",
+  "country": "Germany",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "de",
+  "sources": [
+   {
+    "title": "BYD brennt beim Schnellladen: Was steckt dahinter?",
+    "title_original": "BYD brennt beim Schnellladen: Was steckt dahinter?",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOHZSVm4yNlJzNHJPc2hPQkN4OEZsSGZvREFPOFRwaXotdEhNTGpTZDQ4V3hOWnZfMHVBOGdZb05fRGh2YlNaWVBMMk1DXzY2VVFzYWR1WmRXT3pyY0s3TXpJcWh3VGoxbklHMU9hREtwb1JnNVduOU85QkZLaGxCSVJZYkNZemdyOEtfWm9HbWo4NXVPTzdrWnN4UQ?oc=5",
+    "outlet": "Autobild.de",
+    "lang": "de",
+    "published": "2026-12-29T03:10:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-29T08:37:31Z",
+  "ingested": "2026-12-29T08:37:31Z"
+ },
+ {
+  "id": "e-471",
+  "title": "Storm Diane Sparks Fire Destroying Hundreds of BYD Electric Vehicles at Spanish Port",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd3FQc01OY1ZQR0pHc3NUeFhVbTdhTTFyQnBCV1JmV0g3Sm9rVWlUUHVvSE1oWDFxQTNXRzZWVkcya2NUSk5VQWhYMGVyRUZ0SXBWVnRlTFBKanQyREJGQXNHZzR0UmVHWGd1STR6dTUzOG9kdjVMRW4xRFgyejFKUW0yV2Q5NENnWS1KbWducU9mLWhGYkJJYmVCZmlCdnlrMm9YLUVOVGU2ajljZVBmcFdhRE1KSU8zQm94Zg?oc=5",
+  "date": "2026-12-29T02:20:09Z",
+  "last_update": "2026-12-29T02:20:09Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "BYD",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Storm Diane Sparks Fire Destroying Hundreds of BYD Electric Vehicles at Spanish Port",
+    "title_original": "Storm Diane Sparks Fire Destroying Hundreds of BYD Electric Vehicles at Spanish Port",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd3FQc01OY1ZQR0pHc3NUeFhVbTdhTTFyQnBCV1JmV0g3Sm9rVWlUUHVvSE1oWDFxQTNXRzZWVkcya2NUSk5VQWhYMGVyRUZ0SXBWVnRlTFBKanQyREJGQXNHZzR0UmVHWGd1STR6dTUzOG9kdjVMRW4xRFgyejFKUW0yV2Q5NENnWS1KbWducU9mLWhGYkJJYmVCZmlCdnlrMm9YLUVOVGU2ajljZVBmcFdhRE1KSU8zQm94Zg?oc=5",
+    "outlet": "citybuzz -",
+    "lang": "en",
+    "published": "2026-12-29T02:20:09Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-29T08:37:31Z",
+  "ingested": "2026-12-29T08:37:31Z"
+ },
+ {
   "id": "e-469",
   "title": "Un automobiliste achète une Tesla Model Y d'occasion directement auprès du constructeur et découvre un ancien accident grâce aux caméras embarquées",
   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNclJEdE85QzRfNjAxdjJpbEVjNmJJX1pvX3lHRUJfWGVGYTAyU3JFZ3MxTnUwNVBudTVvY1lBeXZ6Vk5ISkt5LTg0TUNYWDJGZ25wMThkTU1aLWJYOG5LMWMzNUJFNkgzcTZfTmNpNGdmbXFMM2UtcnJuTDh0U05kQUlTbElOY3ZtUDdYLXBlT0laSEVHWEdaa0RkeUVhRDA5VXBkZmNHak5pbnRPMXJSQkFITjJZdVVwWjBXbjNMNGwtb3ZqM1U0aFJaUkFFdUM4UTlIb0JQNFBIZFUzM19CRTcybmlNQ053OXZPY3JPLVdUeXNVLW5OSlpWTTUtZHVld1VUUmxfVktzNm40Y210eUFraHJvOVpkLV9lVjM0cHZWbWxZSktxX0M4T3JnYWVpR2Jn?oc=5",
@@ -271,6 +329,36 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-28T17:29:02Z"
+ },
+ {
+  "id": "t-356",
+  "title": "Training for combat! The Bawan Expressway Tunnel conducts drills to ensure the safety of drivers and passengers.",
+  "title_original": "练为战！巴万高速隧道演练护航司乘安全",
+  "url": "https://www.jiemian.com/article/15500063.html",
+  "date": "2026-12-28T15:59:00Z",
+  "last_update": "2026-12-28T15:59:00Z",
+  "country": "Taiwan",
+  "tunnel": "Bawan Expressway Tunnel",
+  "types": [
+   "fire",
+   "crash",
+   "drill"
+  ],
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "Training for combat! The Bawan Expressway Tunnel conducts drills to ensure the safety of drivers and passengers.",
+    "title_original": "练为战！巴万高速隧道演练护航司乘安全",
+    "url": "https://www.jiemian.com/article/15500063.html",
+    "outlet": "界面新闻",
+    "lang": "zh",
+    "published": "2026-12-28T15:59:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-29T08:37:31Z",
+  "ingested": "2026-12-29T08:37:31Z"
  },
  {
   "id": "x-93429e203eb4f599",
