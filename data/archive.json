@@ -12368,6 +12368,36 @@
   "ingested": "2026-12-22T19:33:29Z"
  },
  {
+  "id": "x-ed6a331b04a25cb4",
+  "title": "Crash leaves driver pinned underneath vehicle, pronounced dead at the scene",
+  "summary": "Crash leaves driver pinned underneath vehicle, pronounced dead at the scene WXOW",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOb2tjeUM4ZmZxYXZIODdtdWdISW9RZFNCSnh5QmlDbUFVTUxOWjNxRmZybnJSVmZ2aUZrNG1oMUxua2twSVlsekk1TFk0Wkg5cDAyd2pFYWs2SGlueVAyQXgwM0lVT0lvdXhhRmJIeXVYcVgwTnZSaVJNMURhWDNfYWJ3RUt6bW9hSGJBMjNzbUJoS2tLaHkzV1JQX3BYc1ZDaDlXQ3dyeENDS05JMWxXUEI0RE51X21nU2dKZ2RlOGRwdVVYS21qd29RRWlEVmFndWdaOUFZVkRzQVZ5SmlNa0VGMTZKWG5UOEl2RWF3?oc=5",
+  "date": "2026-12-22T15:00:00Z",
+  "first_seen": "2026-12-22T08:16:01Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "pinned"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Crash leaves driver pinned underneath vehicle, pronounced dead at the scene",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOb2tjeUM4ZmZxYXZIODdtdWdISW9RZFNCSnh5QmlDbUFVTUxOWjNxRmZybnJSVmZ2aUZrNG1oMUxua2twSVlsekk1TFk0Wkg5cDAyd2pFYWs2SGlueVAyQXgwM0lVT0lvdXhhRmJIeXVYcVgwTnZSaVJNMURhWDNfYWJ3RUt6bW9hSGJBMjNzbUJoS2tLaHkzV1JQX3BYc1ZDaDlXQ3dyeENDS05JMWxXUEI0RE51X21nU2dKZ2RlOGRwdVVYS21qd29RRWlEVmFndWdaOUFZVkRzQVZ5SmlNa0VGMTZKWG5UOEl2RWF3?oc=5",
+    "outlet": "WXOW",
+    "lang": "en",
+    "published": "2026-12-22T15:00:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-22T09:31:42Z"
+ },
+ {
   "id": "t-250",
   "title": "'Crash 2' Lee Min-ki uncovers corruption in tunnel construction… Kwak Sun-young appointed as new team leader",
   "title_original": "'크래시2' 이민기, 터널 공사 비리 밝혀냈다…곽선영 새 팀장 발탁",
@@ -14348,36 +14378,6 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-22T13:44:23Z",
   "ingested": "2026-12-22T13:44:23Z"
- },
- {
-  "id": "x-ed6a331b04a25cb4",
-  "title": "Crash leaves driver pinned underneath vehicle, pronounced dead at the scene",
-  "summary": "Crash leaves driver pinned underneath vehicle, pronounced dead at the scene WKOW",
-  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd3B4Z1lFOWNxb2FCeC1hc3RocHJEaHI2eDlOVlItY3FpY3FRVmxrNmVKUHEwUHRrYTVmdUpWMHFkRVNlbnhabXptUDBDeDB5eG1XcXNSUmZVMWVhOXB5N3c0RjVzcENJZ2kwZzNYSmdIQUl2RkJ4bFMyTHVkc3JIXzVaaWI0YjJOblc3bGNjOUpJTmRyOVVPR1N3M05rVjRrWjZlRk1XMVZBby1PMHE5Nm9OTlJIRDFRcFdnWV95X0RIX2dMdkVvSlRtU2RmOHd3SVNZWmJIUWpvb1loeGc?oc=5",
-  "date": "2026-12-22T03:09:00Z",
-  "first_seen": "2026-12-22T08:16:01Z",
-  "country": "United States",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "pinned"
-  ],
-  "lang": "en",
-  "score": 6,
-  "sources": [
-   {
-    "title": "Crash leaves driver pinned underneath vehicle, pronounced dead at the scene",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd3B4Z1lFOWNxb2FCeC1hc3RocHJEaHI2eDlOVlItY3FpY3FRVmxrNmVKUHEwUHRrYTVmdUpWMHFkRVNlbnhabXptUDBDeDB5eG1XcXNSUmZVMWVhOXB5N3c0RjVzcENJZ2kwZzNYSmdIQUl2RkJ4bFMyTHVkc3JIXzVaaWI0YjJOblc3bGNjOUpJTmRyOVVPR1N3M05rVjRrWjZlRk1XMVZBby1PMHE5Nm9OTlJIRDFRcFdnWV95X0RIX2dMdkVvSlRtU2RmOHd3SVNZWmJIUWpvb1loeGc?oc=5",
-    "outlet": "WKOW",
-    "lang": "en",
-    "published": "2026-12-22T03:09:00Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-22T09:31:42Z"
  },
  {
   "id": "x-47e0d1c3f7a5797a",
