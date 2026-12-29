@@ -92,6 +92,38 @@
   "ingested": "2026-12-29T09:34:47Z"
  },
  {
+  "id": "x-9de39e2adcf873f7",
+  "title": "Nope: field of rubble and trapped person after car accident in Aschbach",
+  "summary": "ASCHBACH (Lower Austria): Later on Monday evening, December 28th, 2026, the Aschbach (Amstetten district), Sindelburg and Aukental fire departments were called to rescue people after ...",
+  "url": "https://www.fireworld.at/2026/12/29/noe-truemmerfeld-und-eingeklemmte-person-nach-pkw-unfall-in-aschbach/",
+  "date": "2026-12-29T03:35:00Z",
+  "first_seen": "2026-12-29T11:51:33Z",
+  "country": "Austria",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://www.fireworld.at/wp-content/uploads/2026/12/Aschbach_Vu1.jpg",
+  "lang": "de",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Nope: field of rubble and trapped person after car accident in Aschbach",
+    "url": "https://www.fireworld.at/2026/12/29/noe-truemmerfeld-und-eingeklemmte-person-nach-pkw-unfall-in-aschbach/",
+    "outlet": "Fireworld.at",
+    "lang": "de",
+    "published": "2026-12-29T03:35:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T12:27:40Z"
+ },
+ {
   "id": "e-472",
   "title": "BYD brennt beim Schnellladen: Was steckt dahinter?",
   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOHZSVm4yNlJzNHJPc2hPQkN4OEZsSGZvREFPOFRwaXotdEhNTGpTZDQ4V3hOWnZfMHVBOGdZb05fRGh2YlNaWVBMMk1DXzY2VVFzYWR1WmRXT3pyY0s3TXpJcWh3VGoxbklHMU9hREtwb1JnNVduOU85QkZLaGxCSVJZYkNZemdyOEtfWm9HbWo4NXVPTzdrWnN4UQ?oc=5",
@@ -122,8 +154,8 @@
  },
  {
   "id": "x-92ef6a833c5a140c",
-  "title": "Überschlagen und in Wrack eingeklemmt: Mann bei Unfall auf Autobahn in Franken schwer verletzt",
-  "summary": "Am Montagabend ist ein Mann bei einem Verkehrsunfall auf der A93 im Landkreis Hof schwer verletzt worden. Der 29-Jährige kam mit seinem Auto von der Fahrbahn ab, überschlug sich und kam auf dem Dach z ...",
+  "title": "Overturned and trapped in wreckage: man seriously injured in accident on motorway in Franconia",
+  "summary": "On Monday evening, a man was seriously injured in a traffic accident on the A93 in the Hof district. The 29-year-old drove his car off the road, rolled over and ended up on its roof.",
   "url": "https://www.msn.com/de-de/nachrichten/other/%C3%BCberschlagen-und-in-wrack-eingeklemmt-mann-bei-unfall-auf-autobahn-in-franken-schwer-verletzt/ar-AA2kxmTB",
   "date": "2026-12-29T02:27:14Z",
   "first_seen": "2026-12-29T10:57:01Z",
@@ -138,16 +170,17 @@
   "score": 7,
   "sources": [
    {
-    "title": "Überschlagen und in Wrack eingeklemmt: Mann bei Unfall auf Autobahn in Franken schwer verletzt",
+    "title": "Overturned and trapped in wreckage: man seriously injured in accident on motorway in Franconia",
     "url": "https://www.msn.com/de-de/nachrichten/other/%C3%BCberschlagen-und-in-wrack-eingeklemmt-mann-bei-unfall-auf-autobahn-in-franken-schwer-verletzt/ar-AA2kxmTB",
     "outlet": "Nordbayern on MSN",
-    "lang": null,
+    "lang": "de",
     "published": "2026-12-29T02:27:14Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-29T11:30:06Z"
+  "ingested": "2026-12-29T11:30:06Z",
+  "lang": "de"
  },
  {
   "id": "e-471",
@@ -639,6 +672,37 @@
   "ingested": "2026-12-28T16:32:00Z"
  },
  {
+  "id": "x-df90680dea57fae2",
+  "title": "Engine block torn from car: driver seriously injured in accident in Aschbach",
+  "summary": "In a serious traffic accident in Aschbach, the engine block of a car was torn out of the vehicle. The trapped handlebar was seriously injured.",
+  "url": "https://www.nachrichten.at/panorama/chronik/motorblock-aus-auto-gerissen-lenker-bei-unfall-in-aschbach-schwer-verletzt;art58,4245265",
+  "date": "2026-12-28T14:27:00Z",
+  "first_seen": "2026-12-29T11:51:31Z",
+  "country": "Austria",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "image": "https://www4.nachrichten.at/images/og_image/?ogimg=https://www.nachrichten.at/storage/image/5/9/7/8/3678795_schwerer-verkehrunfall-in-aschbach_facebook_1HcVAs_HwEFHj.jpg",
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Engine block torn from car: driver seriously injured in accident in Aschbach",
+    "url": "https://www.nachrichten.at/panorama/chronik/motorblock-aus-auto-gerissen-lenker-bei-unfall-in-aschbach-schwer-verletzt;art58,4245265",
+    "outlet": "nachrichten.at",
+    "lang": "de",
+    "published": "2026-12-28T14:27:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T12:27:40Z"
+ },
+ {
   "id": "e-470",
   "title": "Okul Önünde Elektrikli Otomobil Yandı: Kısa Süreli Panik Yaşandı",
   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQakItbVBLeTZpV1VWZW1MMHFfMWJlVnd1ODQxMHFualYtaTllZlJ4Y3p3STRXZENZTnFyRHY0OGNiZEUycjB4Q25QcUd0cGJjUW5SZ2xBNXFLd3h3eE41OEJDcFlrQmZ4cW5LMFlIb2ZBUW4zX1A4dWdzSVFxX2lJcFo4UkpQVlNxWVJGTEplWDI?oc=5",
@@ -665,6 +729,38 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-29T02:57:26Z",
   "ingested": "2026-12-29T02:57:26Z"
+ },
+ {
+  "id": "x-d94a8a77f6a9d4a5",
+  "title": "Car driver trapped in crash in Aschbach: engine flew away",
+  "summary": "Firefighters rescued those trapped from the wrecked car. Rescue helicopter flew accident victims to Linz. The Aschbach-Markt fire department in the Amstetten district reported a serious car accident. A ...",
+  "url": "https://kurier.at/chronik/niederoesterreich/aschbach-verkehrsunfall-amstetten-feuerwehr-c2-eingeklemmter/403216113",
+  "date": "2026-12-28T14:01:00Z",
+  "first_seen": "2026-12-29T11:51:33Z",
+  "country": "Austria",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://image.kurier.at/images/facebook/9402229/46-236801251.jpg?versionId=d40efcfbe33e",
+  "lang": "de",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Car driver trapped in crash in Aschbach: engine flew away",
+    "url": "https://kurier.at/chronik/niederoesterreich/aschbach-verkehrsunfall-amstetten-feuerwehr-c2-eingeklemmter/403216113",
+    "outlet": "Kurier",
+    "lang": "de",
+    "published": "2026-12-28T14:01:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T12:27:40Z"
  },
  {
   "id": "x-b50eef7cdb189dc6",
@@ -783,6 +879,36 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-28T13:48:20Z",
   "ingested": "2026-12-28T13:48:20Z"
+ },
+ {
+  "id": "x-9a443b05e0e1d3d0",
+  "title": "Two-car crash with one person trapped in vehicle, Charlotte NC",
+  "summary": "Two-car crash with one person trapped in vehicle, Charlotte NC NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRWRNQ1JxSlVPRlg0TGNvT2pQYW1IdXZJeEdhbUgzY2pSU1JNdUtQWjNjMHYxWmJycDlBOEhtZzVUdzlVYms1Y1ZKOEZvRWI3SElvWTV2alYwY1ItQXlxNTV4R3MzVmNCTGVCUm44OGExUWp6M1h3MFZId1YwN1VjZzRtQUNQSnRQaWVvY1ltYkx2b25zcGxqbndGekxqQkE3SXlDYk5RTDBUTHk1c1JRSnlvWmZHM2dldXdZRHFGMA?oc=5",
+  "date": "2026-12-28T12:05:47Z",
+  "first_seen": "2026-12-29T11:51:20Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Two-car crash with one person trapped in vehicle, Charlotte NC",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRWRNQ1JxSlVPRlg0TGNvT2pQYW1IdXZJeEdhbUgzY2pSU1JNdUtQWjNjMHYxWmJycDlBOEhtZzVUdzlVYms1Y1ZKOEZvRWI3SElvWTV2alYwY1ItQXlxNTV4R3MzVmNCTGVCUm44OGExUWp6M1h3MFZId1YwN1VjZzRtQUNQSnRQaWVvY1ltYkx2b25zcGxqbndGekxqQkE3SXlDYk5RTDBUTHk1c1JRSnlvWmZHM2dldXdZRHFGMA?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-28T12:05:47Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T12:27:40Z"
  },
  {
   "id": "t-354",
@@ -9869,8 +9995,8 @@
  },
  {
   "id": "x-45f5fada55b98f1a",
-  "title": "Vendée : une femme de 55 ans désincarcérée après un accident sur la RD 160 aux Sables-d’Olonne",
-  "summary": "Vendée : une femme de 55 ans désincarcérée après un accident sur la RD 160 aux Sables-d’Olonne Vendée Info",
+  "title": "Vendée: a 55-year-old woman extricated after an accident on the RD 160 in Les Sables-d’Olonne",
+  "summary": "Vendée: a 55-year-old woman extricated after an accident on the RD 160 in Les Sables-d’Olonne Vendée Info",
   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd3AtbmlUOGstYjJZa2gtcU01bTczSVJ4cWFIaUhLcWZOTXRRejUyNVpsa0Zud25SOG41VHVyb3Z2dUt2ZndsV0lUSkh2c2Rmd0xZRVlYY05IVy0wSnFiME84aHc2UEVoVjBmTEtnN3NiX29la2pTdHVTYkRDMmNvd1FPemQ1dmF4Z0VGdXNkUGM4NWFwT2xGZWZRVUJpV3pheXo4T3FiTWxQMlo5T0FYVGg1ZlhBdmZ3TmRpN2lYM2lmWk0?oc=5",
   "date": "2026-12-23T14:31:16Z",
   "first_seen": "2026-12-29T10:57:05Z",
@@ -9886,16 +10012,17 @@
   "score": 10,
   "sources": [
    {
-    "title": "Vendée : une femme de 55 ans désincarcérée après un accident sur la RD 160 aux Sables-d’Olonne",
+    "title": "Vendée: a 55-year-old woman extricated after an accident on the RD 160 in Les Sables-d’Olonne",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd3AtbmlUOGstYjJZa2gtcU01bTczSVJ4cWFIaUhLcWZOTXRRejUyNVpsa0Zud25SOG41VHVyb3Z2dUt2ZndsV0lUSkh2c2Rmd0xZRVlYY05IVy0wSnFiME84aHc2UEVoVjBmTEtnN3NiX29la2pTdHVTYkRDMmNvd1FPemQ1dmF4Z0VGdXNkUGM4NWFwT2xGZWZRVUJpV3pheXo4T3FiTWxQMlo5T0FYVGg1ZlhBdmZ3TmRpN2lYM2lmWk0?oc=5",
     "outlet": "Vendée Info",
-    "lang": null,
+    "lang": "fr",
     "published": "2026-12-23T14:31:16Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-29T11:30:06Z"
+  "ingested": "2026-12-29T11:30:06Z",
+  "lang": "fr"
  },
  {
   "id": "t-276",
