@@ -375,6 +375,38 @@
   "ingested": "2026-12-29T19:34:28Z"
  },
  {
+  "id": "x-88e7354fb601ab23",
+  "title": "SH35: Person trapped after serious crash between Ōpōtiki and Gisborne",
+  "summary": "One person has been critically injured and two others have been seriously injured in a two-vehicle crash on the East Coast. Firefighters are working to free a person trapped in a vehicle after the ...",
+  "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/sh35-person-trapped-after-serious-crash-between-opotiki-and-gisborne/2C4M63NH7VACFGIFVCVFQYPCJE/",
+  "date": "2026-12-29T12:52:00Z",
+  "first_seen": "2026-12-29T21:47:55Z",
+  "country": "New Zealand",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "image": "https://www.nzherald.co.nz/resizer/v2/4RXGG6OUFRBATJCUP2QGDLXN7Y.jpg?auth=0e5f35176b1af413ca571cfaee0164dc30335aadc36241fa88a4c1f13629d114&width=1200&height=675&quality=70&smart=true",
+  "lang": "en",
+  "score": 8,
+  "sources": [
+   {
+    "title": "SH35: Person trapped after serious crash between Ōpōtiki and Gisborne",
+    "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/sh35-person-trapped-after-serious-crash-between-opotiki-and-gisborne/2C4M63NH7VACFGIFVCVFQYPCJE/",
+    "outlet": "NZ Herald",
+    "lang": "en",
+    "published": "2026-12-29T12:52:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T22:16:16Z"
+ },
+ {
   "id": "x-3f0f5ea48e7970e1",
   "title": "Driver is trapped in wreckage after collision between trucks in Nova Santa Helena and is rescued by firefighters",
   "summary": "Driver is trapped in wreckage after collision between trucks in Nova Santa Helena and is rescued by firefighters Cliquef5",
@@ -404,6 +436,38 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-29T14:29:42Z"
+ },
+ {
+  "id": "x-4d16eb9d8648c7d5",
+  "title": "Person trapped after serious crash on SH35",
+  "summary": "One person has been critically injured and two others have been seriously injured in a two-vehicle crash on the East Coast. Firefighters are working to free a person trapped in a vehicle after the ...",
+  "url": "https://www.sunlive.co.nz/news/388525-person-trapped-after-serious-crash-on-sh35.html",
+  "date": "2026-12-29T11:56:00Z",
+  "first_seen": "2026-12-29T21:47:55Z",
+  "country": "New Zealand",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "image": "https://cdn.sunlive.co.nz/images/sunlive/301226seriouscrash1.jpg",
+  "lang": "en",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Person trapped after serious crash on SH35",
+    "url": "https://www.sunlive.co.nz/news/388525-person-trapped-after-serious-crash-on-sh35.html",
+    "outlet": "SunLive",
+    "lang": "en",
+    "published": "2026-12-29T11:56:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T22:16:16Z"
  },
  {
   "id": "x-842d4c33823f2d2d",
