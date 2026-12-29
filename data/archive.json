@@ -137,7 +137,7 @@
    "preso às ferragens"
   ],
   "lang": "pt",
-  "score": 7,
+  "score": 9,
   "sources": [
    {
     "title": "Driver is trapped in wreckage after collision between trucks in Nova Santa Helena and is rescued by firefighters",
@@ -272,6 +272,70 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-29T13:44:20Z",
   "ingested": "2026-12-29T13:44:20Z"
+ },
+ {
+  "id": "x-40dfa2ce06cb2783",
+  "title": "Bentley worth millions trapped under truck in Modletice – fire brigade frees driver",
+  "summary": "Bentley worth millions trapped under truck in Modletice – fire brigade frees driver www.aktu.news",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZk9od2NkNTB2dmhGVUNadFVod0hxdzdKQTVLbm1vbzMyNXQ1UVNzUDFHbEdnQWREdnE0d2lSdnNpeXYtMHhwZkE1T3BWQzBETFVjcVh0WVFMYWdvbEVPT0puNEd1MmVWS1NkQ2pFdEo4TXlYMjNBZ3l0SThMeERpbmVZRnpEQm5aMDJuMmc1MnQtUWVxVjB2ZEMxVW5LSnhmbFFMYnlXeU1rVXNTSnBKc2liZjY?oc=5",
+  "date": "2026-12-29T08:48:00Z",
+  "first_seen": "2026-12-29T16:55:31Z",
+  "country": "Austria",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 11,
+  "sources": [
+   {
+    "title": "Bentley worth millions trapped under truck in Modletice – fire brigade frees driver",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZk9od2NkNTB2dmhGVUNadFVod0hxdzdKQTVLbm1vbzMyNXQ1UVNzUDFHbEdnQWREdnE0d2lSdnNpeXYtMHhwZkE1T3BWQzBETFVjcVh0WVFMYWdvbEVPT0puNEd1MmVWS1NkQ2pFdEo4TXlYMjNBZ3l0SThMeERpbmVZRnpEQm5aMDJuMmc1MnQtUWVxVjB2ZEMxVW5LSnhmbFFMYnlXeU1rVXNTSnBKc2liZjY?oc=5",
+    "outlet": "www.aktu.news",
+    "lang": "de",
+    "published": "2026-12-29T08:48:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T17:28:27Z"
+ },
+ {
+  "id": "x-a10f7937d6ac7ca2",
+  "title": "A Bentley worth millions stuck under a truck in Modletice. Firefighters extricated the driver",
+  "summary": "A Bentley worth millions stuck under a truck in Modletice. Firefighters extricated the driver www.aktu.news",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWmJoYnNVVTJTblNCVE5ibGl2QUs3VFBYajEwR0o2V002Z2l4dkFlQmpYNHFSZ3p0V1N1bVZqbWlJYmVvUFZoX2NleWlaMk51RHczVWVDM0VwSk53T3RUMXhrZHJqMk5penlBeGI2d3BLa2V0aVFCcXdpeV9QaG9YX3ducnM3ZVdTWmZXSGQwdVVpV0ZIZmZ5OHhydXhsR2R0ZGxpRGoyZUJmSm1KdGhHc3ozYmo?oc=5",
+  "date": "2026-12-29T08:48:00Z",
+  "first_seen": "2026-12-29T16:55:34Z",
+  "country": "France",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "désincarcér",
+   "incarcéré",
+   "pompiers"
+  ],
+  "lang": "fr",
+  "score": 11,
+  "sources": [
+   {
+    "title": "A Bentley worth millions stuck under a truck in Modletice. Firefighters extricated the driver",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWmJoYnNVVTJTblNCVE5ibGl2QUs3VFBYajEwR0o2V002Z2l4dkFlQmpYNHFSZ3p0V1N1bVZqbWlJYmVvUFZoX2NleWlaMk51RHczVWVDM0VwSk53T3RUMXhrZHJqMk5penlBeGI2d3BLa2V0aVFCcXdpeV9QaG9YX3ducnM3ZVdTWmZXSGQwdVVpV0ZIZmZ5OHhydXhsR2R0ZGxpRGoyZUJmSm1KdGhHc3ozYmo?oc=5",
+    "outlet": "www.aktu.news",
+    "lang": "fr",
+    "published": "2026-12-29T08:48:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T17:28:27Z"
  },
  {
   "id": "x-1d2950eaefe5c0a7",
