@@ -1,5 +1,93 @@
 [
  {
+  "id": "e-477",
+  "title": "Mercedes-Hybridfahrzeug ausgebrannt – Verdacht auf vorsätzliche Brandstiftung",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU1JHSm14UHprMUNNdXFmZmJIWFZ6MGc4SmVKOEhldlhyMWR3SndGWDdjZ3BIVnZoczBFZGNsWVJ6d2hUVTZ1UGJGdGFOV21ZUjVVOTk2VVBOeGloNWZUaFZadThVeXBRSFBCSWJXMm5nSktmWkZ6bktLZjdqQnBjZHZGQmQyVllCdXJpcmZubi1IZlNpX2NvdlpYLTdMSjZacXpiWnFRQ3YybnZWb1E?oc=5",
+  "date": "2026-12-29T18:02:07Z",
+  "last_update": "2026-12-29T18:02:07Z",
+  "country": "Germany",
+  "category": "hybrid/PHEV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Mercedes-Benz",
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Mercedes-Hybridfahrzeug ausgebrannt – Verdacht auf vorsätzliche Brandstiftung",
+    "title_original": "Mercedes-Hybridfahrzeug ausgebrannt – Verdacht auf vorsätzliche Brandstiftung",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU1JHSm14UHprMUNNdXFmZmJIWFZ6MGc4SmVKOEhldlhyMWR3SndGWDdjZ3BIVnZoczBFZGNsWVJ6d2hUVTZ1UGJGdGFOV21ZUjVVOTk2VVBOeGloNWZUaFZadThVeXBRSFBCSWJXMm5nSktmWkZ6bktLZjdqQnBjZHZGQmQyVllCdXJpcmZubi1IZlNpX2NvdlpYLTdMSjZacXpiWnFRQ3YybnZWb1E?oc=5",
+    "outlet": "polizei.news",
+    "lang": "de",
+    "published": "2026-12-29T18:02:07Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-29T19:34:28Z",
+  "ingested": "2026-12-29T19:34:28Z"
+ },
+ {
+  "id": "x-65fffffb5c85aee6",
+  "title": "One person extricated following crash outside Midland city limits",
+  "summary": "One person extricated following crash outside Midland city limits Yourbasin",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmOTlkSW9WaXVzYXczRFFuam5vcWk5NnBNNjduOEEyWXVyYXhqdDVjd3NYRDlXaDN0V0JGRWNzb1RNYVdHZkhxc0lKbEFxd1FtOW5TZ1hPSE0wdEZmNzVyQXF6MXpsS1ZpVkQzdjNfMUJVQdIBd0FVX3lxTFBpTk1SZnFEa3pNUlkxQ0hwM1RoOVFhcTRteDZtWkl5RHBYVFpsT0dUTVZSeUE0RUZxb1c3bmpOWTVkZGVIckpmcVlkTU43QkN4eTlvd3g5RUY2dzdEd1p6LWlYVUw2Yll0c1JtMnZkOUZsZ1Z6YUY4?oc=5",
+  "date": "2026-12-29T17:13:23Z",
+  "first_seen": "2026-12-29T18:58:10Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "lang": "en",
+  "score": 9,
+  "sources": [
+   {
+    "title": "One person extricated following crash outside Midland city limits",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmOTlkSW9WaXVzYXczRFFuam5vcWk5NnBNNjduOEEyWXVyYXhqdDVjd3NYRDlXaDN0V0JGRWNzb1RNYVdHZkhxc0lKbEFxd1FtOW5TZ1hPSE0wdEZmNzVyQXF6MXpsS1ZpVkQzdjNfMUJVQdIBd0FVX3lxTFBpTk1SZnFEa3pNUlkxQ0hwM1RoOVFhcTRteDZtWkl5RHBYVFpsT0dUTVZSeUE0RUZxb1c3bmpOWTVkZGVIckpmcVlkTU43QkN4eTlvd3g5RUY2dzdEd1p6LWlYVUw2Yll0c1JtMnZkOUZsZ1Z6YUY4?oc=5",
+    "outlet": "Yourbasin",
+    "lang": "en",
+    "published": "2026-12-29T17:13:23Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T19:34:28Z"
+ },
+ {
+  "id": "e-478",
+  "title": "E-Auto brennt: Anwohner hören vermeintliche Explosionen",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTEE5UG5aYmFGbGZuR3NBSTItR1UtV0tlTk5CZDlJWXFoMm92OGtWSkVGTURNM1VfMkJ2VmFaYjIyaU43THZLT0tyeTZVLW1xelVlSUNaSGdQR1VraTFLMzVnVFY3WEoxRlpZb0ZpWEtRcmM2aUVQSExwR21IQTd2WFZrQ0tiWFFIc2dYQW5VWHozTmJFTjJPTXA3SklIN0tCSS1DWGhRWUpzakd4ZXZhS3FmbF9ickdGQnNF?oc=5",
+  "date": "2026-12-29T15:47:45Z",
+  "last_update": "2026-12-29T15:47:45Z",
+  "country": "Austria",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "de",
+  "sources": [
+   {
+    "title": "E-Auto brennt: Anwohner hören vermeintliche Explosionen",
+    "title_original": "E-Auto brennt: Anwohner hören vermeintliche Explosionen",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTEE5UG5aYmFGbGZuR3NBSTItR1UtV0tlTk5CZDlJWXFoMm92OGtWSkVGTURNM1VfMkJ2VmFaYjIyaU43THZLT0tyeTZVLW1xelVlSUNaSGdQR1VraTFLMzVnVFY3WEoxRlpZb0ZpWEtRcmM2aUVQSExwR21IQTd2WFZrQ0tiWFFIc2dYQW5VWHozTmJFTjJPTXA3SklIN0tCSS1DWGhRWUpzakd4ZXZhS3FmbF9ickdGQnNF?oc=5",
+    "outlet": "MOPO",
+    "lang": "de",
+    "published": "2026-12-29T15:47:45Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-29T19:34:28Z",
+  "ingested": "2026-12-29T19:34:28Z"
+ },
+ {
   "id": "x-dcca2fc4239aa7c9",
   "title": "Good Samaritan Pinned Between 2 Cars While Trying To Help Crash Victim In Central Islip: Police",
   "summary": "Good Samaritan Pinned Between 2 Cars While Trying To Help Crash Victim In Central Islip: Police Patch",
@@ -91,6 +179,65 @@
   "ingested": "2026-12-29T15:30:59Z"
  },
  {
+  "id": "x-8374887f57499075",
+  "title": "Car overturns with people trapped inside in terrifying County Durham crash",
+  "summary": "Car overturns with people trapped inside in terrifying County Durham crash The Northern Echo",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUkJmNmhRU0puV3psTHRNM1dsdlVkQ1VxZVRjMEVvWVB1dElwUkhvbVU0c2ZxVzZtTHF2SnZSTTd1TTN2czE2N3Z2ZmpNUzVoNFcwTEVjX2YyLVhvaVFoWGU4NnBxMjZnaWFzQlJoNHJFVVJrM2Y3TldORV9zMk5GcXdZMmpydEtUTjBXQlRBaV8wYk4xYUE?oc=5",
+  "date": "2026-12-29T14:22:52Z",
+  "first_seen": "2026-12-29T18:58:09Z",
+  "country": "United Kingdom",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Car overturns with people trapped inside in terrifying County Durham crash",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUkJmNmhRU0puV3psTHRNM1dsdlVkQ1VxZVRjMEVvWVB1dElwUkhvbVU0c2ZxVzZtTHF2SnZSTTd1TTN2czE2N3Z2ZmpNUzVoNFcwTEVjX2YyLVhvaVFoWGU4NnBxMjZnaWFzQlJoNHJFVVJrM2Y3TldORV9zMk5GcXdZMmpydEtUTjBXQlRBaV8wYk4xYUE?oc=5",
+    "outlet": "The Northern Echo",
+    "lang": "en",
+    "published": "2026-12-29T14:22:52Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T19:34:28Z"
+ },
+ {
+  "id": "e-476",
+  "title": "YouTuber Buys an $80,000 Jaguar I-Pace EV for $4,500—Then Finds a Federal Fire Warning and a Buried Electrical Fault",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMHUzYmJuSE1MVkJ3dWY1V212emNxUDdPbHhhOTBwelg3Rzd5aTQyRS1hZXRGV2lBUkRycXlhSzczZUFLMUhsbEc1M0JpbXFhZHVkNHhuYUw5Z0N1bGpwcFZ5eFJOX3ktME95elFXMDNMV0hESnNSa2NzcXJsaGotUTVVaEpUd3ZCdm9MMUx6b2xSVGM0SzRtSHNJZXRweUNfcHpNQWxZU0pVeGc4YVJHeUZRc2NQbTZJUjE3cWdHanZmRnlmTDBJRUVOOTF2VHAzUlVGZTMtMlZXZw?oc=5",
+  "date": "2026-12-29T14:05:13Z",
+  "last_update": "2026-12-29T14:05:13Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Jaguar I-Pace",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "YouTuber Buys an $80,000 Jaguar I-Pace EV for $4,500—Then Finds a Federal Fire Warning and a Buried Electrical Fault",
+    "title_original": "YouTuber Buys an $80,000 Jaguar I-Pace EV for $4,500—Then Finds a Federal Fire Warning and a Buried Electrical Fault",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMHUzYmJuSE1MVkJ3dWY1V212emNxUDdPbHhhOTBwelg3Rzd5aTQyRS1hZXRGV2lBUkRycXlhSzczZUFLMUhsbEc1M0JpbXFhZHVkNHhuYUw5Z0N1bGpwcFZ5eFJOX3ktME95elFXMDNMV0hESnNSa2NzcXJsaGotUTVVaEpUd3ZCdm9MMUx6b2xSVGM0SzRtSHNJZXRweUNfcHpNQWxZU0pVeGc4YVJHeUZRc2NQbTZJUjE3cWdHanZmRnlmTDBJRUVOOTF2VHAzUlVGZTMtMlZXZw?oc=5",
+    "outlet": "MotorBiscuit",
+    "lang": "en",
+    "published": "2026-12-29T14:05:13Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-29T19:34:28Z",
+  "ingested": "2026-12-29T19:34:28Z"
+ },
+ {
   "id": "x-3502a8ee5d7ad57a",
   "title": "Collision between a car and a van on the Tosco-Romagnola road: the wound remains stuck in the passenger compartment",
   "summary": "Collision between a car and a van on the Tosco-Romagnola road: the wound remains stuck in the passenger compartment ForlìToday",
@@ -119,6 +266,52 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-29T15:30:59Z"
+ },
+ {
+  "id": "e-479",
+  "title": "特斯拉車門把手設計恐使人受困美擴大調查370萬輛車| 全球財經| 全球",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lQkY5aTZpU2J5ZllWUGt4ZkRfWkoyLVhnYWRib3dTZmh3a1JMb3pzNzl4eXg3WW9UR1YySGJZQkxkNWwtUXNieVp5Q250WUJEVzd4YkJqa3dEQy0wdWZN?oc=5",
+  "date": "2026-12-29T13:45:00Z",
+  "last_update": "2026-12-29T14:04:58Z",
+  "country": "Taiwan",
+  "category": "passenger EV",
+  "types": [
+   "entrapment/extrication",
+   "crash (no fire reported)"
+  ],
+  "primary_type": "entrapment/extrication",
+  "vehicle": "Tesla",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "特斯拉車門把手設計恐使人受困美擴大調查370萬輛車| 國際",
+    "title_original": "特斯拉車門把手設計恐使人受困美擴大調查370萬輛車| 國際",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lQkY5aTZpU2J5ZllWUGt4ZkRfWkoyLVhnYWRib3dTZmh3a1JMb3pzNzl4eXg3WW9UR1YySGJZQkxkNWwtUXNieVp5Q250WUJEVzd4YkJqa3dEQy0wdWZN?oc=5",
+    "outlet": "中央社 CNA",
+    "lang": "zh",
+    "published": "2026-12-29T13:45:00Z"
+   },
+   {
+    "title": "特斯拉車門把手設計恐使人受困 美擴大調查370萬輛車",
+    "title_original": "特斯拉車門把手設計恐使人受困 美擴大調查370萬輛車",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0pqemkzbFR4bk1PRGZJSHhEX0IzV0dZcXJsOUx0ZWNZWFNneGFORE5vbERDZDZTdDFkR1ZkQS1oSVpsbDRMMkNuUVRDZkg0WVQ2OHlwOUNaRFFnUGt2aldtRlpSbzcwdHY1aUk4X01DNHNUbERIYWdVaWdLbTdCR3NzU1hwa2ZVcW42OWFkTVbSAV9BVV95cUxOY1hOQVo0d3hMeVJxTnhRRmpWMFVFWVJ4ZmdOcnMya05SSE40OWJpRzJBLUVCM2NSaFU2b0VMUGQ0bzltUFoxOW1aQnF3bnZJcWpyR0FhWEp0MWZ6WXRhbw?oc=5",
+    "outlet": "經濟日報",
+    "lang": "zh",
+    "published": "2026-12-29T13:54:45Z"
+   },
+   {
+    "title": "特斯拉車門把手設計恐使人受困美擴大調查370萬輛車| 全球財經| 全球",
+    "title_original": "特斯拉車門把手設計恐使人受困美擴大調查370萬輛車| 全球財經| 全球",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CMU5DMndoRHRBamF6cUpWYjNRcTJkNmR6YTB6YWp3S0ptTjA0eGVGdHA0QWZ3M0JrdXpPSkhBdTcycXZfaTZWN0FydGpkVm1WVWR5SGxidFFVTGFaT2dHcVBya1RNR25MOVpYcFRmamdIa2F5OFZOYjdTTQ?oc=5",
+    "outlet": "udn",
+    "lang": "zh",
+    "published": "2026-12-29T14:04:58Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-29T19:34:28Z",
+  "ingested": "2026-12-29T19:34:28Z"
  },
  {
   "id": "x-3f0f5ea48e7970e1",
@@ -152,11 +345,42 @@
   "ingested": "2026-12-29T14:29:42Z"
  },
  {
+  "id": "x-b9a6b14131565a45",
+  "title": "Major operation on the B1 near Lamme: Two people seriously injured in an accident",
+  "summary": "In an accident involving three cars on Hannoversche Straße/B1, one person is trapped in the vehicle. The B1 is completely closed.",
+  "url": "https://www.braunschweiger-zeitung.de/niedersachsen/braunschweig/article414057866/grosseinsatz-auf-der-b1-bei-lamme-person-bei-unfall-im-auto-eingeklemmt.html",
+  "date": "2026-12-29T10:55:00Z",
+  "first_seen": "2026-12-29T18:58:23Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "image": "https://img.sparknews.funkemedien.de/414058313/414058313_1798570107_v16_9_1600.jpeg",
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Major operation on the B1 near Lamme: Two people seriously injured in an accident",
+    "url": "https://www.braunschweiger-zeitung.de/niedersachsen/braunschweig/article414057866/grosseinsatz-auf-der-b1-bei-lamme-person-bei-unfall-im-auto-eingeklemmt.html",
+    "outlet": "Braunschweiger Zeitung",
+    "lang": "de",
+    "published": "2026-12-29T10:55:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T19:34:28Z"
+ },
+ {
   "id": "e-475",
   "title": "Hamburg & Schleswig-Holstein: E-Auto brennt in Langenhorn - Schaden an Einfamilienhaus",
   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTUc0dWJaVFhmOUxSWWZlQ0NTZV9mXzVSUU5IVGdwZHBlSjE0NjFuWkU0QmRXUjNISnlkdnRETEwxMEZmcFg3MjlwZU9CeFFHZzFTTXVEeFJVRjR6SVp1Y2hRTXpOWVh0VV9kOW55VVR3SVJLQjBKTjY5bjZfbmZ2LXRrWDRva01oNXJyRW1rajZkeERpMDFlOUl4amlzS0NJVVUwY0tWTVo0c3RTT21WR0R4cDlsMUlrdkpkOVhaVER6ZHF1bWxfZjc0MnNFQklGbl9kM0lBM2t3cWRHX1hKUVBxcFZLZzJDNEVQTG03NmYtZlZnQTFGRHcyTWQ?oc=5",
   "date": "2026-12-29T10:47:29Z",
-  "last_update": "2026-12-29T10:48:43Z",
+  "last_update": "2026-12-29T10:52:21Z",
   "country": "Germany",
   "category": "passenger EV",
   "types": [
@@ -180,12 +404,56 @@
     "outlet": "n-tv.de",
     "lang": "de",
     "published": "2026-12-29T10:48:43Z"
+   },
+   {
+    "title": "E-Auto brennt in Langenhorn - Schaden an Einfamilienhaus",
+    "title_original": "E-Auto brennt in Langenhorn - Schaden an Einfamilienhaus",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZEs2ak1UZE5CZGt1TEpPdWJ1NXRtTDlQRzFvb0NRRFpjZlF6SWw2bVFQRVRqbTZ0U1MzM3hNSGp4MlZhVXhyeGdoZFUwUWRIdTRrN2cxYzV3MHFlU0JlYzBJSEtvYmhNWEY5Z3VFMXZBbXV1ZHlkWkpjeDRiM2JzM21qbW5MMGNqel9uWmMyQlZZWVJ0?oc=5",
+    "outlet": "SAT.1 Regional",
+    "lang": "de",
+    "published": "2026-12-29T10:52:21Z"
    }
   ],
   "feed": "ev",
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-29T13:44:20Z",
   "ingested": "2026-12-29T13:44:20Z"
+ },
+ {
+  "id": "t-369",
+  "title": "Leonardtunnel on Brussels inner ring road reopened after accident",
+  "title_original": "Leonardtunnel op Brusselse binnenring weer vrij na ongeval",
+  "url": "https://www.hln.be/brussel/leonardtunnel-op-brusselse-binnenring-volledig-versperd-door-ongeval~a4706bcd/",
+  "date": "2026-12-29T09:59:00Z",
+  "last_update": "2026-12-29T10:39:00Z",
+  "country": "Belgium",
+  "tunnel": "Leonardtunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "nl",
+  "sources": [
+   {
+    "title": "Leonardtunnel on Brussels inner ring road completely blocked by accident",
+    "title_original": "Leonardtunnel op Brusselse binnenring volledig versperd door ongeval",
+    "url": "https://www.hln.be/brussel/leonardtunnel-op-brusselse-binnenring-volledig-versperd-door-ongeval~a4706bcd/",
+    "outlet": "Het Laatste Nieuws",
+    "lang": "nl",
+    "published": "2026-12-29T09:59:00Z"
+   },
+   {
+    "title": "Leonardtunnel on Brussels inner ring road reopened after accident",
+    "title_original": "Leonardtunnel op Brusselse binnenring weer vrij na ongeval",
+    "url": "https://www.hln.be/brussel/leonardtunnel-op-brusselse-binnenring-weer-vrij-na-ongeval~a4706bcd/",
+    "outlet": "Het Laatste Nieuws",
+    "lang": "nl",
+    "published": "2026-12-29T10:39:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-29T19:34:28Z",
+  "ingested": "2026-12-29T19:34:28Z"
  },
  {
   "id": "x-889cc4734f0c416c",
@@ -274,6 +542,34 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-29T13:44:20Z",
   "ingested": "2026-12-29T13:44:20Z"
+ },
+ {
+  "id": "t-368",
+  "title": "Accident in the Edolo tunnel: tailbacks, arguments and insults",
+  "title_original": "Incidente nella galleria di Edolo: code, liti e insulti",
+  "url": "https://www.gazzettadellevalli.it/valle-camonica/incidente-nella-galleria-di-edolo-code-liti-e-insu-531856",
+  "date": "2026-12-29T08:56:00Z",
+  "last_update": "2026-12-29T08:56:00Z",
+  "country": "Italy",
+  "tunnel": "Galleria Edolo",
+  "types": [
+   "crash"
+  ],
+  "lang": "it",
+  "sources": [
+   {
+    "title": "Accident in the Edolo tunnel: tailbacks, arguments and insults",
+    "title_original": "Incidente nella galleria di Edolo: code, liti e insulti",
+    "url": "https://www.gazzettadellevalli.it/valle-camonica/incidente-nella-galleria-di-edolo-code-liti-e-insu-531856",
+    "outlet": "gazzettadellevalli",
+    "lang": "it",
+    "published": "2026-12-29T08:56:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-29T19:34:28Z",
+  "ingested": "2026-12-29T19:34:28Z"
  },
  {
   "id": "e-473",
