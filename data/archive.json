@@ -984,6 +984,37 @@
   "ingested": "2026-12-28T10:33:44Z"
  },
  {
+  "id": "x-c204e7cd27662486",
+  "title": "Multiple collision on the A-357: several fire stations in Malaga intervene to rescue trapped people",
+  "summary": "The accident, with several vehicles involved, has forced the road towards Malaga to be closed, while rescue work is carried out...",
+  "url": "https://www.laopiniondemalaga.es/malaga/2026/12/29/colision-multiple-357-parques-bomberos-137892852.html",
+  "date": "2026-12-28T02:00:00Z",
+  "first_seen": "2026-12-28T23:47:30Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad",
+   "bomberos"
+  ],
+  "lang": "es",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Multiple collision on the A-357: several fire stations in Malaga intervene to rescue trapped people",
+    "url": "https://www.laopiniondemalaga.es/malaga/2026/12/29/colision-multiple-357-parques-bomberos-137892852.html",
+    "outlet": "La Opinión de Málaga",
+    "lang": "es",
+    "published": "2026-12-28T02:00:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T00:30:45Z"
+ },
+ {
   "id": "t-342",
   "title": "A car driven by a woman in her 80s was involved in a rear-end collision in the Sapporo-Otaru Expressway's Hariusu Tunnel, resulting in injuries to passengers aged between 30 and 90...",
   "title_original": "札樽道・張碓トンネルで80代女性運転の車が追突事故、30代〜90代の ...",
