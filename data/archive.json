@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-dcca2fc4239aa7c9",
+  "title": "Good Samaritan Pinned Between 2 Cars While Trying To Help Crash Victim In Central Islip: Police",
+  "summary": "Good Samaritan Pinned Between 2 Cars While Trying To Help Crash Victim In Central Islip: Police Patch",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR2dOWWhxVlI3ZHJoTzE1TDhjQ0p2aFV6NVkwcU9mSmp1WVBhYTRuOHI3NU45UFhGb3FZcDd3TFN2OC1XeXhvd2FRbkZrdU9wMnpfMFNPRXNrMlpFUXJ1Zko2RnlPM2dxeHBxeG5lYXMycG5nY2QwNm9jUVN6M2lrY1JOZm1aNmJieUdTNFM2S20tSUtJRHRmMGItYTF1eGlmYzA4TVFRSGVldmliNjROVGdlUktJY0FsZEHSAe8BQVVfeXFMTWZVcUVQbmxwTEo0eUF4ZzJTSDJMMVNITVM0UFBNWW4wU1poOFcxN0NUQ21Oc2E1eFdnRTV1Y2FaNm5UU2lhUk1BOGZZTnk0QnRzYWtKVmtNNjZzQ19EeGFuN2ZHeFBNZ1NLa24xdGZLUkdON2E1NEp1VWFkTS1FMTFUQWkxQlRBVzBteWtWcDAxUkxvSHVTLWlxeFhBZDRQVzZqVjh1c2gwN25GUHN1TFZHdEg5dG1CVXNuSi0tSEVfUkhucVlrXzJWdzQ3NFptQmxnbUVxeWNyTmNpeDJMYXJEOS1xTGZsdFE2YlkyYWs?oc=5",
+  "date": "2026-12-29T14:45:53Z",
+  "first_seen": "2026-12-29T15:54:52Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "pinned"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Good Samaritan Pinned Between 2 Cars While Trying To Help Crash Victim In Central Islip: Police",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR2dOWWhxVlI3ZHJoTzE1TDhjQ0p2aFV6NVkwcU9mSmp1WVBhYTRuOHI3NU45UFhGb3FZcDd3TFN2OC1XeXhvd2FRbkZrdU9wMnpfMFNPRXNrMlpFUXJ1Zko2RnlPM2dxeHBxeG5lYXMycG5nY2QwNm9jUVN6M2lrY1JOZm1aNmJieUdTNFM2S20tSUtJRHRmMGItYTF1eGlmYzA4TVFRSGVldmliNjROVGdlUktJY0FsZEHSAe8BQVVfeXFMTWZVcUVQbmxwTEo0eUF4ZzJTSDJMMVNITVM0UFBNWW4wU1poOFcxN0NUQ21Oc2E1eFdnRTV1Y2FaNm5UU2lhUk1BOGZZTnk0QnRzYWtKVmtNNjZzQ19EeGFuN2ZHeFBNZ1NLa24xdGZLUkdON2E1NEp1VWFkTS1FMTFUQWkxQlRBVzBteWtWcDAxUkxvSHVTLWlxeFhBZDRQVzZqVjh1c2gwN25GUHN1TFZHdEg5dG1CVXNuSi0tSEVfUkhucVlrXzJWdzQ3NFptQmxnbUVxeWNyTmNpeDJMYXJEOS1xTGZsdFE2YlkyYWs?oc=5",
+    "outlet": "Patch",
+    "lang": "en",
+    "published": "2026-12-29T14:45:53Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T16:30:09Z"
+ },
+ {
   "id": "x-9fa046fc04e1ef43",
   "title": "Drivers freed from cars in multi-vehicle crash on Boxing Day",
   "summary": "Drivers freed from cars in multi-vehicle crash on Boxing Day Dorset Echo",
@@ -307,6 +337,62 @@
   "ingested": "2026-12-29T14:29:42Z"
  },
  {
+  "id": "t-365",
+  "title": "Serious accident on the B304 near the Ettendorf Tunnel – likely several people injured and road completely closed",
+  "title_original": "Schwerer Unfall auf der B304 beim Ettendorfer Tunnel – Wohl mehrere Verletzte und Vollsperrung",
+  "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-schwerer-unfall-auf-der-b304-beim-ettendorfer-tunnel-wohl-mehrere-verletzte-und-vollsperrung-_arid,1033943.html",
+  "date": "2026-12-29T07:55:00Z",
+  "last_update": "2026-12-29T07:55:00Z",
+  "country": "Germany",
+  "tunnel": "Ettendorf Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Serious accident on the B304 near the Ettendorf Tunnel – likely several people injured and road completely closed",
+    "title_original": "Schwerer Unfall auf der B304 beim Ettendorfer Tunnel – Wohl mehrere Verletzte und Vollsperrung",
+    "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-schwerer-unfall-auf-der-b304-beim-ettendorfer-tunnel-wohl-mehrere-verletzte-und-vollsperrung-_arid,1033943.html",
+    "outlet": "Traunsteiner Tagblatt",
+    "lang": "de",
+    "published": "2026-12-29T07:55:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-29T16:30:09Z",
+  "ingested": "2026-12-29T16:30:09Z"
+ },
+ {
+  "id": "t-364",
+  "title": "Fake accident, real assault: a suspect neutralized after a series of robberies in the middle of the night at the Soumbédioune tunnel",
+  "title_original": "Faux accident, vraie agression : un suspect neutralisé après une série de vols en pleine nuit au tunnel de Soumbédioune",
+  "url": "https://www.pressafrik.com/Faux-accident-vraie-agression-un-suspect-neutralise-apres-une-serie-de-vols-en-pleine-nuit-au-tunnel-de-Soumbedioune_a316861.html",
+  "date": "2026-12-29T07:17:00Z",
+  "last_update": "2026-12-29T07:17:00Z",
+  "country": "Switzerland",
+  "tunnel": "Tunnel Soumbédioune",
+  "types": [
+   "crash"
+  ],
+  "lang": "fr",
+  "sources": [
+   {
+    "title": "Fake accident, real assault: a suspect neutralized after a series of robberies in the middle of the night at the Soumbédioune tunnel",
+    "title_original": "Faux accident, vraie agression : un suspect neutralisé après une série de vols en pleine nuit au tunnel de Soumbédioune",
+    "url": "https://www.pressafrik.com/Faux-accident-vraie-agression-un-suspect-neutralise-apres-une-serie-de-vols-en-pleine-nuit-au-tunnel-de-Soumbedioune_a316861.html",
+    "outlet": "PRESSAFRIK.COM",
+    "lang": "fr",
+    "published": "2026-12-29T07:17:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-29T16:30:09Z",
+  "ingested": "2026-12-29T16:30:09Z"
+ },
+ {
   "id": "x-72debe68df8d094e",
   "title": "Car crashes into tree: two people are trapped",
   "summary": "Car crashes into tree: two people trapped MOPO",
@@ -335,6 +421,33 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-29T09:34:47Z"
+ },
+ {
+  "id": "t-367",
+  "title": "Volunteer firefighter told passengers to walk toward the flames inside a burning railway tunnel - how his advice saved 12 people in 2000",
+  "url": "https://www.msn.com/en-us/news/other/volunteer-firefighter-told-passengers-to-walk-toward-the-flames-inside-a-burning-railway-tunnel-how-his-advice-saved-12-people-in-2000/vi-AA2kytU4",
+  "date": "2026-12-29T06:14:34Z",
+  "last_update": "2026-12-29T06:14:34Z",
+  "country": "Austria",
+  "types": [
+   "fire",
+   "rail"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Volunteer firefighter told passengers to walk toward the flames inside a burning railway tunnel - how his advice saved 12 people in 2000",
+    "title_original": "Volunteer firefighter told passengers to walk toward the flames inside a burning railway tunnel - how his advice saved 12 people in 2000",
+    "url": "https://www.msn.com/en-us/news/other/volunteer-firefighter-told-passengers-to-walk-toward-the-flames-inside-a-burning-railway-tunnel-how-his-advice-saved-12-people-in-2000/vi-AA2kytU4",
+    "outlet": "Dark Records on MSN",
+    "lang": "en",
+    "published": "2026-12-29T06:14:34Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-29T16:30:09Z",
+  "ingested": "2026-12-29T16:30:09Z"
  },
  {
   "id": "x-b7b04466b0a138ac",
@@ -674,6 +787,35 @@
   "ingested": "2026-12-29T09:34:47Z"
  },
  {
+  "id": "t-363",
+  "title": "The Huli District Fire and Rescue Bureau Joins Forces with Multiple Departments for a Comprehensive Tunnel Fire Rescue Drill",
+  "title_original": "湖里区消防救援局联合多部门开展隧道火灾综合救援实战演练",
+  "url": "https://www.sohu.com/a/1121561598_121106994",
+  "date": "2026-12-28T21:03:00Z",
+  "last_update": "2026-12-28T21:03:00Z",
+  "country": "Taiwan",
+  "tunnel": "Comprehensive Tunnel",
+  "types": [
+   "fire",
+   "drill"
+  ],
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "The Huli District Fire and Rescue Bureau Joins Forces with Multiple Departments for a Comprehensive Tunnel Fire Rescue Drill",
+    "title_original": "湖里区消防救援局联合多部门开展隧道火灾综合救援实战演练",
+    "url": "https://www.sohu.com/a/1121561598_121106994",
+    "outlet": "搜狐",
+    "lang": "zh",
+    "published": "2026-12-28T21:03:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-29T16:30:09Z",
+  "ingested": "2026-12-29T16:30:09Z"
+ },
+ {
   "id": "t-358",
   "title": "Three Measures to Enhance Tunnel Emergency Response Capabilities on Xuzhou Highways",
   "title_original": "徐州公路三项措施提升隧道应急能力",
@@ -787,6 +929,34 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-29T02:57:26Z",
   "ingested": "2026-12-29T02:57:26Z"
+ },
+ {
+  "id": "t-362",
+  "title": "Collision in the Mont-Terri Tunnel with No Injuries",
+  "title_original": "Collision sans blessé dans le tunnel du Mont-Terri",
+  "url": "https://www.rfj.ch/rfj/Actualite/Region/20261229-Collision-sans-blesse-dans-le-tunnel-du-Mont-Terri.html",
+  "date": "2026-12-28T18:23:00Z",
+  "last_update": "2026-12-28T18:23:00Z",
+  "country": "France",
+  "tunnel": "Mont-Terri Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "fr",
+  "sources": [
+   {
+    "title": "Collision in the Mont-Terri Tunnel with No Injuries",
+    "title_original": "Collision sans blessé dans le tunnel du Mont-Terri",
+    "url": "https://www.rfj.ch/rfj/Actualite/Region/20261229-Collision-sans-blesse-dans-le-tunnel-du-Mont-Terri.html",
+    "outlet": "RFJ",
+    "lang": "fr",
+    "published": "2026-12-28T18:23:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-29T16:30:09Z",
+  "ingested": "2026-12-29T16:30:09Z"
  },
  {
   "id": "x-95de47b61659eead",
@@ -2936,6 +3106,33 @@
   "first_seen": "2026-12-27T22:15:18Z",
   "ingested": "2026-12-27T22:15:18Z",
   "dead": 2
+ },
+ {
+  "id": "t-366",
+  "title": "Advertising leaflets and cardboard boxes set on fire in a small tunnel in Den Dungen",
+  "title_original": "Reclamefolders en kartonnen dozen in brand gestoken in tunneltje in Den Dungen",
+  "url": "https://www.bd.nl/sint-michielsgestel/reclamefolders-en-kartonnen-dozen-in-brand-gestoken-in-tunneltje-in-den-dungen~ad6ae010/",
+  "date": "2026-12-27T13:26:00Z",
+  "last_update": "2026-12-27T13:26:00Z",
+  "country": "Netherlands",
+  "types": [
+   "fire"
+  ],
+  "lang": "nl",
+  "sources": [
+   {
+    "title": "Advertising leaflets and cardboard boxes set on fire in a small tunnel in Den Dungen",
+    "title_original": "Reclamefolders en kartonnen dozen in brand gestoken in tunneltje in Den Dungen",
+    "url": "https://www.bd.nl/sint-michielsgestel/reclamefolders-en-kartonnen-dozen-in-brand-gestoken-in-tunneltje-in-den-dungen~ad6ae010/",
+    "outlet": "Brabants Dagblad",
+    "lang": "nl",
+    "published": "2026-12-27T13:26:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-29T16:30:09Z",
+  "ingested": "2026-12-29T16:30:09Z"
  },
  {
   "id": "x-8ce69b9dff79718f",
