@@ -29,6 +29,36 @@
   "ingested": "2026-12-29T19:34:28Z"
  },
  {
+  "id": "x-9530520592a59ff2",
+  "title": "Roccasparvera, car ends up in the canal near the power station: driver pulled from the wreckage",
+  "summary": "Roccasparvera, car ends up in the canal near the power station: driver pulled out of the TargatoCN sheet metal",
+  "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPWFdzMGszMy1fTnVtMGxvYkFtT2h4MUZuVnYyanIwbjUxTVdzQWhuUmFhY2pXUGtrbVU1V1hkX1RESFZUenhLNFRuTTJET3RnSXdpeFY2MHhSRXhVOXdmLXhXZU82QUZuUHNFVWNtZGxWSm4xLWIxU2R3cWRQN0F1QXBrd3FSUTh0ajN1aDlpMndRbngxWmNqUElRWjJfQ2MyNlZXOTF3aHl2bi00SS1Gd3VOTkpOTmV2T24yRW1NSUlEZll0WEp1am1oX2dsQ0pZZVJWcnc0MkF5VlMtSDQ1UHhneGtleWk4eW1IWlVCTVdOeV9NSlhkTzNrb2htd3ZFa29vZFRMZEFFNExLVm5r0gGCAkFVX3lxTE5oRGMyTlpXVXNMZlctWDZpblBwS1doaWZjU1J3TGdBU3EtQUZJWllnRVFpSnAyY2dnTjNGejdMVURGLWtVYVNYbE9wdm5lRm8zaEpTS1FmYmR3NEZ2UzFpWFBFcERtbjVJbjRaUTZ6OEdxUGNkTi13cVI0T3dQVmM1Tk9HNHd5amMzaU1kVXNrdUFtNTB3UW5CY18xRndwMDNkdFdITDJGYjQ3b0xWN3B5MXJyRmZGamRqTXdVbkllR3BtUmk3b0JhMEtIUy1YYXAxbG15TUhIVlA3dENBb05WLVdrcjUzaTVBOXh5c0EzRlNHcnNIby1vWDdTTnZVUTNHQQ?oc=5",
+  "date": "2026-12-29T17:26:00Z",
+  "first_seen": "2026-12-29T19:56:09Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "estratt"
+  ],
+  "lang": "it",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Roccasparvera, car ends up in the canal near the power station: driver pulled from the wreckage",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPWFdzMGszMy1fTnVtMGxvYkFtT2h4MUZuVnYyanIwbjUxTVdzQWhuUmFhY2pXUGtrbVU1V1hkX1RESFZUenhLNFRuTTJET3RnSXdpeFY2MHhSRXhVOXdmLXhXZU82QUZuUHNFVWNtZGxWSm4xLWIxU2R3cWRQN0F1QXBrd3FSUTh0ajN1aDlpMndRbngxWmNqUElRWjJfQ2MyNlZXOTF3aHl2bi00SS1Gd3VOTkpOTmV2T24yRW1NSUlEZll0WEp1am1oX2dsQ0pZZVJWcnc0MkF5VlMtSDQ1UHhneGtleWk4eW1IWlVCTVdOeV9NSlhkTzNrb2htd3ZFa29vZFRMZEFFNExLVm5r0gGCAkFVX3lxTE5oRGMyTlpXVXNMZlctWDZpblBwS1doaWZjU1J3TGdBU3EtQUZJWllnRVFpSnAyY2dnTjNGejdMVURGLWtVYVNYbE9wdm5lRm8zaEpTS1FmYmR3NEZ2UzFpWFBFcERtbjVJbjRaUTZ6OEdxUGNkTi13cVI0T3dQVmM1Tk9HNHd5amMzaU1kVXNrdUFtNTB3UW5CY18xRndwMDNkdFdITDJGYjQ3b0xWN3B5MXJyRmZGamRqTXdVbkllR3BtUmk3b0JhMEtIUy1YYXAxbG15TUhIVlA3dENBb05WLVdrcjUzaTVBOXh5c0EzRlNHcnNIby1vWDdTTnZVUTNHQQ?oc=5",
+    "outlet": "TargatoCN",
+    "lang": "it",
+    "published": "2026-12-29T17:26:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-29T20:27:47Z"
+ },
+ {
   "id": "x-65fffffb5c85aee6",
   "title": "One person extricated following crash outside Midland city limits",
   "summary": "One person extricated following crash outside Midland city limits Yourbasin",
