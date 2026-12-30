@@ -1103,6 +1103,42 @@
   "ingested": "2026-12-29T19:34:28Z"
  },
  {
+  "id": "t-374",
+  "title": "Three cars crash at Arnanipa Tunnel",
+  "title_original": "Tre bilar krasja ved Arnanipatunnelen",
+  "url": "https://www.bygdanytt.no/nyheiter/n/0v417g/trafikkulykke-i-arnanipatunnelen",
+  "date": "2026-12-29T09:50:00Z",
+  "last_update": "2026-12-29T10:51:00Z",
+  "country": "Norway",
+  "tunnel": "Arnanipa Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "no",
+  "sources": [
+   {
+    "title": "Three cars crash at Arnanipa Tunnel",
+    "title_original": "Tre bilar krasja ved Arnanipatunnelen",
+    "url": "https://www.bygdanytt.no/nyheiter/n/0v417g/trafikkulykke-i-arnanipatunnelen",
+    "outlet": "bygdanytt",
+    "lang": "no",
+    "published": "2026-12-29T09:50:00Z"
+   },
+   {
+    "title": "Three cars in traffic accident at Arnanipa Tunnel",
+    "title_original": "Tre biler i trafikkulykke ved Arnanipatunnelen",
+    "url": "https://www.ba.no/politiet-tre-biler-har-krasjet-i-arnanipatunnelen/s/80-8-171582",
+    "outlet": "Bergensavisen",
+    "lang": "no",
+    "published": "2026-12-29T10:51:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-30T04:38:27Z",
+  "ingested": "2026-12-30T04:38:27Z"
+ },
+ {
   "id": "x-889cc4734f0c416c",
   "title": "Person trapped after three vehicles crash in Yorkshire town",
   "summary": "Person trapped after three vehicles crash in Yorkshire town The York Press",
@@ -1832,6 +1868,34 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-29T13:44:20Z",
   "ingested": "2026-12-29T13:44:20Z"
+ },
+ {
+  "id": "t-373",
+  "title": "Car drove off the road on E39 at Auglendstunnelen - driver to SUS",
+  "title_original": "Bil køyrde ut av vegen på E39 ved Auglendstunnelen – førar til SUS",
+  "url": "https://www.rastavanger.no/bil-koyrde-ut-av-vegen-pa-e39-ved-auglendstunnelen-forar-til-sus/s/80-165-109510",
+  "date": "2026-12-29T00:13:00Z",
+  "last_update": "2026-12-29T00:13:00Z",
+  "country": "Norway",
+  "tunnel": "Auglendstunnelen",
+  "types": [
+   "crash"
+  ],
+  "lang": "no",
+  "sources": [
+   {
+    "title": "Car drove off the road on E39 at Auglendstunnelen - driver to SUS",
+    "title_original": "Bil køyrde ut av vegen på E39 ved Auglendstunnelen – førar til SUS",
+    "url": "https://www.rastavanger.no/bil-koyrde-ut-av-vegen-pa-e39-ved-auglendstunnelen-forar-til-sus/s/80-165-109510",
+    "outlet": "rastavanger",
+    "lang": "no",
+    "published": "2026-12-29T00:13:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-30T04:38:27Z",
+  "ingested": "2026-12-30T04:38:27Z"
  },
  {
   "id": "x-a732bff886e59705",
@@ -7341,7 +7405,7 @@
   "title": "26 dead, 10 injured in China highway tunnel fire",
   "url": "https://operativmm.az/en/post/26-dead-10-injured-in-china-highway-tunnel-fire/94339",
   "date": "2026-12-26T01:37:00Z",
-  "last_update": "2026-12-28T13:41:00Z",
+  "last_update": "2026-12-29T11:42:00Z",
   "country": "China",
   "tunnel": "Tsiken Tunnel",
   "types": [
@@ -7384,6 +7448,14 @@
     "outlet": "搜狐",
     "lang": "zh",
     "published": "2026-12-28T13:41:00Z"
+   },
+   {
+    "title": "Tunnel fire kills 26 people. How should tunnel safety be managed?",
+    "title_original": "隧道火灾致 26 人死亡 隧道安全管控怎么做",
+    "url": "https://www.sohu.com/a/1121701909_122855623",
+    "outlet": "搜狐",
+    "lang": "zh",
+    "published": "2026-12-29T11:42:00Z"
    }
   ],
   "feed": "tunnel",
@@ -39551,7 +39623,7 @@
   "title_original": "隧道火灾联合应急演练",
   "url": "https://www.sohu.com/a/1114989283_122475294",
   "date": "2026-12-14T13:15:00Z",
-  "last_update": "2026-12-29T04:39:26Z",
+  "last_update": "2026-12-29T12:23:00Z",
   "country": "Taiwan",
   "tunnel": "Fenghuangling Tunnel",
   "types": [
@@ -39786,6 +39858,14 @@
     "outlet": "南方都市报 on MSN",
     "lang": "zh",
     "published": "2026-12-29T04:39:26Z"
+   },
+   {
+    "title": "Training Elite Forces Through Practical Drills, Building a Defense Line Through Collaboration – Fangshan Highway Branch Organizes Emergency Drill for Tunnel Fire Incidents...",
+    "title_original": "实战砺精兵 联动筑防线——房山公路分局组织隧道火灾事故应急演练 ...",
+    "url": "https://news.qq.com/rain/a/20261230A07KSW00",
+    "outlet": "腾讯网",
+    "lang": "zh",
+    "published": "2026-12-29T12:23:00Z"
    }
   ],
   "feed": "tunnel",
