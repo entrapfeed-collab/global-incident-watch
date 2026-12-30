@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-9e525e498506f82c",
+  "title": "Bestuurder bekneld na botsing tussen vrachtwagen en auto",
+  "summary": "Bestuurder bekneld na botsing tussen vrachtwagen en auto 112Brabant",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0dhTUFSOVZNTS1wZHJ6LUJScmktcUJDSE1DQzBiU285cmtQdVVjMlo5WmRKTmthQm9wdV8yWm0zUWFrdkNoYXVKTjREVGZWWFljc3pTTEFBMmFJNVBKOUI4SHh0NU5fOVN6Z3R0M0tvdVR4NGhNTm5tV1IxdkdIRHp2Vkd4N0c4VmpaenR6QTlocExtZWdLTEVJdWQ?oc=5",
+  "date": "2026-12-30T12:57:03Z",
+  "first_seen": "2026-12-30T14:04:49Z",
+  "country": "Netherlands",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "score": 10,
+  "sources": [
+   {
+    "title": "Bestuurder bekneld na botsing tussen vrachtwagen en auto",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0dhTUFSOVZNTS1wZHJ6LUJScmktcUJDSE1DQzBiU285cmtQdVVjMlo5WmRKTmthQm9wdV8yWm0zUWFrdkNoYXVKTjREVGZWWFljc3pTTEFBMmFJNVBKOUI4SHh0NU5fOVN6Z3R0M0tvdVR4NGhNTm5tV1IxdkdIRHp2Vkd4N0c4VmpaenR6QTlocExtZWdLTEVJdWQ?oc=5",
+    "outlet": "112Brabant",
+    "lang": null,
+    "published": "2026-12-30T12:57:03Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T14:34:30Z"
+ },
+ {
   "id": "e-498",
   "title": "Nach einem Unfall auf der A2 bei Bellinzona am 10. Mai 2018 konnte ein Ersthelfer die Türen des brennenden Tesla Model S nicht öffnen. Der 48-jährige Fahrer kam ums Leben. (Archivbild)",
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOVJMbm5Eekk4bTBkYUtmUUpwTmk4YVlySlA2eHc4NTA0NzhsVzhrTFNrS1FfQnVuc2xsUXZXOHExWmpuRXQ4YUgwX1pVaG01RG5ZTHpCSWdZZFNsSUYxbkFBdVJLQmltU2I4cnFha3ZqOFlmei1WOUNEem5mNWJGT1ZKSXVabTJEMTdsNEc1MDlmenF5Q1hTVkxwenAwYW04enRfbE5R?oc=5",
@@ -400,6 +430,37 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-30T07:52:08Z",
   "ingested": "2026-12-30T07:52:08Z"
+ },
+ {
+  "id": "x-c50816ab72c196a4",
+  "title": "Rimane incastrato in un tombino mentre tenta di recuperare le chiavi di casa: i pompieri gli salvano il braccio",
+  "summary": "Verona, insolito intervento dei vigili del fuoco che hanno liberato l'uomo dal pozzetto e in ospedale hanno segato il pezzo rimasto attaccato al braccio ...",
+  "url": "https://corrieredelveneto.corriere.it/notizie/verona/cronaca/26_dicembre_30/rimane-incastrato-in-un-tombino-mentre-tenta-di-recuperare-le-chiavi-di-casa-i-pompieri-gli-salvano-il-braccio-c1cfe333-423c-4529-98bd-6cc1ee12exlk.shtml",
+  "date": "2026-12-30T05:10:00Z",
+  "first_seen": "2026-12-30T14:04:52Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "image": "https://dimages2.corriereobjects.it/files/og_thumbnail/uploads/2026/12/30/6b34ff6cdeb1d.png",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Rimane incastrato in un tombino mentre tenta di recuperare le chiavi di casa: i pompieri gli salvano il braccio",
+    "url": "https://corrieredelveneto.corriere.it/notizie/verona/cronaca/26_dicembre_30/rimane-incastrato-in-un-tombino-mentre-tenta-di-recuperare-le-chiavi-di-casa-i-pompieri-gli-salvano-il-braccio-c1cfe333-423c-4529-98bd-6cc1ee12exlk.shtml",
+    "outlet": "Corriere della sera",
+    "lang": null,
+    "published": "2026-12-30T05:10:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T14:34:30Z"
  },
  {
   "id": "e-501",
