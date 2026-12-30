@@ -761,6 +761,36 @@
   "ingested": "2026-12-29T19:34:28Z"
  },
  {
+  "id": "x-7ee2ebbd24e8af54",
+  "title": "Elderly man gets stuck in wreckage after car runs signal and crashes into bus in São José dos Campos",
+  "summary": "Elderly man gets stuck in wreckage after car runs signal and crashes into bus in São José dos Campos G1",
+  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSnVFYnk3MHRHZVdmT1lEaWhKakh5dWZlQ2dMRnVUZnZtWjdYMldfdlpqSmp4aHRaVDFMZkdDeTJpSzlGLVoyZUFoODQyalI1ZmktSXE0ZnVqbzFRbTJlQXlReTVkZ0ZmMnhMb0xCUmdodHRnanNUUV9TajRrQlVWcVgyTTBud2NLaEpYTVdpZDhEcV9Td2pwMk5wSjBERUxGOFRLZmV5MUtLb2dQMXZlU2xvX0JGcUpBczB0S1VPcTFXcUtib0xmX2NTUDRmTGJKZlcyeVhpWHEweFoyei1EendDdHE1UE91MkJueVFmbkI3Qk1ma1Z6Tktud9IBigJBVV95cUxPSS1RRXdra0QyenYweldYRms4NjZEMUZ6VFdSa0Ffbm9Tc1lVS0Q1Um8xOUFpYlB0b3owZE1UUC1ZRXpQc2ZORDl2aThRQXh2R0dKcXNZS3gxY1ZVc2w2TUl1cElNS2FVOGRRbEswb3NTaFRZOS1UVlhwcjY4NktTQ3FVNXBFbHphbTV0blpRSWU1WDFOWHQ5Tmc3SHVsTWJWbzZsem1RUHVvMWhpbmdsSFUtZjE4V0FHbnVQOWN2NzZINlZ4bjFnbFBrb21xcGNaS0xGY3RvWVJaMWtNWHUwSDF6eG9rTGRPSWFUQWVMR0pkTXcxY0piS3FMSE15SnJLblZMQTlzY1YwQQ?oc=5",
+  "date": "2026-12-29T13:15:28Z",
+  "first_seen": "2026-12-30T05:01:01Z",
+  "country": "Brazil",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "preso às ferragens"
+  ],
+  "lang": "pt",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Elderly man gets stuck in wreckage after car runs signal and crashes into bus in São José dos Campos",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSnVFYnk3MHRHZVdmT1lEaWhKakh5dWZlQ2dMRnVUZnZtWjdYMldfdlpqSmp4aHRaVDFMZkdDeTJpSzlGLVoyZUFoODQyalI1ZmktSXE0ZnVqbzFRbTJlQXlReTVkZ0ZmMnhMb0xCUmdodHRnanNUUV9TajRrQlVWcVgyTTBud2NLaEpYTVdpZDhEcV9Td2pwMk5wSjBERUxGOFRLZmV5MUtLb2dQMXZlU2xvX0JGcUpBczB0S1VPcTFXcUtib0xmX2NTUDRmTGJKZlcyeVhpWHEweFoyei1EendDdHE1UE91MkJueVFmbkI3Qk1ma1Z6Tktud9IBigJBVV95cUxPSS1RRXdra0QyenYweldYRms4NjZEMUZ6VFdSa0Ffbm9Tc1lVS0Q1Um8xOUFpYlB0b3owZE1UUC1ZRXpQc2ZORDl2aThRQXh2R0dKcXNZS3gxY1ZVc2w2TUl1cElNS2FVOGRRbEswb3NTaFRZOS1UVlhwcjY4NktTQ3FVNXBFbHphbTV0blpRSWU1WDFOWHQ5Tmc3SHVsTWJWbzZsem1RUHVvMWhpbmdsSFUtZjE4V0FHbnVQOWN2NzZINlZ4bjFnbFBrb21xcGNaS0xGY3RvWVJaMWtNWHUwSDF6eG9rTGRPSWFUQWVMR0pkTXcxY0piS3FMSE15SnJLblZMQTlzY1YwQQ?oc=5",
+    "outlet": "G1",
+    "lang": "pt",
+    "published": "2026-12-29T13:15:28Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T05:37:08Z"
+ },
+ {
   "id": "x-88e7354fb601ab23",
   "title": "SH35: Person trapped after serious crash between Ōpōtiki and Gisborne",
   "summary": "One person has been critically injured and two others have been seriously injured in a two-vehicle crash on the East Coast. Firefighters are working to free a person trapped in a vehicle after the ...",
