@@ -118,6 +118,38 @@
   "ingested": "2026-12-29T19:34:28Z"
  },
  {
+  "id": "x-5e650d871f949fe3",
+  "title": "Occupant Trapped After Car Slams Into Utility Pole on Bowie's Annapolis Road",
+  "summary": "A vehicle crashed into a utility pole in Bowie early Tuesday morning, leaving an occupant trapped inside until they were extricated. The crash happened along Annapolis Road in Prince George's County, ...",
+  "url": "https://hoodline.com/2026/12/occupant-trapped-after-car-slams-into-utility-pole-on-bowie-s-annapolis-road/",
+  "date": "2026-12-29T14:54:00Z",
+  "first_seen": "2026-12-29T23:42:57Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "trapped"
+  ],
+  "image": "https://img.hoodline.com/2026/12/driver-trapped-after-car-slams-into-utility-pole-on-bowie-s-annapolis-road.webp",
+  "lang": "en",
+  "score": 11,
+  "sources": [
+   {
+    "title": "Occupant Trapped After Car Slams Into Utility Pole on Bowie's Annapolis Road",
+    "url": "https://hoodline.com/2026/12/occupant-trapped-after-car-slams-into-utility-pole-on-bowie-s-annapolis-road/",
+    "outlet": "Hoodline",
+    "lang": "en",
+    "published": "2026-12-29T14:54:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T00:16:19Z"
+ },
+ {
   "id": "x-dcca2fc4239aa7c9",
   "title": "Good Samaritan Pinned Between 2 Cars While Trying To Help Crash Victim In Central Islip: Police",
   "summary": "Good Samaritan Pinned Between 2 Cars While Trying To Help Crash Victim In Central Islip: Police Patch",
@@ -468,6 +500,38 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-29T22:16:16Z"
+ },
+ {
+  "id": "x-e710f00d93011563",
+  "title": "Three injured after serious crash on SH35",
+  "summary": "One person has been critically injured and two others have been seriously injured in a two-vehicle crash on the East Coast. Firefighters are working to free a person trapped in a vehicle after the ...",
+  "url": "https://www.sunlive.co.nz/news/388525-person-trapped-after-serious-crash-on-sh35.html",
+  "date": "2026-12-29T11:56:00Z",
+  "first_seen": "2026-12-29T23:43:05Z",
+  "country": "New Zealand",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "image": "https://cdn.sunlive.co.nz/images/sunlive/301226seriouscrash1.jpg",
+  "lang": "en",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Three injured after serious crash on SH35",
+    "url": "https://www.sunlive.co.nz/news/388525-person-trapped-after-serious-crash-on-sh35.html",
+    "outlet": "SunLive",
+    "lang": "en",
+    "published": "2026-12-29T11:56:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T00:16:19Z"
  },
  {
   "id": "x-842d4c33823f2d2d",
