@@ -177,6 +177,38 @@
   "ingested": "2026-12-30T07:52:08Z"
  },
  {
+  "id": "x-f1b854b80c964dc3",
+  "title": "Woman (19) had to be freed with rescue scissors",
+  "summary": "Violent collision on the L203 in Kirchberg in Tyrol: A 19-year-old car driver was trapped in her vehicle and had to be freed by the fire department. Also a passenger in the second wa...",
+  "url": "https://www.msn.com/de-at/nachrichten/other/frau-19-musste-mit-bergeschere-befreit-werden/ar-AA2kBlQz",
+  "date": "2026-12-30T02:26:58Z",
+  "first_seen": "2026-12-30T10:52:07Z",
+  "country": "Austria",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 11,
+  "sources": [
+   {
+    "title": "Woman (19) had to be freed with rescue scissors",
+    "url": "https://www.msn.com/de-at/nachrichten/other/frau-19-musste-mit-bergeschere-befreit-werden/ar-AA2kBlQz",
+    "outlet": "Kronen Zeitung on MSN",
+    "lang": "de",
+    "published": "2026-12-30T02:26:58Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T11:25:09Z"
+ },
+ {
   "id": "x-6d18f28508444359",
   "title": "Accident on the road to La Mongie: a car ends up on the roof, access to the station cut off",
   "summary": "An accident involving two cars occurred on the D918 this Wednesday, December 30, near Gripp, between Bagnères-de-Bigorre and La Mongie. Firefighters are mobilized to extricate a p...",
