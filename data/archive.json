@@ -30,6 +30,208 @@
   "ingested": "2026-12-30T18:20:21Z"
  },
  {
+  "id": "e-509",
+  "title": "TS·소비자원·서울소방, 전기차 휴대용 충전기 멀티탭 화재 위험",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCenJrQ0tFd204aVVyZ2ZhNjN4YXYzb1Z0VjNKU1MtQzZKcTZoTE10ZXRqYVA0UVpqd1A4SDEyM2tyWmpmak9TcGl5TlQ2VVR4VnNCcDI3WDFiSzJKcnJNSDJsWnpicmxfV2E4WQ?oc=5",
+  "date": "2026-12-30T17:00:00Z",
+  "last_update": "2026-12-30T17:00:00Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "fire while charging"
+  ],
+  "primary_type": "fire while charging",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "TS·소비자원·서울소방, 전기차 휴대용 충전기 멀티탭 화재 위험",
+    "title_original": "TS·소비자원·서울소방, 전기차 휴대용 충전기 멀티탭 화재 위험",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCenJrQ0tFd204aVVyZ2ZhNjN4YXYzb1Z0VjNKU1MtQzZKcTZoTE10ZXRqYVA0UVpqd1A4SDEyM2tyWmpmak9TcGl5TlQ2VVR4VnNCcDI3WDFiSzJKcnJNSDJsWnpicmxfV2E4WQ?oc=5",
+    "outlet": "교통뉴스",
+    "lang": "ko",
+    "published": "2026-12-30T17:00:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-30T19:34:56Z",
+  "ingested": "2026-12-30T19:34:56Z"
+ },
+ {
+  "id": "e-508",
+  "title": "特斯拉開到分隔島上！自強隧道前驚傳自撞事故 疑閃躲急煞前車釀禍",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TMnhRZnBCQnVHQUEwd29EWENEMjlFQnVtcmlmRk5WWl96aDJjWjZnRlNaX2x6ZlRXTnZjUk15RnNpZ1NHei1NRGZfODJvWEhsai1iOHZ3U0Q3c09zRVhLXzdpdVkzNHZsYWgybkVicmppMHFzLW5KMm5YRFhIaHM?oc=5",
+  "date": "2026-12-30T16:01:00Z",
+  "last_update": "2026-12-30T16:01:00Z",
+  "country": "Taiwan",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "特斯拉開到分隔島上！自強隧道前驚傳自撞事故 疑閃躲急煞前車釀禍",
+    "title_original": "特斯拉開到分隔島上！自強隧道前驚傳自撞事故 疑閃躲急煞前車釀禍",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TMnhRZnBCQnVHQUEwd29EWENEMjlFQnVtcmlmRk5WWl96aDJjWjZnRlNaX2x6ZlRXTnZjUk15RnNpZ1NHei1NRGZfODJvWEhsai1iOHZ3U0Q3c09zRVhLXzdpdVkzNHZsYWgybkVicmppMHFzLW5KMm5YRFhIaHM?oc=5",
+    "outlet": "壹蘋新聞網",
+    "lang": "zh",
+    "published": "2026-12-30T16:01:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-30T19:34:56Z",
+  "ingested": "2026-12-30T19:34:56Z"
+ },
+ {
+  "id": "e-507",
+  "title": "特斯拉門把手或令乘客受困 當局擴大調查",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNkR6YUJwOUg2UVhKVXkyZGp5SEUyM2JIdTNIYWROVTI1MV9kcFJXYUhRMWZ3MTlEelk4YThoclk0a0VaUVBxT3VlaGx6Z1BIa215bnZLUFItYnNKZkdxaHd6aWpHMHE0ajk4TV9BUW1Sdjd3Q2otTDBGclJWZy1qYlVyajlCdw?oc=5",
+  "date": "2026-12-30T15:00:00Z",
+  "last_update": "2026-12-30T15:00:00Z",
+  "country": "Taiwan",
+  "category": "passenger EV",
+  "types": [
+   "entrapment/extrication",
+   "crash (no fire reported)"
+  ],
+  "primary_type": "entrapment/extrication",
+  "vehicle": "Tesla",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "特斯拉門把手或令乘客受困 當局擴大調查",
+    "title_original": "特斯拉門把手或令乘客受困 當局擴大調查",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNkR6YUJwOUg2UVhKVXkyZGp5SEUyM2JIdTNIYWROVTI1MV9kcFJXYUhRMWZ3MTlEelk4YThoclk0a0VaUVBxT3VlaGx6Z1BIa215bnZLUFItYnNKZkdxaHd6aWpHMHE0ajk4TV9BUW1Sdjd3Q2otTDBGclJWZy1qYlVyajlCdw?oc=5",
+    "outlet": "Singtaousa",
+    "lang": "zh",
+    "published": "2026-12-30T15:00:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-30T19:34:56Z",
+  "ingested": "2026-12-30T19:34:56Z"
+ },
+ {
+  "id": "e-506",
+  "title": "BGH: Tesla-Fahrer bekommt nach Unfall kein Extrageld für teureres Modell",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYWRrN0tzV3hmcVFEMFVMeVhyYXRDNUtqTXY1WnFZNEVndTl5aVdXRGRiTm1yUWwwOEYxUzEyZXdQSWRsVmI4THYtY2tFN1ZLNy1udWlUT1lIMjBxbGQtQjVnU2RRa21wOXRWUTRXdmxoMlJnaGE1T201bmpiZEFSZS1PNk1La3Bpd3huTGVtdUF1TjJVMVRpZGxiTTQtcnBVVU02bnJmMlBwTWZENVppUnllWTRTeUtPY2dCUFQtQTBZXzVWRmw1R0JuOXFDZHZiRzU1NlVTSk9QcTloeXZ4di1OeERkaFRZRmc?oc=5",
+  "date": "2026-12-30T14:52:00Z",
+  "last_update": "2026-12-30T14:52:00Z",
+  "country": "Germany",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "de",
+  "sources": [
+   {
+    "title": "BGH: Tesla-Fahrer bekommt nach Unfall kein Extrageld für teureres Modell",
+    "title_original": "BGH: Tesla-Fahrer bekommt nach Unfall kein Extrageld für teureres Modell",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYWRrN0tzV3hmcVFEMFVMeVhyYXRDNUtqTXY1WnFZNEVndTl5aVdXRGRiTm1yUWwwOEYxUzEyZXdQSWRsVmI4THYtY2tFN1ZLNy1udWlUT1lIMjBxbGQtQjVnU2RRa21wOXRWUTRXdmxoMlJnaGE1T201bmpiZEFSZS1PNk1La3Bpd3huTGVtdUF1TjJVMVRpZGxiTTQtcnBVVU02bnJmMlBwTWZENVppUnllWTRTeUtPY2dCUFQtQTBZXzVWRmw1R0JuOXFDZHZiRzU1NlVTSk9QcTloeXZ4di1OeERkaFRZRmc?oc=5",
+    "outlet": "Spiegel",
+    "lang": "de",
+    "published": "2026-12-30T14:52:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-30T19:34:56Z",
+  "ingested": "2026-12-30T19:34:56Z"
+ },
+ {
+  "id": "e-504",
+  "title": "A Tesla Hit and Killed a CHP Officer Checking on a Stalled Kia in Pittsburg, Calif. — Now Both Drivers Face Manslaughter Charges",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUkxwc2sxdGQ0RGZpTU41Ukw5TFVZSU5TeUttZ0o4VnF1SWhEMGZBVHRqTkpXV1BPeThTYzQ5Zmhqc2pyZE80WXVxdmFsV19KUkZFTTU5WVBncmQ4SlJjTWJUUldCdks2aWtBMy1mSnAzMmczYl9LRTVhQW9IU0owcC1fb3dBMkRKZ29LOVZYTW5FQ0JRY1RrNTNJU21lZll6dVF2Y01LNA?oc=5",
+  "date": "2026-12-30T14:43:49Z",
+  "last_update": "2026-12-30T14:43:49Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "A Tesla Hit and Killed a CHP Officer Checking on a Stalled Kia in Pittsburg, Calif. — Now Both Drivers Face Manslaughter Charges",
+    "title_original": "A Tesla Hit and Killed a CHP Officer Checking on a Stalled Kia in Pittsburg, Calif. — Now Both Drivers Face Manslaughter Charges",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUkxwc2sxdGQ0RGZpTU41Ukw5TFVZSU5TeUttZ0o4VnF1SWhEMGZBVHRqTkpXV1BPeThTYzQ5Zmhqc2pyZE80WXVxdmFsV19KUkZFTTU5WVBncmQ4SlJjTWJUUldCdks2aWtBMy1mSnAzMmczYl9LRTVhQW9IU0owcC1fb3dBMkRKZ29LOVZYTW5FQ0JRY1RrNTNJU21lZll6dVF2Y01LNA?oc=5",
+    "outlet": "The Auto Wire",
+    "lang": "en",
+    "published": "2026-12-30T14:43:49Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-30T19:34:56Z",
+  "ingested": "2026-12-30T19:34:56Z"
+ },
+ {
+  "id": "e-511",
+  "title": "Kapalı otoparkta elektrikli araç yandı",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOWd1SDk2UVlLeWVWbGFQNlN4b1F5U0luN2FxbnR2NWJ5T2dNeXZYUzVBVHBUYkRmd0JidGRBa3NvdE5wdXVHOUxQTXVXSmkxOEN2UjY4TWRoUVlkMDNhbDcyeWp4MHhqejBDUjVuSUJ3cmRSSkNaNU9fZmlfSFF4Yi1HUXRNUkZjdExPaG40ZnY?oc=5",
+  "date": "2026-12-30T13:21:07Z",
+  "last_update": "2026-12-30T13:21:07Z",
+  "country": "Turkey",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Kapalı otoparkta elektrikli araç yandı",
+    "title_original": "Kapalı otoparkta elektrikli araç yandı",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOWd1SDk2UVlLeWVWbGFQNlN4b1F5U0luN2FxbnR2NWJ5T2dNeXZYUzVBVHBUYkRmd0JidGRBa3NvdE5wdXVHOUxQTXVXSmkxOEN2UjY4TWRoUVlkMDNhbDcyeWp4MHhqejBDUjVuSUJ3cmRSSkNaNU9fZmlfSFF4Yi1HUXRNUkZjdExPaG40ZnY?oc=5",
+    "outlet": "Gebze Yenigün Gazetesi",
+    "lang": "tr",
+    "published": "2026-12-30T13:21:07Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-30T19:34:56Z",
+  "ingested": "2026-12-30T19:34:56Z"
+ },
+ {
+  "id": "e-503",
+  "title": "Written-Off Tesla Model 3: Teen Rebuilds $15,000 Car, Finds Crash Footage",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTVk0aWN5QzkyUGZ0NlN6aXRYXzF0X1FBM2RhdHlQdjREQXdET2dDSWxINmRXX3B6M1Fuc3RPWC1UMWpvemcyWlFmMnFhWHl5dUlSV1M1NU52cV9hbTgtcm85THY3UWM1Z3F4VEMxd0dHMlhOaDNwY1N5anh4QUFXaEZUbVZtVGVPblFjZF9WTkF2ZUY5UU1KaU54WQ?oc=5",
+  "date": "2026-12-30T13:13:11Z",
+  "last_update": "2026-12-30T13:13:11Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla Model 3",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Written-Off Tesla Model 3: Teen Rebuilds $15,000 Car, Finds Crash Footage",
+    "title_original": "Written-Off Tesla Model 3: Teen Rebuilds $15,000 Car, Finds Crash Footage",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTVk0aWN5QzkyUGZ0NlN6aXRYXzF0X1FBM2RhdHlQdjREQXdET2dDSWxINmRXX3B6M1Fuc3RPWC1UMWpvemcyWlFmMnFhWHl5dUlSV1M1NU52cV9hbTgtcm85THY3UWM1Z3F4VEMxd0dHMlhOaDNwY1N5anh4QUFXaEZUbVZtVGVPblFjZF9WTkF2ZUY5UU1KaU54WQ?oc=5",
+    "outlet": "www.mcgoo.com.au",
+    "lang": "en",
+    "published": "2026-12-30T13:13:11Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-30T19:34:56Z",
+  "ingested": "2026-12-30T19:34:56Z"
+ },
+ {
   "id": "x-8cb2b8d366f08140",
   "title": "Video: Driver trapped after truck-car collision",
   "summary": "Video: Driver trapped after collision between truck and car 112Brabant",
@@ -121,6 +323,34 @@
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-30T14:34:30Z",
   "lang": "nl"
+ },
+ {
+  "id": "e-502",
+  "title": "WATCH VIRAL VIDEO: Electric Scooter Suddenly Catches Fire In Middle Of Lucknow Road, Thick Smoke Sparks Panic Before Firefighters Arrive",
+  "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOOGxicDVMX0U0SnVGME9mQkF2dm9PS3pOUlEwN29DbFNobDR5MW9rNm9NZlZhRkZIVi0zb1lNNTE0U1pLRjBjMXQ5S0Y1MlJaX2w5VmNnM3V5b2t4eXlibHpEbGExcXhfUUFOeGNzeFZXY05iN3NIVllRb3R2U1BOQ1Q3WExTMWF1LWxTbE4zS2lKejhud09STnRQaU1EdTE1a0dmc1ZuZ3hSOEZ4SFV5SHR1aHhpVTBXS3AtUzAtSmhOcXlrSEVUT0I1R0xua2NtSUdUWTBMWlZOWmZ3aVQ4amd6bEdUT2ozNlpuTXVDUXM5Ym5WY3pLX3c3WmN3M1R6ajVvVGdZejlpYU96c0ZZ?oc=5",
+  "date": "2026-12-30T12:42:10Z",
+  "last_update": "2026-12-30T12:42:10Z",
+  "country": "United States",
+  "category": "micromobility",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "WATCH VIRAL VIDEO: Electric Scooter Suddenly Catches Fire In Middle Of Lucknow Road, Thick Smoke Sparks Panic Before Firefighters Arrive",
+    "title_original": "WATCH VIRAL VIDEO: Electric Scooter Suddenly Catches Fire In Middle Of Lucknow Road, Thick Smoke Sparks Panic Before Firefighters Arrive",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOOGxicDVMX0U0SnVGME9mQkF2dm9PS3pOUlEwN29DbFNobDR5MW9rNm9NZlZhRkZIVi0zb1lNNTE0U1pLRjBjMXQ5S0Y1MlJaX2w5VmNnM3V5b2t4eXlibHpEbGExcXhfUUFOeGNzeFZXY05iN3NIVllRb3R2U1BOQ1Q3WExTMWF1LWxTbE4zS2lKejhud09STnRQaU1EdTE1a0dmc1ZuZ3hSOEZ4SFV5SHR1aHhpVTBXS3AtUzAtSmhOcXlrSEVUT0I1R0xua2NtSUdUWTBMWlZOWmZ3aVQ4amd6bEdUT2ozNlpuTXVDUXM5Ym5WY3pLX3c3WmN3M1R6ajVvVGdZejlpYU96c0ZZ?oc=5",
+    "outlet": "The Sunday Guardian",
+    "lang": "en",
+    "published": "2026-12-30T12:42:10Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-30T19:34:56Z",
+  "ingested": "2026-12-30T19:34:56Z"
  },
  {
   "id": "e-498",
@@ -271,6 +501,63 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-30T13:42:25Z"
+ },
+ {
+  "id": "t-387",
+  "title": "Accident in Değirmenağzı Tunnels: Car crashes into wall",
+  "title_original": "Değirmenağzı Tünelleri’nde kaza: Duvara çarptı",
+  "url": "https://www.pusulagazetesi.com.tr/degirmenagzi-tunellerinde-kaza-duvara-carpti",
+  "date": "2026-12-30T11:01:00Z",
+  "last_update": "2026-12-30T11:01:00Z",
+  "country": "Turkey",
+  "tunnel": "Değirmenağzı Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Accident in Değirmenağzı Tunnels: Car crashes into wall",
+    "title_original": "Değirmenağzı Tünelleri’nde kaza: Duvara çarptı",
+    "url": "https://www.pusulagazetesi.com.tr/degirmenagzi-tunellerinde-kaza-duvara-carpti",
+    "outlet": "Pusula Gazetesi",
+    "lang": "tr",
+    "published": "2026-12-30T11:01:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-30T19:34:56Z",
+  "ingested": "2026-12-30T19:34:56Z"
+ },
+ {
+  "id": "e-510",
+  "title": "NHTSA, 10명 사망한 테슬라 '오토파일럿' 사용 중 충돌사고 집중 조사",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96UXZ0d3VqSWY4OUpqanlhWXZPTHlScUM1VmdkQ3pMeTFkeFRpUmhqcGtVd01wVWxKSlIyZk96alowREpWM2RROTZJOVMxT01uRUlPWERreDBSVUgxbXc?oc=5",
+  "date": "2026-12-30T10:27:27Z",
+  "last_update": "2026-12-30T10:27:27Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "NHTSA, 10명 사망한 테슬라 '오토파일럿' 사용 중 충돌사고 집중 조사",
+    "title_original": "NHTSA, 10명 사망한 테슬라 '오토파일럿' 사용 중 충돌사고 집중 조사",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96UXZ0d3VqSWY4OUpqanlhWXZPTHlScUM1VmdkQ3pMeTFkeFRpUmhqcGtVd01wVWxKSlIyZk96alowREpWM2RROTZJOVMxT01uRUlPWERreDBSVUgxbXc?oc=5",
+    "outlet": "다나와 자동차",
+    "lang": "ko",
+    "published": "2026-12-30T10:27:27Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-30T19:34:56Z",
+  "ingested": "2026-12-30T19:34:56Z"
  },
  {
   "id": "x-cfce02b5902a4ab7",
@@ -453,6 +740,59 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-30T17:26:56Z"
+ },
+ {
+  "id": "t-385",
+  "title": "The past haunts Wellington’s Mount Victoria tunnel, but it also stalks the urban motorway",
+  "url": "https://thespinoff.co.nz/society/31-12-2026/the-past-haunts-wellingtons-mount-victoria-tunnel-but-it-also-stalks-the-urban-motorway-copy",
+  "date": "2026-12-30T08:01:00Z",
+  "last_update": "2026-12-30T08:01:00Z",
+  "country": "Australia",
+  "types": [
+   "other"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "The past haunts Wellington’s Mount Victoria tunnel, but it also stalks the urban motorway",
+    "title_original": "The past haunts Wellington’s Mount Victoria tunnel, but it also stalks the urban motorway",
+    "url": "https://thespinoff.co.nz/society/31-12-2026/the-past-haunts-wellingtons-mount-victoria-tunnel-but-it-also-stalks-the-urban-motorway-copy",
+    "outlet": "The Spinoff",
+    "lang": "en",
+    "published": "2026-12-30T08:01:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-30T19:34:56Z",
+  "ingested": "2026-12-30T19:34:56Z"
+ },
+ {
+  "id": "t-388",
+  "title": "The Georges Henri and Stéphanie tunnels are closed due to flooding in Brussels",
+  "title_original": "Les tunnels Georges Henri et Stéphanie fermés en raison d’inondations à Bruxelles",
+  "url": "https://www.7sur7.be/belgique/les-tunnels-georges-henri-et-stephanie-fermes-en-raison-dinondations-a-bruxelles~a8bffd57/",
+  "date": "2026-12-30T07:54:00Z",
+  "last_update": "2026-12-30T07:54:00Z",
+  "country": "Belgium",
+  "types": [
+   "flood"
+  ],
+  "lang": "fr",
+  "sources": [
+   {
+    "title": "The Georges Henri and Stéphanie tunnels are closed due to flooding in Brussels",
+    "title_original": "Les tunnels Georges Henri et Stéphanie fermés en raison d’inondations à Bruxelles",
+    "url": "https://www.7sur7.be/belgique/les-tunnels-georges-henri-et-stephanie-fermes-en-raison-dinondations-a-bruxelles~a8bffd57/",
+    "outlet": "7sur7.be",
+    "lang": "fr",
+    "published": "2026-12-30T07:54:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-30T19:34:56Z",
+  "ingested": "2026-12-30T19:34:56Z"
  },
  {
   "id": "x-9bd405673f93340e",
@@ -1574,6 +1914,35 @@
   "ingested": "2026-12-30T07:52:08Z"
  },
  {
+  "id": "t-386",
+  "title": "Rainy weather gives the Brussels fire brigade a busy day due to flooded tunnels and streets",
+  "title_original": "Regenweer bezorgt Brusselse brandweer drukke dag door ondergelopen tunnels en straten",
+  "url": "https://www.bruzz.be/actua/mobiliteit/georges-henritunnel-sint-lambrechts-woluwe-gesloten-door-wateroverlast-2026-12-30",
+  "date": "2026-12-29T16:00:00Z",
+  "last_update": "2026-12-29T16:00:00Z",
+  "country": "Belgium",
+  "tunnel": "Henritunnel",
+  "types": [
+   "fire",
+   "flood"
+  ],
+  "lang": "nl",
+  "sources": [
+   {
+    "title": "Rainy weather gives the Brussels fire brigade a busy day due to flooded tunnels and streets",
+    "title_original": "Regenweer bezorgt Brusselse brandweer drukke dag door ondergelopen tunnels en straten",
+    "url": "https://www.bruzz.be/actua/mobiliteit/georges-henritunnel-sint-lambrechts-woluwe-gesloten-door-wateroverlast-2026-12-30",
+    "outlet": "BRUZZ",
+    "lang": "nl",
+    "published": "2026-12-29T16:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-30T19:34:56Z",
+  "ingested": "2026-12-30T19:34:56Z"
+ },
+ {
   "id": "e-478",
   "title": "E-Auto brennt: Anwohner hören vermeintliche Explosionen",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTEE5UG5aYmFGbGZuR3NBSTItR1UtV0tlTk5CZDlJWXFoMm92OGtWSkVGTURNM1VfMkJ2VmFaYjIyaU43THZLT0tyeTZVLW1xelVlSUNaSGdQR1VraTFLMzVnVFY3WEoxRlpZb0ZpWEtRcmM2aUVQSExwR21IQTd2WFZrQ0tiWFFIc2dYQW5VWHozTmJFTjJPTXA3SklIN0tCSS1DWGhRWUpzakd4ZXZhS3FmbF9ickdGQnNF?oc=5",
@@ -1635,15 +2004,16 @@
  },
  {
   "id": "t-371",
-  "title": "[Breaking News] A truck catches fire at the exit of Nogosan Tunnel 1 in Yangju-si, Gyeonggi-do... Traffic congestion during the morning commute / YTN",
-  "title_original": "[속보] 경기 양주시 노고산1터널 출구서 화물차 화재... 출근길 정체 / YTN",
+  "title": "Commute delayed due to a truck fire in a tunnel... Fire also broke out at a warehouse in Anseong.",
+  "title_original": "터널 화물차 화재로 출근길 정체... 안성 창고에서도 불",
   "url": "https://www.msn.com/ko-kr/news/news/%EC%86%8D%EB%B3%B4-%EA%B2%BD%EA%B8%B0-%EC%96%91%EC%A3%BC%EC%8B%9C-%EB%85%B8%EA%B3%A0%EC%82%B01%ED%84%B0%EB%84%90-%EC%B6%9C%EA%B5%AC%EC%84%9C-%ED%99%94%EB%AC%BC%EC%B0%A8-%ED%99%94%EC%9E%AC-%EC%B6%9C%EA%B7%BC%EA%B8%B8-%EC%A0%95%EC%B2%B4-ytn/vi-AA2kz3yE",
   "date": "2026-12-29T15:20:54Z",
-  "last_update": "2026-12-29T15:20:54Z",
+  "last_update": "2026-12-30T07:58:17Z",
   "country": "South Korea",
   "tunnel": "Nogosan Tunnel",
   "types": [
-   "fire"
+   "fire",
+   "crash"
   ],
   "lang": "ko",
   "sources": [
@@ -1654,6 +2024,22 @@
     "outlet": "Dailymotion on MSN",
     "lang": "ko",
     "published": "2026-12-29T15:20:54Z"
+   },
+   {
+    "title": "Commute delayed due to a truck fire in a tunnel... Fire also broke out at a warehouse in Anseong.",
+    "title_original": "터널 화물차 화재로 출근길 정체... 안성 창고에서도 불",
+    "url": "https://www.msn.com/ko-kr/news/news/%ED%84%B0%EB%84%90-%ED%99%94%EB%AC%BC%EC%B0%A8-%ED%99%94%EC%9E%AC%EB%A1%9C-%EC%B6%9C%EA%B7%BC%EA%B8%B8-%EC%A0%95%EC%B2%B4-%EC%95%88%EC%84%B1-%EC%B0%BD%EA%B3%A0%EC%97%90%EC%84%9C%EB%8F%84-%EB%B6%88/ar-AA2kCshU",
+    "outlet": "YTN on MSN",
+    "lang": "ko",
+    "published": "2026-12-30T07:53:00Z"
+   },
+   {
+    "title": "Traffic jam on the way to work due to a truck fire in a tunnel... Fire also broke out at a warehouse in Anseong / YTN",
+    "title_original": "터널 화물차 화재로 출근길 정체... 안성 창고에서도 불 / YTN",
+    "url": "https://www.msn.com/ko-kr/news/other/%ED%84%B0%EB%84%90-%ED%99%94%EB%AC%BC%EC%B0%A8-%ED%99%94%EC%9E%AC%EB%A1%9C-%EC%B6%9C%EA%B7%BC%EA%B8%B8-%EC%A0%95%EC%B2%B4-%EC%95%88%EC%84%B1-%EC%B0%BD%EA%B3%A0%EC%97%90%EC%84%9C%EB%8F%84-%EB%B6%88-ytn/vi-AA2kBPE9",
+    "outlet": "YTN on MSN",
+    "lang": "ko",
+    "published": "2026-12-30T07:58:17Z"
    }
   ],
   "feed": "tunnel",
@@ -2090,6 +2476,35 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-29T14:29:42Z"
+ },
+ {
+  "id": "e-505",
+  "title": "Tirt, Hoeling und Moormann neues Tesla-Trainerteam – „Waren sofort Feuer und Flamme“",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONnZGMzA5SE5sTVN2QWFoQlJGdHVPUlNUT09wZlVTNnZCdjVBMUV6SS1BNjk3bXFxRFhjYWprZUcwdUlTbkZDYVdxU3JnZGlwbVEtNC1pVEhXdktoTl9EM2VKaGJnZ3A4Tl9vakpmZjN0NklTVjBUeWVmbWlMNGxDNG1UcnhlSXl4S1phd3RiQzJFSmR0c19sVUlNX19RNFpQZzI2a2FWMEptbDh6YUpNeUNoTm0zeHVYcENnb1BTYzljeWcycDZHV2pJYw?oc=5",
+  "date": "2026-12-29T12:08:00Z",
+  "last_update": "2026-12-29T12:08:00Z",
+  "country": "Germany",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Tesla",
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Tirt, Hoeling und Moormann neues Tesla-Trainerteam – „Waren sofort Feuer und Flamme“",
+    "title_original": "Tirt, Hoeling und Moormann neues Tesla-Trainerteam – „Waren sofort Feuer und Flamme“",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONnZGMzA5SE5sTVN2QWFoQlJGdHVPUlNUT09wZlVTNnZCdjVBMUV6SS1BNjk3bXFxRFhjYWprZUcwdUlTbkZDYVdxU3JnZGlwbVEtNC1pVEhXdktoTl9EM2VKaGJnZ3A4Tl9vakpmZjN0NklTVjBUeWVmbWlMNGxDNG1UcnhlSXl4S1phd3RiQzJFSmR0c19sVUlNX19RNFpQZzI2a2FWMEptbDh6YUpNeUNoTm0zeHVYcENnb1BTYzljeWcycDZHV2pJYw?oc=5",
+    "outlet": "Transfermarkt",
+    "lang": "de",
+    "published": "2026-12-29T12:08:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-30T19:34:56Z",
+  "ingested": "2026-12-30T19:34:56Z"
  },
  {
   "id": "x-4d16eb9d8648c7d5",
@@ -4349,7 +4764,7 @@
   "title": "Renault-Konzern: E-Auto wegen Brandgefahr nicht mehr fahrbar",
   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeWVvSkQ1YkozNnhKNWR4STllSldleDYwWjUwNXM2VmZBMllzWGpTM2syMzZkWGsxcTNPMkkyS243WUZHQktCZTdkLS1FUGppbWlSQXYxa1FJVndXcHVRa1pWclZyTTFHaVdadl84YUUzTzFIVXBIdFdCa0JuRDVLa1ZmcURaZDNrRmNmLURwZ0hqVUZJelN5aXA0eExaaUE3enRGSDRCVjQ5WGc4clFQc0xkZnYwVVl5VWtqbkV5MmhxZjBBU2c?oc=5",
   "date": "2026-12-28T09:05:00Z",
-  "last_update": "2026-12-28T09:05:00Z",
+  "last_update": "2026-12-29T15:41:00Z",
   "country": "Germany",
   "category": "passenger EV",
   "types": [
@@ -4366,6 +4781,14 @@
     "outlet": "FOCUS online",
     "lang": "de",
     "published": "2026-12-28T09:05:00Z"
+   },
+   {
+    "title": "Renault-Konzern: E-Auto ist wegen Brandgefahr nicht mehr fahrbar",
+    "title_original": "Renault-Konzern: E-Auto ist wegen Brandgefahr nicht mehr fahrbar",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYVdETGNyRjlHY3Y0MzdUbkF5b1FuX2xRb3BncFp1Q2t5MUlsRGpWa0xLeElQQ1BzWDdoUkloa1YtUG1OWjdrT2M0cFZVUkFhWlE2djM1T21fM2FhTVRkV3ZwQkhBMHBKWEI1b1RkMV8xUVBDVXdpdHMzUVpDQ1dkamxJRlRRZTNnUm9jNkVGcHBOQlhFaHRxNHF1UUd0S3IyNDItejNIZk1sLXA4RFlvUGFxNHVIQ0pXNVZDYlVXeFFTNDExeTNCTXREUQ?oc=5",
+    "outlet": "FOCUS online",
+    "lang": "de",
+    "published": "2026-12-29T15:41:00Z"
    }
   ],
   "feed": "ev",
@@ -10882,6 +11305,36 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-26T17:14:13Z"
+ },
+ {
+  "id": "x-cd36218bd657dc34",
+  "title": "Driver is trapped in wreckage after crash between two cars in Pancas",
+  "summary": "Driver is trapped in wreckage after crash between two cars in Pancas A Gazeta",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTkplQUY4Nmt1c1dEU1lFSWhqY3pmQUs3TEZQV3hhMUJjUHo0aDR1UmdmOEx1SlB6SF9vcEU2ZTAzNlhzZFFOQ0l1T1ZqLUFBcG5jNnV3Nlh2WGFfSjhPMzVfeDhmOWtZYU1UcHVrOVU0VXdDX2RXcVR6QWZWcGxpVzBPS2FJRUhTek1lbDRPN3p0d1Uwb1Q2THJlcnBLVUlsbFpZbXNid2lkZFBWbHdCag?oc=5",
+  "date": "2026-12-24T22:01:00Z",
+  "first_seen": "2026-12-30T18:57:02Z",
+  "country": "Brazil",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "preso às ferragens"
+  ],
+  "lang": "pt",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Driver is trapped in wreckage after crash between two cars in Pancas",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTkplQUY4Nmt1c1dEU1lFSWhqY3pmQUs3TEZQV3hhMUJjUHo0aDR1UmdmOEx1SlB6SF9vcEU2ZTAzNlhzZFFOQ0l1T1ZqLUFBcG5jNnV3Nlh2WGFfSjhPMzVfeDhmOWtZYU1UcHVrOVU0VXdDX2RXcVR6QWZWcGxpVzBPS2FJRUhTek1lbDRPN3p0d1Uwb1Q2THJlcnBLVUlsbFpZbXNid2lkZFBWbHdCag?oc=5",
+    "outlet": "A Gazeta",
+    "lang": "pt",
+    "published": "2026-12-24T22:01:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T19:34:56Z"
  },
  {
   "id": "x-c8f76fd6281abb34",
@@ -23662,6 +24115,14 @@
     "outlet": "प्रभात खबर on MSN",
     "lang": "hi",
     "published": "2026-12-29T03:05:49Z"
+   },
+   {
+    "title": "Asansol Coal Mine Accident: 3 teams entered the tunnel, 2 on the surface; 304 people...",
+    "title_original": "आसनसोल कोयला खदान हादसा: 3 टीमें सुरंग के भीतर उतरी, 2 सतह; 304 लोगों ने ...",
+    "url": "https://www.prabhatkhabar.com/national/asansol-coal-mine-accident-3-team-under-rescue-operation-304-personnel-deployed",
+    "outlet": "प्रभात खबर",
+    "lang": "hi",
+    "published": "2026-12-29T23:55:00Z"
    },
    {
     "title": "Why did the Chinakudi mine become a tunnel of death?, Even 68 years ago, such a horrific incident had occurred...",
