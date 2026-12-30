@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-e312a212cc442f48",
+  "title": "Bin lorry overturns after crash in Fife as two people trapped rescued from vehicle",
+  "summary": "Bin lorry overturns after crash in Fife as two people trapped rescued from vehicle Daily Record",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUnFFOEJWOG5YcUtzeU9VaXNVSlhxckhDb09iTE9sMkJ4elZIVjdwemZCME9DZHVJczdVbjJWRGFvSWYzbHpLNURKYm0xSmphV0stc04tRUhkSDJWeWtCVDdGMmVGdHFPaC1XeUF3YVBfMklDYWoxMmVkT2c2R0VTZDlnd09OLXE2NHc1Zy1Ea1YxejjSAZgBQVVfeXFMTThIa2VWOWZ6ZUFlOHE5RzIzUzFaZ2d3ejJQR05WcHo1MVBzbmpNNzF5MDBUOWdfRW9wemljSVpybW5SblhYT2l0NXFDRDZQWG1JTkdtU0R2Ui1SWm82Y2NJSWZaNHhUQWM5RjN2ZVpmUFNzNnl0OVl3ZTNTa2duR3JTX3Q3WFl6NmJQVFlTbFdnSGpVdzNZcHY?oc=5",
+  "date": "2026-12-30T19:06:00Z",
+  "first_seen": "2026-12-30T19:54:46Z",
+  "country": "United Kingdom",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Bin lorry overturns after crash in Fife as two people trapped rescued from vehicle",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUnFFOEJWOG5YcUtzeU9VaXNVSlhxckhDb09iTE9sMkJ4elZIVjdwemZCME9DZHVJczdVbjJWRGFvSWYzbHpLNURKYm0xSmphV0stc04tRUhkSDJWeWtCVDdGMmVGdHFPaC1XeUF3YVBfMklDYWoxMmVkT2c2R0VTZDlnd09OLXE2NHc1Zy1Ea1YxejjSAZgBQVVfeXFMTThIa2VWOWZ6ZUFlOHE5RzIzUzFaZ2d3ejJQR05WcHo1MVBzbmpNNzF5MDBUOWdfRW9wemljSVpybW5SblhYT2l0NXFDRDZQWG1JTkdtU0R2Ui1SWm82Y2NJSWZaNHhUQWM5RjN2ZVpmUFNzNnl0OVl3ZTNTa2duR3JTX3Q3WFl6NmJQVFlTbFdnSGpVdzNZcHY?oc=5",
+    "outlet": "Daily Record",
+    "lang": "en",
+    "published": "2026-12-30T19:06:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T20:27:11Z"
+ },
+ {
   "id": "x-a6a7888bee26f6c3",
   "title": "1 dead, 4 others hospitalized after 3-vehicle crash involving semi-truck leaves 4 trapped inside sedan in Grayslake",
   "summary": "1 dead, 4 others hospitalized after 3-vehicle crash involving semi-truck leaves 4 trapped inside sedan in Grayslake Lake and McHenry County Scanner",
@@ -438,6 +468,38 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-30T13:42:25Z"
+ },
+ {
+  "id": "x-495daa177ac06a9f",
+  "title": "Multiple people extricated, sent to hospital after Derby rollover crash, officials say",
+  "summary": "Emergency services brought occupants to a local medical facility with \"unknown injuries,\" the Derby Fire Department said.",
+  "url": "https://www.msn.com/en-us/news/other/multiple-people-extricated-sent-to-hospital-after-derby-rollover-crash-officials-say/ar-AA2kCZFN",
+  "date": "2026-12-30T11:24:02Z",
+  "first_seen": "2026-12-30T19:54:56Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "extricated",
+   "fire department"
+  ],
+  "lang": "en",
+  "score": 12,
+  "sources": [
+   {
+    "title": "Multiple people extricated, sent to hospital after Derby rollover crash, officials say",
+    "url": "https://www.msn.com/en-us/news/other/multiple-people-extricated-sent-to-hospital-after-derby-rollover-crash-officials-say/ar-AA2kCZFN",
+    "outlet": "Connecticut Post on MSN",
+    "lang": "en",
+    "published": "2026-12-30T11:24:02Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T20:27:11Z"
  },
  {
   "id": "x-f758cdf89d8a9e48",
@@ -1522,6 +1584,37 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-30T12:23:33Z"
+ },
+ {
+  "id": "x-d61abff7ac34a437",
+  "title": "Ocala Fire Rescue extricates three in wake of five-vehicle collision on I-75",
+  "summary": "Ocala Fire Rescue extricates three in wake of five-vehicle collision on I-75 352Today.com",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZHB3YmtGNWZwbjVrLTZEZElmeF9vNFBrNzk1a3lyVU5pb0VyNUxzSXdKaU1TampsRUJHN1NWb2p3Y2FCc0hoVjZHNmtUYXk4VDBoOFRiSUJSXzE0S0daOGpnSFFlMGpNbEJuN3NVZ3QzUW1WdVFodXNua2F2ODRVOXcxSURHYUUtb1g5dW5mbUdWRGxkMmwzbUlmbEhPWTdFMEVwVGxRQmk1eWVDeWxR?oc=5",
+  "date": "2026-12-29T21:18:18Z",
+  "first_seen": "2026-12-30T19:54:47Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "fire rescue"
+  ],
+  "lang": "en",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Ocala Fire Rescue extricates three in wake of five-vehicle collision on I-75",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZHB3YmtGNWZwbjVrLTZEZElmeF9vNFBrNzk1a3lyVU5pb0VyNUxzSXdKaU1TampsRUJHN1NWb2p3Y2FCc0hoVjZHNmtUYXk4VDBoOFRiSUJSXzE0S0daOGpnSFFlMGpNbEJuN3NVZ3QzUW1WdVFodXNua2F2ODRVOXcxSURHYUUtb1g5dW5mbUdWRGxkMmwzbUlmbEhPWTdFMEVwVGxRQmk1eWVDeWxR?oc=5",
+    "outlet": "352Today.com",
+    "lang": "en",
+    "published": "2026-12-29T21:18:18Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T20:27:11Z"
  },
  {
   "id": "x-5f7f35839160062b",
@@ -5051,6 +5144,37 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-28T15:29:24Z"
+ },
+ {
+  "id": "x-097c4ad917870ecd",
+  "title": "One person extricated following two-car crash Sunday in Jerome",
+  "summary": "One person extricated following two-car crash Sunday in Jerome NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWm9hS00xMEdIWWM3aXlQVktoSzIxajlTbXM2eEZmQU5taEpibllEaXdXUlhiNF9iOWY5Y1FsQmV2N0tyUl9LMV9qbXlMcWx4WUxfMk12MWh3clEzVVU5N2swSTNSREJQWkFvWERBR09DeG9nZFpENEVmeldYN3MxaGFkenFmTGxVemlKdlhwS1hIWWNXQVlZTnEzYTZHUU1BNGFFNWVKQ2VlbXhFbG9rQXNRbkpGRDVXZkxHdEV2TQ?oc=5",
+  "date": "2026-12-28T04:59:14Z",
+  "first_seen": "2026-12-30T19:54:47Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "lang": "en",
+  "score": 10,
+  "sources": [
+   {
+    "title": "One person extricated following two-car crash Sunday in Jerome",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWm9hS00xMEdIWWM3aXlQVktoSzIxajlTbXM2eEZmQU5taEpibllEaXdXUlhiNF9iOWY5Y1FsQmV2N0tyUl9LMV9qbXlMcWx4WUxfMk12MWh3clEzVVU5N2swSTNSREJQWkFvWERBR09DeG9nZFpENEVmeldYN3MxaGFkenFmTGxVemlKdlhwS1hIWWNXQVlZTnEzYTZHUU1BNGFFNWVKQ2VlbXhFbG9rQXNRbkpGRDVXZkxHdEV2TQ?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-28T04:59:14Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T20:27:11Z"
  },
  {
   "id": "t-346",
@@ -13154,6 +13278,36 @@
   "ingested": "2026-12-24T13:42:19Z"
  },
  {
+  "id": "x-94798338f742a03d",
+  "title": "All lanes of Pee Dee Highway blocked after crash with entrapment",
+  "summary": "All lanes of Pee Dee Highway blocked after crash with entrapment WPDE",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa1JIOXRiZFZZLUp4dldvc3FFMVQycHJrVmZRRjVqSzVrVWNXa1JBNlI1M3I5cVUxanVLRjUzNmRTR3ZRSEFHOWdxZFNXYVFVRXF2SFd6VzZPc1oydHRrMGFnS2M4MUhpaGFXQVhDQWRkbUNEOXlLZXNxTGJUeFR2NTZlLUVkLUJ4TUlFWkQ2RktsV2NwRTBv?oc=5",
+  "date": "2026-12-24T01:01:11Z",
+  "first_seen": "2026-12-23T11:49:21Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "entrapment"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "All lanes of Pee Dee Highway blocked after crash with entrapment",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa1JIOXRiZFZZLUp4dldvc3FFMVQycHJrVmZRRjVqSzVrVWNXa1JBNlI1M3I5cVUxanVLRjUzNmRTR3ZRSEFHOWdxZFNXYVFVRXF2SFd6VzZPc1oydHRrMGFnS2M4MUhpaGFXQVhDQWRkbUNEOXlLZXNxTGJUeFR2NTZlLUVkLUJ4TUlFWkQ2RktsV2NwRTBv?oc=5",
+    "outlet": "WPDE",
+    "lang": "en",
+    "published": "2026-12-24T01:01:11Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T12:24:25Z"
+ },
+ {
   "id": "x-9188cd413143e30a",
   "title": "Trailer lorry driver trapped, 31 hurt in Skudai Highway crash",
   "summary": "Trailer lorry driver trapped, 31 hurt in Skudai Highway crash The Sun Malaysia",
@@ -14238,36 +14392,6 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-24T01:47:23Z",
   "ingested": "2026-12-24T01:47:23Z"
- },
- {
-  "id": "x-94798338f742a03d",
-  "title": "All lanes of Pee Dee Highway blocked after crash with entrapment",
-  "summary": "All lanes of Pee Dee Highway blocked after crash with entrapment WPDE",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa1JIOXRiZFZZLUp4dldvc3FFMVQycHJrVmZRRjVqSzVrVWNXa1JBNlI1M3I5cVUxanVLRjUzNmRTR3ZRSEFHOWdxZFNXYVFVRXF2SFd6VzZPc1oydHRrMGFnS2M4MUhpaGFXQVhDQWRkbUNEOXlLZXNxTGJUeFR2NTZlLUVkLUJ4TUlFWkQ2RktsV2NwRTBv?oc=5",
-  "date": "2026-12-23T11:10:26Z",
-  "first_seen": "2026-12-23T11:49:21Z",
-  "country": "United States",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "entrapment"
-  ],
-  "lang": "en",
-  "score": 6,
-  "sources": [
-   {
-    "title": "All lanes of Pee Dee Highway blocked after crash with entrapment",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa1JIOXRiZFZZLUp4dldvc3FFMVQycHJrVmZRRjVqSzVrVWNXa1JBNlI1M3I5cVUxanVLRjUzNmRTR3ZRSEFHOWdxZFNXYVFVRXF2SFd6VzZPc1oydHRrMGFnS2M4MUhpaGFXQVhDQWRkbUNEOXlLZXNxTGJUeFR2NTZlLUVkLUJ4TUlFWkQ2RktsV2NwRTBv?oc=5",
-    "outlet": "WPDE",
-    "lang": "en",
-    "published": "2026-12-23T11:10:26Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-23T12:24:25Z"
  },
  {
   "id": "x-7237086f124b8be8",
