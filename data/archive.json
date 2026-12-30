@@ -1,5 +1,283 @@
 [
  {
+  "id": "e-486",
+  "title": "\"사고 나면 문 못열어\"…美, 테슬라 전 차종으로 결함 조사 확대",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DSEVKeDZxczdZVjZSS1BZLUpkOUlydXc2dGJnM1FyWWhnbTZwaFB5UHppQUxxMjUwSHNIRmdyQW5fYktVX2o2YnRXR095MmN6MXhuNXAtRkU?oc=5",
+  "date": "2026-12-30T00:36:23Z",
+  "last_update": "2026-12-30T00:36:23Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "\"사고 나면 문 못열어\"…美, 테슬라 전 차종으로 결함 조사 확대",
+    "title_original": "\"사고 나면 문 못열어\"…美, 테슬라 전 차종으로 결함 조사 확대",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DSEVKeDZxczdZVjZSS1BZLUpkOUlydXc2dGJnM1FyWWhnbTZwaFB5UHppQUxxMjUwSHNIRmdyQW5fYktVX2o2YnRXR095MmN6MXhuNXAtRkU?oc=5",
+    "outlet": "뉴스1",
+    "lang": "ko",
+    "published": "2026-12-30T00:36:23Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-30T01:46:33Z",
+  "ingested": "2026-12-30T01:46:33Z"
+ },
+ {
+  "id": "e-487",
+  "title": "Mobil Listrik Terbakar di Deli Serdang, Diduga akibat Korsleting",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZTd5N290eUpZYlE3N3MycXVEcEJMdjFWVkctdEZTSVBmQ3R6aEVjYXZSb0pFRUJuakNCa3FvUnI1ZHNSVUE5OGEzdkNoSWhDN3VIZUpwWFRUVzVIRjBXV1NKeEZ4T29rUm1sem5jRktwUm1ub205eFRwNXBlM2FiTXJFMGRGNG9IOUJmc3V2Qktma2xjWXZOYTREeGc1WC1KbGE2ZkRHSUZ0MUtVaUZvbS02V1o?oc=5",
+  "date": "2026-12-30T00:18:00Z",
+  "last_update": "2026-12-30T00:18:00Z",
+  "country": "Indonesia",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "id",
+  "sources": [
+   {
+    "title": "Mobil Listrik Terbakar di Deli Serdang, Diduga akibat Korsleting",
+    "title_original": "Mobil Listrik Terbakar di Deli Serdang, Diduga akibat Korsleting",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZTd5N290eUpZYlE3N3MycXVEcEJMdjFWVkctdEZTSVBmQ3R6aEVjYXZSb0pFRUJuakNCa3FvUnI1ZHNSVUE5OGEzdkNoSWhDN3VIZUpwWFRUVzVIRjBXV1NKeEZ4T29rUm1sem5jRktwUm1ub205eFRwNXBlM2FiTXJFMGRGNG9IOUJmc3V2Qktma2xjWXZOYTREeGc1WC1KbGE2ZkRHSUZ0MUtVaUZvbS02V1o?oc=5",
+    "outlet": "Kompas.com",
+    "lang": "id",
+    "published": "2026-12-30T00:18:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-30T01:46:33Z",
+  "ingested": "2026-12-30T01:46:33Z"
+ },
+ {
+  "id": "e-481",
+  "title": "Tesla entrapment fears push US door probe to about 3.7 million cars",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONTgta3Vra1RKOUh3VnpVdWpvVUFrY0VkQzRjRllLRXM3WkhkZ2g3NXVTYmtKNkR3cFduSHdyUWpQVTVVdUxWV25uN05PcnhRRFFLbXpra2l3N3pxNWlfNDQwQUF3eTZmU3o1NUVtNGFuLWgzUVMyUUJOUmVsU2wtbWp4U3RJMnpVUEVMai13enc3NklseVVmeWliVUVTN2I4TlE?oc=5",
+  "date": "2026-12-30T00:02:00Z",
+  "last_update": "2026-12-30T00:02:00Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "entrapment/extrication",
+   "crash (no fire reported)"
+  ],
+  "primary_type": "entrapment/extrication",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Tesla entrapment fears push US door probe to about 3.7 million cars",
+    "title_original": "Tesla entrapment fears push US door probe to about 3.7 million cars",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONTgta3Vra1RKOUh3VnpVdWpvVUFrY0VkQzRjRllLRXM3WkhkZ2g3NXVTYmtKNkR3cFduSHdyUWpQVTVVdUxWV25uN05PcnhRRFFLbXpra2l3N3pxNWlfNDQwQUF3eTZmU3o1NUVtNGFuLWgzUVMyUUJOUmVsU2wtbWp4U3RJMnpVUEVMai13enc3NklseVVmeWliVUVTN2I4TlE?oc=5",
+    "outlet": "The Tech Buzz",
+    "lang": "en",
+    "published": "2026-12-30T00:02:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-30T01:46:33Z",
+  "ingested": "2026-12-30T01:46:33Z"
+ },
+ {
+  "id": "e-482",
+  "title": "Avride, Tesla, Waymo, Zoox report new crashes to federal regulators",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY2Z1OUtCbnlMZ3pRSUd2SVozNmtLX1U1ZkhGRjlGNTBHdjFpYml3ZHFUOXJpY0RzNWNlbFp2UDYxZ3BRdkZ1YURsTE5ZazNYc1d0X3Bna3FwUjJyVzhLcXJ2QVJpUC1MbllTdUxVSXJEMjAzMG1vU1cyRHQ5NVdSQk41VThtdUdEUWc?oc=5",
+  "date": "2026-12-29T23:50:04Z",
+  "last_update": "2026-12-29T23:50:04Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Avride, Tesla, Waymo, Zoox report new crashes to federal regulators",
+    "title_original": "Avride, Tesla, Waymo, Zoox report new crashes to federal regulators",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY2Z1OUtCbnlMZ3pRSUd2SVozNmtLX1U1ZkhGRjlGNTBHdjFpYml3ZHFUOXJpY0RzNWNlbFp2UDYxZ3BRdkZ1YURsTE5ZazNYc1d0X3Bna3FwUjJyVzhLcXJ2QVJpUC1MbllTdUxVSXJEMjAzMG1vU1cyRHQ5NVdSQk41VThtdUdEUWc?oc=5",
+    "outlet": "Austin American-Statesman",
+    "lang": "en",
+    "published": "2026-12-29T23:50:04Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-30T01:46:33Z",
+  "ingested": "2026-12-30T01:46:33Z"
+ },
+ {
+  "id": "e-480",
+  "title": "Tesla gets stuck on firehose while crews battle 2-alarm house fire in Clovis",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWFQzRERLXzl1NTZjM1BtdGJlZy1oZkVrc3JwV1pBNEpJU1lBVkJUWDJFcWRCMFlMVXc2a0wwV1AwcUNwNlZOR2hiY2ZxREFGMVhHRzJRSE1GbEdYOTN1TkR4NXFNOGZFaFdpU0F6Vmt6NW5WTkh6QnNPcGlXY3NBMWpMTVZybDVxZWdEeVJVMjJrdmlkTk9Va2xCNHJJT3B6QUhUZTJHa212ejJTTm51TmxxclB6Zw?oc=5",
+  "date": "2026-12-29T22:07:30Z",
+  "last_update": "2026-12-30T00:00:44Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire in structure/garage"
+  ],
+  "primary_type": "fire in structure/garage",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Tesla gets stuck on firehose while crews battle 2-alarm house fire in Clovis",
+    "title_original": "Tesla gets stuck on firehose while crews battle 2-alarm house fire in Clovis",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWFQzRERLXzl1NTZjM1BtdGJlZy1oZkVrc3JwV1pBNEpJU1lBVkJUWDJFcWRCMFlMVXc2a0wwV1AwcUNwNlZOR2hiY2ZxREFGMVhHRzJRSE1GbEdYOTN1TkR4NXFNOGZFaFdpU0F6Vmt6NW5WTkh6QnNPcGlXY3NBMWpMTVZybDVxZWdEeVJVMjJrdmlkTk9Va2xCNHJJT3B6QUhUZTJHa212ejJTTm51TmxxclB6Zw?oc=5",
+    "outlet": "KMPH Fox 26",
+    "lang": "en",
+    "published": "2026-12-29T22:07:30Z"
+   },
+   {
+    "title": "Tesla gets stuck on fire hose while crews battle 2-alarm house fire in Clovis",
+    "title_original": "Tesla gets stuck on fire hose while crews battle 2-alarm house fire in Clovis",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSzdfNHBZb1o1MmVBZHhsSmFPVVVvY1RaN3VBMndUcWZJeV9qVjZrQ0I0YkdPSGZWU21qci1JMldJd2RtVTRpU2paZUV6ZGZTUk1VUFdVOTNzaGRpR1pMcTM0bWNyZ3RhRndva3kyTFFFSmM1S1Q1QWk5aER4M2ZZRUdkdG4wbGtwNWJfWjczeUowbVN0dDRMb2Y3OHRCRjVtR3F6RE1MTEVlR2NxSzQ2ZS02NGNqV1A3Wk1hcWxuLVNLeW9rSUlqTVc2SQ?oc=5",
+    "outlet": "kmph.com",
+    "lang": "en",
+    "published": "2026-12-29T22:13:47Z"
+   },
+   {
+    "title": "Clovis House Fire: Tesla Runs Over Hose on Shepherd Avenue",
+    "title_original": "Clovis House Fire: Tesla Runs Over Hose on Shepherd Avenue",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS19IQWtvZXlTNlRDMFFQaVZ2UnVTQTJCeTdFWUlERU91Ny1ZQTFTYnQxX2RYUW1OTEtFSEZycmJtU0NzVUpfclg1NlBmSmZKMUhEUjZ6SWVJUHY5VUp2dXZpVk5ZTUZDbWhZQ2VvekROR3VMd05KMUI2YzhqdGZSN3d4cktOdDN2WHlfV0xGSUNsZVg1SGdFYk5lZDZlRllfRnRwT2tQMGVvRlQ0UTlF?oc=5",
+    "outlet": "Hoodline",
+    "lang": "en",
+    "published": "2026-12-30T00:00:44Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-30T01:46:33Z",
+  "ingested": "2026-12-30T01:46:33Z"
+ },
+ {
+  "id": "e-488",
+  "title": "特斯拉车门把手恐使人受困 美扩大调查370万辆车",
+  "url": "https://www.wenxuecity.com/news/2026/12/29/126880866.html",
+  "date": "2026-12-29T21:30:00Z",
+  "last_update": "2026-12-29T21:30:00Z",
+  "country": "China",
+  "category": "passenger EV",
+  "types": [
+   "entrapment/extrication",
+   "crash (no fire reported)"
+  ],
+  "primary_type": "entrapment/extrication",
+  "vehicle": "Tesla",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "特斯拉车门把手恐使人受困 美扩大调查370万辆车",
+    "title_original": "特斯拉车门把手恐使人受困 美扩大调查370万辆车",
+    "url": "https://www.wenxuecity.com/news/2026/12/29/126880866.html",
+    "outlet": "wenxuecity.com",
+    "lang": "zh",
+    "published": "2026-12-29T21:30:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-30T01:46:33Z",
+  "ingested": "2026-12-30T01:46:33Z"
+ },
+ {
+  "id": "e-484",
+  "title": "特斯拉電動車門遭美國當局技術調查，涉及370萬輛、接獲34件受困投訴",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91WVZqME5yS2lMaW12YzRmRnV3SnQ4ME5wSzZMRFRPSUZkNXBXa2IyTDFtNjdmVmdoMVRqTlJxSll0Zy16cGRaX0RmaEt0QkVnejJ1Nk91RG9mSFpCeExNWlhpZE9velZHanpwTU96LUpXOTVYaFY5NVpn?oc=5",
+  "date": "2026-12-29T20:55:00Z",
+  "last_update": "2026-12-29T20:55:00Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "entrapment/extrication",
+   "crash (no fire reported)"
+  ],
+  "primary_type": "entrapment/extrication",
+  "vehicle": "Tesla",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "特斯拉電動車門遭美國當局技術調查，涉及370萬輛、接獲34件受困投訴",
+    "title_original": "特斯拉電動車門遭美國當局技術調查，涉及370萬輛、接獲34件受困投訴",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91WVZqME5yS2lMaW12YzRmRnV3SnQ4ME5wSzZMRFRPSUZkNXBXa2IyTDFtNjdmVmdoMVRqTlJxSll0Zy16cGRaX0RmaEt0QkVnejJ1Nk91RG9mSFpCeExNWlhpZE9velZHanpwTU96LUpXOTVYaFY5NVpn?oc=5",
+    "outlet": "BigGo 財經",
+    "lang": "zh",
+    "published": "2026-12-29T20:55:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-30T01:46:33Z",
+  "ingested": "2026-12-30T01:46:33Z"
+ },
+ {
+  "id": "e-483",
+  "title": "Charging e-scooter pegged as likely cause of Clinton Avenue fire",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd0l1OGU4bzM3MU5uLVZuSWNINXFJcDNHa2ZSYzNxRUlscnBHUXBKSG5CMzhOOXZwakJMSEQ0SzdKYUUtWGZVUnZBeUVBeXloT0ppNmxfTmxGVlhBQkRFMWc3Q19uQXo3MEtXbWVXNFM2RW5wVXRLdnAwcmdldVBUQmZrWEd4X3RGUXVz?oc=5",
+  "date": "2026-12-29T20:33:36Z",
+  "last_update": "2026-12-29T20:33:36Z",
+  "country": "United States",
+  "category": "micromobility",
+  "types": [
+   "fire while charging"
+  ],
+  "primary_type": "fire while charging",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Charging e-scooter pegged as likely cause of Clinton Avenue fire",
+    "title_original": "Charging e-scooter pegged as likely cause of Clinton Avenue fire",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd0l1OGU4bzM3MU5uLVZuSWNINXFJcDNHa2ZSYzNxRUlscnBHUXBKSG5CMzhOOXZwakJMSEQ0SzdKYUUtWGZVUnZBeUVBeXloT0ppNmxfTmxGVlhBQkRFMWc3Q19uQXo3MEtXbWVXNFM2RW5wVXRLdnAwcmdldVBUQmZrWEd4X3RGUXVz?oc=5",
+    "outlet": "Yahoo",
+    "lang": "en",
+    "published": "2026-12-29T20:33:36Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-30T01:46:33Z",
+  "ingested": "2026-12-30T01:46:33Z"
+ },
+ {
+  "id": "e-485",
+  "title": "BMW iX3 하부충돌 시험 결과와 배터리 안전 등급",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ib2tLMDl2UHBPZVB0djJ4cUpSNk9hT1hDcGxTbEJsaW92My1XNmlLV1dqZkpGUnBJVHhWRzZNZnhRTVFpYjJOMHRiMmE?oc=5",
+  "date": "2026-12-29T19:33:19Z",
+  "last_update": "2026-12-29T19:33:19Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "BMW IX3",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "BMW iX3 하부충돌 시험 결과와 배터리 안전 등급",
+    "title_original": "BMW iX3 하부충돌 시험 결과와 배터리 안전 등급",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ib2tLMDl2UHBPZVB0djJ4cUpSNk9hT1hDcGxTbEJsaW92My1XNmlLV1dqZkpGUnBJVHhWRzZNZnhRTVFpYjJOMHRiMmE?oc=5",
+    "outlet": "브런치",
+    "lang": "ko",
+    "published": "2026-12-29T19:33:19Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-30T01:46:33Z",
+  "ingested": "2026-12-30T01:46:33Z"
+ },
+ {
   "id": "e-477",
   "title": "Mercedes-Hybridfahrzeug ausgebrannt – Verdacht auf vorsätzliche Brandstiftung",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU1JHSm14UHprMUNNdXFmZmJIWFZ6MGc4SmVKOEhldlhyMWR3SndGWDdjZ3BIVnZoczBFZGNsWVJ6d2hUVTZ1UGJGdGFOV21ZUjVVOTk2VVBOeGloNWZUaFZadThVeXBRSFBCSWJXMm5nSktmWkZ6bktLZjdqQnBjZHZGQmQyVllCdXJpcmZubi1IZlNpX2NvdlpYLTdMSjZacXpiWnFRQ3YybnZWb1E?oc=5",
@@ -116,6 +394,65 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-29T19:34:28Z",
   "ingested": "2026-12-29T19:34:28Z"
+ },
+ {
+  "id": "x-9f4b15250d14d037",
+  "title": "Why the Norman Fire Department wants your old car",
+  "summary": "Donated vehicles will be used in hands-on extrication drills to teach recruits how to safely rescue trapped drivers, with free pickup included.",
+  "url": "https://www.msn.com/en-us/news/other/why-the-norman-fire-department-wants-your-old-car-and-how-to-donate-it-for-free/ar-AA2kzI4U",
+  "date": "2026-12-29T15:33:18Z",
+  "first_seen": "2026-12-30T01:04:58Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extrication",
+   "fire department",
+   "trapped"
+  ],
+  "score": 12,
+  "sources": [
+   {
+    "title": "Why the Norman Fire Department wants your old car",
+    "url": "https://www.msn.com/en-us/news/other/why-the-norman-fire-department-wants-your-old-car-and-how-to-donate-it-for-free/ar-AA2kzI4U",
+    "outlet": "News 9 on MSN",
+    "lang": null,
+    "published": "2026-12-29T15:33:18Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T01:46:33Z"
+ },
+ {
+  "id": "t-371",
+  "title": "[Breaking News] A truck catches fire at the exit of Nogosan Tunnel 1 in Yangju-si, Gyeonggi-do... Traffic congestion during the morning commute / YTN",
+  "title_original": "[속보] 경기 양주시 노고산1터널 출구서 화물차 화재... 출근길 정체 / YTN",
+  "url": "https://www.msn.com/ko-kr/news/news/%EC%86%8D%EB%B3%B4-%EA%B2%BD%EA%B8%B0-%EC%96%91%EC%A3%BC%EC%8B%9C-%EB%85%B8%EA%B3%A0%EC%82%B01%ED%84%B0%EB%84%90-%EC%B6%9C%EA%B5%AC%EC%84%9C-%ED%99%94%EB%AC%BC%EC%B0%A8-%ED%99%94%EC%9E%AC-%EC%B6%9C%EA%B7%BC%EA%B8%B8-%EC%A0%95%EC%B2%B4-ytn/vi-AA2kz3yE",
+  "date": "2026-12-29T15:20:54Z",
+  "last_update": "2026-12-29T15:20:54Z",
+  "country": "South Korea",
+  "tunnel": "Nogosan Tunnel",
+  "types": [
+   "fire"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "[Breaking News] A truck catches fire at the exit of Nogosan Tunnel 1 in Yangju-si, Gyeonggi-do... Traffic congestion during the morning commute / YTN",
+    "title_original": "[속보] 경기 양주시 노고산1터널 출구서 화물차 화재... 출근길 정체 / YTN",
+    "url": "https://www.msn.com/ko-kr/news/news/%EC%86%8D%EB%B3%B4-%EA%B2%BD%EA%B8%B0-%EC%96%91%EC%A3%BC%EC%8B%9C-%EB%85%B8%EA%B3%A0%EC%82%B01%ED%84%B0%EB%84%90-%EC%B6%9C%EA%B5%AC%EC%84%9C-%ED%99%94%EB%AC%BC%EC%B0%A8-%ED%99%94%EC%9E%AC-%EC%B6%9C%EA%B7%BC%EA%B8%B8-%EC%A0%95%EC%B2%B4-ytn/vi-AA2kz3yE",
+    "outlet": "Dailymotion on MSN",
+    "lang": "ko",
+    "published": "2026-12-29T15:20:54Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-30T01:46:33Z",
+  "ingested": "2026-12-30T01:46:33Z"
  },
  {
   "id": "x-5e650d871f949fe3",
@@ -365,7 +702,7 @@
   "title": "特斯拉車門把手設計恐使人受困美擴大調查370萬輛車| 全球財經| 全球",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lQkY5aTZpU2J5ZllWUGt4ZkRfWkoyLVhnYWRib3dTZmh3a1JMb3pzNzl4eXg3WW9UR1YySGJZQkxkNWwtUXNieVp5Q250WUJEVzd4YkJqa3dEQy0wdWZN?oc=5",
   "date": "2026-12-29T13:45:00Z",
-  "last_update": "2026-12-29T14:04:58Z",
+  "last_update": "2026-12-29T16:30:00Z",
   "country": "Taiwan",
   "category": "passenger EV",
   "types": [
@@ -399,6 +736,22 @@
     "outlet": "udn",
     "lang": "zh",
     "published": "2026-12-29T14:04:58Z"
+   },
+   {
+    "title": "特斯拉車門把手設計恐使人受困 美擴大調查370萬輛車 | 國際",
+    "title_original": "特斯拉車門把手設計恐使人受困 美擴大調查370萬輛車 | 國際",
+    "url": "https://www.cna.com.tw/news/aopl/202612290326.aspx",
+    "outlet": "cna.com.tw",
+    "lang": "zh",
+    "published": "2026-12-29T15:45:00Z"
+   },
+   {
+    "title": "特斯拉車門把手設計恐使人受困 美擴大調查370萬輛車",
+    "title_original": "特斯拉車門把手設計恐使人受困 美擴大調查370萬輛車",
+    "url": "https://newtalk.tw/news/view/2026-12-29/1079384",
+    "outlet": "newtalk.tw",
+    "lang": "zh",
+    "published": "2026-12-29T16:30:00Z"
    }
   ],
   "feed": "ev",
@@ -596,6 +949,51 @@
   "ingested": "2026-12-29T19:34:28Z"
  },
  {
+  "id": "t-370",
+  "title": "A truck catches fire at the exit of the Nogosan 1 Tunnel in Yangju-si, Gyeonggi-do... causing traffic congestion during the morning commute.",
+  "title_original": "경기 양주시 노고산1터널 출구서 화물차 화재...출근길 정체",
+  "url": "https://www.ajunews.com/view/20261230085315853",
+  "date": "2026-12-29T10:53:00Z",
+  "last_update": "2026-12-29T16:00:00Z",
+  "country": "South Korea",
+  "tunnel": "Yangju Nogosan Tunnel",
+  "types": [
+   "fire",
+   "crash"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "Fire in a 4.5-ton truck near the Yangju Nogosan Tunnel… Some lanes closed during the morning commute",
+    "title_original": "양주 노고산터널 인근서 4.5t 트럭 화재…출근길 일부 차로 통제",
+    "url": "https://www.ajunews.com/view/20261230085315853",
+    "outlet": "아주경제",
+    "lang": "ko",
+    "published": "2026-12-29T10:53:00Z"
+   },
+   {
+    "title": "Breaking News: A truck caught fire at the exit of Nogosan 1 Tunnel in Yangju-si, Gyeonggi Province... causing traffic congestion during rush hour.",
+    "title_original": "속보 경기 양주시 노고산1터널 출구서 화물차 화재...출근길 정체",
+    "url": "https://www.ytn.co.kr/_ln/0103_202612300807395867",
+    "outlet": "YTN",
+    "lang": "ko",
+    "published": "2026-12-29T16:00:00Z"
+   },
+   {
+    "title": "A truck catches fire at the exit of the Nogosan 1 Tunnel in Yangju-si, Gyeonggi-do... causing traffic congestion during the morning commute.",
+    "title_original": "경기 양주시 노고산1터널 출구서 화물차 화재...출근길 정체",
+    "url": "https://www.ytn.co.kr/_ln/0103_202612300825298360",
+    "outlet": "YTN",
+    "lang": "ko",
+    "published": "2026-12-29T16:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-30T01:46:33Z",
+  "ingested": "2026-12-30T01:46:33Z"
+ },
+ {
   "id": "e-475",
   "title": "Hamburg & Schleswig-Holstein: E-Auto brennt in Langenhorn - Schaden an Einfamilienhaus",
   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTUc0dWJaVFhmOUxSWWZlQ0NTZV9mXzVSUU5IVGdwZHBlSjE0NjFuWkU0QmRXUjNISnlkdnRETEwxMEZmcFg3MjlwZU9CeFFHZzFTTXVEeFJVRjR6SVp1Y2hRTXpOWVh0VV9kOW55VVR3SVJLQjBKTjY5bjZfbmZ2LXRrWDRva01oNXJyRW1rajZkeERpMDFlOUl4amlzS0NJVVUwY0tWTVo0c3RTT21WR0R4cDlsMUlrdkpkOVhaVER6ZHF1bWxfZjc0MnNFQklGbl9kM0lBM2t3cWRHX1hKUVBxcFZLZzJDNEVQTG03NmYtZlZnQTFGRHcyTWQ?oc=5",
@@ -638,6 +1036,34 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-29T13:44:20Z",
   "ingested": "2026-12-29T13:44:20Z"
+ },
+ {
+  "id": "t-372",
+  "title": "[Breaking News] Truck Fire Accident Near Nogosan 1 Tunnel on the Seoul Ring Expressway",
+  "title_original": "[속보] 수도권제1순환고속도로 노고산1터널 인근 화물차 화재 사고",
+  "url": "https://www.etoday.co.kr/news/view/2666650",
+  "date": "2026-12-29T10:10:00Z",
+  "last_update": "2026-12-29T10:10:00Z",
+  "country": "South Korea",
+  "types": [
+   "fire",
+   "crash"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "[Breaking News] Truck Fire Accident Near Nogosan 1 Tunnel on the Seoul Ring Expressway",
+    "title_original": "[속보] 수도권제1순환고속도로 노고산1터널 인근 화물차 화재 사고",
+    "url": "https://www.etoday.co.kr/news/view/2666650",
+    "outlet": "이투데이",
+    "lang": "ko",
+    "published": "2026-12-29T10:10:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-30T01:46:33Z",
+  "ingested": "2026-12-30T01:46:33Z"
  },
  {
   "id": "t-369",
@@ -976,11 +1402,11 @@
  },
  {
   "id": "t-364",
-  "title": "Fake accident, real assault: a suspect neutralized after a series of robberies in the middle of the night at the Soumbédioune tunnel",
-  "title_original": "Faux accident, vraie agression : un suspect neutralisé après une série de vols en pleine nuit au tunnel de Soumbédioune",
+  "title": "Dakar Corniche: The fake accident victim from the Soumbédioune Tunnel has been referred to the prosecutor's office",
+  "title_original": "Corniche de Dakar : le faux accidenté du tunnel de Soumbédioune déféré au parquet",
   "url": "https://www.pressafrik.com/Faux-accident-vraie-agression-un-suspect-neutralise-apres-une-serie-de-vols-en-pleine-nuit-au-tunnel-de-Soumbedioune_a316861.html",
   "date": "2026-12-29T07:17:00Z",
-  "last_update": "2026-12-29T07:17:00Z",
+  "last_update": "2026-12-29T11:26:00Z",
   "country": "Switzerland",
   "tunnel": "Tunnel Soumbédioune",
   "types": [
@@ -995,6 +1421,14 @@
     "outlet": "PRESSAFRIK.COM",
     "lang": "fr",
     "published": "2026-12-29T07:17:00Z"
+   },
+   {
+    "title": "Dakar Corniche: The fake accident victim from the Soumbédioune Tunnel has been referred to the prosecutor's office",
+    "title_original": "Corniche de Dakar : le faux accidenté du tunnel de Soumbédioune déféré au parquet",
+    "url": "https://senego.com/corniche-de-dakar-le-faux-accidente-du-tunnel-de-soumbedioune-defere-au-parquet_2040198.html",
+    "outlet": "Senego",
+    "lang": "fr",
+    "published": "2026-12-29T11:26:00Z"
    }
   ],
   "feed": "tunnel",
@@ -1155,6 +1589,37 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-29T14:29:42Z"
+ },
+ {
+  "id": "x-c04db7b84409bdf5",
+  "title": "SH35: Three injured in serious crash between Ōpōtiki and Gisborne",
+  "summary": "One person has been critically injured and two others have been seriously injured in a two-vehicle crash on the East Coast. Firefighters are working to free a person trapped in a vehicle after the ...",
+  "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/sh35-person-trapped-after-serious-crash-between-opotiki-and-gisborne/2C4M63NH7VACFGIFVCVFQYPCJE/",
+  "date": "2026-12-29T04:52:00Z",
+  "first_seen": "2026-12-30T01:05:05Z",
+  "country": "New Zealand",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "image": "https://www.nzherald.co.nz/resizer/v2/4RXGG6OUFRBATJCUP2QGDLXN7Y.jpg?auth=0e5f35176b1af413ca571cfaee0164dc30335aadc36241fa88a4c1f13629d114&width=1200&height=675&quality=70&smart=true",
+  "score": 8,
+  "sources": [
+   {
+    "title": "SH35: Three injured in serious crash between Ōpōtiki and Gisborne",
+    "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/sh35-person-trapped-after-serious-crash-between-opotiki-and-gisborne/2C4M63NH7VACFGIFVCVFQYPCJE/",
+    "outlet": "NZ Herald",
+    "lang": null,
+    "published": "2026-12-29T04:52:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T01:46:33Z"
  },
  {
   "id": "t-359",
@@ -2091,6 +2556,35 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-29T10:32:28Z",
   "ingested": "2026-12-29T10:32:28Z"
+ },
+ {
+  "id": "x-10e0c7f75d621683",
+  "title": "18-wheeler driver trapped for 45 minutes after runaway train car hits truck in Cleburne",
+  "summary": "An 18-wheeler driver was trapped Monday morning after an uncoupled train car struck the vehicle in Cleburne, officials said.",
+  "url": "https://www.star-telegram.com/news/local/article318769013.html",
+  "date": "2026-12-28T12:58:00Z",
+  "first_seen": "2026-12-30T01:04:57Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "score": 7,
+  "sources": [
+   {
+    "title": "18-wheeler driver trapped for 45 minutes after runaway train car hits truck in Cleburne",
+    "url": "https://www.star-telegram.com/news/local/article318769013.html",
+    "outlet": "Fort Worth Star-Telegram",
+    "lang": null,
+    "published": "2026-12-28T12:58:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T01:46:33Z"
  },
  {
   "id": "e-458",
@@ -6437,7 +6931,7 @@
   "title": "Næstved Tesla Crash: 7 Teens Injured, Cause Unknown",
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaU1HWmRkT3pUUm94ZzNObDBWa2xxbnVseVduaGJLUGxXYXNveGxuOXVvdWdoQXc2b1l2TjhyN1dRdDRrZVdQeGVGOVlDY1RmWVp4ck16Rmg2dTVodlRxMjRSVjI4ekVON1FJU2JSbWVNRlFELXRpend4eUVGaHpfZ1N4d0xpcFlqX1E5NF9BdjRsUQ?oc=5",
   "date": "2026-12-26T07:59:28Z",
-  "last_update": "2026-12-26T08:38:39Z",
+  "last_update": "2026-12-29T23:31:02Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -6462,6 +6956,22 @@
     "outlet": "shattered.io",
     "lang": "en",
     "published": "2026-12-26T08:38:39Z"
+   },
+   {
+    "title": "Runaway Tesla Crashes Into Home In Wayne",
+    "title_original": "Runaway Tesla Crashes Into Home In Wayne",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmthalJsd1FtRExwUzlTTERhQmc3U1ZUeW9xMTBFY0dYVEx6dndCSXpHNkNqY1IxS1l3eGNyTVlRdGt5TGJhcVhtdHAxWlNJUWF0X2JJQVlLZW9Ydks5YzhnbG83ZTZMSzFvTDFldUgyZ1FaUmlGTmZDcEhtRkVlQUxPa0ZRa2w3TUpETGV5VURtdXJjM3Z6VmpaSk82WEtqaGRJVVlrVGxaRmEzLWQ3WGlhT2tBY0ZE?oc=5",
+    "outlet": "TAPinto",
+    "lang": "en",
+    "published": "2026-12-29T22:10:05Z"
+   },
+   {
+    "title": "Driver and Baby Taken to Hospital After Tesla Crashes Into Wayne Home",
+    "title_original": "Driver and Baby Taken to Hospital After Tesla Crashes Into Wayne Home",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2Zrcy04VWMwT2R5dFgxbVdOUmZvUHJXa3pCam9NcjNOS2RmNlEtLS1URjdpR0JwOHlzVHN1aHp4eF9XdEVMUXVJYl9TN3pQczVQcWZLWnJzaXczYmFkZTRyTHBRay1CNWcwRFNmQWo4WlZrRWV6TzRtZ3FoaVBfeDc3UGRhdVhFTlhKODBDUUFhelZkQWh0cms2WGFxRnhZRnVPQloyYldQeF81aER5TlNnX2c?oc=5",
+    "outlet": "TAPinto",
+    "lang": "en",
+    "published": "2026-12-29T23:31:02Z"
    }
   ],
   "feed": "ev",
@@ -12309,6 +12819,38 @@
   "ingested": "2026-12-23T15:30:43Z"
  },
  {
+  "id": "x-87cba91bf594450b",
+  "title": "Incidente sull’A11, autista rimane incastrato nell’abitacolo del camion: intervengono i vigili del fuoco",
+  "summary": "Incidente sull’A11, autista rimane incastrato nell’abitacolo del camion: intervengono i vigili del fuoco Tv Prato",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZUxHcTBDTUxzX0FPZ3BkLUhkM0tUMnktR3FYZU9NYWxhUW01T3pKZkdscm40cFFodWRxaDJteHBrRDNVMnZlLWhQcmtZU3R4dm85T194Z0R4OVpCUFVxcGVkNGduVUR6c2FWOFd1MjVtbU1qNFNUbTJ5MFpUVkpvY1BOOEZtYm1rT25OMm1MZnlUaXBQdlRaZ2pBdDMzYXlXQklTaUM2ckJxUVNPc1M1Q3hOeDBTQ1NlcTJhTk41OFd3QQ?oc=5",
+  "date": "2026-12-23T06:21:30Z",
+  "first_seen": "2026-12-23T07:10:57Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "image": "https://www.tvprato.it/wp-content/uploads/2026/12/IMG-20261222-WA0012.webp",
+  "lang": "it",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Incidente sull’A11, autista rimane incastrato nell’abitacolo del camion: intervengono i vigili del fuoco",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZUxHcTBDTUxzX0FPZ3BkLUhkM0tUMnktR3FYZU9NYWxhUW01T3pKZkdscm40cFFodWRxaDJteHBrRDNVMnZlLWhQcmtZU3R4dm85T194Z0R4OVpCUFVxcGVkNGduVUR6c2FWOFd1MjVtbU1qNFNUbTJ5MFpUVkpvY1BOOEZtYm1rT25OMm1MZnlUaXBQdlRaZ2pBdDMzYXlXQklTaUM2ckJxUVNPc1M1Q3hOeDBTQ1NlcTJhTk41OFd3QQ?oc=5",
+    "outlet": "Tv Prato",
+    "lang": null,
+    "published": "2026-12-23T06:21:30Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-23T07:50:08Z"
+ },
+ {
   "id": "e-314",
   "title": "Crash involving electric car sparks fire, leaves Scottsdale intersection closed for hours",
   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOT1dXejVxR2hMeUlEdkFlb1dMcU5EWkxVUXMwQ1pYZFRKcHRWOUR1ZF9LOXpDRWJwYWMzYmdrTzNSNmcxMm1aUzVXc0NSa0FoUDI4dTh3WGJaalF0V3BMUDZuYnNYaGx2NGdqcFpvYVBlUkY1dXd2eTRZei1oYjFqTUpYR0hib1UtTmpyU3U3WUI2RUR4MllhVUpxS19CZ0llSDdONUFRdDhWbnVmYjFoOWR6UVdsMGRIRHVQUF9YX1JsdkdOMUNRXzdRamVmbGNXSEs3enpMNndHdFRsZkZVN21pVmdVUENfYXJ6bjNkRGFUUnhEMjg2MFRTRFluSjNVUDRNbGhn?oc=5",
@@ -13916,38 +14458,6 @@
     "url": "https://www.elperiodicodeaqui.com/valencia/son-nuevas-herramientas-bomberos-valencia-liberar-personas-atrapadas-accidente_100126126_102.html",
     "outlet": "El Periodico de Aquí",
     "lang": "es",
-    "published": "2026-12-22T16:01:00Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-23T07:50:08Z"
- },
- {
-  "id": "x-87cba91bf594450b",
-  "title": "Accident on the A11, driver remains stuck in the passenger compartment of the truck: firefighters intervene",
-  "summary": "Accident late yesterday afternoon on the A11 Firenze-Mare motorway, where a rear-end collision occurred in the stretch between Prato Ovest and Prato Est. The accident occurred around 6.30pm ...",
-  "url": "https://www.tvprato.it/incidente-sulla11-autista-rimane-incastrato-nellabitacolo-del-camion-intervengono-i-vigili-del-fuoco/",
-  "date": "2026-12-22T16:01:00Z",
-  "first_seen": "2026-12-23T07:10:57Z",
-  "country": "Italy",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "incastrat",
-   "vigili del fuoco"
-  ],
-  "image": "https://www.tvprato.it/wp-content/uploads/2026/12/IMG-20261222-WA0012.webp",
-  "lang": "it",
-  "score": 9,
-  "sources": [
-   {
-    "title": "Accident on the A11, driver remains stuck in the passenger compartment of the truck: firefighters intervene",
-    "url": "https://www.tvprato.it/incidente-sulla11-autista-rimane-incastrato-nellabitacolo-del-camion-intervengono-i-vigili-del-fuoco/",
-    "outlet": "TV Prato",
-    "lang": "it",
     "published": "2026-12-22T16:01:00Z"
    }
   ],
