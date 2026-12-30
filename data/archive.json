@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-0ffaf741faecd86b",
+  "title": "Car stuck on the tracks hit by a train in Montebelluna: the elderly man behind the wheel is saved",
+  "summary": "Car stuck on tracks hit by a train in Montebelluna: elderly man behind the wheel saved Tribuna di Treviso",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORjRFQy1DVEtFU3NoOWE0eV9uX0NhUDhCRG5FY1dYMWtyQWh3Y1hya2wxRjVXWGVueFVDSU0za2RvbHgzWTVEb3F5NlZaeEFhR3VQaEJMclhmaG9JWFhXRTJPX1pzOHpBWmNZWFMyN3Vta1dPVmJxajFHbl9teUl5aldkWkRETUR2YmptNnNrR1ljM0Y5RERHS1lxT1cwZw?oc=5",
+  "date": "2026-12-30T21:33:45Z",
+  "first_seen": "2026-12-30T21:47:19Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat"
+  ],
+  "lang": "it",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Car stuck on the tracks hit by a train in Montebelluna: the elderly man behind the wheel is saved",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORjRFQy1DVEtFU3NoOWE0eV9uX0NhUDhCRG5FY1dYMWtyQWh3Y1hya2wxRjVXWGVueFVDSU0za2RvbHgzWTVEb3F5NlZaeEFhR3VQaEJMclhmaG9JWFhXRTJPX1pzOHpBWmNZWFMyN3Vta1dPVmJxajFHbl9teUl5aldkWkRETUR2YmptNnNrR1ljM0Y5RERHS1lxT1cwZw?oc=5",
+    "outlet": "Tribuna di Treviso",
+    "lang": "it",
+    "published": "2026-12-30T21:33:45Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T22:23:07Z"
+ },
+ {
   "id": "x-c3409b004bedab87",
   "title": "Man rescued from van pinned beneath tractor-trailer in Mount Olive",
   "summary": "Man rescued from van pinned beneath tractor-trailer in Mount Olive Darkhorse Press",
@@ -20,13 +50,14 @@
     "title": "Man rescued from van pinned beneath tractor-trailer in Mount Olive",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT2JBbkZ6OVBNOXI4c1BvT1dfWW56bEVCRmRSRWR2ZUktY19wSHk4NG1sY3IydnBGanYwWXdkd09BQWFvemlrWTVnT1ZROTF1Wmczam9DM0JYZW9lcDMzTFlrcXE0d1NERnA5RFFhNzlZcktkcXJDaTE3XzEtTW5fbVFkVkxQWVFTeGFKa0lWa05YMkhyM2hUUEl4R3gwMGtNeEpSZzlkd2E4aThQdWp3ejFUaw?oc=5",
     "outlet": "Darkhorse Press",
-    "lang": null,
+    "lang": "en",
     "published": "2026-12-30T20:17:20Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-30T21:22:45Z"
+  "ingested": "2026-12-30T21:22:45Z",
+  "lang": "en"
  },
  {
   "id": "x-e312a212cc442f48",
@@ -234,6 +265,42 @@
   "ingested": "2026-12-30T19:34:56Z"
  },
  {
+  "id": "t-390",
+  "title": "A Brazilian truck overturned before entering the Subfluvial Tunnel",
+  "title_original": "Un camión brasilero volcó antes de ingresar al Túnel Subfluvial",
+  "url": "https://www.apfdigital.com.ar/noticias/2026/12/30/484623-volco-un-camion-brasileno-cuando-estaba-por-entrar-al-tunel-subfluvial",
+  "date": "2026-12-30T13:30:00Z",
+  "last_update": "2026-12-30T16:45:00Z",
+  "country": "Brazil",
+  "tunnel": "Túnel Subfluvial",
+  "types": [
+   "crash"
+  ],
+  "lang": "es",
+  "sources": [
+   {
+    "title": "Volcó un camión brasileño cuando estaba por entrar al Túnel Subfluvial",
+    "title_original": "Volcó un camión brasileño cuando estaba por entrar al Túnel Subfluvial",
+    "url": "https://www.apfdigital.com.ar/noticias/2026/12/30/484623-volco-un-camion-brasileno-cuando-estaba-por-entrar-al-tunel-subfluvial",
+    "outlet": "apfdigital.com.ar",
+    "lang": "es",
+    "published": "2026-12-30T13:30:00Z"
+   },
+   {
+    "title": "A Brazilian truck overturned before entering the Subfluvial Tunnel",
+    "title_original": "Un camión brasilero volcó antes de ingresar al Túnel Subfluvial",
+    "url": "https://www.analisisdigital.com.ar/policiales/2026/12/30/un-camion-brasilero-volco-antes-de-ingresar-al-tunel-subfluvial",
+    "outlet": "analisisdigital.com.ar",
+    "lang": "es",
+    "published": "2026-12-30T16:45:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-30T22:23:07Z",
+  "ingested": "2026-12-30T22:23:07Z"
+ },
+ {
   "id": "e-511",
   "title": "Kapalı otoparkta elektrikli araç yandı",
   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOWd1SDk2UVlLeWVWbGFQNlN4b1F5U0luN2FxbnR2NWJ5T2dNeXZYUzVBVHBUYkRmd0JidGRBa3NvdE5wdXVHOUxQTXVXSmkxOEN2UjY4TWRoUVlkMDNhbDcyeWp4MHhqejBDUjVuSUJ3cmRSSkNaNU9fZmlfSFF4Yi1HUXRNUkZjdExPaG40ZnY?oc=5",
@@ -434,13 +501,14 @@
     "title": "Five-Car Pileup on I-75 in Ocala Traps Three in Hyundai, Sends Them to Hospital",
     "url": "https://hoodline.com/2026/12/five-car-pileup-on-i-75-in-ocala-traps-three-in-hyundai-sends-them-to-hospital/",
     "outlet": "Hoodline",
-    "lang": null,
+    "lang": "en",
     "published": "2026-12-30T12:25:00Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-30T21:22:45Z"
+  "ingested": "2026-12-30T21:22:45Z",
+  "lang": "en"
  },
  {
   "id": "e-498",
@@ -2094,6 +2162,35 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-30T19:34:56Z",
   "ingested": "2026-12-30T19:34:56Z"
+ },
+ {
+  "id": "t-389",
+  "title": "Serious accident on the A4 before the Benelux Tunnel: road closed",
+  "title_original": "Ernstig ongeval op A4 voor Beneluxtunnel: weg afgesloten",
+  "url": "https://schiedam24.nl/artikel/ernstig-ongeval-op-a4-voor-beneluxtunnel-weg-afgesloten",
+  "date": "2026-12-29T16:00:00Z",
+  "last_update": "2026-12-29T16:00:00Z",
+  "country": "Netherlands",
+  "tunnel": "Benelux Tunnel",
+  "types": [
+   "crash",
+   "rail"
+  ],
+  "lang": "nl",
+  "sources": [
+   {
+    "title": "Serious accident on the A4 before the Benelux Tunnel: road closed",
+    "title_original": "Ernstig ongeval op A4 voor Beneluxtunnel: weg afgesloten",
+    "url": "https://schiedam24.nl/artikel/ernstig-ongeval-op-a4-voor-beneluxtunnel-weg-afgesloten",
+    "outlet": "Schiedam24",
+    "lang": "nl",
+    "published": "2026-12-29T16:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-30T22:23:07Z",
+  "ingested": "2026-12-30T22:23:07Z"
  },
  {
   "id": "e-478",
@@ -13338,6 +13435,37 @@
   "ingested": "2026-12-24T13:42:19Z"
  },
  {
+  "id": "x-56fe517c518c24f8",
+  "title": "TREVISO | Cessalto, collision between car and van: driver stuck between the sheets of metal",
+  "summary": "Road accident this morning, December 24, in via Callunga, in Cessalto, in the Treviso area. To collide",
+  "url": "https://tgpadova.telenuovo.it/cronaca/2026/12/24/treviso-cessalto-scontro-tra-auto-e-furgone-conducente-incastrato-tra-le-lamiere",
+  "date": "2026-12-24T01:07:00Z",
+  "first_seen": "2026-12-24T10:57:36Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat"
+  ],
+  "image": "https://cdnimage.telenuovo.it/images/2026/12/24/3af29d40-5a03-48a0-8089-ed1050ccc6d9/1200x620.png",
+  "lang": "it",
+  "score": 6,
+  "sources": [
+   {
+    "title": "TREVISO | Cessalto, collision between car and van: driver stuck between the sheets of metal",
+    "url": "https://tgpadova.telenuovo.it/cronaca/2026/12/24/treviso-cessalto-scontro-tra-auto-e-furgone-conducente-incastrato-tra-le-lamiere",
+    "outlet": "TG Padova Telenuovo",
+    "lang": "it",
+    "published": "2026-12-24T01:07:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-24T11:29:04Z"
+ },
+ {
   "id": "x-94798338f742a03d",
   "title": "All lanes of Pee Dee Highway blocked after crash with entrapment",
   "summary": "All lanes of Pee Dee Highway blocked after crash with entrapment WPDE",
@@ -13626,37 +13754,6 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-23T19:31:29Z"
- },
- {
-  "id": "x-56fe517c518c24f8",
-  "title": "TREVISO | Cessalto, collision between car and van: driver stuck between the sheets of metal",
-  "summary": "Road accident this morning, December 24, in via Callunga, in Cessalto, in the Treviso area. To collide...",
-  "url": "https://tgpadova.telenuovo.it/cronaca/2026/12/24/treviso-cessalto-scontro-tra-auto-e-furgone-conducente-incastrato-tra-le-lamiere",
-  "date": "2026-12-23T18:07:00Z",
-  "first_seen": "2026-12-24T10:57:36Z",
-  "country": "Italy",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "incastrat"
-  ],
-  "image": "https://cdnimage.telenuovo.it/images/2026/12/24/3af29d40-5a03-48a0-8089-ed1050ccc6d9/1200x620.png",
-  "lang": "it",
-  "score": 7,
-  "sources": [
-   {
-    "title": "TREVISO | Cessalto, collision between car and van: driver stuck between the sheets of metal",
-    "url": "https://tgpadova.telenuovo.it/cronaca/2026/12/24/treviso-cessalto-scontro-tra-auto-e-furgone-conducente-incastrato-tra-le-lamiere",
-    "outlet": "tgpadova.telenuovo",
-    "lang": "it",
-    "published": "2026-12-23T18:07:00Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-24T11:29:04Z"
  },
  {
   "id": "x-d63d404a8a7614da",
