@@ -1,5 +1,37 @@
 [
  {
+  "id": "x-92b8ed55c79f3b76",
+  "title": "Motorist trapped after collision with truck in Zevenbergen",
+  "summary": "A motorist was trapped on Wednesday morning in a collision with a truck on the Hazeldonkse Zandweg in Zevenbergen. The fire brigade had to free the driver from the car. It is not known how the driver is doing.",
+  "url": "https://www.omroepbrabant.nl/nieuws/6041474/automobilist-bekneld-na-botsing-met-vrachtwagen-in-zevenbergen",
+  "date": "2026-12-30T09:23:14Z",
+  "first_seen": "2026-12-30T09:54:03Z",
+  "country": "Netherlands",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "image": "https://api.omroepbrabant.nl/img/f/1280/720/0.50/0.50/cmV2aXNpb25zLzUwMzY0ODctMS5qcGc_c2U9MjA0NS0wMS0wMVQxMCUzQTQwJTNBMDBaJnNpZz1Dd0ZqNzVqaEZjSGVpcnlpWjJ1ZlU4SUVqQUJ5NUdoME02TTR3NnVIUFRnJTNEJnNwPXImc3ByPWh0dHBzJnNyPWImc3Q9MjAyNS0wMS0wMVQxMCUzQTQwJTNBMDBaJnN2PTIwMjYtMTItMDY=",
+  "lang": "nl",
+  "score": 11,
+  "sources": [
+   {
+    "title": "Motorist trapped after collision with truck in Zevenbergen",
+    "url": "https://www.omroepbrabant.nl/nieuws/6041474/automobilist-bekneld-na-botsing-met-vrachtwagen-in-zevenbergen",
+    "outlet": "Omroep Brabant: het laatste nieuws uit Brabant, sport en informatie uit jouw regio.",
+    "lang": "nl",
+    "published": "2026-12-30T09:23:14Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T10:29:07Z"
+ },
+ {
   "id": "x-9bd405673f93340e",
   "title": "Truck on its side in accident in Ede: driver trapped",
   "summary": "Truck on its side in accident in Ede: driver trapped EdeStad.nl",
@@ -145,6 +177,37 @@
   "ingested": "2026-12-30T07:52:08Z"
  },
  {
+  "id": "x-6d18f28508444359",
+  "title": "Accident on the road to La Mongie: a car ends up on the roof, access to the station cut off",
+  "summary": "An accident involving two cars occurred on the D918 this Wednesday, December 30, near Gripp, between Bagnères-de-Bigorre and La Mongie. Firefighters are mobilized to extricate a p...",
+  "url": "https://www.lasemainedespyrenees.fr/accident-sur-la-route-de-la-mongie-une-voiture-se-retrouve-sur-le-toit-lacces-a-la-station-coupe/",
+  "date": "2026-12-30T01:04:00Z",
+  "first_seen": "2026-12-30T09:54:02Z",
+  "country": "France",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "désincarcér",
+   "pompiers"
+  ],
+  "lang": "fr",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Accident on the road to La Mongie: a car ends up on the roof, access to the station cut off",
+    "url": "https://www.lasemainedespyrenees.fr/accident-sur-la-route-de-la-mongie-une-voiture-se-retrouve-sur-le-toit-lacces-a-la-station-coupe/",
+    "outlet": "La Semaine des Pyrénées",
+    "lang": "fr",
+    "published": "2026-12-30T01:04:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T10:29:07Z"
+ },
+ {
   "id": "e-486",
   "title": "\"사고 나면 문 못열어\"…美, 테슬라 전 차종으로 결함 조사 확대",
   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DSEVKeDZxczdZVjZSS1BZLUpkOUlydXc2dGJnM1FyWWhnbTZwaFB5UHppQUxxMjUwSHNIRmdyQW5fYktVX2o2YnRXR095MmN6MXhuNXAtRkU?oc=5",
@@ -202,6 +265,34 @@
   "ingested": "2026-12-30T01:46:33Z"
  },
  {
+  "id": "t-376",
+  "title": "Messina, rear-end collision in the Baglio tunnel: traffic slowed down on the ring road toward Giostra",
+  "title_original": "Messina, tamponamento in galleria Baglio: traffico rallentato in tangenziale verso Giostra",
+  "url": "https://www.eventipress.com/2026/12/30/messina-tamponamento-in-galleria-baglio-traffico-rallentato-in-tangenziale-verso-giostra/",
+  "date": "2026-12-30T00:15:00Z",
+  "last_update": "2026-12-30T00:15:00Z",
+  "country": "Italy",
+  "tunnel": "Galleria Baglio",
+  "types": [
+   "crash"
+  ],
+  "lang": "it",
+  "sources": [
+   {
+    "title": "Messina, rear-end collision in the Baglio tunnel: traffic slowed down on the ring road toward Giostra",
+    "title_original": "Messina, tamponamento in galleria Baglio: traffico rallentato in tangenziale verso Giostra",
+    "url": "https://www.eventipress.com/2026/12/30/messina-tamponamento-in-galleria-baglio-traffico-rallentato-in-tangenziale-verso-giostra/",
+    "outlet": "eventipress",
+    "lang": "it",
+    "published": "2026-12-30T00:15:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-30T10:29:07Z",
+  "ingested": "2026-12-30T10:29:07Z"
+ },
+ {
   "id": "e-481",
   "title": "Tesla entrapment fears push US door probe to about 3.7 million cars",
   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONTgta3Vra1RKOUh3VnpVdWpvVUFrY0VkQzRjRllLRXM3WkhkZ2g3NXVTYmtKNkR3cFduSHdyUWpQVTVVdUxWV25uN05PcnhRRFFLbXpra2l3N3pxNWlfNDQwQUF3eTZmU3o1NUVtNGFuLWgzUVMyUUJOUmVsU2wtbWp4U3RJMnpVUEVMai13enc3NklseVVmeWliVUVTN2I4TlE?oc=5",
@@ -230,6 +321,34 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-30T01:46:33Z",
   "ingested": "2026-12-30T01:46:33Z"
+ },
+ {
+  "id": "t-378",
+  "title": "Iran claims to have been hit by landmines near the Strait of Hormuz...",
+  "title_original": "ईरान का दावा, होर्मुज जलडमरूमध्य के पास बारूदी सुरंगों की चपेट में ...",
+  "url": "https://www.lokmatnews.in/world/iran-claims-oil-tankers-hit-mines-near-strait-of-hormuz-warns-shipping-firms-a001-w01/",
+  "date": "2026-12-29T23:51:00Z",
+  "last_update": "2026-12-29T23:51:00Z",
+  "country": "Iran",
+  "types": [
+   "hazmat",
+   "crash"
+  ],
+  "lang": "hi",
+  "sources": [
+   {
+    "title": "Iran claims to have been hit by landmines near the Strait of Hormuz...",
+    "title_original": "ईरान का दावा, होर्मुज जलडमरूमध्य के पास बारूदी सुरंगों की चपेट में ...",
+    "url": "https://www.lokmatnews.in/world/iran-claims-oil-tankers-hit-mines-near-strait-of-hormuz-warns-shipping-firms-a001-w01/",
+    "outlet": "लोकमत न्यूज हिन्दी",
+    "lang": "hi",
+    "published": "2026-12-29T23:51:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-30T10:29:07Z",
+  "ingested": "2026-12-30T10:29:07Z"
  },
  {
   "id": "e-482",
@@ -343,6 +462,38 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-30T01:46:33Z",
   "ingested": "2026-12-30T01:46:33Z"
+ },
+ {
+  "id": "x-5f7f35839160062b",
+  "title": "SH35: 3 injured in serious crash between Ōpōtiki and Gisborne",
+  "summary": "One person has been critically injured and two others have been seriously injured in a two-vehicle crash on the East Coast. Firefighters are working to free a person trapped in a vehicle after the ...",
+  "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/sh35-person-trapped-after-serious-crash-between-opotiki-and-gisborne/2C4M63NH7VACFGIFVCVFQYPCJE/",
+  "date": "2026-12-29T21:12:00Z",
+  "first_seen": "2026-12-30T09:53:53Z",
+  "country": "New Zealand",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "image": "https://www.nzherald.co.nz/resizer/v2/4RXGG6OUFRBATJCUP2QGDLXN7Y.jpg?auth=0e5f35176b1af413ca571cfaee0164dc30335aadc36241fa88a4c1f13629d114&width=1200&height=675&quality=70&smart=true",
+  "lang": "en",
+  "score": 8,
+  "sources": [
+   {
+    "title": "SH35: 3 injured in serious crash between Ōpōtiki and Gisborne",
+    "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/sh35-person-trapped-after-serious-crash-between-opotiki-and-gisborne/2C4M63NH7VACFGIFVCVFQYPCJE/",
+    "outlet": "NZ Herald",
+    "lang": "en",
+    "published": "2026-12-29T21:12:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T10:29:07Z"
  },
  {
   "id": "e-484",
@@ -580,6 +731,36 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-29T19:34:28Z"
+ },
+ {
+  "id": "t-377",
+  "title": "The Maolai Mountain Tunnel will be temporarily closed, and all lanes from Bishan Urban Area to Daxing Town will be closed to traffic.",
+  "title_original": "茅莱山隧道将临时封闭，璧山城区至大兴镇方向所有车道禁行",
+  "url": "https://feng.ifeng.com/c/8zHHxCzFzXf",
+  "date": "2026-12-29T16:50:00Z",
+  "last_update": "2026-12-29T16:50:00Z",
+  "country": "Taiwan",
+  "tunnel": "Maolai Mountain Tunnel",
+  "types": [
+   "fire",
+   "crash",
+   "drill"
+  ],
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "The Maolai Mountain Tunnel will be temporarily closed, and all lanes from Bishan Urban Area to Daxing Town will be closed to traffic.",
+    "title_original": "茅莱山隧道将临时封闭，璧山城区至大兴镇方向所有车道禁行",
+    "url": "https://feng.ifeng.com/c/8zHHxCzFzXf",
+    "outlet": "feng.ifeng.com",
+    "lang": "zh",
+    "published": "2026-12-29T16:50:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-30T10:29:07Z",
+  "ingested": "2026-12-30T10:29:07Z"
  },
  {
   "id": "x-08de58bd8464fb5d",
@@ -22359,7 +22540,7 @@
   "title_original": "सूडान की अल-वहश सोना खदान में सुरंग ढही, 43 मजदूरों की मौत; 47 घायल",
   "url": "https://peoplesupdate.com/sudan-gold-mine-accident-202136",
   "date": "2026-12-20T22:33:00Z",
-  "last_update": "2026-12-29T03:05:49Z",
+  "last_update": "2026-12-30T00:18:00Z",
   "country": "India",
   "types": [
    "fire",
@@ -22368,7 +22549,8 @@
    "crash",
    "rail",
    "collapse",
-   "flood"
+   "flood",
+   "other"
   ],
   "dead": 43,
   "injured": 47,
@@ -22605,6 +22787,14 @@
     "outlet": "प्रभात खबर on MSN",
     "lang": "hi",
     "published": "2026-12-29T03:05:49Z"
+   },
+   {
+    "title": "Why did the Chinakudi mine become a tunnel of death?, Even 68 years ago, such a horrific incident had occurred...",
+    "title_original": "क्यों मौत की सुरंग बनी चिनाकुड़ी खदान?, 68 साल पहले भी हुआ था ऐसा भीषण ...",
+    "url": "https://dainiksaveratimes.com/national/chinakuri-coal-mine-disaster-west-bengal-68-year-old-tragedy-miners-safety/",
+    "outlet": "दैनिक सवेरा टाइम्स",
+    "lang": "hi",
+    "published": "2026-12-30T00:18:00Z"
    }
   ],
   "feed": "tunnel",
@@ -40028,7 +40218,7 @@
   "title_original": "隧道火灾联合应急演练",
   "url": "https://www.sohu.com/a/1114989283_122475294",
   "date": "2026-12-14T13:15:00Z",
-  "last_update": "2026-12-29T12:23:00Z",
+  "last_update": "2026-12-29T19:19:00Z",
   "country": "Taiwan",
   "tunnel": "Fenghuangling Tunnel",
   "types": [
@@ -40271,6 +40461,14 @@
     "outlet": "腾讯网",
     "lang": "zh",
     "published": "2026-12-29T12:23:00Z"
+   },
+   {
+    "title": "Tackling a \"fire\" in the tunnel! Yichun Fire Department Conducts Live-Action Drill in Collaboration with Multiple Departments",
+    "title_original": "直击隧道“火情”！宜春消防联合多部门开展实战演练",
+    "url": "https://www.sohu.com/a/1121936514_121106832",
+    "outlet": "搜狐",
+    "lang": "zh",
+    "published": "2026-12-29T19:19:00Z"
    }
   ],
   "feed": "tunnel",
