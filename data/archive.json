@@ -1,5 +1,35 @@
 [
  {
+  "id": "x-808b37c1c73d5ace",
+  "title": "Grayslake Crash: 1 Dead, 4 Trapped After Semi Collision",
+  "summary": "Grayslake Crash: 1 Dead, 4 Trapped After Semi Collision Hoodline",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRkZQbVlUUTFkc1lEOWZLcUdoTnhuVjVNS2tsdWJzSWM0M3JsdlFlTUkzWTlkbEh3WUJSd1lxbWxFTmwyOHQtVUFYYzIxTmNsNVRIdE53WEtnRl9pUU1Ha3FZMU5HODRYa2xrOFVLWnNQeEdxdnVzSURFNUhkZllKZHR6VkRLSkx3UF9rRXpSUXl2UTBLeVJFamE2aVVuV1RIQnJyU0ZJY0dPM0pL?oc=5",
+  "date": "2026-12-30T22:40:41Z",
+  "first_seen": "2026-12-30T22:47:02Z",
+  "country": "Australia",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Grayslake Crash: 1 Dead, 4 Trapped After Semi Collision",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRkZQbVlUUTFkc1lEOWZLcUdoTnhuVjVNS2tsdWJzSWM0M3JsdlFlTUkzWTlkbEh3WUJSd1lxbWxFTmwyOHQtVUFYYzIxTmNsNVRIdE53WEtnRl9pUU1Ha3FZMU5HODRYa2xrOFVLWnNQeEdxdnVzSURFNUhkZllKZHR6VkRLSkx3UF9rRXpSUXl2UTBLeVJFamE2aVVuV1RIQnJyU0ZJY0dPM0pL?oc=5",
+    "outlet": "Hoodline",
+    "lang": "en",
+    "published": "2026-12-30T22:40:41Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T23:17:21Z"
+ },
+ {
   "id": "x-0ffaf741faecd86b",
   "title": "Car stuck on the tracks hit by a train in Montebelluna: the elderly man behind the wheel is saved",
   "summary": "Car stuck on tracks hit by a train in Montebelluna: elderly man behind the wheel saved Tribuna di Treviso",
@@ -299,6 +329,37 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-30T22:23:07Z",
   "ingested": "2026-12-30T22:23:07Z"
+ },
+ {
+  "id": "x-0511ceb1637d7bc3",
+  "title": "Tongue River Fire Department Conducts Vehicle Extrication Training with Community Support",
+  "summary": "Tongue River Fire Department Conducts Vehicle Extrication Training with Community Support Sheridan Media",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaVpfZHIyR3BrRGFkNHlRQnZ4ZzRWR2lHZENOcFZCTGRpSEVFVW8tNElRSk5vY2xrb21hTUR0SkxrbUlKUVo0UUEwU0hnaXFvZnNWUFk2bW04WmZhcE01UXBUU05KN0V6V2J6dUlTUVJuUXlGaGFTenlnWVVDNVJUeVcxbnJwUHU2dHZPdlc3elI0ZWU0U2FYUFhYUTY4eDI2TTNKUzhfLXZOazZyeVJhb1d4MnhjQmdVeklCOWtxOG42UUpfWkhn?oc=5",
+  "date": "2026-12-30T13:22:04Z",
+  "first_seen": "2026-12-30T22:46:55Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extrication",
+   "fire department"
+  ],
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Tongue River Fire Department Conducts Vehicle Extrication Training with Community Support",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaVpfZHIyR3BrRGFkNHlRQnZ4ZzRWR2lHZENOcFZCTGRpSEVFVW8tNElRSk5vY2xrb21hTUR0SkxrbUlKUVo0UUEwU0hnaXFvZnNWUFk2bW04WmZhcE01UXBUU05KN0V6V2J6dUlTUVJuUXlGaGFTenlnWVVDNVJUeVcxbnJwUHU2dHZPdlc3elI0ZWU0U2FYUFhYUTY4eDI2TTNKUzhfLXZOazZyeVJhb1d4MnhjQmdVeklCOWtxOG42UUpfWkhn?oc=5",
+    "outlet": "Sheridan Media",
+    "lang": "en",
+    "published": "2026-12-30T13:22:04Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T23:17:21Z"
  },
  {
   "id": "e-511",
