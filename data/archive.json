@@ -418,13 +418,14 @@
     "title": "Why the Norman Fire Department wants your old car",
     "url": "https://www.msn.com/en-us/news/other/why-the-norman-fire-department-wants-your-old-car-and-how-to-donate-it-for-free/ar-AA2kzI4U",
     "outlet": "News 9 on MSN",
-    "lang": null,
+    "lang": "en",
     "published": "2026-12-29T15:33:18Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-30T01:46:33Z"
+  "ingested": "2026-12-30T01:46:33Z",
+  "lang": "en"
  },
  {
   "id": "t-371",
@@ -1613,13 +1614,14 @@
     "title": "SH35: Three injured in serious crash between Ōpōtiki and Gisborne",
     "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/sh35-person-trapped-after-serious-crash-between-opotiki-and-gisborne/2C4M63NH7VACFGIFVCVFQYPCJE/",
     "outlet": "NZ Herald",
-    "lang": null,
+    "lang": "en",
     "published": "2026-12-29T04:52:00Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-30T01:46:33Z"
+  "ingested": "2026-12-30T01:46:33Z",
+  "lang": "en"
  },
  {
   "id": "t-359",
@@ -2578,13 +2580,14 @@
     "title": "18-wheeler driver trapped for 45 minutes after runaway train car hits truck in Cleburne",
     "url": "https://www.star-telegram.com/news/local/article318769013.html",
     "outlet": "Fort Worth Star-Telegram",
-    "lang": null,
+    "lang": "en",
     "published": "2026-12-28T12:58:00Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-30T01:46:33Z"
+  "ingested": "2026-12-30T01:46:33Z",
+  "lang": "en"
  },
  {
   "id": "e-458",
@@ -12820,8 +12823,8 @@
  },
  {
   "id": "x-87cba91bf594450b",
-  "title": "Incidente sull’A11, autista rimane incastrato nell’abitacolo del camion: intervengono i vigili del fuoco",
-  "summary": "Incidente sull’A11, autista rimane incastrato nell’abitacolo del camion: intervengono i vigili del fuoco Tv Prato",
+  "title": "Accident on the A11, driver remains stuck in the passenger compartment of the truck: firefighters intervene",
+  "summary": "Accident on the A11, driver remains stuck in the passenger compartment of the truck: firefighters intervene TV Prato",
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZUxHcTBDTUxzX0FPZ3BkLUhkM0tUMnktR3FYZU9NYWxhUW01T3pKZkdscm40cFFodWRxaDJteHBrRDNVMnZlLWhQcmtZU3R4dm85T194Z0R4OVpCUFVxcGVkNGduVUR6c2FWOFd1MjVtbU1qNFNUbTJ5MFpUVkpvY1BOOEZtYm1rT25OMm1MZnlUaXBQdlRaZ2pBdDMzYXlXQklTaUM2ckJxUVNPc1M1Q3hOeDBTQ1NlcTJhTk41OFd3QQ?oc=5",
   "date": "2026-12-23T06:21:30Z",
   "first_seen": "2026-12-23T07:10:57Z",
@@ -12839,10 +12842,10 @@
   "score": 7,
   "sources": [
    {
-    "title": "Incidente sull’A11, autista rimane incastrato nell’abitacolo del camion: intervengono i vigili del fuoco",
+    "title": "Accident on the A11, driver remains stuck in the passenger compartment of the truck: firefighters intervene",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZUxHcTBDTUxzX0FPZ3BkLUhkM0tUMnktR3FYZU9NYWxhUW01T3pKZkdscm40cFFodWRxaDJteHBrRDNVMnZlLWhQcmtZU3R4dm85T194Z0R4OVpCUFVxcGVkNGduVUR6c2FWOFd1MjVtbU1qNFNUbTJ5MFpUVkpvY1BOOEZtYm1rT25OMm1MZnlUaXBQdlRaZ2pBdDMzYXlXQklTaUM2ckJxUVNPc1M1Q3hOeDBTQ1NlcTJhTk41OFd3QQ?oc=5",
     "outlet": "Tv Prato",
-    "lang": null,
+    "lang": "it",
     "published": "2026-12-23T06:21:30Z"
    }
   ],
