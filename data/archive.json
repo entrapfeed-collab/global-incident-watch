@@ -496,6 +496,36 @@
   "ingested": "2026-12-30T01:46:33Z"
  },
  {
+  "id": "x-2151d0b09a20c3e8",
+  "title": "Vehicle crash with extrication at 51st Avenue and Thomas, Phoenix AZ",
+  "summary": "Vehicle crash with extrication at 51st Avenue and Thomas, Phoenix AZ NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcVhlMFVvM29wenJtOVRkTTdabllvdmZEdzA5LVhhYXZ6YjRFX3BZT29pZWc3QmNlVjJZVDRabGt6Qmd3QmlCY1EtSDIxSDYxV1lMeE8xMDFoM3g5MUNBX0JsX0xJR3N5R1VRd2tXMHBHU2FOajJLcW1hSmdYQnN4Q29VUkVSYW9rSXhOM1JnVmh5OG9hWlcyRnc3RGJ4ZFd0ZGdMakFYUzlxN0xSQXp6NF9sTkhLeHFOLThHZDVMVFducGM?oc=5",
+  "date": "2026-12-29T21:18:50Z",
+  "first_seen": "2026-12-30T11:47:14Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extrication"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Vehicle crash with extrication at 51st Avenue and Thomas, Phoenix AZ",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcVhlMFVvM29wenJtOVRkTTdabllvdmZEdzA5LVhhYXZ6YjRFX3BZT29pZWc3QmNlVjJZVDRabGt6Qmd3QmlCY1EtSDIxSDYxV1lMeE8xMDFoM3g5MUNBX0JsX0xJR3N5R1VRd2tXMHBHU2FOajJLcW1hSmdYQnN4Q29VUkVSYW9rSXhOM1JnVmh5OG9hWlcyRnc3RGJ4ZFd0ZGdMakFYUzlxN0xSQXp6NF9sTkhLeHFOLThHZDVMVFducGM?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-29T21:18:50Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T12:23:33Z"
+ },
+ {
   "id": "x-5f7f35839160062b",
   "title": "SH35: 3 injured in serious crash between Ōpōtiki and Gisborne",
   "summary": "One person has been critically injured and two others have been seriously injured in a two-vehicle crash on the East Coast. Firefighters are working to free a person trapped in a vehicle after the ...",
