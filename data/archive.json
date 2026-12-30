@@ -1,5 +1,34 @@
 [
  {
+  "id": "x-c3409b004bedab87",
+  "title": "Man rescued from van pinned beneath tractor-trailer in Mount Olive",
+  "summary": "Man rescued from van pinned beneath tractor-trailer in Mount Olive Darkhorse Press",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT2JBbkZ6OVBNOXI4c1BvT1dfWW56bEVCRmRSRWR2ZUktY19wSHk4NG1sY3IydnBGanYwWXdkd09BQWFvemlrWTVnT1ZROTF1Wmczam9DM0JYZW9lcDMzTFlrcXE0d1NERnA5RFFhNzlZcktkcXJDaTE3XzEtTW5fbVFkVkxQWVFTeGFKa0lWa05YMkhyM2hUUEl4R3gwMGtNeEpSZzlkd2E4aThQdWp3ejFUaw?oc=5",
+  "date": "2026-12-30T20:17:20Z",
+  "first_seen": "2026-12-30T20:50:17Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "pinned"
+  ],
+  "score": 6,
+  "sources": [
+   {
+    "title": "Man rescued from van pinned beneath tractor-trailer in Mount Olive",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT2JBbkZ6OVBNOXI4c1BvT1dfWW56bEVCRmRSRWR2ZUktY19wSHk4NG1sY3IydnBGanYwWXdkd09BQWFvemlrWTVnT1ZROTF1Wmczam9DM0JYZW9lcDMzTFlrcXE0d1NERnA5RFFhNzlZcktkcXJDaTE3XzEtTW5fbVFkVkxQWVFTeGFKa0lWa05YMkhyM2hUUEl4R3gwMGtNeEpSZzlkd2E4aThQdWp3ejFUaw?oc=5",
+    "outlet": "Darkhorse Press",
+    "lang": null,
+    "published": "2026-12-30T20:17:20Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T21:22:45Z"
+ },
+ {
   "id": "x-e312a212cc442f48",
   "title": "Bin lorry overturns after crash in Fife as two people trapped rescued from vehicle",
   "summary": "Bin lorry overturns after crash in Fife as two people trapped rescued from vehicle Daily Record",
@@ -381,6 +410,37 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-30T19:34:56Z",
   "ingested": "2026-12-30T19:34:56Z"
+ },
+ {
+  "id": "x-1313ade4c8a25069",
+  "title": "Five-Car Pileup on I-75 in Ocala Traps Three in Hyundai, Sends Them to Hospital",
+  "summary": "A five-vehicle crash on southbound I-75 near exit 350 in Ocala trapped three people inside a black Hyundai, forcing firefighters to cut the car open to get them out before rushing two of them to the ...",
+  "url": "https://hoodline.com/2026/12/five-car-pileup-on-i-75-in-ocala-traps-three-in-hyundai-sends-them-to-hospital/",
+  "date": "2026-12-30T12:25:00Z",
+  "first_seen": "2026-12-30T20:50:15Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "image": "https://img.hoodline.com/2026/12/five-car-pileup-on-i-75-in-ocala-traps-three-in-hyundai-sends-them-to-hospital.webp",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Five-Car Pileup on I-75 in Ocala Traps Three in Hyundai, Sends Them to Hospital",
+    "url": "https://hoodline.com/2026/12/five-car-pileup-on-i-75-in-ocala-traps-three-in-hyundai-sends-them-to-hospital/",
+    "outlet": "Hoodline",
+    "lang": null,
+    "published": "2026-12-30T12:25:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T21:22:45Z"
  },
  {
   "id": "e-498",
