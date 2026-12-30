@@ -1,8 +1,8 @@
 [
  {
   "id": "x-9e525e498506f82c",
-  "title": "Bestuurder bekneld na botsing tussen vrachtwagen en auto",
-  "summary": "Bestuurder bekneld na botsing tussen vrachtwagen en auto 112Brabant",
+  "title": "Driver trapped after truck-car collision",
+  "summary": "Driver trapped after collision between truck and car 112Brabant",
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0dhTUFSOVZNTS1wZHJ6LUJScmktcUJDSE1DQzBiU285cmtQdVVjMlo5WmRKTmthQm9wdV8yWm0zUWFrdkNoYXVKTjREVGZWWFljc3pTTEFBMmFJNVBKOUI4SHh0NU5fOVN6Z3R0M0tvdVR4NGhNTm5tV1IxdkdIRHp2Vkd4N0c4VmpaenR6QTlocExtZWdLTEVJdWQ?oc=5",
   "date": "2026-12-30T12:57:03Z",
   "first_seen": "2026-12-30T14:04:49Z",
@@ -18,16 +18,17 @@
   "score": 10,
   "sources": [
    {
-    "title": "Bestuurder bekneld na botsing tussen vrachtwagen en auto",
+    "title": "Driver trapped after truck-car collision",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0dhTUFSOVZNTS1wZHJ6LUJScmktcUJDSE1DQzBiU285cmtQdVVjMlo5WmRKTmthQm9wdV8yWm0zUWFrdkNoYXVKTjREVGZWWFljc3pTTEFBMmFJNVBKOUI4SHh0NU5fOVN6Z3R0M0tvdVR4NGhNTm5tV1IxdkdIRHp2Vkd4N0c4VmpaenR6QTlocExtZWdLTEVJdWQ?oc=5",
     "outlet": "112Brabant",
-    "lang": null,
+    "lang": "nl",
     "published": "2026-12-30T12:57:03Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-30T14:34:30Z"
+  "ingested": "2026-12-30T14:34:30Z",
+  "lang": "nl"
  },
  {
   "id": "e-498",
@@ -178,6 +179,36 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-30T13:42:25Z"
+ },
+ {
+  "id": "x-cfce02b5902a4ab7",
+  "title": "Car against minibus - woman (19) had to be freed with rescue scissors",
+  "summary": "Car against minibus - woman (19) had to be freed with rescue scissors Kronen Zeitung",
+  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9TaC1sNEdwRGpLaXJOVmU4QlVpemVXR2ljaHNEZWw2Tl9VSEhvMEVhcU53d3ZKVGhSMHBsNHhVU0E0QQ?oc=5",
+  "date": "2026-12-30T10:07:00Z",
+  "first_seen": "2026-12-30T15:55:05Z",
+  "country": "Austria",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit"
+  ],
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Car against minibus - woman (19) had to be freed with rescue scissors",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9TaC1sNEdwRGpLaXJOVmU4QlVpemVXR2ljaHNEZWw2Tl9VSEhvMEVhcU53d3ZKVGhSMHBsNHhVU0E0QQ?oc=5",
+    "outlet": "Kronen Zeitung",
+    "lang": "de",
+    "published": "2026-12-30T10:07:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T16:28:33Z"
  },
  {
   "id": "e-500",
@@ -404,6 +435,42 @@
   "ingested": "2026-12-30T07:52:08Z"
  },
  {
+  "id": "t-383",
+  "title": "Rear-end collision in a tunnel on the SS38, traffic increasing",
+  "title_original": "Tamponamento in galleria sulla SS38, traffico in aumento",
+  "url": "https://www.sondriotoday.it/cronaca/tamponamento-in-galleria-sulla-variante-di-morbegno-otto-persone-coinvolte-traffico-in-aumento.html",
+  "date": "2026-12-30T05:48:00Z",
+  "last_update": "2026-12-30T07:36:00Z",
+  "country": "Italy",
+  "types": [
+   "fire",
+   "crash"
+  ],
+  "lang": "it",
+  "sources": [
+   {
+    "title": "Rear-end collision in a tunnel on the Morbegno bypass: eight people involved, traffic increasing",
+    "title_original": "Tamponamento in galleria sulla variante di Morbegno: otto persone coinvolte, traffico in aumento",
+    "url": "https://www.sondriotoday.it/cronaca/tamponamento-in-galleria-sulla-variante-di-morbegno-otto-persone-coinvolte-traffico-in-aumento.html",
+    "outlet": "SondrioToday",
+    "lang": "it",
+    "published": "2026-12-30T05:48:00Z"
+   },
+   {
+    "title": "Rear-end collision in a tunnel on the SS38, traffic increasing",
+    "title_original": "Tamponamento in galleria sulla SS38, traffico in aumento",
+    "url": "https://www.valtellinanotizie.com/sondrio/tamponamento-in-galleria-sulla-ss38-traffico-in-aumento-49904/",
+    "outlet": "valtellinanotizie",
+    "lang": "it",
+    "published": "2026-12-30T07:36:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-30T16:28:33Z",
+  "ingested": "2026-12-30T16:28:33Z"
+ },
+ {
   "id": "e-492",
   "title": "Hessen, News, Regional: 29-Jähriger bei E-Scooter-Unfall in Wiesbaden schwer verletzt",
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQzA5aGkxQ2Q2VUx3UlFtcFc0Q0VwTDh2ZTJ5V3hkUUFHd1NqcExuNmltR1J6Y3JQcEdHLVdFVURwN0ttN3p0a29HTUZFMDgwYldOZFAtUlRiOGtFaVpfdjR2ZndmMmhwX21tY2QybW5QWC1RSHFPT2tBZElmVmVqZ2RuMmtEUlR1RFZ2aXVQenUtRlJSQVJ4NDBGR1g?oc=5",
@@ -432,9 +499,36 @@
   "ingested": "2026-12-30T07:52:08Z"
  },
  {
+  "id": "t-384",
+  "title": "A semi-trailer truck crossed into the oncoming lane and got \"stuck\" in the tunnel",
+  "title_original": "Νταλίκα πέρασε στο αντίθετο ρεύμα και «καρφώθηκε» στο τούνελ",
+  "url": "https://magnesianews.gr/ellada/ntalika-perase-sto-antitheto-reyma-kai-karfothike-sto-toynel.html",
+  "date": "2026-12-30T05:19:00Z",
+  "last_update": "2026-12-30T05:19:00Z",
+  "country": "Greece",
+  "types": [
+   "crash"
+  ],
+  "lang": "el",
+  "sources": [
+   {
+    "title": "A semi-trailer truck crossed into the oncoming lane and got \"stuck\" in the tunnel",
+    "title_original": "Νταλίκα πέρασε στο αντίθετο ρεύμα και «καρφώθηκε» στο τούνελ",
+    "url": "https://magnesianews.gr/ellada/ntalika-perase-sto-antitheto-reyma-kai-karfothike-sto-toynel.html",
+    "outlet": "magnesianews",
+    "lang": "el",
+    "published": "2026-12-30T05:19:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-30T16:28:33Z",
+  "ingested": "2026-12-30T16:28:33Z"
+ },
+ {
   "id": "x-c50816ab72c196a4",
-  "title": "Rimane incastrato in un tombino mentre tenta di recuperare le chiavi di casa: i pompieri gli salvano il braccio",
-  "summary": "Verona, insolito intervento dei vigili del fuoco che hanno liberato l'uomo dal pozzetto e in ospedale hanno segato il pezzo rimasto attaccato al braccio ...",
+  "title": "He gets stuck in a manhole while trying to retrieve his house keys: firefighters save his arm",
+  "summary": "Verona, unusual intervention by the firefighters who freed the man from the cockpit and in the hospital they sawed off the piece that remained attached to his arm ...",
   "url": "https://corrieredelveneto.corriere.it/notizie/verona/cronaca/26_dicembre_30/rimane-incastrato-in-un-tombino-mentre-tenta-di-recuperare-le-chiavi-di-casa-i-pompieri-gli-salvano-il-braccio-c1cfe333-423c-4529-98bd-6cc1ee12exlk.shtml",
   "date": "2026-12-30T05:10:00Z",
   "first_seen": "2026-12-30T14:04:52Z",
@@ -451,16 +545,48 @@
   "score": 7,
   "sources": [
    {
-    "title": "Rimane incastrato in un tombino mentre tenta di recuperare le chiavi di casa: i pompieri gli salvano il braccio",
+    "title": "He gets stuck in a manhole while trying to retrieve his house keys: firefighters save his arm",
     "url": "https://corrieredelveneto.corriere.it/notizie/verona/cronaca/26_dicembre_30/rimane-incastrato-in-un-tombino-mentre-tenta-di-recuperare-le-chiavi-di-casa-i-pompieri-gli-salvano-il-braccio-c1cfe333-423c-4529-98bd-6cc1ee12exlk.shtml",
     "outlet": "Corriere della sera",
-    "lang": null,
+    "lang": "it",
     "published": "2026-12-30T05:10:00Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-30T14:34:30Z"
+  "ingested": "2026-12-30T14:34:30Z",
+  "lang": "it"
+ },
+ {
+  "id": "x-68ca2d470d943cbc",
+  "title": "Two Trapped, Airlifted to St. Louis After Marissa Crash on Randolph County Line Road",
+  "summary": "Two people were airlifted to St. Louis after a single-car crash on Randolph County Line Road in Marissa left them trapped and critically injured.",
+  "url": "https://hoodline.com/2026/12/two-trapped-airlifted-to-st-louis-after-marissa-crash-on-randolph-county-line-road/",
+  "date": "2026-12-30T04:53:00Z",
+  "first_seen": "2026-12-30T15:54:52Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "image": "https://img.hoodline.com/2026/12/two-trapped-airlifted-to-st-louis-after-marissa-crash-on-randolph-county-line-road.webp",
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Two Trapped, Airlifted to St. Louis After Marissa Crash on Randolph County Line Road",
+    "url": "https://hoodline.com/2026/12/two-trapped-airlifted-to-st-louis-after-marissa-crash-on-randolph-county-line-road/",
+    "outlet": "Hoodline",
+    "lang": "en",
+    "published": "2026-12-30T04:53:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T16:28:33Z"
  },
  {
   "id": "e-501",
@@ -2032,7 +2158,7 @@
   "title_original": "경기 양주시 노고산1터널 출구서 화물차 화재...출근길 정체",
   "url": "https://www.ajunews.com/view/20261230085315853",
   "date": "2026-12-29T10:53:00Z",
-  "last_update": "2026-12-29T16:00:00Z",
+  "last_update": "2026-12-29T22:13:00Z",
   "country": "South Korea",
   "tunnel": "Yangju Nogosan Tunnel",
   "types": [
@@ -2064,6 +2190,14 @@
     "outlet": "YTN",
     "lang": "ko",
     "published": "2026-12-29T16:00:00Z"
+   },
+   {
+    "title": "Fire breaks out in a 4.5-ton truck in Yangju Nogosan Tunnel 1… Driver evacuated, no casualties",
+    "title_original": "양주 노고산1터널서 4.5톤 화물차 화재…운전자 대피, 인명피해 없어",
+    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3796901",
+    "outlet": "국제뉴스",
+    "lang": "ko",
+    "published": "2026-12-29T22:13:00Z"
    }
   ],
   "feed": "tunnel",
@@ -2520,7 +2654,7 @@
   "title_original": "Corniche de Dakar : le faux accidenté du tunnel de Soumbédioune déféré au parquet",
   "url": "https://www.pressafrik.com/Faux-accident-vraie-agression-un-suspect-neutralise-apres-une-serie-de-vols-en-pleine-nuit-au-tunnel-de-Soumbedioune_a316861.html",
   "date": "2026-12-29T07:17:00Z",
-  "last_update": "2026-12-30T03:09:00Z",
+  "last_update": "2026-12-30T05:08:00Z",
   "country": "Switzerland",
   "tunnel": "Soumbédioune Tunnel",
   "types": [
@@ -2568,6 +2702,14 @@
     "outlet": "Seneweb",
     "lang": "fr",
     "published": "2026-12-30T03:09:00Z"
+   },
+   {
+    "title": "Soumbédioune Tunnel: He staged accidents before pulling out the knife",
+    "title_original": "Tunnel de Soumbédioune : Il simulait des accidents avant de sortir le couteau",
+    "url": "https://www.senenews.com/actualites/tunnel-de-soumbedioune-il-simulait-des-accidents-avant-de-sortir-le-couteau_610963.html",
+    "outlet": "Senenews",
+    "lang": "fr",
+    "published": "2026-12-30T05:08:00Z"
    }
   ],
   "feed": "tunnel",
