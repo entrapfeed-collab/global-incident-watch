@@ -1,5 +1,67 @@
 [
  {
+  "id": "x-8cb2b8d366f08140",
+  "title": "Video: Driver trapped after truck-car collision",
+  "summary": "Video: Driver trapped after collision between truck and car 112Brabant",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNXVJdklTVDZXUTBheXItQ1lNSFRhLXA0eFduTmxVTTVsMkt2VW5KSUt5bk1HX0RnaFRYNmN0OGJfYnI0QmduMEdpQ1VYZ1pTaFRUWXhuNXRxQVgtRzNDU2RiS1k1WDhtWFV0M29kamkxbVZpZG9xOHZxem93cVlaMmVjSW1tSlhKbmdGS1RR?oc=5",
+  "date": "2026-12-30T13:07:10Z",
+  "first_seen": "2026-12-30T16:53:43Z",
+  "country": "Netherlands",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "lang": "nl",
+  "score": 10,
+  "sources": [
+   {
+    "title": "Video: Driver trapped after truck-car collision",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNXVJdklTVDZXUTBheXItQ1lNSFRhLXA0eFduTmxVTTVsMkt2VW5KSUt5bk1HX0RnaFRYNmN0OGJfYnI0QmduMEdpQ1VYZ1pTaFRUWXhuNXRxQVgtRzNDU2RiS1k1WDhtWFV0M29kamkxbVZpZG9xOHZxem93cVlaMmVjSW1tSlhKbmdGS1RR?oc=5",
+    "outlet": "112Brabant",
+    "lang": "nl",
+    "published": "2026-12-30T13:07:10Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T17:26:56Z"
+ },
+ {
+  "id": "x-1953890c8f8026ec",
+  "title": "Driver trapped after truck and car collision",
+  "summary": "Driver trapped after truck and car collision 112Meldkamer.nl",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObnV6TC12Nm5rTVVWME5MV1FQMDR6amdtZDNwc1lpQWVWTE1lbW5wWTNNUmxVVGdYLXAwYi0zZFVfQ1hSZ0sxbkFVZ1dILXBxRFJmTmdLeXRTX1l1S3V6TTl4a285eDZLUjNqTFpRX05BbGdwWWhndFNIdzdfX3o4VlZRNElVQ2RqejQ5N1NNSEk1a0lNTFE?oc=5",
+  "date": "2026-12-30T12:57:17Z",
+  "first_seen": "2026-12-30T16:53:43Z",
+  "country": "Netherlands",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "lang": "nl",
+  "score": 10,
+  "sources": [
+   {
+    "title": "Driver trapped after truck and car collision",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObnV6TC12Nm5rTVVWME5MV1FQMDR6amdtZDNwc1lpQWVWTE1lbW5wWTNNUmxVVGdYLXAwYi0zZFVfQ1hSZ0sxbkFVZ1dILXBxRFJmTmdLeXRTX1l1S3V6TTl4a285eDZLUjNqTFpRX05BbGdwWWhndFNIdzdfX3o4VlZRNElVQ2RqejQ5N1NNSEk1a0lNTFE?oc=5",
+    "outlet": "112Meldkamer.nl",
+    "lang": "nl",
+    "published": "2026-12-30T12:57:17Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T17:26:56Z"
+ },
+ {
   "id": "x-9e525e498506f82c",
   "title": "Driver trapped after truck-car collision",
   "summary": "Driver trapped after collision between truck and car 112Brabant",
@@ -328,6 +390,39 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-30T13:42:25Z",
   "ingested": "2026-12-30T13:42:25Z"
+ },
+ {
+  "id": "x-057f1c5fa2961501",
+  "title": "Verona, 22-year-old gets his arm stuck in a manhole while trying to recover the house keys: cast iron sawn by firefighters in hospital",
+  "summary": "The young man was trying to recover the house keys that had fallen down the drain. The firefighters pulled him out of the sump, but the fitting was only removed in the hospital.",
+  "url": "https://www.ilgiornaleditalia.it/news/cronaca/847716/verona-22enne-resta-incastrato-in-un-tombino-col-braccio-mentre-tenta-di-recuperare-le-chiavi-di-casa-ghisa-segata-dai-pompieri-in-ospedale.html",
+  "date": "2026-12-30T08:20:00Z",
+  "first_seen": "2026-12-30T16:53:46Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "estratt",
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "image": "https://ilgiornaleditalia.cdn.m33cloud.com/resizer/1200/628/true/2026_12_30/Screenshot_2026-12-30_171610-1798647382595_1798647438.png--verona__22_resta_incastrato_in_un_tombino_col_braccio_mentre_tenta_di_recuperare_le_chiavi_di_casa__pompieri_costretti_a_segare_la_ghisa_in_ospedale.webp?1798647438655",
+  "lang": "it",
+  "score": 12,
+  "sources": [
+   {
+    "title": "Verona, 22-year-old gets his arm stuck in a manhole while trying to recover the house keys: cast iron sawn by firefighters in hospital",
+    "url": "https://www.ilgiornaleditalia.it/news/cronaca/847716/verona-22enne-resta-incastrato-in-un-tombino-col-braccio-mentre-tenta-di-recuperare-le-chiavi-di-casa-ghisa-segata-dai-pompieri-in-ospedale.html",
+    "outlet": "Il Giornale d'Italia",
+    "lang": "it",
+    "published": "2026-12-30T08:20:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-30T17:26:56Z"
  },
  {
   "id": "x-9bd405673f93340e",
