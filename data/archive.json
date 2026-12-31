@@ -1,5 +1,34 @@
 [
  {
+  "id": "x-7b5700384e9c6a5a",
+  "title": "Arizona police sergeant discovers his son trapped in car at site of deadly crash",
+  "summary": "Arizona police sergeant discovers his son trapped in car at site of deadly crash 12News",
+  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZDJac3Qza2tKRlhfTnRRSS16U3lvc1V0WjJoN0VIaC1JbkNlQnpmRjIzcWJEUmo5RHRteVF0Uk9raEl6VkhWRmFjaXhkb1p3S1pCS25pMzVhd3ZabkhyM243Wl8wNDRiRXl0dmlQcVZxQjZwRHNuTmVkay1Rdl9yakRNSUYySEkzb1FwRVBOYWdTOExoaHNjRzlmUlAxZUVROXZPQ1VKSEtoRDdfY0tNTTZZbzlqSWVrRmZqY1p2T3dWM2dVUWl6Y001bDVGVXZZeUppaXBxeEo5NHJkVHp4X1RNMGVsamtPU2Rhd2xBc0VmRXJTZWdKR1pEdw?oc=5",
+  "date": "2026-12-31T04:06:00Z",
+  "first_seen": "2026-12-31T05:00:19Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "score": 6,
+  "sources": [
+   {
+    "title": "Arizona police sergeant discovers his son trapped in car at site of deadly crash",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZDJac3Qza2tKRlhfTnRRSS16U3lvc1V0WjJoN0VIaC1JbkNlQnpmRjIzcWJEUmo5RHRteVF0Uk9raEl6VkhWRmFjaXhkb1p3S1pCS25pMzVhd3ZabkhyM243Wl8wNDRiRXl0dmlQcVZxQjZwRHNuTmVkay1Rdl9yakRNSUYySEkzb1FwRVBOYWdTOExoaHNjRzlmUlAxZUVROXZPQ1VKSEtoRDdfY0tNTTZZbzlqSWVrRmZqY1p2T3dWM2dVUWl6Y001bDVGVXZZeUppaXBxeEo5NHJkVHp4X1RNMGVsamtPU2Rhd2xBc0VmRXJTZWdKR1pEdw?oc=5",
+    "outlet": "12News",
+    "lang": null,
+    "published": "2026-12-31T04:06:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-31T05:36:22Z"
+ },
+ {
   "id": "x-2bc646f3b83bec35",
   "title": "Emergency services: Driver freed from wreckage after accident",
   "summary": "Emergency services: Driver freed from wreckage after accident RTL Today",
