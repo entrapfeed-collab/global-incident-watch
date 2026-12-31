@@ -1,5 +1,63 @@
 [
  {
+  "id": "e-514",
+  "title": "Cat killed, 1 hospitalized in Newport Beach house fire involving Tesla vehicles",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbkRaOG42enByX1ZiQ1pENjJlNVRYOUJ4RnhuYzVTWVpKTmNqR3Z6eGFHUnItNmNWWURweUYzWkRXWk5pb2pwR1RoZDk3MGY0OXdIc2Q5aU5UWU0yZ1lLc0JPNnpjeFJ6SW9uRUpGNWdXNXJXckI5YWhlNV91MmpvN0kzV3RLRGlPT1Z0OC15dGJOelliWkVId01zd0FDelU3Tlhod0loeEI?oc=5",
+  "date": "2026-12-31T06:56:15Z",
+  "last_update": "2026-12-31T06:56:15Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire in structure/garage"
+  ],
+  "primary_type": "fire in structure/garage",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Cat killed, 1 hospitalized in Newport Beach house fire involving Tesla vehicles",
+    "title_original": "Cat killed, 1 hospitalized in Newport Beach house fire involving Tesla vehicles",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbkRaOG42enByX1ZiQ1pENjJlNVRYOUJ4RnhuYzVTWVpKTmNqR3Z6eGFHUnItNmNWWURweUYzWkRXWk5pb2pwR1RoZDk3MGY0OXdIc2Q5aU5UWU0yZ1lLc0JPNnpjeFJ6SW9uRUpGNWdXNXJXckI5YWhlNV91MmpvN0kzV3RLRGlPT1Z0OC15dGJOelliWkVId01zd0FDelU3Tlhod0loeEI?oc=5",
+    "outlet": "ABC7 Los Angeles",
+    "lang": "en",
+    "published": "2026-12-31T06:56:15Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-31T07:54:46Z",
+  "ingested": "2026-12-31T07:54:46Z"
+ },
+ {
+  "id": "e-516",
+  "title": "影音／命大！特斯拉啟動「行人撞擊防護」 高雄式左轉機車僅輕傷",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zeFdFQjdid2dzWHhUeGVzOWJ6UHdRaFZrR3F1VXgzQ1V6N0JYUFhvRFhfZHNiN0dULVV5SVBPSjlXak5RekFQLWlUekE1VlU?oc=5",
+  "date": "2026-12-31T05:00:00Z",
+  "last_update": "2026-12-31T05:00:00Z",
+  "country": "Taiwan",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "影音／命大！特斯拉啟動「行人撞擊防護」 高雄式左轉機車僅輕傷",
+    "title_original": "影音／命大！特斯拉啟動「行人撞擊防護」 高雄式左轉機車僅輕傷",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zeFdFQjdid2dzWHhUeGVzOWJ6UHdRaFZrR3F1VXgzQ1V6N0JYUFhvRFhfZHNiN0dULVV5SVBPSjlXak5RekFQLWlUekE1VlU?oc=5",
+    "outlet": "TVBS新聞",
+    "lang": "zh",
+    "published": "2026-12-31T05:00:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-31T07:54:46Z",
+  "ingested": "2026-12-31T07:54:46Z"
+ },
+ {
   "id": "x-7b5700384e9c6a5a",
   "title": "Arizona police sergeant discovers his son trapped in car at site of deadly crash",
   "summary": "Arizona police sergeant discovers his son trapped in car at site of deadly crash 12News",
@@ -180,6 +238,35 @@
   "ingested": "2026-12-30T20:27:11Z"
  },
  {
+  "id": "e-517",
+  "title": "BYD코리아, 인천 소방관 대상 전기차 사고 대응 전문 교육 실시",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WRTY3cUVpZ1lIZkZrYUlLdlFVMXVrUnRfVUtKWjN1eEhkNl9uSExYMzRqYlNBZnVWOEFqUVJXVEloVWgyaXBqRnFYZ0RJbkxhSnhscFRVTTRsZXlPUVNxY0E1dW5yUm5tMWZQS2tpczFURU85Wmc?oc=5",
+  "date": "2026-12-30T17:58:35Z",
+  "last_update": "2026-12-30T17:58:35Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "BYD",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "BYD코리아, 인천 소방관 대상 전기차 사고 대응 전문 교육 실시",
+    "title_original": "BYD코리아, 인천 소방관 대상 전기차 사고 대응 전문 교육 실시",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WRTY3cUVpZ1lIZkZrYUlLdlFVMXVrUnRfVUtKWjN1eEhkNl9uSExYMzRqYlNBZnVWOEFqUVJXVEloVWgyaXBqRnFYZ0RJbkxhSnhscFRVTTRsZXlPUVNxY0E1dW5yUm5tMWZQS2tpczFURU85Wmc?oc=5",
+    "outlet": "다나와 자동차",
+    "lang": "ko",
+    "published": "2026-12-30T17:58:35Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-31T07:54:46Z",
+  "ingested": "2026-12-31T07:54:46Z"
+ },
+ {
   "id": "x-a6a7888bee26f6c3",
   "title": "1 dead, 4 others hospitalized after 3-vehicle crash involving semi-truck leaves 4 trapped inside sedan in Grayslake",
   "summary": "1 dead, 4 others hospitalized after 3-vehicle crash involving semi-truck leaves 4 trapped inside sedan in Grayslake Lake and McHenry County Scanner",
@@ -265,6 +352,34 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-30T19:34:56Z",
   "ingested": "2026-12-30T19:34:56Z"
+ },
+ {
+  "id": "t-394",
+  "title": "Accident at the Channel Tunnel site: the editorial team's little anecdotes",
+  "title_original": "Accident sur le site du tunnel sous la Manche : les petites anecdotes de la rédaction",
+  "url": "https://www.lavoixdunord.fr/1767832/article/2026-12-31/accident-sur-le-site-du-tunnel-sous-la-manche-les-petites-anecdotes-de-la",
+  "date": "2026-12-30T16:00:00Z",
+  "last_update": "2026-12-30T16:00:00Z",
+  "country": "United Kingdom / France",
+  "tunnel": "Channel Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "fr",
+  "sources": [
+   {
+    "title": "Accident at the Channel Tunnel site: the editorial team's little anecdotes",
+    "title_original": "Accident sur le site du tunnel sous la Manche : les petites anecdotes de la rédaction",
+    "url": "https://www.lavoixdunord.fr/1767832/article/2026-12-31/accident-sur-le-site-du-tunnel-sous-la-manche-les-petites-anecdotes-de-la",
+    "outlet": "La Voix du Nord",
+    "lang": "fr",
+    "published": "2026-12-30T16:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-31T07:54:46Z",
+  "ingested": "2026-12-31T07:54:46Z"
  },
  {
   "id": "e-507",
@@ -696,7 +811,7 @@
   "title_original": "南京红山路隧道内一辆轿车失火",
   "url": "https://www.ctdsb.net/c1716_202612/2946360.html",
   "date": "2026-12-30T12:10:00Z",
-  "last_update": "2026-12-30T12:10:00Z",
+  "last_update": "2026-12-30T13:41:00Z",
   "country": "Taiwan",
   "tunnel": "Hongshan Road Tunnel",
   "types": [
@@ -712,6 +827,14 @@
     "outlet": "极目新闻",
     "lang": "zh",
     "published": "2026-12-30T12:10:00Z"
+   },
+   {
+    "title": "A car caught fire in the Hongshan Road Tunnel in Nanjing. The fire has been extinguished, and the accident has not yet resulted in any casualties...",
+    "title_original": "南京红山路隧道内一辆轿车失火；火情已被扑灭，事故暂未造成人员 ...",
+    "url": "https://feng.ifeng.com/c/8zIlCtmK711",
+    "outlet": "feng.ifeng.com",
+    "lang": "zh",
+    "published": "2026-12-30T13:41:00Z"
    }
   ],
   "feed": "tunnel",
@@ -993,7 +1116,7 @@
   "title": "San Diego County, CA – 1 Killed, 2 Injured in Head-On Collision on Highway 94 near Honey Springs RoadThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road. San Diego County, CA – One…",
   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcVJpMGFpTFpxZHFiNWdmZG9oMm9BNW55eHdmdjVIRk8yZ2hEaWZvX2hUa01qLThmVTVYTzZRUGlfRlFfMG1xRTgybnczYzdyb0JoOUtfRmhEYU9UQ1ZPYzc5eTRPVllaLS14OW91V0tqVDNETUd6aG8wMlVxTkJRcmp0eXo0VDl5cmU1XzNGUThDRUdXcG42NjFNelgyelk4RTd2TktVWWd1clh6UXVaWHRaN0lYMnFfV1FzTDdzZzdwYnFyM1BMSEdSVUdCbVYyZnRpWFF0MEVtTy14MWFV?oc=5",
   "date": "2026-12-30T09:27:32Z",
-  "last_update": "2026-12-30T09:27:32Z",
+  "last_update": "2026-12-31T06:37:41Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -1010,6 +1133,14 @@
     "outlet": "Facebook",
     "lang": "en",
     "published": "2026-12-30T09:27:32Z"
+   },
+   {
+    "title": "Los Angeles, CA – Woman Hospitalized after Tesla Collides with Metro Train near Bagley Ave and Exposition BlvdAccording to the Los Angeles Police Department, the incident occurred just before 4 p.m. on December 30, 2026, in the 3600 block…",
+    "title_original": "Los Angeles, CA – Woman Hospitalized after Tesla Collides with Metro Train near Bagley Ave and Exposition BlvdAccording to the Los Angeles Police Department, the incident occurred just before 4 p.m. on December 30, 2026, in the 3600 block…",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbldnYXJTNnNTSTNRWTh4MVI0RWNnWGJBR0p1NmFDZkxHWE1SLWhKRUtKZzNNTF9obVBuQkxjQTRFLUdMVmV5ekNWVEVZNlg0VXJIdkpMb1ZmdWtmTlpRempvZVZWUjVGSnNTb2ZQcHNqVno5bjc3N29xT0hHVkJsMFE1bUVIN0NNcVJKaGJNdHQwRWV3OWVTeVRmeDhzZktnVTJxUTMxci1qS0ZqSnBBbEp4bFRNTUNOdHo5cTVhOXlxb0pTNlNucHVmWFRRZ05Jd0tncGRXUkJXaHhzMWRz?oc=5",
+    "outlet": "Facebook",
+    "lang": "en",
+    "published": "2026-12-31T06:37:41Z"
    }
   ],
   "feed": "ev",
@@ -1667,6 +1798,33 @@
   "ingested": "2026-12-30T10:29:07Z"
  },
  {
+  "id": "t-393",
+  "title": "4.5-Ton Truck Catches Fire Near Nogosan Tunnel in Yangju, Causing Morning Traffic Congestion",
+  "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008915705",
+  "date": "2026-12-30T00:46:00Z",
+  "last_update": "2026-12-30T00:46:00Z",
+  "country": "Canada",
+  "tunnel": "Catches Fire Near Nogosan Tunnel",
+  "types": [
+   "fire"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "4.5-Ton Truck Catches Fire Near Nogosan Tunnel in Yangju, Causing Morning Traffic Congestion",
+    "title_original": "4.5-Ton Truck Catches Fire Near Nogosan Tunnel in Yangju, Causing Morning Traffic Congestion",
+    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008915705",
+    "outlet": "SBS News",
+    "lang": "en",
+    "published": "2026-12-30T00:46:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-31T07:54:46Z",
+  "ingested": "2026-12-31T07:54:46Z"
+ },
+ {
   "id": "e-486",
   "title": "\"사고 나면 문 못열어\"…美, 테슬라 전 차종으로 결함 조사 확대",
   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DSEVKeDZxczdZVjZSS1BZLUpkOUlydXc2dGJnM1FyWWhnbTZwaFB5UHppQUxxMjUwSHNIRmdyQW5fYktVX2o2YnRXR095MmN6MXhuNXAtRkU?oc=5",
@@ -1885,36 +2043,6 @@
     "outlet": "Hoodline",
     "lang": "en",
     "published": "2026-12-30T00:04:12Z"
-   }
-  ],
-  "feed": "ev",
-  "source_name": "EV Incident Monitor",
-  "first_seen": "2026-12-30T01:46:33Z",
-  "ingested": "2026-12-30T01:46:33Z"
- },
- {
-  "id": "e-488",
-  "title": "特斯拉车门把手恐使人受困 美扩大调查370万辆车",
-  "url": "https://www.wenxuecity.com/news/2026/12/29/126880866.html",
-  "date": "2026-12-29T21:30:00Z",
-  "last_update": "2026-12-29T21:30:00Z",
-  "country": "China",
-  "category": "passenger EV",
-  "types": [
-   "entrapment/extrication",
-   "crash (no fire reported)"
-  ],
-  "primary_type": "entrapment/extrication",
-  "vehicle": "Tesla",
-  "lang": "zh",
-  "sources": [
-   {
-    "title": "特斯拉车门把手恐使人受困 美扩大调查370万辆车",
-    "title_original": "特斯拉车门把手恐使人受困 美扩大调查370万辆车",
-    "url": "https://www.wenxuecity.com/news/2026/12/29/126880866.html",
-    "outlet": "wenxuecity.com",
-    "lang": "zh",
-    "published": "2026-12-29T21:30:00Z"
    }
   ],
   "feed": "ev",
@@ -2490,6 +2618,44 @@
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-30T01:46:33Z",
   "lang": "en"
+ },
+ {
+  "id": "e-488",
+  "title": "特斯拉车门把手恐使人受困 美扩大调查370万辆车",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNGFoWUhBRnREbVhkWjFWRXdUdDZUQ3FjZzNVd0p2alZRTWxONHJ0YnN4aFNFa3p6UnFQM2x6dUVWU3p3UzIwejZPdEdVYjZNZkZyQU5NSlNaM0VyQjBpWUU0U0F2QjhLdW9mbDBiVEpqX3J1UHdKMTFjQTBhUXM3OTNMcEc?oc=5",
+  "date": "2026-12-29T15:27:02Z",
+  "last_update": "2026-12-29T21:30:00Z",
+  "country": "China",
+  "category": "passenger EV",
+  "types": [
+   "entrapment/extrication",
+   "crash (no fire reported)"
+  ],
+  "primary_type": "entrapment/extrication",
+  "vehicle": "Tesla",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "门把设计恐使人受困 美扩大调查370万辆特斯拉车 - 国际 - 即时国际",
+    "title_original": "门把设计恐使人受困 美扩大调查370万辆特斯拉车 - 国际 - 即时国际",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNGFoWUhBRnREbVhkWjFWRXdUdDZUQ3FjZzNVd0p2alZRTWxONHJ0YnN4aFNFa3p6UnFQM2x6dUVWU3p3UzIwejZPdEdVYjZNZkZyQU5NSlNaM0VyQjBpWUU0U0F2QjhLdW9mbDBiVEpqX3J1UHdKMTFjQTBhUXM3OTNMcEc?oc=5",
+    "outlet": "Sin Chew",
+    "lang": "zh",
+    "published": "2026-12-29T15:27:02Z"
+   },
+   {
+    "title": "特斯拉车门把手恐使人受困 美扩大调查370万辆车",
+    "title_original": "特斯拉车门把手恐使人受困 美扩大调查370万辆车",
+    "url": "https://www.wenxuecity.com/news/2026/12/29/126880866.html",
+    "outlet": "wenxuecity.com",
+    "lang": "zh",
+    "published": "2026-12-29T21:30:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-30T01:46:33Z",
+  "ingested": "2026-12-30T01:46:33Z"
  },
  {
   "id": "t-371",
