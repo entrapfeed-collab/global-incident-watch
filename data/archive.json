@@ -1,5 +1,34 @@
 [
  {
+  "id": "x-2bc646f3b83bec35",
+  "title": "Emergency services: Driver freed from wreckage after accident",
+  "summary": "Emergency services: Driver freed from wreckage after accident RTL Today",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYm9UNnVacElnVWRKM0JCNGVmdHBUM2JpUkJ5UkZNbEdDLTZiSFdOTEk2cFJIdXVpYVVsNGhaTHlvODhlamo1T0d6Tk5Va1R2ZllVVXYweEJrWHlTSzNDVEljX0U1UU9CcEVMWU9EcTlQUlZxSlVQT3lhdEZVSEJvVDZzVUY2aENkdmdZX25wNzhRMEU?oc=5",
+  "date": "2026-12-31T00:02:01Z",
+  "first_seen": "2026-12-31T01:01:44Z",
+  "country": "United Kingdom",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "freed from"
+  ],
+  "score": 6,
+  "sources": [
+   {
+    "title": "Emergency services: Driver freed from wreckage after accident",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYm9UNnVacElnVWRKM0JCNGVmdHBUM2JpUkJ5UkZNbEdDLTZiSFdOTEk2cFJIdXVpYVVsNGhaTHlvODhlamo1T0d6Tk5Va1R2ZllVVXYweEJrWHlTSzNDVEljX0U1UU9CcEVMWU9EcTlQUlZxSlVQT3lhdEZVSEJvVDZzVUY2aENkdmdZX25wNzhRMEU?oc=5",
+    "outlet": "RTL Today",
+    "lang": null,
+    "published": "2026-12-31T00:02:01Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-31T01:44:31Z"
+ },
+ {
   "id": "x-808b37c1c73d5ace",
   "title": "Grayslake Crash: 1 Dead, 4 Trapped After Semi Collision",
   "summary": "Grayslake Crash: 1 Dead, 4 Trapped After Semi Collision Hoodline",
@@ -417,6 +446,36 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-30T19:34:56Z",
   "ingested": "2026-12-30T19:34:56Z"
+ },
+ {
+  "id": "t-391",
+  "title": "Using Drills to Enhance Prevention and Collaborate in Preparation: The Tunnel Technology Center Joins Forces with Quzhou Fire Department to Conduct Tunnel Firefighting and Rescue Drills",
+  "title_original": "以练促防 协同备战 隧道技术中心联合衢州消防开展隧道灭火救援演练",
+  "url": "https://www.sohu.com/a/1122021257_121123869",
+  "date": "2026-12-30T13:11:00Z",
+  "last_update": "2026-12-30T13:11:00Z",
+  "country": "Hong Kong",
+  "tunnel": "Conduct Tunnel",
+  "types": [
+   "fire",
+   "crash",
+   "drill"
+  ],
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "Using Drills to Enhance Prevention and Collaborate in Preparation: The Tunnel Technology Center Joins Forces with Quzhou Fire Department to Conduct Tunnel Firefighting and Rescue Drills",
+    "title_original": "以练促防 协同备战 隧道技术中心联合衢州消防开展隧道灭火救援演练",
+    "url": "https://www.sohu.com/a/1122021257_121123869",
+    "outlet": "搜狐",
+    "lang": "zh",
+    "published": "2026-12-30T13:11:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-31T01:44:31Z",
+  "ingested": "2026-12-31T01:44:31Z"
  },
  {
   "id": "x-8cb2b8d366f08140",
@@ -1333,6 +1392,35 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-30T13:42:25Z",
   "ingested": "2026-12-30T13:42:25Z"
+ },
+ {
+  "id": "e-512",
+  "title": "Tesla crashes into ditch on northbound Hwy 101 near Cochrane, Morgan Hill CA",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQzdrSzdod1VldFlsMC1qTU1ZaHJZZ3NzQmdnZ20xckdWOG9pQVliX0RiUDhtYkNBaHNCM0U3dGRKM1htVThEX0M3UGE5SW9hQmJRbm9ra3lHMFFNb3ByQWdJU25kUkRaZ2JsVjc2OVpJeUhXcE0teUxOcFBVUGY5WFZXdkpmUGZ6OElDSThMNFI3TGoxWGZhcm56b1AzODVsdlJQbXpscE0zbkhZUFJJX25ZVW9yOGlsMXJzWVdNVTR2eERR?oc=5",
+  "date": "2026-12-30T03:53:30Z",
+  "last_update": "2026-12-30T03:53:30Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Tesla crashes into ditch on northbound Hwy 101 near Cochrane, Morgan Hill CA",
+    "title_original": "Tesla crashes into ditch on northbound Hwy 101 near Cochrane, Morgan Hill CA",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQzdrSzdod1VldFlsMC1qTU1ZaHJZZ3NzQmdnZ20xckdWOG9pQVliX0RiUDhtYkNBaHNCM0U3dGRKM1htVThEX0M3UGE5SW9hQmJRbm9ra3lHMFFNb3ByQWdJU25kUkRaZ2JsVjc2OVpJeUhXcE0teUxOcFBVUGY5WFZXdkpmUGZ6OElDSThMNFI3TGoxWGZhcm56b1AzODVsdlJQbXpscE0zbkhZUFJJX25ZVW9yOGlsMXJzWVdNVTR2eERR?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-30T03:53:30Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-31T01:44:31Z",
+  "ingested": "2026-12-31T01:44:31Z"
  },
  {
   "id": "t-382",
@@ -3157,6 +3245,36 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-30T01:46:33Z",
   "ingested": "2026-12-30T01:46:33Z"
+ },
+ {
+  "id": "e-513",
+  "title": "Tesla faces jury over its autopilot feature, as trial over fatal crash opens",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CZ0EtbnBxS3RZY3JfR2R6XzlSeTFYR0hwLXN0Z2RheXJ4eU9wY0RRSlZKVzRObXF6RnliOGVYU0h4NVB2eDc4M3hEbnFZZnRrejQ4eThiZWdvT0hqVFRLNnVyaGY1OHRKYkhXZlJCbDJGeWFwYVlkbkF3?oc=5",
+  "date": "2026-12-29T10:00:00Z",
+  "last_update": "2026-12-29T10:00:00Z",
+  "country": "India",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)",
+   "follow-up: lawsuit/legal"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Tesla faces jury over its autopilot feature, as trial over fatal crash opens",
+    "title_original": "Tesla faces jury over its autopilot feature, as trial over fatal crash opens",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CZ0EtbnBxS3RZY3JfR2R6XzlSeTFYR0hwLXN0Z2RheXJ4eU9wY0RRSlZKVzRObXF6RnliOGVYU0h4NVB2eDc4M3hEbnFZZnRrejQ4eThiZWdvT0hqVFRLNnVyaGY1OHRKYkhXZlJCbDJGeWFwYVlkbkF3?oc=5",
+    "outlet": "Mashable",
+    "lang": "en",
+    "published": "2026-12-29T10:00:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-31T01:44:31Z",
+  "ingested": "2026-12-31T01:44:31Z"
  },
  {
   "id": "t-369",
@@ -6656,7 +6774,7 @@
   "title": "雷諾因起火風險 要求逾千輛電動車停駛",
   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tTDNoa1lvNnhMd0ZuN1BmajR0Zm5fT2xqNGpqVzgxNDZubWVEcnhCdHBPeVh6NkRzbjJFYk1LdW5JM1J4OWctOVhxODJud2dIRHFZTGxxbkpGeXE3UGxiNXNmbDE0Q1ZpclBta1NNOA?oc=5",
   "date": "2026-12-27T09:57:00Z",
-  "last_update": "2026-12-27T12:00:00Z",
+  "last_update": "2026-12-30T17:33:03Z",
   "country": "Taiwan",
   "category": "micromobility",
   "types": [
@@ -6680,6 +6798,14 @@
     "outlet": "TDM",
     "lang": "zh",
     "published": "2026-12-27T12:00:00Z"
+   },
+   {
+    "title": "澳廣視新聞｜法國雷諾逾千電動車涉起火風險需停駛｜",
+    "title_original": "澳廣視新聞｜法國雷諾逾千電動車涉起火風險需停駛｜",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yUVRmaWNqdTZja2JxNFpjMWJZdHJxd2hUUElibGdwSG44VVBpV0pzSTJvSW5GTE5rVzNzQi1kQjIzQjBZWkE5NHBWV1FUQWR5YzAybF9XWHc?oc=5",
+    "outlet": "TDM",
+    "lang": "zh",
+    "published": "2026-12-30T17:33:03Z"
    }
   ],
   "feed": "ev",
