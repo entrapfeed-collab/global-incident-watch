@@ -661,6 +661,35 @@
   "ingested": "2026-12-30T13:42:25Z"
  },
  {
+  "id": "t-392",
+  "title": "A car caught fire in the Hongshan Road Tunnel in Nanjing",
+  "title_original": "南京红山路隧道内一辆轿车失火",
+  "url": "https://www.ctdsb.net/c1716_202612/2946360.html",
+  "date": "2026-12-30T12:10:00Z",
+  "last_update": "2026-12-30T12:10:00Z",
+  "country": "Taiwan",
+  "tunnel": "Hongshan Road Tunnel",
+  "types": [
+   "fire",
+   "crash"
+  ],
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "A car caught fire in the Hongshan Road Tunnel in Nanjing",
+    "title_original": "南京红山路隧道内一辆轿车失火",
+    "url": "https://www.ctdsb.net/c1716_202612/2946360.html",
+    "outlet": "极目新闻",
+    "lang": "zh",
+    "published": "2026-12-30T12:10:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-31T04:38:25Z",
+  "ingested": "2026-12-31T04:38:25Z"
+ },
+ {
   "id": "e-495",
   "title": "Viral Video Shows EV Scooter Burst Into Flames in Lucknow, Rider Escapes",
   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcGN0ajBLckhDclo4SmRTTkxMVnk0Tm1MdHBIUVl5ZV9ycjF1OUtTdG5VTGpLWUNjSzRPQUNtRE9hQUowdldIczRsd0ExLW5tNXViTU4yYnBzck5XVzFtRmdhOVBFQWY5ZEtpS0VfeHo1TFJxc2Nwd3lkSjdIVTZZTmtlZVV3eG04aEQwLXpqMWM2dmlSSk5XaEhURUEtY1RJV1FzZ0ZucDFydExjS0R3VUVFRjNCdlFHOUFya0tYYUFlU3RONllQeGZEYkdHaUFSRXUxZFZmTXQyTm5nNWtGNDhB0gHnAUFVX3lxTE8ya19PYWxnLVlqZERBXzlmbEVHZVF1SjNCc2ZMRUFKSUJmMmZ2a0d0dXpRS3dZVkRyQ055OVVubXlfVUJ0WFNqamhTUWwtcjlYMmN5V3RHcTBtTXdJM2I4OHp4RVBWRW9qZ1BzQ1NsMXdCQi05a05SWmdvTEtqNFBmcVNEOU85cGF2WXNsQ0M3MzlBQ3Y4cjBBVDJJWkppc01mV3l4c084YVhZN0NFNUdIQlVFdTZYT0ROYW5XYXp3NUFfNngzZmE5emg0ZkV6Vm1zNGppRlY2SXB1anZUaS03cGNKamYzRQ?oc=5",
@@ -7610,6 +7639,14 @@
     "outlet": "The News Himachal",
     "lang": "en",
     "published": "2026-12-28T15:59:00Z"
+   },
+   {
+    "title": "'Brand-new stomach virus': Chandigarh creator's snow-cooked Maggi at Atal Tunnel goes viral, raising food safety concerns",
+    "title_original": "'Brand-new stomach virus': Chandigarh creator's snow-cooked Maggi at Atal Tunnel goes viral, raises food safety concerns",
+    "url": "https://www.tribuneindia.com/news/trending/brand-new-stomach-virus-chandigarh-creators-snow-cooked-maggi-at-atal-tunnel-goes-viral-raises-food-safety-concerns/",
+    "outlet": "The Tribune",
+    "lang": "sv",
+    "published": "2026-12-29T01:15:00Z"
    },
    {
     "title": "Brand-new stomach virus: Chandigarh creator's snow-cooked Maggi at Atal Tunnel goes viral, raising food safety concerns",
@@ -42053,7 +42090,7 @@
   "title_original": "隧道火灾联合应急演练",
   "url": "https://www.sohu.com/a/1114989283_122475294",
   "date": "2026-12-14T13:15:00Z",
-  "last_update": "2026-12-30T04:24:00Z",
+  "last_update": "2026-12-30T12:47:00Z",
   "country": "Taiwan",
   "tunnel": "Fenghuangling Tunnel",
   "types": [
@@ -42320,6 +42357,14 @@
     "outlet": "新浪财经",
     "lang": "zh",
     "published": "2026-12-30T04:24:00Z"
+   },
+   {
+    "title": "A vehicle caught fire in a tunnel in Nanjing, Jiangsu. Thick smoke billowed from the scene, and traffic authorities have issued a detour notice...",
+    "title_original": "江苏南京一隧道内有车辆起火，现场浓烟滚滚，交管已发布绕行提示 ...",
+    "url": "https://www.sohu.com/a/1122242841_122014422",
+    "outlet": "搜狐",
+    "lang": "zh",
+    "published": "2026-12-30T12:47:00Z"
    }
   ],
   "feed": "tunnel",
