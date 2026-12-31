@@ -811,6 +811,37 @@
   "ingested": "2026-12-30T20:27:11Z"
  },
  {
+  "id": "x-db1d97a1a0f56c88",
+  "title": "Violent collision between two cars: one person gets stuck. Firefighters at work with shears and spreaders",
+  "summary": "PORDENONE. The collision was very violent and one of the people traveling on board one of the two vehicles involved was stuck inside the passenger compartment. Moments of fear in the afternoon of ...",
+  "url": "https://www.ildolomiti.it/cronaca/2026/violento-scontro-tra-due-auto-una-persona-resta-incastrata-vigili-del-fuoco-al-lavoro-con-cesoie-e-divaricatori",
+  "date": "2026-12-30T19:03:00Z",
+  "first_seen": "2026-12-31T16:55:12Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "lang": "it",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Violent collision between two cars: one person gets stuck. Firefighters at work with shears and spreaders",
+    "url": "https://www.ildolomiti.it/cronaca/2026/violento-scontro-tra-due-auto-una-persona-resta-incastrata-vigili-del-fuoco-al-lavoro-con-cesoie-e-divaricatori",
+    "outlet": "il Dolomiti",
+    "lang": "it",
+    "published": "2026-12-30T19:03:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-31T17:28:16Z"
+ },
+ {
   "id": "e-517",
   "title": "BYD코리아, 인천 소방관 대상 전기차 사고 대응 전문 교육 실시",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WRTY3cUVpZ1lIZkZrYUlLdlFVMXVrUnRfVUtKWjN1eEhkNl9uSExYMzRqYlNBZnVWOEFqUVJXVEloVWgyaXBqRnFYZ0RJbkxhSnhscFRVTTRsZXlPUVNxY0E1dW5yUm5tMWZQS2tpczFURU85Wmc?oc=5",
@@ -2588,8 +2619,8 @@
  },
  {
   "id": "x-1c81c5f143a6ae1b",
-  "title": "Unter Lkw-Reifen eingeklemmt: 22-jährige Frau muss mit Spezialwerkzeug befreit werden",
-  "summary": "Unter Lkw-Reifen eingeklemmt: 22-jährige Frau muss mit Spezialwerkzeug befreit werden SWR",
+  "title": "Trapped under truck tires: 22-year-old woman has to be freed with special tools",
+  "summary": "Trapped under truck tires: 22-year-old woman has to be freed with special tools SWR",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
   "date": "2026-12-29T23:00:00Z",
   "first_seen": "2026-12-13T00:12:46Z",
@@ -2606,10 +2637,10 @@
   "score": 9,
   "sources": [
    {
-    "title": "Unter Lkw-Reifen eingeklemmt: 22-jährige Frau muss mit Spezialwerkzeug befreit werden",
+    "title": "Trapped under truck tires: 22-year-old woman has to be freed with special tools",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
     "outlet": "SWR",
-    "lang": null,
+    "lang": "de",
     "published": "2026-12-29T23:00:00Z"
    }
   ],
@@ -12731,6 +12762,37 @@
   "ingested": "2026-12-25T07:52:08Z"
  },
  {
+  "id": "x-0990eb844de07dc5",
+  "title": "Accident between two cars leaves driver trapped in wreckage in Pancas",
+  "summary": "Accident between two cars leaves driver trapped in wreckage in Pancas Pérola Capixaba",
+  "url": "https://perolacapixaba.com.br/motorista-fica-preso-as-ferragens-apos-batida-entre-dois-carros-em-pancas/",
+  "date": "2026-12-24T23:16:59Z",
+  "first_seen": "2026-12-24T23:44:44Z",
+  "country": "Brazil",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "preso às ferragens"
+  ],
+  "image": "https://perolacapixaba.com.br/wp-content/uploads/2026/12/motorista-fica-preso-as-ferragens-apos-batida-entre-dois-carros-em-pancas-1798153769-1000x600.jpg",
+  "lang": "pt",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Accident between two cars leaves driver trapped in wreckage in Pancas",
+    "url": "https://perolacapixaba.com.br/motorista-fica-preso-as-ferragens-apos-batida-entre-dois-carros-em-pancas/",
+    "outlet": "Pérola Capixaba",
+    "lang": "pt",
+    "published": "2026-12-24T23:16:59Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-25T00:18:03Z"
+ },
+ {
   "id": "t-291",
   "title": "Emergency repair to guardrail following accident on A20 towards Benelux Tunnel",
   "title_original": "Spoedreparatie aan vangrail na ongeval op A20 richting Beneluxtunnel",
@@ -13553,38 +13615,6 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-25T07:52:08Z",
   "ingested": "2026-12-25T07:52:08Z"
- },
- {
-  "id": "x-0990eb844de07dc5",
-  "title": "Accident between two cars leaves driver trapped in wreckage in Pancas",
-  "summary": "Collision occurred on Rodovia ES 341 this Thursday and mobilized rescue teams from the Fire Department in the Northwest of Espírito Santo.",
-  "url": "https://perolacapixaba.com.br/motorista-fica-preso-as-ferragens-apos-batida-entre-dois-carros-em-pancas/",
-  "date": "2026-12-24T12:13:00Z",
-  "first_seen": "2026-12-24T23:44:44Z",
-  "country": "Brazil",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "bombeiros",
-   "preso às ferragens"
-  ],
-  "image": "https://perolacapixaba.com.br/wp-content/uploads/2026/12/motorista-fica-preso-as-ferragens-apos-batida-entre-dois-carros-em-pancas-1798153769-1000x600.jpg",
-  "lang": "pt",
-  "score": 9,
-  "sources": [
-   {
-    "title": "Accident between two cars leaves driver trapped in wreckage in Pancas",
-    "url": "https://perolacapixaba.com.br/motorista-fica-preso-as-ferragens-apos-batida-entre-dois-carros-em-pancas/",
-    "outlet": "Pérola Capixaba",
-    "lang": "pt",
-    "published": "2026-12-24T12:13:00Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-25T00:18:03Z"
  },
  {
   "id": "x-7fa848b7188bbf38",
