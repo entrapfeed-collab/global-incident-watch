@@ -464,35 +464,6 @@
   "ingested": "2026-12-31T11:28:55Z"
  },
  {
-  "id": "t-396",
-  "title": "Seven oil tankers hit mines in the Strait of Hormuz...",
-  "title_original": "होर्मुज जलडमरूमध्य में बारूदी सुरंगों से टकराकर सात तेल टैंकरों ...",
-  "url": "https://www.lokmatnews.in/world/seven-oil-tankers-catch-fire-after-hitting-mines-in-strait-of-hormuz-says-iranian-navy-a001-w01/",
-  "date": "2026-12-31T01:32:00Z",
-  "last_update": "2026-12-31T01:32:00Z",
-  "country": "Iran",
-  "types": [
-   "fire",
-   "hazmat",
-   "crash"
-  ],
-  "lang": "hi",
-  "sources": [
-   {
-    "title": "Seven oil tankers hit mines in the Strait of Hormuz...",
-    "title_original": "होर्मुज जलडमरूमध्य में बारूदी सुरंगों से टकराकर सात तेल टैंकरों ...",
-    "url": "https://www.lokmatnews.in/world/seven-oil-tankers-catch-fire-after-hitting-mines-in-strait-of-hormuz-says-iranian-navy-a001-w01/",
-    "outlet": "लोकमत न्यूज हिन्दी",
-    "lang": "hi",
-    "published": "2026-12-31T01:32:00Z"
-   }
-  ],
-  "feed": "tunnel",
-  "source_name": "Tunnel Incident Monitor",
-  "first_seen": "2026-12-31T10:32:58Z",
-  "ingested": "2026-12-31T10:32:58Z"
- },
- {
   "id": "x-4f0c7de6fddae0dd",
   "title": "Fatal accident in Sauerlach: woman run over by bus and killed",
   "summary": "A fatal accident occurred in Sauerlach on New Year's Eve morning. Several fire departments rescued a woman who had previously been hit and trapped by a bus. She died in the accident.",
@@ -612,6 +583,43 @@
   "lang": "en"
  },
  {
+  "id": "t-396",
+  "title": "Seven oil tankers hit mines in the Strait of Hormuz...",
+  "title_original": "होर्मुज जलडमरूमध्य में बारूदी सुरंगों से टकराकर सात तेल टैंकरों ...",
+  "url": "https://www.deshbandhu.co.in/world/seven-oil-tankers-catch-fire-after-hitting-naval-mines-in-strait-of-hormuz-iran-warns-us-339061",
+  "date": "2026-12-30T22:42:00Z",
+  "last_update": "2026-12-31T01:32:00Z",
+  "country": "Iran",
+  "types": [
+   "fire",
+   "hazmat",
+   "crash"
+  ],
+  "lang": "hi",
+  "sources": [
+   {
+    "title": "Seven oil tankers hit mines in the Strait of Hormuz...",
+    "title_original": "होर्मुज स्‍ट्रेट में बारूदी सुरंगों से टकराकर सात तेल टैंकरों में ...",
+    "url": "https://www.deshbandhu.co.in/world/seven-oil-tankers-catch-fire-after-hitting-naval-mines-in-strait-of-hormuz-iran-warns-us-339061",
+    "outlet": "देशबन्धु",
+    "lang": "hi",
+    "published": "2026-12-30T22:42:00Z"
+   },
+   {
+    "title": "Seven oil tankers hit mines in the Strait of Hormuz...",
+    "title_original": "होर्मुज जलडमरूमध्य में बारूदी सुरंगों से टकराकर सात तेल टैंकरों ...",
+    "url": "https://www.lokmatnews.in/world/seven-oil-tankers-catch-fire-after-hitting-mines-in-strait-of-hormuz-says-iranian-navy-a001-w01/",
+    "outlet": "लोकमत न्यूज हिन्दी",
+    "lang": "hi",
+    "published": "2026-12-31T01:32:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-31T10:32:58Z",
+  "ingested": "2026-12-31T10:32:58Z"
+ },
+ {
   "id": "x-808b37c1c73d5ace",
   "title": "Grayslake Crash: 1 Dead, 4 Trapped After Semi Collision",
   "summary": "Grayslake Crash: 1 Dead, 4 Trapped After Semi Collision Hoodline",
@@ -640,6 +648,42 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-30T23:17:21Z"
+ },
+ {
+  "id": "t-398",
+  "title": "Car crashes into tunnel walls and lands on its roof – driver deemed unfit to drive",
+  "title_original": "Auto prallt gegen Tunnelwände und landet auf dem Dach – Fahrer als fahrunfähig eingestuft",
+  "url": "https://polizei.news/2026/12/31/auto-prallt-gegen-tunnelwaende-und-landet-auf-dem-dach-fahrer-als-fahrunfaehig-eingestuft/",
+  "date": "2026-12-30T21:45:00Z",
+  "last_update": "2026-12-31T07:00:00Z",
+  "country": "Germany",
+  "tunnel": "Schorentunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Car crashes into tunnel walls and lands on its roof – driver deemed unfit to drive",
+    "title_original": "Auto prallt gegen Tunnelwände und landet auf dem Dach – Fahrer als fahrunfähig eingestuft",
+    "url": "https://polizei.news/2026/12/31/auto-prallt-gegen-tunnelwaende-und-landet-auf-dem-dach-fahrer-als-fahrunfaehig-eingestuft/",
+    "outlet": "polizei",
+    "lang": "de",
+    "published": "2026-12-30T21:45:00Z"
+   },
+   {
+    "title": "Schoren Tunnel, St. Gallen: Car ends up on its roof – driver loses his license",
+    "title_original": "Schorentunnel St. Gallen: Auto landet auf dem Dach – Fahrer verliert Ausweis",
+    "url": "https://www.20min.ch/story/st-gallen-nach-selbstunfall-im-tunnel-landet-auto-auf-dach-ausweis-weg-103694933",
+    "outlet": "20 Minuten",
+    "lang": "de",
+    "published": "2026-12-31T07:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-31T16:30:23Z",
+  "ingested": "2026-12-31T16:30:23Z"
  },
  {
   "id": "x-0ffaf741faecd86b",
@@ -2541,6 +2585,37 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-30T01:46:33Z",
   "ingested": "2026-12-30T01:46:33Z"
+ },
+ {
+  "id": "x-1c81c5f143a6ae1b",
+  "title": "Unter Lkw-Reifen eingeklemmt: 22-jährige Frau muss mit Spezialwerkzeug befreit werden",
+  "summary": "Unter Lkw-Reifen eingeklemmt: 22-jährige Frau muss mit Spezialwerkzeug befreit werden SWR",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
+  "date": "2026-12-29T23:00:00Z",
+  "first_seen": "2026-12-13T00:12:46Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Unter Lkw-Reifen eingeklemmt: 22-jährige Frau muss mit Spezialwerkzeug befreit werden",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
+    "outlet": "SWR",
+    "lang": null,
+    "published": "2026-12-29T23:00:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-16T12:14:30Z"
  },
  {
   "id": "e-480",
@@ -18781,37 +18856,6 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-23T04:34:15Z",
   "ingested": "2026-12-23T04:34:15Z"
- },
- {
-  "id": "x-1c81c5f143a6ae1b",
-  "title": "Trapped under truck tires: 22-year-old woman has to be freed with special tools",
-  "summary": "Trapped under truck tires: 22-year-old woman has to be freed with special tools SWR",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
-  "date": "2026-12-22T11:00:00Z",
-  "first_seen": "2026-12-13T00:12:46Z",
-  "country": "Germany",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "befreit",
-   "eingeklemmt"
-  ],
-  "lang": "de",
-  "score": 9,
-  "sources": [
-   {
-    "title": "Trapped under truck tires: 22-year-old woman has to be freed with special tools",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVMVDVIWGlkXzZ2NVlyX0UtVTdfMkd3N1c3a210bWx6ODdqNXk5UmhDc3VPYUJTM3JKSUNVRVdWN29MMm83VGJhVU9nZzdWWjNuY1pTV3VlVDJWclB4dXREV0UzRUZzd19JUlJ0NGdoRW9RN3JTZ0Z6RE9jLWJiYTZiNDBqd2Vjc3JBVnlyUXpJc0NUMllxOHIzeWlUUVItWGNpa0d1TFpiRXpxUzVJaEw4N1lZMUdlb1J3?oc=5",
-    "outlet": "SWR",
-    "lang": "de",
-    "published": "2026-12-22T11:00:00Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-16T12:14:30Z"
  },
  {
   "id": "x-c5797e0aefdfa497",
@@ -42931,7 +42975,7 @@
   "title_original": "隧道火灾联合应急演练",
   "url": "https://www.sohu.com/a/1114989283_122475294",
   "date": "2026-12-14T13:15:00Z",
-  "last_update": "2026-12-30T20:14:00Z",
+  "last_update": "2026-12-30T22:24:00Z",
   "country": "Taiwan",
   "tunnel": "Fenghuangling Tunnel",
   "types": [
@@ -43208,6 +43252,14 @@
     "published": "2026-12-30T12:47:00Z"
    },
    {
+    "title": "Jingzhou Highway Construction and Maintenance Center: Conducting a Comprehensive Emergency Drill for Tunnel Fire Rescue in Rainy, Snowy, and Icy Weather Conditions",
+    "title_original": "靖州公路建设养护中心：开展雨雪冰冻天气隧道起火救援综合应急演练",
+    "url": "https://news.qq.com/rain/a/20261230A0I48I00",
+    "outlet": "腾讯网",
+    "lang": "zh",
+    "published": "2026-12-30T13:20:00Z"
+   },
+   {
     "title": "隧道火灾怎么处置？德清这场实战演练“先撤人、后灭火”",
     "title_original": "隧道火灾怎么处置？德清这场实战演练“先撤人、后灭火”",
     "url": "https://www.sohu.com/a/1122452801_121106994",
@@ -43222,6 +43274,14 @@
     "outlet": "搜狐",
     "lang": "zh",
     "published": "2026-12-30T20:14:00Z"
+   },
+   {
+    "title": "Practice makes perfect! Zhangzhou Development Zone Conducts Emergency Drill for Tunnel Traffic Accidents",
+    "title_original": "以练为战！漳州开发区开展隧道交通事故应急演练",
+    "url": "https://www.sohu.com/a/1122515836_121123850",
+    "outlet": "搜狐",
+    "lang": "zh",
+    "published": "2026-12-30T22:24:00Z"
    }
   ],
   "feed": "tunnel",
