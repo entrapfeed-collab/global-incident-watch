@@ -58,6 +58,36 @@
   "ingested": "2026-12-31T07:54:46Z"
  },
  {
+  "id": "x-132db8e0adad5aec",
+  "title": "Single-car crash with trapped driver on Meadow Street, Shelton CT",
+  "summary": "Single-car crash with trapped driver on Meadow Street, Shelton CT NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUTVaYTJLWlRkeS1LcGM5T2ZYdnVzNzhHQWtnZTFiYXhpdndVMGJ5RXVEemtVZEFxMUI1ZU1wdi00d3J6ejduZGFZdDRKUEpfaWtPVjhJQWt1c3RxX0tETWd5S1lXdWZkTEN4TGVtdG1ybmZUb19YcTJxa1dTOXNmVTdRMTZzRFplQnU2eUZhNjg2eWQ1dnQxZE5lYXE1RmtSNWMwVUJOdmUzbFVxekVkbW4wT1diS1hzSTQxaWgzMA?oc=5",
+  "date": "2026-12-31T04:21:52Z",
+  "first_seen": "2026-12-31T09:54:49Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Single-car crash with trapped driver on Meadow Street, Shelton CT",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUTVaYTJLWlRkeS1LcGM5T2ZYdnVzNzhHQWtnZTFiYXhpdndVMGJ5RXVEemtVZEFxMUI1ZU1wdi00d3J6ejduZGFZdDRKUEpfaWtPVjhJQWt1c3RxX0tETWd5S1lXdWZkTEN4TGVtdG1ybmZUb19YcTJxa1dTOXNmVTdRMTZzRFplQnU2eUZhNjg2eWQ1dnQxZE5lYXE1RmtSNWMwVUJOdmUzbFVxekVkbW4wT1diS1hzSTQxaWgzMA?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-31T04:21:52Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-31T10:32:58Z"
+ },
+ {
   "id": "x-7b5700384e9c6a5a",
   "title": "Arizona police sergeant discovers his son trapped in car at site of deadly crash",
   "summary": "Arizona police sergeant discovers his son trapped in car at site of deadly crash 12News",
@@ -86,6 +116,66 @@
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-31T05:36:22Z",
   "lang": "en"
+ },
+ {
+  "id": "t-396",
+  "title": "Seven oil tankers hit mines in the Strait of Hormuz...",
+  "title_original": "होर्मुज जलडमरूमध्य में बारूदी सुरंगों से टकराकर सात तेल टैंकरों ...",
+  "url": "https://www.lokmatnews.in/world/seven-oil-tankers-catch-fire-after-hitting-mines-in-strait-of-hormuz-says-iranian-navy-a001-w01/",
+  "date": "2026-12-31T01:32:00Z",
+  "last_update": "2026-12-31T01:32:00Z",
+  "country": "Iran",
+  "types": [
+   "fire",
+   "hazmat",
+   "crash"
+  ],
+  "lang": "hi",
+  "sources": [
+   {
+    "title": "Seven oil tankers hit mines in the Strait of Hormuz...",
+    "title_original": "होर्मुज जलडमरूमध्य में बारूदी सुरंगों से टकराकर सात तेल टैंकरों ...",
+    "url": "https://www.lokmatnews.in/world/seven-oil-tankers-catch-fire-after-hitting-mines-in-strait-of-hormuz-says-iranian-navy-a001-w01/",
+    "outlet": "लोकमत न्यूज हिन्दी",
+    "lang": "hi",
+    "published": "2026-12-31T01:32:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-31T10:32:58Z",
+  "ingested": "2026-12-31T10:32:58Z"
+ },
+ {
+  "id": "x-4f0c7de6fddae0dd",
+  "title": "Fatal accident in Sauerlach: woman run over by bus and killed",
+  "summary": "A fatal accident occurred in Sauerlach on New Year's Eve morning. Several fire departments rescued a woman who had previously been hit and trapped by a bus. She died in the accident.",
+  "url": "https://www.msn.com/de-de/nachrichten/other/t%C3%B6dlicher-unfall-in-sauerlach-frau-von-bus-%C3%BCberrollt-und-get%C3%B6tet-gro%C3%9Feinsatz-l%C3%A4uft/ar-AA2kFobf",
+  "date": "2026-12-31T00:59:07Z",
+  "first_seen": "2026-12-31T09:55:01Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "lang": "de",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Fatal accident in Sauerlach: woman run over by bus and killed",
+    "url": "https://www.msn.com/de-de/nachrichten/other/t%C3%B6dlicher-unfall-in-sauerlach-frau-von-bus-%C3%BCberrollt-und-get%C3%B6tet-gro%C3%9Feinsatz-l%C3%A4uft/ar-AA2kFobf",
+    "outlet": "Merkur.de on MSN",
+    "lang": "de",
+    "published": "2026-12-31T00:59:07Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-31T10:32:58Z"
  },
  {
   "id": "x-2bc646f3b83bec35",
@@ -206,6 +296,41 @@
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-30T21:22:45Z",
   "lang": "en"
+ },
+ {
+  "id": "t-395",
+  "title": "[Breaking News] Accident on the second lane inside the tunnel on the Pyeongtaek–Hwaseong Expressway [23K] (Suwon–Gwangmyeong)",
+  "title_original": "[속보] 평택화성고속도로 [23K] 터널 내 2차로 사고발생(수원광명)",
+  "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=504363",
+  "date": "2026-12-30T19:10:00Z",
+  "last_update": "2026-12-30T19:10:00Z",
+  "country": "South Korea",
+  "types": [
+   "crash"
+  ],
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "[Breaking News] Accident on the second lane inside the tunnel on the Pyeongtaek–Hwaseong Expressway [23K] (Suwon–Gwangmyeong)",
+    "title_original": "[속보] 평택화성고속도로 [23K] 터널 내 2차로 사고발생(수원광명)",
+    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=504363",
+    "outlet": "스페셜타임스",
+    "lang": "ko",
+    "published": "2026-12-30T19:10:00Z"
+   },
+   {
+    "title": "[Breaking News] Accident response underway on the shoulder at the exit of the [1K] tunnel on the Pyeongtaek–Hwaseong Expressway (Suwon–Gwangmyeong)",
+    "title_original": "[속보] 평택화성고속도로 [1K] 터널 출구부 갓길 사고처리중(수원광명)",
+    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=504381",
+    "outlet": "스페셜타임스",
+    "lang": "ko",
+    "published": "2026-12-30T19:10:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2026-12-31T10:32:58Z",
+  "ingested": "2026-12-31T10:32:58Z"
  },
  {
   "id": "x-e312a212cc442f48",
@@ -829,6 +954,14 @@
     "published": "2026-12-30T12:10:00Z"
    },
    {
+    "title": "A vehicle caught fire in the Hongshan Road Tunnel in Nanjing, Jiangsu. Local traffic authorities have issued a detour notice. The accident...",
+    "title_original": "江苏南京红山路隧道内一车辆起火，当地交管已发布绕行提示，事故 ...",
+    "url": "https://finance.sina.com.cn/wm/2026-12-31/doc-inkfyxmq0983774.shtml",
+    "outlet": "新浪财经",
+    "lang": "zh",
+    "published": "2026-12-30T13:05:00Z"
+   },
+   {
     "title": "A car caught fire in the Hongshan Road Tunnel in Nanjing. The fire has been extinguished, and the accident has not yet resulted in any casualties...",
     "title_original": "南京红山路隧道内一辆轿车失火；火情已被扑灭，事故暂未造成人员 ...",
     "url": "https://feng.ifeng.com/c/8zIlCtmK711",
@@ -1406,7 +1539,7 @@
   "title_original": "Tamponamento in galleria sulla SS38, traffico in aumento",
   "url": "https://www.sondriotoday.it/cronaca/tamponamento-in-galleria-sulla-variante-di-morbegno-otto-persone-coinvolte-traffico-in-aumento.html",
   "date": "2026-12-30T05:48:00Z",
-  "last_update": "2026-12-30T07:36:00Z",
+  "last_update": "2026-12-31T00:28:00Z",
   "country": "Italy",
   "types": [
    "fire",
@@ -1429,12 +1562,21 @@
     "outlet": "valtellinanotizie",
     "lang": "it",
     "published": "2026-12-30T07:36:00Z"
+   },
+   {
+    "title": "Abbadia Lariana, accident in a tunnel on State Road 36: the overtaking lane toward Milan is closed",
+    "title_original": "Abbadia Lariana, incidente in galleria sulla Statale 36: chiusa la corsia di sorpasso verso Milano",
+    "url": "https://www.varesenews.it/2026/12/statale-36-incidente-abbadia-lariana-galleria-borbino/2785471/",
+    "outlet": "VareseNews",
+    "lang": "it",
+    "published": "2026-12-31T00:28:00Z"
    }
   ],
   "feed": "tunnel",
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-30T16:28:33Z",
-  "ingested": "2026-12-30T16:28:33Z"
+  "ingested": "2026-12-30T16:28:33Z",
+  "tunnel": "Galleria Borbino"
  },
  {
   "id": "e-492",
