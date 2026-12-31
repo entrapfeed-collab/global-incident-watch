@@ -6622,6 +6622,36 @@
   "lang": "en"
  },
  {
+  "id": "x-43cfb09ebc323742",
+  "title": "Two-vehicle crash with person trapped on Dortches Blvd, Rocky Mount NC",
+  "summary": "Two-vehicle crash with person trapped on Dortches Blvd, Rocky Mount NC NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVXV0MW1STVJ2enN1MVh4MW5tVldicW5QY2pHR0U2VXVFNWl0N0JHZTdDcHlxb0cxakQ4RTVSYlVmTlo4T041LU5weDNoTVVUZnRxZEVPSWxNM1A1OTJTSXFFaTNSeks3YWZsckVRT0RvYjRxWHN4dmdHOUp1MGVOUzZvdTJuTjVKVWMzcVhJaVc2Slo4SXR2VmRGZy1vZnZsNUdSU3F1SzBrSEotNHRoYnlMZ2o1UXozdGx5Ui1telpEX0tWcVRodXphc2c?oc=5",
+  "date": "2026-12-27T22:11:25Z",
+  "first_seen": "2026-12-31T11:49:33Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Two-vehicle crash with person trapped on Dortches Blvd, Rocky Mount NC",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVXV0MW1STVJ2enN1MVh4MW5tVldicW5QY2pHR0U2VXVFNWl0N0JHZTdDcHlxb0cxakQ4RTVSYlVmTlo4T041LU5weDNoTVVUZnRxZEVPSWxNM1A1OTJTSXFFaTNSeks3YWZsckVRT0RvYjRxWHN4dmdHOUp1MGVOUzZvdTJuTjVKVWMzcVhJaVc2Slo4SXR2VmRGZy1vZnZsNUdSU3F1SzBrSEotNHRoYnlMZ2o1UXozdGx5Ui1telpEX0tWcVRodXphc2c?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-27T22:11:25Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-31T12:26:54Z"
+ },
+ {
   "id": "t-355",
   "title": "What happens when a ski slope enters a tunnel?",
   "title_original": "Wat gebeurt er als een skipiste een tunnel in loopt?",
