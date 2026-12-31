@@ -1,5 +1,34 @@
 [
  {
+  "id": "e-527",
+  "title": "Xiaomi sends influencer who staged SU7 collision to prison",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMFg3SG45d2dhbzUwZ3gyQ0sxVWFLYk9XdlhSRFlJdjlnUU1Cal9jWHJIZzlmYVUySThRc0xEUzBJQ3ZlckZsakx3NnlybUVHcmNkb3YzaXFienVPNGFmQndsRFBjSS03OV9RMlRIUEpnWHhEUXNKZ0FBc1Y3R2ROdUJobkJwcUJqeExBaHA4THM0cGVUc2tXM1dnYTFFaklHSHp0Nmh3?oc=5",
+  "date": "2026-12-31T14:38:00Z",
+  "last_update": "2026-12-31T14:38:00Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Xiaomi SU7",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Xiaomi sends influencer who staged SU7 collision to prison",
+    "title_original": "Xiaomi sends influencer who staged SU7 collision to prison",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMFg3SG45d2dhbzUwZ3gyQ0sxVWFLYk9XdlhSRFlJdjlnUU1Cal9jWHJIZzlmYVUySThRc0xEUzBJQ3ZlckZsakx3NnlybUVHcmNkb3YzaXFienVPNGFmQndsRFBjSS03OV9RMlRIUEpnWHhEUXNKZ0FBc1Y3R2ROdUJobkJwcUJqeExBaHA4THM0cGVUc2tXM1dnYTFFaklHSHp0Nmh3?oc=5",
+    "outlet": "Notebookcheck",
+    "lang": "en",
+    "published": "2026-12-31T14:38:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-31T22:51:30Z",
+  "ingested": "2026-12-31T22:51:30Z"
+ },
+ {
   "id": "e-520",
   "title": "Sa voiture prend feu pendant qu'elle roule, à Fontaine-l'Evêque",
   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRWtWalExMmJNRzRXS0V2Ul9jZmt6dkhOT0lJRVVnb3A3VXRVSEtFQ0dRNUpaa3JFY05DMy1RU09URmxSQzY3eEVoZi1FVWljM0doendCckZBRnM3aFZMM0xNUEF2aTF5TGhKU19LcmY3QmNOWkJUblhFUDdDMExxdkt0Q0lUSGk5bDlWNThBWXpOZmx0WlpoejJkU0h1cE9WN2dqY0ZOQzlDTUZoOXdwQVR5ZENhNVhJNWd0Nk1tTmtPZXNCNGlmbUlqYjBUQ2U3Qklzbw?oc=5",
@@ -144,6 +173,38 @@
   "ingested": "2026-12-31T13:44:12Z"
  },
  {
+  "id": "x-16a1fe8c2a7c2799",
+  "title": "Emergency services free driver after accident in Geestland",
+  "summary": "A driver was trapped in his badly deformed car on Ahlenstrasse. Emergency services freed him using hydraulic rescue equipment.",
+  "url": "https://www.nord24.de/blaulicht/einsatzkraefte-befreien-fahrer-nach-unfall-in-geestland-440844.html",
+  "date": "2026-12-31T10:42:00Z",
+  "first_seen": "2026-12-31T22:39:27Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt"
+  ],
+  "image": "https://www.nord24.de/bilder/auf-der-ahlenstrasse-wurde-ein-fahrer-aus-seinem-auto-930708og.jpg",
+  "lang": "de",
+  "score": 11,
+  "sources": [
+   {
+    "title": "Emergency services free driver after accident in Geestland",
+    "url": "https://www.nord24.de/blaulicht/einsatzkraefte-befreien-fahrer-nach-unfall-in-geestland-440844.html",
+    "outlet": "nord24",
+    "lang": "de",
+    "published": "2026-12-31T10:42:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-31T22:51:30Z"
+ },
+ {
   "id": "e-523",
   "title": "Mobil Listrik Wuling Binguo Terbakar di Sumut",
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR21qd2xvM1VheEtFWXJSX1MzanZxcldoU0xFX1dqekdUWjg4a2JSYWFSclVJQU1WV0I2RkFBTC1vRmFZSzZ4Ym9zVkNnd0tyQWVWbExHQVBXdnM4ekFyT1dXTEYtLUUzaHlvUkdsdlowTXdjc3ZlcXd4UWwwZmpRZjFaQjdnY3BEUk1URGZsYTVGQTFpd0tXbEVSd015M3ZLcGpXbGh0WmktZXFFdFFz?oc=5",
@@ -204,49 +265,95 @@
   "ingested": "2026-12-31T11:28:55Z"
  },
  {
-  "id": "e-514",
-  "title": "Cat killed, 1 hospitalized in Newport Beach house fire involving Tesla vehicles",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbkRaOG42enByX1ZiQ1pENjJlNVRYOUJ4RnhuYzVTWVpKTmNqR3Z6eGFHUnItNmNWWURweUYzWkRXWk5pb2pwR1RoZDk3MGY0OXdIc2Q5aU5UWU0yZ1lLc0JPNnpjeFJ6SW9uRUpGNWdXNXJXckI5YWhlNV91MmpvN0kzV3RLRGlPT1Z0OC15dGJOelliWkVId01zd0FDelU3Tlhod0loeEI?oc=5",
-  "date": "2026-12-31T06:56:15Z",
-  "last_update": "2026-12-31T10:45:00Z",
-  "country": "United States",
+  "id": "x-077945fd69ab97ea",
+  "title": "Fire brigade frees trapped driver from severely deformed car",
+  "summary": "An automatic iPhone emergency call led emergency services to an accident on Ahlenstrasse. The driver was trapped in the severely deformed car and had to be freed using hydraulic rescue equipment.",
+  "url": "https://www.nordsee-zeitung.de/cuxland/feuerwehr-befreit-eingeklemmten-fahrer-aus-stark-deformiertem-pkw-440845.html",
+  "date": "2026-12-31T09:48:00Z",
+  "first_seen": "2026-12-31T22:39:29Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://www.nordsee-zeitung.de/bilder/auf-der-ahlenstrasse-wurde-ein-fahrer-aus-seinem-auto-930709og.jpg",
+  "lang": "de",
+  "score": 13,
+  "sources": [
+   {
+    "title": "Fire brigade frees trapped driver from severely deformed car",
+    "url": "https://www.nordsee-zeitung.de/cuxland/feuerwehr-befreit-eingeklemmten-fahrer-aus-stark-deformiertem-pkw-440845.html",
+    "outlet": "NZ-Online",
+    "lang": "de",
+    "published": "2026-12-31T09:48:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-31T22:51:30Z"
+ },
+ {
+  "id": "e-525",
+  "title": "Four Indians die in Canada after Tesla car battery catches fire",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc0lWdk1KWGpubEI3MUM0b2thVG01cDl5YmhpTmdqc1liR2hrN1hmRWpUUnZxcklxaUdRNFpEdkxYd2J0VHZGSjhKcjVPWWJHcHgybUMtWU1saF9JMkNaaDBUNFFqYVRwZUg2Sk11U19tbGx5MzRIOEg2OXhRSzhXNGwwQUlEdDRFTzNIRTdHTW01UWhJZUUxQg?oc=5",
+  "date": "2026-12-31T09:43:36Z",
+  "last_update": "2026-12-31T09:43:36Z",
+  "country": "Canada",
   "category": "passenger EV",
   "types": [
-   "fire in structure/garage"
+   "fire (unspecified)"
   ],
-  "primary_type": "fire in structure/garage",
+  "primary_type": "fire (unspecified)",
   "vehicle": "Tesla",
   "lang": "en",
   "sources": [
    {
-    "title": "Cat killed, 1 hospitalized in Newport Beach house fire involving Tesla vehicles",
-    "title_original": "Cat killed, 1 hospitalized in Newport Beach house fire involving Tesla vehicles",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbkRaOG42enByX1ZiQ1pENjJlNVRYOUJ4RnhuYzVTWVpKTmNqR3Z6eGFHUnItNmNWWURweUYzWkRXWk5pb2pwR1RoZDk3MGY0OXdIc2Q5aU5UWU0yZ1lLc0JPNnpjeFJ6SW9uRUpGNWdXNXJXckI5YWhlNV91MmpvN0kzV3RLRGlPT1Z0OC15dGJOelliWkVId01zd0FDelU3Tlhod0loeEI?oc=5",
-    "outlet": "ABC7 Los Angeles",
+    "title": "Four Indians die in Canada after Tesla car battery catches fire",
+    "title_original": "Four Indians die in Canada after Tesla car battery catches fire",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc0lWdk1KWGpubEI3MUM0b2thVG01cDl5YmhpTmdqc1liR2hrN1hmRWpUUnZxcklxaUdRNFpEdkxYd2J0VHZGSjhKcjVPWWJHcHgybUMtWU1saF9JMkNaaDBUNFFqYVRwZUg2Sk11U19tbGx5MzRIOEg2OXhRSzhXNGwwQUlEdDRFTzNIRTdHTW01UWhJZUUxQg?oc=5",
+    "outlet": "TechPana",
     "lang": "en",
-    "published": "2026-12-31T06:56:15Z"
-   },
-   {
-    "title": "Tesla vehicles involved in Newport Beach house fire; one hospitalized, cat killed",
-    "title_original": "Tesla vehicles involved in Newport Beach house fire; one hospitalized, cat killed",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbkRaOG42enByX1ZiQ1pENjJlNVRYOUJ4RnhuYzVTWVpKTmNqR3Z6eGFHUnItNmNWWURweUYzWkRXWk5pb2pwR1RoZDk3MGY0OXdIc2Q5aU5UWU0yZ1lLc0JPNnpjeFJ6SW9uRUpGNWdXNXJXckI5YWhlNV91MmpvN0kzV3RLRGlPT1Z0OC15dGJOelliWkVId01zd0FDelU3Tlhod0loeEI?oc=5",
-    "outlet": "ABC7 Los Angeles",
-    "lang": "en",
-    "published": "2026-12-31T06:57:47Z"
-   },
-   {
-    "title": "Tesla vehicles involved in Newport Beach house fire ; one hospitalized , cat killed",
-    "title_original": "Tesla vehicles involved in Newport Beach house fire ; one hospitalized , cat killed",
-    "url": "https://abc7.com/story/tesla-vehicles-involved-newport-beach-house-fire-hospitalized-cat-killed/20210471/",
-    "outlet": "abc7.com",
-    "lang": "en",
-    "published": "2026-12-31T10:45:00Z"
+    "published": "2026-12-31T09:43:36Z"
    }
   ],
   "feed": "ev",
   "source_name": "EV Incident Monitor",
-  "first_seen": "2026-12-31T07:54:46Z",
-  "ingested": "2026-12-31T07:54:46Z"
+  "first_seen": "2026-12-31T22:51:30Z",
+  "ingested": "2026-12-31T22:51:30Z"
+ },
+ {
+  "id": "e-528",
+  "title": "Multi-vehicle crash involving two semis and a Tesla, Santa Clarita CA",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc0VNampGbmNfeDZUdkp0elgzSW9OUmpnUUhLTzNRdHNyV0pKNGlVVE1oSTYtSkhIeUZ0N1AzVW05WW56MzB5YlBhdUxCLV9Fcmxsek55SEJISW5ERlJGeE9FTFFybUJYSGxqTFp6Nlh2a2ZoUGxYcjdYT1h6SmgzbTNtcnpLVGZwamh1d2sxR0xweGk0WERqN3R0c0VXcWlGRkE2UEI5aG42UXlJWGxwbzlsVHc1N2o4RU15ZjR1YS1RQQ?oc=5",
+  "date": "2026-12-31T08:56:13Z",
+  "last_update": "2026-12-31T08:56:13Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Multi-vehicle crash involving two semis and a Tesla, Santa Clarita CA",
+    "title_original": "Multi-vehicle crash involving two semis and a Tesla, Santa Clarita CA",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc0VNampGbmNfeDZUdkp0elgzSW9OUmpnUUhLTzNRdHNyV0pKNGlVVE1oSTYtSkhIeUZ0N1AzVW05WW56MzB5YlBhdUxCLV9Fcmxsek55SEJISW5ERlJGeE9FTFFybUJYSGxqTFp6Nlh2a2ZoUGxYcjdYT1h6SmgzbTNtcnpLVGZwamh1d2sxR0xweGk0WERqN3R0c0VXcWlGRkE2UEI5aG42UXlJWGxwbzlsVHc1N2o4RU15ZjR1YS1RQQ?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-31T08:56:13Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-31T22:51:30Z",
+  "ingested": "2026-12-31T22:51:30Z"
  },
  {
   "id": "e-522",
@@ -345,6 +452,35 @@
   "ingested": "2026-12-31T10:32:58Z"
  },
  {
+  "id": "e-529",
+  "title": "화재 극복 못한 벤츠, BMW와 격차 1만대로 벌어져... 테슬라 맹 추격",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWUFrNnZqOHJ4VWVmMXhyYlJwNkx1YnRmTUJZOWR6aGhxQ2s1WlVEWmE4cTZZZ0hhZG5kRU96NGFjc1dYeGpFellpSW56ODNfSF9xSGFxejFzbmRueEkteHdubmVaYThsaHJHZ2F3Q1F3M05Bdlc3OFp0TERvdk96VWY5cUFjYS1HaWV2Ty1OaTBiZk50SUljXzhxeEpRd3ZCeWFqVw?oc=5",
+  "date": "2026-12-31T04:11:30Z",
+  "last_update": "2026-12-31T04:11:30Z",
+  "country": "South Korea",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Tesla",
+  "lang": "ko",
+  "sources": [
+   {
+    "title": "화재 극복 못한 벤츠, BMW와 격차 1만대로 벌어져... 테슬라 맹 추격",
+    "title_original": "화재 극복 못한 벤츠, BMW와 격차 1만대로 벌어져... 테슬라 맹 추격",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWUFrNnZqOHJ4VWVmMXhyYlJwNkx1YnRmTUJZOWR6aGhxQ2s1WlVEWmE4cTZZZ0hhZG5kRU96NGFjc1dYeGpFellpSW56ODNfSF9xSGFxejFzbmRueEkteHdubmVaYThsaHJHZ2F3Q1F3M05Bdlc3OFp0TERvdk96VWY5cUFjYS1HaWV2Ty1OaTBiZk50SUljXzhxeEpRd3ZCeWFqVw?oc=5",
+    "outlet": "다나와 자동차",
+    "lang": "ko",
+    "published": "2026-12-31T04:11:30Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-31T22:51:30Z",
+  "ingested": "2026-12-31T22:51:30Z"
+ },
+ {
   "id": "x-7b5700384e9c6a5a",
   "title": "Arizona police sergeant discovers his son trapped in car at site of deadly crash",
   "summary": "Arizona police sergeant discovers his son trapped in car at site of deadly crash 12News",
@@ -399,6 +535,35 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2026-12-31T13:44:12Z",
   "ingested": "2026-12-31T13:44:12Z"
+ },
+ {
+  "id": "e-526",
+  "title": "Grass fire reported behind Tesla Helit in Arlington, Arlington TX",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWEh0WmdZWFZqalpLN0s0c2xYd25Ba0c1M1cwN3BlS1h6Q0Z5TzduZHE2Tkpwci1MUU5mVFpJc0VTXy1yTU05Qmc0emQxMEdYMTI3ZVpFd3JwekF6LUxDc2F1N2ZMaFV5NnZNZ0paM1hEZjh0YkthdmRYRUxJRi1mTVdQYlNLMVFHSGY5c2tyWnFhUC00V3JZNE9jUFFTWm15VkVhNllkM0gzZUctMFhrRjdmQ2NhNllwWnh1Y0taNnhic0Vx?oc=5",
+  "date": "2026-12-31T02:55:24Z",
+  "last_update": "2026-12-31T02:55:24Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Grass fire reported behind Tesla Helit in Arlington, Arlington TX",
+    "title_original": "Grass fire reported behind Tesla Helit in Arlington, Arlington TX",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWEh0WmdZWFZqalpLN0s0c2xYd25Ba0c1M1cwN3BlS1h6Q0Z5TzduZHE2Tkpwci1MUU5mVFpJc0VTXy1yTU05Qmc0emQxMEdYMTI3ZVpFd3JwekF6LUxDc2F1N2ZMaFV5NnZNZ0paM1hEZjh0YkthdmRYRUxJRi1mTVdQYlNLMVFHSGY5c2tyWnFhUC00V3JZNE9jUFFTWm15VkVhNllkM0gzZUctMFhrRjdmQ2NhNllwWnh1Y0taNnhic0Vx?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-31T02:55:24Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-31T22:51:30Z",
+  "ingested": "2026-12-31T22:51:30Z"
  },
  {
   "id": "x-f46a149127c00e26",
@@ -929,6 +1094,37 @@
   "ingested": "2026-12-30T19:34:56Z"
  },
  {
+  "id": "x-de3f6e8923372858",
+  "title": "Happy ending for a cat stuck in the engine of a car: the intervention of the Fire Brigade was decisive",
+  "summary": "Happy ending for a cat stuck in the engine of a car: the intervention of the Fire Brigade was decisive ReggioTV",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQzBabS1OR2k0a1dmMHFTVkdnVlpiaV9YekMtSWdGLVFSMU1PY01ydXZuNnNJc2hQbjMyQ1RBRklrQlcydnVfd20xV1VQcGxGa09aWGFUOFJKWkJONUFpOGhXRzdLZDlDcldVQjJ3dW0wRWdmbGpjSHNzTV9LRU1RRkhNRnJqb2UzaGVRMGt0V2RuVDk5ZWpkVXpGcjViRkc4UVhJakI3bDFjNU4tM09zclUteFVJRVdwbFdFZkRKS3RIVHk0RFozVlNjb3NPYzNaUGVNMDNTY2lpNUdwR3liajdNSVd3Njd6?oc=5",
+  "date": "2026-12-30T16:24:00Z",
+  "first_seen": "2026-12-31T22:39:35Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "lang": "it",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Happy ending for a cat stuck in the engine of a car: the intervention of the Fire Brigade was decisive",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQzBabS1OR2k0a1dmMHFTVkdnVlpiaV9YekMtSWdGLVFSMU1PY01ydXZuNnNJc2hQbjMyQ1RBRklrQlcydnVfd20xV1VQcGxGa09aWGFUOFJKWkJONUFpOGhXRzdLZDlDcldVQjJ3dW0wRWdmbGpjSHNzTV9LRU1RRkhNRnJqb2UzaGVRMGt0V2RuVDk5ZWpkVXpGcjViRkc4UVhJakI3bDFjNU4tM09zclUteFVJRVdwbFdFZkRKS3RIVHk0RFozVlNjb3NPYzNaUGVNMDNTY2lpNUdwR3liajdNSVd3Njd6?oc=5",
+    "outlet": "ReggioTV",
+    "lang": "it",
+    "published": "2026-12-30T16:24:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-31T22:51:30Z"
+ },
+ {
   "id": "e-508",
   "title": "特斯拉開到分隔島上！自強隧道前驚傳自撞事故 疑閃躲急煞前車釀禍",
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TMnhRZnBCQnVHQUEwd29EWENEMjlFQnVtcmlmRk5WWl96aDJjWjZnRlNaX2x6ZlRXTnZjUk15RnNpZ1NHei1NRGZfODJvWEhsai1iOHZ3U0Q3c09zRVhLXzdpdVkzNHZsYWgybkVicmppMHFzLW5KMm5YRFhIaHM?oc=5",
@@ -1145,7 +1341,7 @@
   "title": "Kapalı otoparkta elektrikli araç yandı",
   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOWd1SDk2UVlLeWVWbGFQNlN4b1F5U0luN2FxbnR2NWJ5T2dNeXZYUzVBVHBUYkRmd0JidGRBa3NvdE5wdXVHOUxQTXVXSmkxOEN2UjY4TWRoUVlkMDNhbDcyeWp4MHhqejBDUjVuSUJ3cmRSSkNaNU9fZmlfSFF4Yi1HUXRNUkZjdExPaG40ZnY?oc=5",
   "date": "2026-12-30T13:21:07Z",
-  "last_update": "2026-12-30T13:21:07Z",
+  "last_update": "2026-12-31T10:58:00Z",
   "country": "Turkey",
   "category": "passenger EV",
   "types": [
@@ -1161,6 +1357,14 @@
     "outlet": "Gebze Yenigün Gazetesi",
     "lang": "tr",
     "published": "2026-12-30T13:21:07Z"
+   },
+   {
+    "title": "Çayırova'da kapalı otoparkta elektrikli otomobil yandı",
+    "title_original": "Çayırova'da kapalı otoparkta elektrikli otomobil yandı",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcHBrM1ZFZ3lsRjJ3R1NVUU5RM19ndFRfcHNzb2xvNzFlZ3V2M3BoSFV1LV94UVRjRUZSb09sSWZ4dHBYX0xwOVRDMnlpTFY1U1dSYkd4OVpwZGlhZVNVQkdMdlBtbnc4MGs5ZlNkaXpndldnaENmUlpmb2ZTampMaklBV05WQ1Q2NjFTNjg5MzhzVG9BQXktVnRQa1FLZ9IBowFBVV95cUxQemwyNnpCUXoyVnNiQks4S2hlUDNfUlF0eWZsNFhkX3FQWlN6WjkxOThPRHMwQ1hISDQtUFZuZU1CeDJscnJMbHZOUjVnQ3hwempCOWVrMGVYNDVDQ2xjWXlsV0VpNWhTbVFnOWdWc2EybVhvSm5hQUtOU0FOOXV5RnVpZjBKSUVUcU16RDhGa0NQdUZyQTNKMmNPX1M4a1RzQ3lV?oc=5",
+    "outlet": "Kocaeli Denge",
+    "lang": "tr",
+    "published": "2026-12-31T10:58:00Z"
    }
   ],
   "feed": "ev",
@@ -1545,6 +1749,37 @@
   "ingested": "2026-12-30T20:27:11Z"
  },
  {
+  "id": "x-9ab974c61ba77f7d",
+  "title": "Employee is trapped in machine for 20 minutes and is seriously injured: trauma helicopter called for industrial accident in Heerlen",
+  "summary": "Employee is trapped in machine for 20 minutes and is seriously injured: trauma helicopter called for industrial accident in Heerlen De Limburger",
+  "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNZDdWc0JaVW1PNU5ETVhfNFhLay1pbHRDSGd3bjNpdnI2aUM3VGMzbERsX1BsTHlHMEZ5VEM0YVpPRnd1QTZLb0M5ekpmdkRxbEJTRGh6Y29FMW50WkJEamo3WlY5bDVBdVMxZUE1WEtONXFGX2wxWEdkTGV3NlU0aGNXbngzTzBUUHJWejN1T2ZUcWt0WE16MGdZSWFoamFCWUlsYkJmMk1ta3BaMVdBZ0JIOXZvX0IyTnFFTGIySjgtaVc5dHU2WDlwbzJPa2NpT1BkUVVXUjRWQnI0N24ydjQ1NU16WS13Z2tBZjh3bjAtS2pqbHBRTUR1M2R2TzlhUWtsN3NwTjdGZlBHVGh2UUMwY0w?oc=5",
+  "date": "2026-12-30T11:04:00Z",
+  "first_seen": "2026-12-31T22:39:32Z",
+  "country": "Netherlands",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "lang": "nl",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Employee is trapped in machine for 20 minutes and is seriously injured: trauma helicopter called for industrial accident in Heerlen",
+    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNZDdWc0JaVW1PNU5ETVhfNFhLay1pbHRDSGd3bjNpdnI2aUM3VGMzbERsX1BsTHlHMEZ5VEM0YVpPRnd1QTZLb0M5ekpmdkRxbEJTRGh6Y29FMW50WkJEamo3WlY5bDVBdVMxZUE1WEtONXFGX2wxWEdkTGV3NlU0aGNXbngzTzBUUHJWejN1T2ZUcWt0WE16MGdZSWFoamFCWUlsYkJmMk1ta3BaMVdBZ0JIOXZvX0IyTnFFTGIySjgtaVc5dHU2WDlwbzJPa2NpT1BkUVVXUjRWQnI0N24ydjQ1NU16WS13Z2tBZjh3bjAtS2pqbHBRTUR1M2R2TzlhUWtsN3NwTjdGZlBHVGh2UUMwY0w?oc=5",
+    "outlet": "De Limburger",
+    "lang": "nl",
+    "published": "2026-12-30T11:04:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-31T22:51:30Z"
+ },
+ {
   "id": "x-f758cdf89d8a9e48",
   "title": "Employee trapped in automatic feeding machine on farm",
   "summary": "An employee became trapped in an automatic feeding machine on a farm on Voorstsestraat in Voorst (municipality of Oude IJsselstreek) on Wednesday afternoon. The victim was freed by fire brigade and ambulance.",
@@ -1722,6 +1957,76 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-30T13:42:25Z",
   "ingested": "2026-12-30T13:42:25Z"
+ },
+ {
+  "id": "e-514",
+  "title": "San Diego County, CA – 1 Killed, 2 Injured in Head-On Collision on Highway 94 near Honey Springs RoadThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road. San Diego County, CA – One…",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcVJpMGFpTFpxZHFiNWdmZG9oMm9BNW55eHdmdjVIRk8yZ2hEaWZvX2hUa01qLThmVTVYTzZRUGlfRlFfMG1xRTgybnczYzdyb0JoOUtfRmhEYU9UQ1ZPYzc5eTRPVllaLS14OW91V0tqVDNETUd6aG8wMlVxTkJRcmp0eXo0VDl5cmU1XzNGUThDRUdXcG42NjFNelgyelk4RTd2TktVWWd1clh6UXVaWHRaN0lYMnFfV1FzTDdzZzdwYnFyM1BMSEdSVUdCbVYyZnRpWFF0MEVtTy14MWFV?oc=5",
+  "date": "2026-12-30T09:27:32Z",
+  "last_update": "2026-12-31T18:35:52Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "post-crash fire",
+   "fire in structure/garage"
+  ],
+  "primary_type": "post-crash fire",
+  "vehicle": "Tesla",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "San Diego County, CA – 1 Killed, 2 Injured in Head-On Collision on Highway 94 near Honey Springs RoadThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road. San Diego County, CA – One…",
+    "title_original": "San Diego County, CA – 1 Killed, 2 Injured in Head-On Collision on Highway 94 near Honey Springs RoadThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road. San Diego County, CA – One…",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcVJpMGFpTFpxZHFiNWdmZG9oMm9BNW55eHdmdjVIRk8yZ2hEaWZvX2hUa01qLThmVTVYTzZRUGlfRlFfMG1xRTgybnczYzdyb0JoOUtfRmhEYU9UQ1ZPYzc5eTRPVllaLS14OW91V0tqVDNETUd6aG8wMlVxTkJRcmp0eXo0VDl5cmU1XzNGUThDRUdXcG42NjFNelgyelk4RTd2TktVWWd1clh6UXVaWHRaN0lYMnFfV1FzTDdzZzdwYnFyM1BMSEdSVUdCbVYyZnRpWFF0MEVtTy14MWFV?oc=5",
+    "outlet": "Facebook",
+    "lang": "en",
+    "published": "2026-12-30T09:27:32Z"
+   },
+   {
+    "title": "Los Angeles, CA – Woman Hospitalized after Tesla Collides with Metro Train near Bagley Ave and Exposition BlvdAccording to the Los Angeles Police Department, the incident occurred just before 4 p.m. on December 30, 2026, in the 3600 block…",
+    "title_original": "Los Angeles, CA – Woman Hospitalized after Tesla Collides with Metro Train near Bagley Ave and Exposition BlvdAccording to the Los Angeles Police Department, the incident occurred just before 4 p.m. on December 30, 2026, in the 3600 block…",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbldnYXJTNnNTSTNRWTh4MVI0RWNnWGJBR0p1NmFDZkxHWE1SLWhKRUtKZzNNTF9obVBuQkxjQTRFLUdMVmV5ekNWVEVZNlg0VXJIdkpMb1ZmdWtmTlpRempvZVZWUjVGSnNTb2ZQcHNqVno5bjc3N29xT0hHVkJsMFE1bUVIN0NNcVJKaGJNdHQwRWV3OWVTeVRmeDhzZktnVTJxUTMxci1qS0ZqSnBBbEp4bFRNTUNOdHo5cTVhOXlxb0pTNlNucHVmWFRRZ05Jd0tncGRXUkJXaHhzMWRz?oc=5",
+    "outlet": "Facebook",
+    "lang": "en",
+    "published": "2026-12-31T06:37:41Z"
+   },
+   {
+    "title": "Cat killed, 1 hospitalized in Newport Beach house fire involving Tesla vehicles",
+    "title_original": "Cat killed, 1 hospitalized in Newport Beach house fire involving Tesla vehicles",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbkRaOG42enByX1ZiQ1pENjJlNVRYOUJ4RnhuYzVTWVpKTmNqR3Z6eGFHUnItNmNWWURweUYzWkRXWk5pb2pwR1RoZDk3MGY0OXdIc2Q5aU5UWU0yZ1lLc0JPNnpjeFJ6SW9uRUpGNWdXNXJXckI5YWhlNV91MmpvN0kzV3RLRGlPT1Z0OC15dGJOelliWkVId01zd0FDelU3Tlhod0loeEI?oc=5",
+    "outlet": "ABC7 Los Angeles",
+    "lang": "en",
+    "published": "2026-12-31T06:56:15Z"
+   },
+   {
+    "title": "Tesla vehicles involved in Newport Beach house fire; one hospitalized, cat killed",
+    "title_original": "Tesla vehicles involved in Newport Beach house fire; one hospitalized, cat killed",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbkRaOG42enByX1ZiQ1pENjJlNVRYOUJ4RnhuYzVTWVpKTmNqR3Z6eGFHUnItNmNWWURweUYzWkRXWk5pb2pwR1RoZDk3MGY0OXdIc2Q5aU5UWU0yZ1lLc0JPNnpjeFJ6SW9uRUpGNWdXNXJXckI5YWhlNV91MmpvN0kzV3RLRGlPT1Z0OC15dGJOelliWkVId01zd0FDelU3Tlhod0loeEI?oc=5",
+    "outlet": "ABC7 Los Angeles",
+    "lang": "en",
+    "published": "2026-12-31T06:57:47Z"
+   },
+   {
+    "title": "Tesla vehicles involved in Newport Beach house fire ; one hospitalized , cat killed",
+    "title_original": "Tesla vehicles involved in Newport Beach house fire ; one hospitalized , cat killed",
+    "url": "https://abc7.com/story/tesla-vehicles-involved-newport-beach-house-fire-hospitalized-cat-killed/20210471/",
+    "outlet": "abc7.com",
+    "lang": "en",
+    "published": "2026-12-31T10:45:00Z"
+   },
+   {
+    "title": "Tesla Vehicles Involved in Devastating California House Fire That Killed Cat and Sent One Person to Hospital",
+    "title_original": "Tesla Vehicles Involved in Devastating California House Fire That Killed Cat and Sent One Person to Hospital",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTExRV3ZfZFYwTlRYMnBBUjJKY0hxRFJaMUFYTDJNZXM5My1fTEFuaEJqYi14UzJBNVRsXzVoRG1XOF82bGFOaDRSaTBVTlpNUzFYaEltTVRNaEx4VnN0QVJiTkJjWWtWbzhkTFMxV3dKdTI4V2o1Rnlib05oS3p5a3FVOGZUbzhRM3dQdzFLU2ZvRjFQQTNRSHF3MXlXUQ?oc=5",
+    "outlet": "Yahoo",
+    "lang": "en",
+    "published": "2026-12-31T18:35:52Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2026-12-31T07:54:46Z",
+  "ingested": "2026-12-31T07:54:46Z"
  },
  {
   "id": "e-496",
@@ -25319,7 +25624,7 @@
   "title_original": "सूडान की अल-वहश सोना खदान में सुरंग ढही, 43 मजदूरों की मौत; 47 घायल",
   "url": "https://peoplesupdate.com/sudan-gold-mine-accident-202136",
   "date": "2026-12-20T22:33:00Z",
-  "last_update": "2026-12-30T00:18:00Z",
+  "last_update": "2026-12-30T23:36:00Z",
   "country": "India",
   "types": [
    "fire",
@@ -25582,6 +25887,14 @@
     "outlet": "दैनिक सवेरा टाइम्स",
     "lang": "hi",
     "published": "2026-12-30T00:18:00Z"
+   },
+   {
+    "title": "Asansol Mine Accident: Rescue teams went down the tunnel 312 times, 18th...",
+    "title_original": "आसनसोल खदान हादसा: 312 बार सुरंग के नीचे उतरीं रेस्क्यू टीमें, 18वें ...",
+    "url": "https://www.prabhatkhabar.com/state/west-bengal/asansol-chinakuri-coal-mine-accident-rescue-operation-continues-18th-day-312-attempts",
+    "outlet": "प्रभात खबर",
+    "lang": "hi",
+    "published": "2026-12-30T23:36:00Z"
    }
   ],
   "feed": "tunnel",
