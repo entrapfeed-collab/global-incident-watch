@@ -1,5 +1,124 @@
 [
  {
+  "id": "x-bba21a918a44b9fe",
+  "title": "Auto knalt frontaal tegen boom, bestuurder raakt bekneld",
+  "summary": "DE HOEVE - Op de Vinkegavaartweg in De Hoeve heeft vrijdag vanavond een ernstig verkeersongeval plaatsgevonden. Een personenauto botste er frontaal tegen een…",
+  "url": "https://noordernieuws.nl/2027/01/auto-knalt-frontaal-tegen-boom-bestuurder-raakt-bekneld/",
+  "date": "2027-01-01T19:45:53Z",
+  "first_seen": "2027-01-01T20:51:15Z",
+  "country": "Netherlands",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "image": "https://noordernieuws.nl/wp-content/uploads/2027/01/NOORDERNIEUWS_20270101_Ernstig_ongeluk_in_De_Hoeve_auto_botst_frontaal_tegen_boom_1.jpg?ver=1798832638",
+  "score": 10,
+  "sources": [
+   {
+    "title": "Auto knalt frontaal tegen boom, bestuurder raakt bekneld",
+    "url": "https://noordernieuws.nl/2027/01/auto-knalt-frontaal-tegen-boom-bestuurder-raakt-bekneld/",
+    "outlet": "NoorderNieuws",
+    "lang": null,
+    "published": "2027-01-01T19:45:53Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2027-01-01T21:01:44Z"
+ },
+ {
+  "id": "x-9785488a7677a3b1",
+  "title": "Firefighters rescue trapped driver after commercial vehicle overturns on I-84",
+  "summary": "Firefighters rescue trapped driver after commercial vehicle overturns on I-84 KTVB",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPakJFNWljYy1jZmIteWxLTlVXNVNtUE4xMEJ6dWlYYXJ6eWU0TzFOZkFkVHBJU0JVVzlyQUIyWWQ5amtkUkw5d2Q0MFhVbU1JMFNwX3NSTEI2NFNRT20tVmkzd04zbTZPZWJ3ZmZhTDVTT0RJVjYxUTZEc0VXVzdvRHdQdHd6STd0cVIzblhEbU51VmJ1ckVHYVl4ZThmVmtUc1U4eFUtMV9GcFVNTk9mVXRQUzBRaTFLY2E3czhlNE5nSjlLTEk5anBkR1V5bjdZT1ZkQzNaU0ljVWk5cktNXzQ4ZTJzSnJlRkliQVFQbWZLVkN3?oc=5",
+  "date": "2027-01-01T18:22:00Z",
+  "first_seen": "2027-01-01T20:50:56Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "score": 7,
+  "sources": [
+   {
+    "title": "Firefighters rescue trapped driver after commercial vehicle overturns on I-84",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPakJFNWljYy1jZmIteWxLTlVXNVNtUE4xMEJ6dWlYYXJ6eWU0TzFOZkFkVHBJU0JVVzlyQUIyWWQ5amtkUkw5d2Q0MFhVbU1JMFNwX3NSTEI2NFNRT20tVmkzd04zbTZPZWJ3ZmZhTDVTT0RJVjYxUTZEc0VXVzdvRHdQdHd6STd0cVIzblhEbU51VmJ1ckVHYVl4ZThmVmtUc1U4eFUtMV9GcFVNTk9mVXRQUzBRaTFLY2E3czhlNE5nSjlLTEk5anBkR1V5bjdZT1ZkQzNaU0ljVWk5cktNXzQ4ZTJzSnJlRkliQVFQbWZLVkN3?oc=5",
+    "outlet": "KTVB",
+    "lang": null,
+    "published": "2027-01-01T18:22:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2027-01-01T21:01:44Z"
+ },
+ {
+  "id": "e-539",
+  "title": "Fahrverbot: Mysteriöser Unfall mit Marius Borg Høibys Tesla",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaUhYRkxoSldnWFoycUhYVWFZeER4cXM1RXJTeG9Bbkx1eVMwMW9PUjM5bk1KUEtwTUszS01wdGdZcHNzSjR1U3FfcWJhMExzZ1VYVG9rbF9aeXIydWc1WVM0SU51OWZjdUtWRmhFTFFFLWFBSF9jUEwzZ3ZvM21vUGdRSGs3eXNuMWZCVEdjclFJUjdtRHdLejJBb1VDSWRfUUdCNmxDXzQ?oc=5",
+  "date": "2027-01-01T13:24:00Z",
+  "last_update": "2027-01-01T13:24:00Z",
+  "country": "Germany",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Fahrverbot: Mysteriöser Unfall mit Marius Borg Høibys Tesla",
+    "title_original": "Fahrverbot: Mysteriöser Unfall mit Marius Borg Høibys Tesla",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaUhYRkxoSldnWFoycUhYVWFZeER4cXM1RXJTeG9Bbkx1eVMwMW9PUjM5bk1KUEtwTUszS01wdGdZcHNzSjR1U3FfcWJhMExzZ1VYVG9rbF9aeXIydWc1WVM0SU51OWZjdUtWRmhFTFFFLWFBSF9jUEwzZ3ZvM21vUGdRSGs3eXNuMWZCVEdjclFJUjdtRHdLejJBb1VDSWRfUUdCNmxDXzQ?oc=5",
+    "outlet": "Promiflash",
+    "lang": "de",
+    "published": "2027-01-01T13:24:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2027-01-01T21:01:44Z",
+  "ingested": "2027-01-01T21:01:44Z"
+ },
+ {
+  "id": "x-42818d394b6ed69c",
+  "title": "Bitonto, camion dei rifiuti contro quattro auto in sosta nella notte di Capodanno operatore ecologico resta incastrato nell'abitacolo",
+  "summary": "Bitonto, camion dei rifiuti contro quattro auto in sosta nella notte di Capodanno operatore ecologico resta incastrato nell'abitacolo Corriere Bari",
+  "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQY1ItZ0t0M1o4Vlp0UHFFLXFadDNKUHVKRTk3b3BpMTVhYWZaaGpGVk1GZUVwR2ZFeGQyb2xLMXFTdFN4dTUwM1drM1c5VzM1bGRsbmMzRHdVRmpkVnBUQ0lGUVMtamZJQTRDQ2pIM2hORjkyaU9yaHJNUUJRQzVUTGx0TmJVbVRDdXk5bUptaXJROXRxVXBBaUVtWnVPekFKRHA0NUpGckNuaHIxUTBtZ2xGQ3NJdGR3QWVxTUMzMVd1SUk3UEpzMUM2cENfNnE1T3ItbG5jcmRNUzlKbFd3U0FkUEZZbmFQdzJDT0JCa2VqSVVWWXJjZk9hVURQTV9tSE9TTHgwRWZTWHRVRmVDRFh3STVRaUVLczhlM2dmNEp3TlI4RGt6WDNxamJsV1EyMnVPcTJEb0xRME9CX19ueVFR0gHHAkFVX3lxTE9hTThpZXNlWG4tdGphMlEtU3hlb3lwTVlrVl9vYXdrRTJ2TUxYQkNWS2tqOTRCSmF1RDg4Mksxd3VneDgxQ2RSVlZQbU9iLUl0U2Q2aFBLSzNfYlBGdEVsWDJjRmpVY3VVeTg3U0w3YUpxa0NzUG5QSEZtSkVvSmNkM21OOENhOHBTamRRSTA3ZGNaZ0FjUmxTMldCQkloaWk5cnhRLWdDVENET1N5WGlzcVdXbEp3QmtwOXc2Qk1wYkFweDIzRnY4b3B0TkVPQkx3MDN1UFhDcGRlcU9sSXF6bDc5bUhJekpmelZmdk9HbmxGWXhLTGlvZXBtRzRMcTVnV3lzbFNoR2NremlRVng0cm13TE5iRktDOWd0dHBXM1VKRjN3MlFoRWJwVUhQUndYN3V6TVVNTzBJUlZWMnVBY1g0MVY0SQ?oc=5",
+  "date": "2027-01-01T12:45:10Z",
+  "first_seen": "2027-01-01T20:51:18Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat"
+  ],
+  "score": 6,
+  "sources": [
+   {
+    "title": "Bitonto, camion dei rifiuti contro quattro auto in sosta nella notte di Capodanno operatore ecologico resta incastrato nell'abitacolo",
+    "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQY1ItZ0t0M1o4Vlp0UHFFLXFadDNKUHVKRTk3b3BpMTVhYWZaaGpGVk1GZUVwR2ZFeGQyb2xLMXFTdFN4dTUwM1drM1c5VzM1bGRsbmMzRHdVRmpkVnBUQ0lGUVMtamZJQTRDQ2pIM2hORjkyaU9yaHJNUUJRQzVUTGx0TmJVbVRDdXk5bUptaXJROXRxVXBBaUVtWnVPekFKRHA0NUpGckNuaHIxUTBtZ2xGQ3NJdGR3QWVxTUMzMVd1SUk3UEpzMUM2cENfNnE1T3ItbG5jcmRNUzlKbFd3U0FkUEZZbmFQdzJDT0JCa2VqSVVWWXJjZk9hVURQTV9tSE9TTHgwRWZTWHRVRmVDRFh3STVRaUVLczhlM2dmNEp3TlI4RGt6WDNxamJsV1EyMnVPcTJEb0xRME9CX19ueVFR0gHHAkFVX3lxTE9hTThpZXNlWG4tdGphMlEtU3hlb3lwTVlrVl9vYXdrRTJ2TUxYQkNWS2tqOTRCSmF1RDg4Mksxd3VneDgxQ2RSVlZQbU9iLUl0U2Q2aFBLSzNfYlBGdEVsWDJjRmpVY3VVeTg3U0w3YUpxa0NzUG5QSEZtSkVvSmNkM21OOENhOHBTamRRSTA3ZGNaZ0FjUmxTMldCQkloaWk5cnhRLWdDVENET1N5WGlzcVdXbEp3QmtwOXc2Qk1wYkFweDIzRnY4b3B0TkVPQkx3MDN1UFhDcGRlcU9sSXF6bDc5bUhJekpmelZmdk9HbmxGWXhLTGlvZXBtRzRMcTVnV3lzbFNoR2NremlRVng0cm13TE5iRktDOWd0dHBXM1VKRjN3MlFoRWJwVUhQUndYN3V6TVVNTzBJUlZWMnVBY1g0MVY0SQ?oc=5",
+    "outlet": "Corriere Bari",
+    "lang": null,
+    "published": "2027-01-01T12:45:10Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2027-01-01T21:01:44Z"
+ },
+ {
   "id": "x-5446e1ce25ed273b",
   "title": "Accident in Bitonto, garbage truck hits 4 parked cars: operator stuck in the passenger compartment",
   "summary": "Accident in Bitonto, garbage truck hits 4 parked cars: operator stuck in the passenger compartment BariToday",
@@ -60,6 +179,97 @@
   "ingested": "2027-01-01T13:14:37Z"
  },
  {
+  "id": "x-6e5670d210c17832",
+  "title": "Un accidente múltiple en Gijón obliga a cortar la A-66 y deja dos personas atrapadas",
+  "summary": "Tres vehículos se han visto implicados en el siniestro, que ha movilizado a los bomberos y a los servicios sanitarios ...",
+  "url": "https://migijon.com/accidente-a66-gijon-heridos-atrapados/",
+  "date": "2027-01-01T11:41:00Z",
+  "first_seen": "2027-01-01T20:51:17Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad",
+   "bomberos"
+  ],
+  "image": "https://migijon.com/wp-content/uploads/2026/02/Guardia-Civil.jpg",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Un accidente múltiple en Gijón obliga a cortar la A-66 y deja dos personas atrapadas",
+    "url": "https://migijon.com/accidente-a66-gijon-heridos-atrapados/",
+    "outlet": "miGijón",
+    "lang": null,
+    "published": "2027-01-01T11:41:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2027-01-01T21:01:44Z"
+ },
+ {
+  "id": "x-8f0b472fb5b4e7aa",
+  "title": "À Roquebrune-sur-Argens, les pompiers interviennent pour porter secours à cinq personnes blessées lors d’un accident entre deux voitures",
+  "summary": "Ce vendredi 1er janvier 2027, vers 18 heures, les sapeurs-pompiers du SDIS83 sont intervenus dans le secteur du col du Bougnon, à Roquebrune-sur-Argens (dans l’Est-Var) suite à un violent accident de circulation.",
+  "url": "https://www.nicematin.com/faits-divers/a-roquebrune-sur-argens-les-pompiers-interviennent-pour-porter-secours-a-cinq-personnes-blessees-lors-d-un-accident-entre-deux-voitures-10784636",
+  "date": "2027-01-01T11:33:00Z",
+  "first_seen": "2027-01-01T20:51:14Z",
+  "country": "France",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "désincarcér",
+   "pompiers"
+  ],
+  "image": "https://assets.nicematin.com/articles/10/78/46/36/OG-10784636-1200-800-12dc757_ftp-1-8dypgn3ttgir-afp-e3qn9x6.jpg?width=1200&crop=3:2,smart&format=auto&quality=75&optimize=medium&upscale=false",
+  "score": 9,
+  "sources": [
+   {
+    "title": "À Roquebrune-sur-Argens, les pompiers interviennent pour porter secours à cinq personnes blessées lors d’un accident entre deux voitures",
+    "url": "https://www.nicematin.com/faits-divers/a-roquebrune-sur-argens-les-pompiers-interviennent-pour-porter-secours-a-cinq-personnes-blessees-lors-d-un-accident-entre-deux-voitures-10784636",
+    "outlet": "Nice-Matin",
+    "lang": null,
+    "published": "2027-01-01T11:33:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2027-01-01T21:01:44Z"
+ },
+ {
+  "id": "x-134b546f0a12f29f",
+  "title": "Ceglie Messapica, auto fuori strada: conducente incastrato in abitacolo",
+  "summary": "Ceglie Messapica, auto fuori strada: conducente incastrato in abitacolo Antenna Sud",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWEpubEQxSFlHLUQ0QTNIdWZZYlVvbWV6LURwdlk0MmR2WDVxQUllZG11eEhuY0lndzlpN2Jhd1VpRnBwYXo2dWJvWW9qUS10Z1B5WENFVks1dDRvUmxrVXRqT2pfdDhmMHlmZTBxa0FpOHl1amZxNGJUZWtieWxYWVctWDFrTXpEc2w2aTBIdzBDOWNkb0tOa0R4QWdEVjc5X2c?oc=5",
+  "date": "2027-01-01T11:03:00Z",
+  "first_seen": "2027-01-01T20:51:18Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat"
+  ],
+  "score": 6,
+  "sources": [
+   {
+    "title": "Ceglie Messapica, auto fuori strada: conducente incastrato in abitacolo",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWEpubEQxSFlHLUQ0QTNIdWZZYlVvbWV6LURwdlk0MmR2WDVxQUllZG11eEhuY0lndzlpN2Jhd1VpRnBwYXo2dWJvWW9qUS10Z1B5WENFVks1dDRvUmxrVXRqT2pfdDhmMHlmZTBxa0FpOHl1amZxNGJUZWtieWxYWVctWDFrTXpEc2w2aTBIdzBDOWNkb0tOa0R4QWdEVjc5X2c?oc=5",
+    "outlet": "Antenna Sud",
+    "lang": null,
+    "published": "2027-01-01T11:03:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2027-01-01T21:01:44Z"
+ },
+ {
   "id": "x-bc0344eb7db1a5c4",
   "title": "Bitonto, an ecological operator, gets stuck in the waste truck after running over 4 cars",
   "summary": "Bitonto, an ecological operator, gets stuck in the waste truck after running over 4 cars in La Repubblica",
@@ -91,6 +301,32 @@
   "ingested": "2027-01-01T13:14:37Z"
  },
  {
+  "id": "t-421",
+  "title": "Otomobil Bolu Dağı Tünelinde alev aldı",
+  "url": "http://www.haberport.com/haber/otomobil-bolu-dagi-tunelinde-alev-aldi/99096",
+  "date": "2027-01-01T10:15:00Z",
+  "last_update": "2027-01-01T10:15:00Z",
+  "country": "Turkey",
+  "types": [
+   "fire"
+  ],
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Otomobil Bolu Dağı Tünelinde alev aldı",
+    "title_original": "Otomobil Bolu Dağı Tünelinde alev aldı",
+    "url": "http://www.haberport.com/haber/otomobil-bolu-dagi-tunelinde-alev-aldi/99096",
+    "outlet": "haberport.com",
+    "lang": "tr",
+    "published": "2027-01-01T10:15:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2027-01-01T21:01:44Z",
+  "ingested": "2027-01-01T21:01:44Z"
+ },
+ {
   "id": "x-b5a447baf6b38ab9",
   "title": "Two-car crash with driver freed from vehicle, Columbus OH",
   "summary": "Two-car crash with driver freed from vehicle, Columbus OH NewsBreak: Local News & Alerts",
@@ -119,6 +355,143 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2027-01-01T13:14:37Z"
+ },
+ {
+  "id": "t-420",
+  "title": "В Праге столкновение пяти автомобилей привело к пожару и перекрытию туннеля",
+  "url": "https://www.eurointegration.com.ua/rus/news/2027/01/1/7253152/",
+  "date": "2027-01-01T09:51:00Z",
+  "last_update": "2027-01-01T09:51:00Z",
+  "country": "Russia",
+  "types": [
+   "fire",
+   "crash"
+  ],
+  "lang": "ru",
+  "sources": [
+   {
+    "title": "В Праге столкновение пяти автомобилей привело к пожару и перекрытию туннеля",
+    "title_original": "В Праге столкновение пяти автомобилей привело к пожару и перекрытию туннеля",
+    "url": "https://www.eurointegration.com.ua/rus/news/2027/01/1/7253152/",
+    "outlet": "Европейская правда",
+    "lang": "ru",
+    "published": "2027-01-01T09:51:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2027-01-01T21:01:44Z",
+  "ingested": "2027-01-01T21:01:44Z"
+ },
+ {
+  "id": "x-503a88e604a56479",
+  "title": "Firefighters rescue man trapped beneath overturned commercial vehicle",
+  "summary": "Ontario Fire & Rescue extricated a man trapped beneath an overturned commercial vehicle on Interstate 84 near milepost 369 on New Year’s Eve.",
+  "url": "https://www.argusobserver.com/free_access/firefighters-rescue-man-trapped-beneath-overturned-commercial-vehicle/article_76776c4d-fbd4-4ac5-ad7c-24a3e3c04fa5.html",
+  "date": "2027-01-01T09:18:00Z",
+  "first_seen": "2027-01-01T20:51:06Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "fire & rescue",
+   "trapped"
+  ],
+  "image": "https://bloximages.chicago2.vip.townnews.com/argusobserver.com/content/tncms/assets/v3/editorial/d/57/d5703919-de5d-43c2-b527-570b184d3355/6b37e0e40ca1a.image.jpg?crop=1662%2C873%2C0%2C187&resize=1200%2C630&order=crop%2Cresize",
+  "score": 15,
+  "sources": [
+   {
+    "title": "Firefighters rescue man trapped beneath overturned commercial vehicle",
+    "url": "https://www.argusobserver.com/free_access/firefighters-rescue-man-trapped-beneath-overturned-commercial-vehicle/article_76776c4d-fbd4-4ac5-ad7c-24a3e3c04fa5.html",
+    "outlet": "Argus Observer | Ontario, OR",
+    "lang": null,
+    "published": "2027-01-01T09:18:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2027-01-01T21:01:44Z"
+ },
+ {
+  "id": "t-419",
+  "title": "Automobiliste botst tegen vangrail door wateroverlast in tunnelbak Midden-Brabantweg",
+  "url": "https://waalwijk.nieuws.nl/112/automobiliste-botst-tegen-vangrail-door-wateroverlast-in-tunnelbak-midden-brabantweg",
+  "date": "2027-01-01T09:00:00Z",
+  "last_update": "2027-01-01T09:00:00Z",
+  "country": "Netherlands",
+  "types": [
+   "other"
+  ],
+  "lang": "nl",
+  "sources": [
+   {
+    "title": "Automobiliste botst tegen vangrail door wateroverlast in tunnelbak Midden-Brabantweg",
+    "title_original": "Automobiliste botst tegen vangrail door wateroverlast in tunnelbak Midden-Brabantweg",
+    "url": "https://waalwijk.nieuws.nl/112/automobiliste-botst-tegen-vangrail-door-wateroverlast-in-tunnelbak-midden-brabantweg",
+    "outlet": "Waalwijk Nieuws",
+    "lang": "nl",
+    "published": "2027-01-01T09:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2027-01-01T21:01:44Z",
+  "ingested": "2027-01-01T21:01:44Z"
+ },
+ {
+  "id": "t-418",
+  "title": "Laag water in tunnel: bestuurster verliest controle over stuur en botst op vangrail bij Waalwijk",
+  "url": "https://www.bd.nl/112-nieuws-waalwijk/laag-water-in-tunnel-bestuurster-verliest-controle-over-stuur-en-botst-op-vangrail-bij-waalwijk~aef10e2a/",
+  "date": "2027-01-01T08:26:00Z",
+  "last_update": "2027-01-01T08:26:00Z",
+  "country": "Netherlands",
+  "types": [
+   "other"
+  ],
+  "lang": "nl",
+  "sources": [
+   {
+    "title": "Laag water in tunnel: bestuurster verliest controle over stuur en botst op vangrail bij Waalwijk",
+    "title_original": "Laag water in tunnel: bestuurster verliest controle over stuur en botst op vangrail bij Waalwijk",
+    "url": "https://www.bd.nl/112-nieuws-waalwijk/laag-water-in-tunnel-bestuurster-verliest-controle-over-stuur-en-botst-op-vangrail-bij-waalwijk~aef10e2a/",
+    "outlet": "Brabants Dagblad",
+    "lang": "nl",
+    "published": "2027-01-01T08:26:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2027-01-01T21:01:44Z",
+  "ingested": "2027-01-01T21:01:44Z"
+ },
+ {
+  "id": "t-417",
+  "title": "Tünelde seyir halindeki otomobil alev aldı",
+  "url": "https://www.vitrinhaber.com/tunelde-seyir-halindeki-otomobil-alev-aldi",
+  "date": "2027-01-01T07:41:00Z",
+  "last_update": "2027-01-01T07:41:00Z",
+  "country": "Turkey",
+  "types": [
+   "fire"
+  ],
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Tünelde seyir halindeki otomobil alev aldı",
+    "title_original": "Tünelde seyir halindeki otomobil alev aldı",
+    "url": "https://www.vitrinhaber.com/tunelde-seyir-halindeki-otomobil-alev-aldi",
+    "outlet": "Vitrin Haber",
+    "lang": "tr",
+    "published": "2027-01-01T07:41:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2027-01-01T21:01:44Z",
+  "ingested": "2027-01-01T21:01:44Z"
  },
  {
   "id": "e-535",
@@ -210,11 +583,132 @@
   "ingested": "2027-01-01T13:14:37Z"
  },
  {
+  "id": "t-416",
+  "title": "Bubenečský-Tunnel in Prag nach Unfall und Brand gesperrt",
+  "url": "https://aroundprague.cz/de/news/prag-bubenecsky-tunnel-nach-unfall-mit-funf-autos-und-brand-gesperrt",
+  "date": "2027-01-01T06:16:00Z",
+  "last_update": "2027-01-01T06:16:00Z",
+  "country": "Germany",
+  "types": [
+   "fire",
+   "crash"
+  ],
+  "lang": "de",
+  "sources": [
+   {
+    "title": "Bubenečský-Tunnel in Prag nach Unfall und Brand gesperrt",
+    "title_original": "Bubenečský-Tunnel in Prag nach Unfall und Brand gesperrt",
+    "url": "https://aroundprague.cz/de/news/prag-bubenecsky-tunnel-nach-unfall-mit-funf-autos-und-brand-gesperrt",
+    "outlet": "Around Prague",
+    "lang": "de",
+    "published": "2027-01-01T06:16:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2027-01-01T21:01:44Z",
+  "ingested": "2027-01-01T21:01:44Z"
+ },
+ {
+  "id": "t-409",
+  "title": "Bubenečský Tunnel in Prague Closed After Five-Car Crash and Fire",
+  "url": "https://aroundprague.cz/en/news/prague/bubenecsky-tunnel-in-prague-closed-after-five-car-crash-and-fire",
+  "date": "2027-01-01T06:12:00Z",
+  "last_update": "2027-01-01T06:12:00Z",
+  "country": "Czech Republic",
+  "tunnel": "Bubenečský Tunnel",
+  "types": [
+   "fire",
+   "crash"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Bubenečský Tunnel in Prague Closed After Five-Car Crash and Fire",
+    "title_original": "Bubenečský Tunnel in Prague Closed After Five-Car Crash and Fire",
+    "url": "https://aroundprague.cz/en/news/prague/bubenecsky-tunnel-in-prague-closed-after-five-car-crash-and-fire",
+    "outlet": "Around Prague",
+    "lang": "en",
+    "published": "2027-01-01T06:12:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2027-01-01T21:01:44Z",
+  "ingested": "2027-01-01T21:01:44Z"
+ },
+ {
+  "id": "t-411",
+  "title": "1. Todes-Crash des Jahres in Tiroler Tunnel",
+  "url": "https://www.msn.com/de-at/nachrichten/other/1-todes-crash-des-jahres-in-tiroler-tunnel/ar-AA2kJsdR",
+  "date": "2027-01-01T06:05:21Z",
+  "last_update": "2027-01-01T09:05:00Z",
+  "country": "Germany",
+  "tunnel": "Tiroler Tunnel",
+  "types": [
+   "crash"
+  ],
+  "lang": "de",
+  "sources": [
+   {
+    "title": "1. Todes-Crash des Jahres in Tiroler Tunnel",
+    "title_original": "1. Todes-Crash des Jahres in Tiroler Tunnel",
+    "url": "https://www.msn.com/de-at/nachrichten/other/1-todes-crash-des-jahres-in-tiroler-tunnel/ar-AA2kJsdR",
+    "outlet": "oe24.at via MSN",
+    "lang": "de",
+    "published": "2027-01-01T06:05:21Z"
+   },
+   {
+    "title": "Autofahrer bei Frontalunfall in Tiroler Tunnel getötet",
+    "title_original": "Autofahrer bei Frontalunfall in Tiroler Tunnel getötet",
+    "url": "https://www.msn.com/de-de/auto/allgemein/autofahrer-bei-frontalunfall-in-tiroler-tunnel-get%C3%B6tet/ar-AA2kK3fA",
+    "outlet": "VOL.AT via MSN",
+    "lang": "de",
+    "published": "2027-01-01T09:05:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2027-01-01T21:01:44Z",
+  "ingested": "2027-01-01T21:01:44Z"
+ },
+ {
+  "id": "x-cb56a59be3249bf7",
+  "title": "Silvesternacht: Feuerwehr zu Unfall auf A2 alarmiert",
+  "summary": "In der Nacht auf Neujahr kam es auf der A2 Südautobahn zu einem Verkehrsunfall im Bezirk Graz-Umgebung. Ein Wagen lag auf der Seite. Die Feuerwehr Lieboch wurde wegen einer möglicherweise eingeklemmten Person alarmiert.",
+  "url": "https://www.5min.at/steiermark/5202701011346/silvesternacht-feuerwehr-zu-unfall-auf-a2-alarmiert/",
+  "date": "2027-01-01T05:46:00Z",
+  "first_seen": "2027-01-01T20:51:10Z",
+  "country": "Austria",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://www.5min.at/wp-content/uploads/ogimages/775331.jpg?v=999c9bc6c072a40331eee0b0fa210def",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Silvesternacht: Feuerwehr zu Unfall auf A2 alarmiert",
+    "url": "https://www.5min.at/steiermark/5202701011346/silvesternacht-feuerwehr-zu-unfall-auf-a2-alarmiert/",
+    "outlet": "5 Minuten",
+    "lang": null,
+    "published": "2027-01-01T05:46:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2027-01-01T21:01:44Z"
+ },
+ {
   "id": "e-532",
   "title": "Marius Borg Høiby : malgré la suspension de son permis de conduire, sa Tesla détruite dans un accident \"mystérieux\"",
   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTXVPMDM3SlJ6V3ZjaGJTdUpGd2tpdkV5WEJTeGJfeHYtY280a3JvSHZXd1ZESHdkS3JMUjFTNlJFX09xa29wN1dyQjdTVEUyUDlYcW9ZUDBxcnRrQkRlZ1plM1dnS1VZcXhLT1RndTc5TVZyQUt1SWh3djJqNldfUThEbFVaTUlqNUl4UWt0a3pFT3V2MWVQeXJqeG56MEtYUXhsV0ZNcG1SbGdTeFpqMldhUmJIcVlGWkNILUdEUElLSzNuWUgtb2gtcGNuNmlNSWRwRTkxUGlJM3g0cWk4S1FEQVVaS3M?oc=5",
   "date": "2027-01-01T05:15:07Z",
-  "last_update": "2027-01-01T05:15:07Z",
+  "last_update": "2027-01-01T12:47:00Z",
   "country": "France",
   "category": "passenger EV",
   "types": [
@@ -231,12 +725,63 @@
     "outlet": "Closer",
     "lang": "fr",
     "published": "2027-01-01T05:15:07Z"
+   },
+   {
+    "title": "Marius Borg Høiby : sa Tesla retrouvée détruite après un mystérieux accident… malgré son interdiction de conduire",
+    "title_original": "Marius Borg Høiby : sa Tesla retrouvée détruite après un mystérieux accident… malgré son interdiction de conduire",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQnlpaC1RSnNncHhsdDNnaDNyaUlQTUstVkZNcmVCYmZURlBzay1WYXVtSkU4Ny1TUWdBM05wRklEVnVXVmtXWVg3cHRLcDJWYW9rbXc5ajZzVUtmc25CbkNYU251TzNtYWp5eTllSVFJZWgxZFhNU3NhZS1kV25PVGhmRVNJb3pYejFVRDNPcGNaR0RPUGpudEQwUnI5TVFSR3kzWlBhSEpNc0hvLWo1NEpaOEx6MTJZUzBpNFBmemNYZlRQNW4ydXZzS3E3bE9tckNpWm5VbVJEbGxoa0tn?oc=5",
+    "outlet": "Voici",
+    "lang": "fr",
+    "published": "2027-01-01T12:47:00Z"
    }
   ],
   "feed": "ev",
   "source_name": "EV Incident Monitor",
   "first_seen": "2027-01-01T13:14:37Z",
   "ingested": "2027-01-01T13:14:37Z"
+ },
+ {
+  "id": "t-410",
+  "title": "Nehoda pěti aut plně uzavřela Bubenečský tunel",
+  "url": "https://www.ceskenoviny.cz/zpravy/2921599",
+  "date": "2027-01-01T04:36:00Z",
+  "last_update": "2027-01-01T06:16:00Z",
+  "country": "Czech Republic",
+  "types": [
+   "fire",
+   "crash"
+  ],
+  "lang": "cs",
+  "sources": [
+   {
+    "title": "Bubenečský tunel v Praze uzavřela nehoda pěti aut s následným požárem",
+    "title_original": "Bubenečský tunel v Praze uzavřela nehoda pěti aut s následným požárem",
+    "url": "https://www.ceskenoviny.cz/zpravy/2921599",
+    "outlet": "České noviny",
+    "lang": "cs",
+    "published": "2027-01-01T04:36:00Z"
+   },
+   {
+    "title": "Nehoda pěti aut plně uzavřela Bubenečský tunel",
+    "title_original": "Nehoda pěti aut plně uzavřela Bubenečský tunel",
+    "url": "https://m.echo24.cz/a/HggKV/domaci-zpravy-nehoda-peti-aut-plne-uzavrela-bubenecsky-tunel-",
+    "outlet": "echo24",
+    "lang": "cs",
+    "published": "2027-01-01T04:40:00Z"
+   },
+   {
+    "title": "Bubenečský tunel v Praze uzavřela nehoda pěti aut a požár",
+    "title_original": "Bubenečský tunel v Praze uzavřela nehoda pěti aut a požár",
+    "url": "https://aroundprague.cz/cs/zpravy/cesko/bubenecsky-tunel-v-praze-je-po-srazce-peti-aut-a-pozaru-uzavreny",
+    "outlet": "Around Prague",
+    "lang": "cs",
+    "published": "2027-01-01T06:16:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2027-01-01T21:01:44Z",
+  "ingested": "2027-01-01T21:01:44Z"
  },
  {
   "id": "x-8f7eee7482a0cf42",
@@ -272,6 +817,60 @@
   "ingested": "2027-01-01T13:14:37Z"
  },
  {
+  "id": "t-415",
+  "title": "Po nehodě v Bubenečském tunelu v Praze hořelo jedno auto",
+  "url": "https://www.pozary.cz/clanek/311995-po-nehode-v-bubenecskem-tunelu-v-praze-horelo-jedno-auto/",
+  "date": "2027-01-01T04:16:00Z",
+  "last_update": "2027-01-01T04:16:00Z",
+  "country": "Czech Republic",
+  "types": [
+   "fire",
+   "crash"
+  ],
+  "lang": "cs",
+  "sources": [
+   {
+    "title": "Po nehodě v Bubenečském tunelu v Praze hořelo jedno auto",
+    "title_original": "Po nehodě v Bubenečském tunelu v Praze hořelo jedno auto",
+    "url": "https://www.pozary.cz/clanek/311995-po-nehode-v-bubenecskem-tunelu-v-praze-horelo-jedno-auto/",
+    "outlet": "pozary",
+    "lang": "cs",
+    "published": "2027-01-01T04:16:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2027-01-01T21:01:44Z",
+  "ingested": "2027-01-01T21:01:44Z"
+ },
+ {
+  "id": "t-414",
+  "title": "Hromadná nehoda uzavřela Bubenečský tunel. Na místě hořela auta",
+  "url": "https://www.prahain.cz/doprava/hromadna-nehoda-uzavrela-bubenecsky-tunel-na-miste-horela-auta-29871.html",
+  "date": "2027-01-01T03:50:00Z",
+  "last_update": "2027-01-01T03:50:00Z",
+  "country": "Czech Republic",
+  "types": [
+   "fire",
+   "crash"
+  ],
+  "lang": "cs",
+  "sources": [
+   {
+    "title": "Hromadná nehoda uzavřela Bubenečský tunel. Na místě hořela auta",
+    "title_original": "Hromadná nehoda uzavřela Bubenečský tunel. Na místě hořela auta",
+    "url": "https://www.prahain.cz/doprava/hromadna-nehoda-uzavrela-bubenecsky-tunel-na-miste-horela-auta-29871.html",
+    "outlet": "PrahaIN",
+    "lang": "cs",
+    "published": "2027-01-01T03:50:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2027-01-01T21:01:44Z",
+  "ingested": "2027-01-01T21:01:44Z"
+ },
+ {
   "id": "x-a19cbaf60bfe14ea",
   "title": "Tragic accident on New Year's morning: Young man gets trapped in car and dies",
   "summary": "Early on New Year's morning there was a heavy crash in the Salzland district: a young man died in a traffic accident. | DAY24 ...",
@@ -301,6 +900,120 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2027-01-01T13:14:37Z"
+ },
+ {
+  "id": "t-413",
+  "title": "Hromadná nehoda v pražském tunelu: Srazilo se tam pět aut, vypukl požár",
+  "url": "https://tn.nova.cz/zpravodajstvi/clanek/664797-hromadna-nehoda-v-prazskem-tunelu-srazilo-se-tam-pet-aut-vypukl-pozar",
+  "date": "2027-01-01T03:35:00Z",
+  "last_update": "2027-01-01T03:35:00Z",
+  "country": "Czech Republic",
+  "types": [
+   "fire",
+   "crash"
+  ],
+  "lang": "cs",
+  "sources": [
+   {
+    "title": "Hromadná nehoda v pražském tunelu: Srazilo se tam pět aut, vypukl požár",
+    "title_original": "Hromadná nehoda v pražském tunelu: Srazilo se tam pět aut, vypukl požár",
+    "url": "https://tn.nova.cz/zpravodajstvi/clanek/664797-hromadna-nehoda-v-prazskem-tunelu-srazilo-se-tam-pet-aut-vypukl-pozar",
+    "outlet": "TN.cz",
+    "lang": "cs",
+    "published": "2027-01-01T03:35:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2027-01-01T21:01:44Z",
+  "ingested": "2027-01-01T21:01:44Z"
+ },
+ {
+  "id": "t-408",
+  "title": "Foto: V Bubenečském tunelu v Praze se srazilo pět aut, dvě začala hořet",
+  "url": "https://www.cysnews.cz/top-clanky/vazna-nehoda-peti-aut-v-tunelu-blanka-jedno-vozidlo-zacalo-horet-tunel-je-uzavren/",
+  "date": "2027-01-01T03:34:00Z",
+  "last_update": "2027-01-01T05:08:00Z",
+  "country": "Czech Republic",
+  "tunnel": "Blanka Tunnel Complex",
+  "types": [
+   "fire",
+   "crash"
+  ],
+  "lang": "cs",
+  "sources": [
+   {
+    "title": "Vážná nehoda pěti aut v tunelu Blanka: Jedno vozidlo začalo hořet, tunel je uzavřen",
+    "title_original": "Vážná nehoda pěti aut v tunelu Blanka: Jedno vozidlo začalo hořet, tunel je uzavřen",
+    "url": "https://www.cysnews.cz/top-clanky/vazna-nehoda-peti-aut-v-tunelu-blanka-jedno-vozidlo-zacalo-horet-tunel-je-uzavren/",
+    "outlet": "cysnews",
+    "lang": "cs",
+    "published": "2027-01-01T03:34:00Z"
+   },
+   {
+    "title": "V tunelu v Praze se srazilo pět aut, jedno začalo hořet",
+    "title_original": "V tunelu v Praze se srazilo pět aut, jedno začalo hořet",
+    "url": "https://www.idnes.cz/praha/zpravy/praha-bubenecsky-tunel-dopravni-nehoda-pozar-auta-uzavirka.A270101_123120_praha-zpravy_aya",
+    "outlet": "iDNES.cz",
+    "lang": "cs",
+    "published": "2027-01-01T04:46:00Z"
+   },
+   {
+    "title": "V Bubenečském tunelu se srazilo pět aut. Je plně uzavřen",
+    "title_original": "V Bubenečském tunelu se srazilo pět aut. Je plně uzavřen",
+    "url": "https://www.novinky.cz/clanek/krimi-nehoda-peti-aut-v-praze-40616359",
+    "outlet": "Novinky.cz",
+    "lang": "cs",
+    "published": "2027-01-01T04:47:00Z"
+   },
+   {
+    "title": "Foto: V Bubenečském tunelu v Praze se srazilo pět aut, dvě začala hořet",
+    "title_original": "Foto: V Bubenečském tunelu v Praze se srazilo pět aut, dvě začala hořet",
+    "url": "https://crnehody.cz/nehody/foto-v-bubenecskem-tunelu-v-praze-se-srazilo-pet-aut-dve-zacala-horet/",
+    "outlet": "crnehody",
+    "lang": "cs",
+    "published": "2027-01-01T05:08:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2027-01-01T21:01:44Z",
+  "ingested": "2027-01-01T21:01:44Z"
+ },
+ {
+  "id": "t-412",
+  "title": "Bubenečský tunel je uzavřen: Srážka pěti osobních aut a požár",
+  "url": "https://prazsky.denik.cz/nehody/srazka-peti-osobnich-aut-a-pozar-bubenecsky-tunel-je-opet-otevren/",
+  "date": "2027-01-01T03:34:00Z",
+  "last_update": "2027-01-01T03:34:00Z",
+  "country": "Czech Republic",
+  "types": [
+   "fire",
+   "crash"
+  ],
+  "lang": "cs",
+  "sources": [
+   {
+    "title": "Srážka pěti osobních aut a požár: Bubenečský tunel je opět otevřen",
+    "title_original": "Srážka pěti osobních aut a požár: Bubenečský tunel je opět otevřen",
+    "url": "https://prazsky.denik.cz/nehody/srazka-peti-osobnich-aut-a-pozar-bubenecsky-tunel-je-opet-otevren/",
+    "outlet": "Pražský deník",
+    "lang": "cs",
+    "published": "2027-01-01T03:34:00Z"
+   },
+   {
+    "title": "Bubenečský tunel je uzavřen: Srážka pěti osobních aut a požár",
+    "title_original": "Bubenečský tunel je uzavřen: Srážka pěti osobních aut a požár",
+    "url": "https://prazsky.denik.cz/nehody/bubenecsky-tunel-je-uzavren-srazka-peti-osobnich-aut-a-pozar/",
+    "outlet": "Pražský deník",
+    "lang": "cs",
+    "published": "2027-01-01T03:34:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2027-01-01T21:01:44Z",
+  "ingested": "2027-01-01T21:01:44Z"
  },
  {
   "id": "x-1ce2744daa80e9e3",
@@ -360,6 +1073,34 @@
   "source_name": "Tunnel Incident Monitor",
   "first_seen": "2027-01-01T13:14:37Z",
   "ingested": "2027-01-01T13:14:37Z"
+ },
+ {
+  "id": "e-540",
+  "title": "車両火災用ノズル「アクアサイクロン(TM)」が「消防防災科学技術賞 優秀賞」を受賞 ～モリタが提案する「EV消火ソリューション」～",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PZVNBQ1lzajNWaXhJMmtZYmFFMENTc09tRjV1ajR0a1d2RUtaQjRFaEZmX1JWVjFtVkR0b0g3VjVmQ1NKZHpNTUZVMDJCY2Z6Z1VoZWJ3VmRURGs?oc=5",
+  "date": "2027-01-01T02:26:32Z",
+  "last_update": "2027-01-01T02:26:32Z",
+  "country": "Japan",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "ja",
+  "sources": [
+   {
+    "title": "車両火災用ノズル「アクアサイクロン(TM)」が「消防防災科学技術賞 優秀賞」を受賞 ～モリタが提案する「EV消火ソリューション」～",
+    "title_original": "車両火災用ノズル「アクアサイクロン(TM)」が「消防防災科学技術賞 優秀賞」を受賞 ～モリタが提案する「EV消火ソリューション」～",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PZVNBQ1lzajNWaXhJMmtZYmFFMENTc09tRjV1ajR0a1d2RUtaQjRFaEZmX1JWVjFtVkR0b0g3VjVmQ1NKZHpNTUZVMDJCY2Z6Z1VoZWJ3VmRURGs?oc=5",
+    "outlet": "朝日新聞",
+    "lang": "ja",
+    "published": "2027-01-01T02:26:32Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2027-01-01T21:01:44Z",
+  "ingested": "2027-01-01T21:01:44Z"
  },
  {
   "id": "x-17502dfe38991670",
@@ -596,12 +1337,43 @@
   "ingested": "2027-01-01T13:14:37Z"
  },
  {
+  "id": "x-e26bf25459dfa2a0",
+  "title": "Tödlicher Unfall auf der Fernpassstraße: Personen von Feuerwehr aus Fahrzeug befreit",
+  "summary": "Freitagfrüh gegen 8.50 Uhr kam es auf der Fernpassstraße bei Heiterwang zu einem schweren Verkehrsunfall. Aus noch unklarer Ursache war im Wannenbachtunnel ein Fahrzeug auf die Gegenfahrbahn geraten u ...",
+  "url": "https://www.tt.com/artikel/30950285/toedlicher-unfall-auf-der-fernpassstrasse-personen-von-feuerwehr-aus-fahrzeug-befreit",
+  "date": "2026-12-31T17:03:00Z",
+  "first_seen": "2027-01-01T20:51:12Z",
+  "country": "Austria",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "feuerwehr"
+  ],
+  "image": "https://processing.tt.com/image/assets.tt.com/im-content/images/de68c26d-6ca2-5eb8-81b3-575e68443e60?p=eyJyZXNpemUiOnsid2lkdGgiOjEyMDAsImhlaWdodCI6NjMwLCJmaXQiOiJjb3ZlciJ9LCJjcm9wIjp7InR5cGUiOiJwZXJjZW50IiwibGVmdCI6MCwidG9wIjowLjA3ODc5OTI0OTUzMDk1Njg1LCJ3aWR0aCI6MSwiaGVpZ2h0IjowLjg0NDI3NzY3MzU0NTk2NjN9fQ%3D%3D",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Tödlicher Unfall auf der Fernpassstraße: Personen von Feuerwehr aus Fahrzeug befreit",
+    "url": "https://www.tt.com/artikel/30950285/toedlicher-unfall-auf-der-fernpassstrasse-personen-von-feuerwehr-aus-fahrzeug-befreit",
+    "outlet": "Tiroler Tageszeitung Online",
+    "lang": null,
+    "published": "2026-12-31T17:03:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2027-01-01T21:01:44Z"
+ },
+ {
   "id": "t-401",
   "title": "Delivery van burned out in cycle tunnel under the N359 near Wommels",
   "title_original": "Bestelbusje uitgebrand in fietstunnel onder N359 bij Wommels",
   "url": "https://www.ad.nl/112-nieuws-sudwest-fryslan/bestelbusje-uitgebrand-in-fietstunnel-onder-n359-bij-wommels~acc44415/",
   "date": "2026-12-31T16:00:00Z",
-  "last_update": "2026-12-31T16:00:00Z",
+  "last_update": "2027-01-01T10:15:00Z",
   "country": "Netherlands",
   "types": [
    "fire"
@@ -615,6 +1387,14 @@
     "outlet": "Algemeen Dagblad",
     "lang": "nl",
     "published": "2026-12-31T16:00:00Z"
+   },
+   {
+    "title": "Auto in brand in fietstunnel onder N359 bij Wommels",
+    "title_original": "Auto in brand in fietstunnel onder N359 bij Wommels",
+    "url": "https://112fryslan.nl/auto-in-brand-in-fietstunnel-onder-n359-bij-wommels/",
+    "outlet": "112fryslan.nl",
+    "lang": "nl",
+    "published": "2027-01-01T10:15:00Z"
    }
   ],
   "feed": "tunnel",
@@ -740,7 +1520,7 @@
   "title_original": "Bolu Dağı Tüneli'nde araç yangını",
   "url": "https://www.sondakika.com/guncel/haber-bolu-dagi-tuneli-nde-alev-alan-otomobildeki-yangin-20582297/",
   "date": "2026-12-31T13:55:00Z",
-  "last_update": "2026-12-31T16:10:00Z",
+  "last_update": "2027-01-01T09:45:00Z",
   "country": "Turkey",
   "tunnel": "Bolu Mountain Tunnel",
   "types": [
@@ -811,6 +1591,38 @@
     "outlet": "brtv.com.tr",
     "lang": "tr",
     "published": "2026-12-31T16:10:00Z"
+   },
+   {
+    "title": "Bolu Dağı Tüneli'nde seyir halindeki otomobilde yangın söndürüldü, araç hasar gördü",
+    "title_original": "Bolu Dağı Tüneli'nde seyir halindeki otomobilde yangın söndürüldü, araç hasar gördü",
+    "url": "https://www.haberler.com/guncel/bolu-dagi-tuneli-nde-seyir-halindeki-otomobilde-20582296-haberi/",
+    "outlet": "Haberler.com",
+    "lang": "tr",
+    "published": "2027-01-01T03:54:00Z"
+   },
+   {
+    "title": "Bolu Dağı Tüneli'nde motor kısmından alev alan otomobil kullanılamaz hale geldi",
+    "title_original": "Bolu Dağı Tüneli'nde motor kısmından alev alan otomobil kullanılamaz hale geldi",
+    "url": "https://www.haberler.com/guncel/bolu-dagi-tuneli-nde-motor-kismindan-alev-alan-20582380-haberi/",
+    "outlet": "Haberler.com",
+    "lang": "tr",
+    "published": "2027-01-01T04:20:00Z"
+   },
+   {
+    "title": "Tünelde alev alan otomobil yandı",
+    "title_original": "Tünelde alev alan otomobil yandı",
+    "url": "https://www.milliyet.com.tr/yerel-haberler/bolu/merkez/tunelde-alev-alan-otomobil-yandi-7837625",
+    "outlet": "Milliyet",
+    "lang": "tr",
+    "published": "2027-01-01T07:21:00Z"
+   },
+   {
+    "title": "Tünelde alev alan otomobil yandı - Bolu Haberleri - Habertürk Yerel Haberler",
+    "title_original": "Tünelde alev alan otomobil yandı - Bolu Haberleri - Habertürk Yerel Haberler",
+    "url": "https://yerel-haberler.haberturk.com/bolu-haberleri/tunelde-alev-alan-otomobil-yandi-119568717",
+    "outlet": "yerel-haberler.haberturk.com",
+    "lang": "tr",
+    "published": "2027-01-01T09:45:00Z"
    }
   ],
   "feed": "tunnel",
@@ -1268,6 +2080,35 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2027-01-01T13:14:37Z"
+ },
+ {
+  "id": "e-541",
+  "title": "Şarjda olmadığı halde yanan Hyundai Ioniq 5'in sahibi konuştu! Yangından bir gün önce bataryası kontrol edilmiş",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxON2FKbC14SUxBOG1VWG5YeXpMSkZKTndGcE1BcGZ2elJrc3BRenBzN3E4REY4SmsxU1hkM1VQTmtoOGRsN19fV1AzNGt5dE1fZF9rRU9WRlJOWGwwSEZDeXFmNVB1b3VNWGFNTnVKT1pPM1ZSY1FhYndHcVR2b0hJaTF3UUE5eDA1SURZYVBNOGpQT1dDMU4xV2c1MVg5bTFBX0NXZ0w1RVdKYzRkUldGWDctdzU2RWJaeHVzX0x4UjlUS0Y3eWJJb3JRMXdRYkF6?oc=5",
+  "date": "2026-12-31T08:58:00Z",
+  "last_update": "2026-12-31T08:58:00Z",
+  "country": "Turkey",
+  "category": "passenger EV",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "vehicle": "Hyundai Ioniq 5",
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Şarjda olmadığı halde yanan Hyundai Ioniq 5'in sahibi konuştu! Yangından bir gün önce bataryası kontrol edilmiş",
+    "title_original": "Şarjda olmadığı halde yanan Hyundai Ioniq 5'in sahibi konuştu! Yangından bir gün önce bataryası kontrol edilmiş",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxON2FKbC14SUxBOG1VWG5YeXpMSkZKTndGcE1BcGZ2elJrc3BRenBzN3E4REY4SmsxU1hkM1VQTmtoOGRsN19fV1AzNGt5dE1fZF9rRU9WRlJOWGwwSEZDeXFmNVB1b3VNWGFNTnVKT1pPM1ZSY1FhYndHcVR2b0hJaTF3UUE5eDA1SURZYVBNOGpQT1dDMU4xV2c1MVg5bTFBX0NXZ0w1RVdKYzRkUldGWDctdzU2RWJaeHVzX0x4UjlUS0Y3eWJJb3JRMXdRYkF6?oc=5",
+    "outlet": "Türkinform",
+    "lang": "tr",
+    "published": "2026-12-31T08:58:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2027-01-01T21:01:44Z",
+  "ingested": "2027-01-01T21:01:44Z"
  },
  {
   "id": "e-528",
@@ -3003,7 +3844,7 @@
   "title": "San Diego County, CA – 1 Killed, 2 Injured in Head-On Collision on Highway 94 near Honey Springs RoadThe crash was reported around 9:06 p.m. on December 29, 2026, on westbound Highway 94 near Honey Springs Road. San Diego County, CA – One…",
   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcVJpMGFpTFpxZHFiNWdmZG9oMm9BNW55eHdmdjVIRk8yZ2hEaWZvX2hUa01qLThmVTVYTzZRUGlfRlFfMG1xRTgybnczYzdyb0JoOUtfRmhEYU9UQ1ZPYzc5eTRPVllaLS14OW91V0tqVDNETUd6aG8wMlVxTkJRcmp0eXo0VDl5cmU1XzNGUThDRUdXcG42NjFNelgyelk4RTd2TktVWWd1clh6UXVaWHRaN0lYMnFfV1FzTDdzZzdwYnFyM1BMSEdSVUdCbVYyZnRpWFF0MEVtTy14MWFV?oc=5",
   "date": "2026-12-30T09:27:32Z",
-  "last_update": "2026-12-31T18:35:52Z",
+  "last_update": "2027-01-01T13:29:20Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -3061,6 +3902,14 @@
     "outlet": "Yahoo",
     "lang": "en",
     "published": "2026-12-31T18:35:52Z"
+   },
+   {
+    "title": "Two Teslas Complicate Firefighting Efforts During California House Fire",
+    "title_original": "Two Teslas Complicate Firefighting Efforts During California House Fire",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPN0ZWMzdnXzNPWUE1cHFMT0VWLUh1MWdZVWNsSUVuNFJnV05OQUVhWGUzMWhrVl81YTVmcUpQNVJkOUx0RDFOSk5lLWNmNzVMbDFnMTNNbUdVVEpReEU3ZW92cmQzUi1MQU1MaTFDVTJoQkVPY2J4VUM4NE1vZmhzUmdJQjZRdVhfMVlGekZFNTY1by0zOHRCWGJTZFZtOW5hZXZoMGtBamRsbTBkSWN3aXlEZVVtR1dHZ19meF9hYmpUeWNSVUFoUkZpQ2VkVTk4bjFYQm1QbVk?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2027-01-01T13:29:20Z"
    }
   ],
   "feed": "ev",
@@ -3230,7 +4079,7 @@
   "title": "LA서 테슬라·메트로 전철 충돌…승객 300명 대피",
   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoMWtuUXlFelFvLVhCdEU4amNJVDZ6dm1MTUJjc3ZCcUdrOW4wSTU4UjJVR1FDdV8xSnZ0MkEyaF9KZEctNEIwSzEwaEV2TVdGblZNUkRmYThtUQ?oc=5",
   "date": "2026-12-30T08:00:00Z",
-  "last_update": "2026-12-31T21:46:00Z",
+  "last_update": "2027-01-01T00:20:04Z",
   "country": "South Korea",
   "category": "passenger EV",
   "types": [
@@ -3255,6 +4104,14 @@
     "outlet": "미주중앙일보",
     "lang": "ko",
     "published": "2026-12-31T21:46:00Z"
+   },
+   {
+    "title": "LA 메트로 전철, 선로 위 테슬라와 충돌…승객 300명 긴급 대피",
+    "title_original": "LA 메트로 전철, 선로 위 테슬라와 충돌…승객 300명 긴급 대피",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1dmxtVnJEX1JjNGd0UmNoUG1nYlRVWURiMDVCcHVZLUp0U181T3VwTE5DUC1iZDg5cFBoYmFXeGR3UERhWEhYWmRnS0dXNkFYdWhBSA?oc=5",
+    "outlet": "K-News LA",
+    "lang": "ko",
+    "published": "2027-01-01T00:20:04Z"
    }
   ],
   "feed": "ev",
@@ -3861,7 +4718,7 @@
   "title": "Mobil Listrik Terbakar di Deli Serdang, Diduga akibat Korsleting",
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZTd5N290eUpZYlE3N3MycXVEcEJMdjFWVkctdEZTSVBmQ3R6aEVjYXZSb0pFRUJuakNCa3FvUnI1ZHNSVUE5OGEzdkNoSWhDN3VIZUpwWFRUVzVIRjBXV1NKeEZ4T29rUm1sem5jRktwUm1ub205eFRwNXBlM2FiTXJFMGRGNG9IOUJmc3V2Qktma2xjWXZOYTREeGc1WC1KbGE2ZkRHSUZ0MUtVaUZvbS02V1o?oc=5",
   "date": "2026-12-30T00:18:00Z",
-  "last_update": "2026-12-30T00:18:00Z",
+  "last_update": "2026-12-30T01:24:21Z",
   "country": "Indonesia",
   "category": "passenger EV",
   "types": [
@@ -3877,6 +4734,14 @@
     "outlet": "Kompas.com",
     "lang": "id",
     "published": "2026-12-30T00:18:00Z"
+   },
+   {
+    "title": "Berita Terkini Harian Mobil Listrik Terbakar Akibat Korsleting Terbaru Hari Ini",
+    "title_original": "Berita Terkini Harian Mobil Listrik Terbakar Akibat Korsleting Terbaru Hari Ini",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SRjBuQnFOY3VyN1hFNEZ1M1d4N3VfVWtNTFp4RV9rcTI4RFdMTkpEa3lxVkY1ZGIxZmNHWUU0S3loaDZYbnloa0I3XzRqOWpDRTZaZ3FiVzY3SkEtMk0yM1p3Ni1WTUJYTDctUUgxNzc1ZkxSVmc?oc=5",
+    "outlet": "Kompas.com",
+    "lang": "id",
+    "published": "2026-12-30T01:24:21Z"
    }
   ],
   "feed": "ev",
@@ -3917,7 +4782,7 @@
   "title": "Tesla entrapment fears push US door probe to about 3.7 million cars",
   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONTgta3Vra1RKOUh3VnpVdWpvVUFrY0VkQzRjRllLRXM3WkhkZ2g3NXVTYmtKNkR3cFduSHdyUWpQVTVVdUxWV25uN05PcnhRRFFLbXpra2l3N3pxNWlfNDQwQUF3eTZmU3o1NUVtNGFuLWgzUVMyUUJOUmVsU2wtbWp4U3RJMnpVUEVMai13enc3NklseVVmeWliVUVTN2I4TlE?oc=5",
   "date": "2026-12-30T00:02:00Z",
-  "last_update": "2026-12-30T00:02:00Z",
+  "last_update": "2026-12-30T04:36:37Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -3935,6 +4800,14 @@
     "outlet": "The Tech Buzz",
     "lang": "en",
     "published": "2026-12-30T00:02:00Z"
+   },
+   {
+    "title": "US expands Tesla door handle probe to cover 3.7 million cars over fears occupants could get trapped",
+    "title_original": "US expands Tesla door handle probe to cover 3.7 million cars over fears occupants could get trapped",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOemtQZEVFcW9KU0ZaZGxLWDBvczBfdUhIOE92NEJHMG9QZ1lSNjVKSm1VeHlYYTFwWEFiTWVPNUdhZzNkUGsxbnlkeXFuTkQxS25PaU83bWpkaG1MWEVZaHlydEQ3aEdmemkwUGIzN2xiMzhOS3VHbk5VekJjVjlDNEwzQ1hYX3RBMEo4Wk50TjFoTkVuU1Q5d2F0TWl4Q3dESGlQbGFWUXdIcnFFbmhURHJtNmp4Y2poU1M5SHZ4U0RtejQ4VU5CS1p5bEVZRVc1QlQ5VEtGUDFJYVhQaUdKY19rdHZJUUJ2cXfSAe8BQVVfeXFMT0JDMVpQdl9ic2dRRlVlRnB6SVR5Znd6NzdSaDg4UmxOY0tqN3hhOEJFazRCbjVJcE1uZWVndHE1LUlwZGJxdFZXMXhwWXR0TGM2VERodU9wTUd5ckdOMDlUZm80NDUyRkVzcnRMeHdiMlZNdmEyZEhycGd0SHF2QjR0LWFkY2lZakZSMmZWOVoxU0Npb0puWGtIWTF5SFd5cU5mTUN1VFZTcWU3VTA4bTV1Xy1UWkNPUVQzeDZNNG5wcEpXZV9lV1hVRVlEN0VVWEY0aGJRWTZJU1pIaU45Y1R4Q1V0UHZzcEZYWXlSME0?oc=5",
+    "outlet": "Livemint",
+    "lang": "en",
+    "published": "2026-12-30T04:36:37Z"
    }
   ],
   "feed": "ev",
@@ -5042,6 +5915,14 @@
     "outlet": "newtalk.tw",
     "lang": "zh",
     "published": "2026-12-29T16:30:00Z"
+   },
+   {
+    "title": "特斯拉車門把手設計恐使人受困，美擴大調查 370 萬輛車",
+    "title_original": "特斯拉車門把手設計恐使人受困，美擴大調查 370 萬輛車",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdFAzcktickFsOXpfTmhmWmZfVzVPbWVscERGbWc2S3FQN00xcVNfVmc1YVJlVkxlZDhtdkh5dGxmTl9oRldOQl9YN1NvaUMzeUNwSTFWM3VWVGtOcUtSWFdFSHpDS1ljZEhNTTNYS3Y2ZWY2WVh4cDFCUWxqc2oxY3BsUkRhN1NsYnRtQnNMaDVQZzNFT1FGQldxckJDTTdKTXc?oc=5",
+    "outlet": "TechNews 科技新報",
+    "lang": "zh",
+    "published": "2026-12-30T00:46:56Z"
    },
    {
     "title": "特斯拉370萬輛門把調查擴大 29起受困升級工程分析",
@@ -12616,6 +13497,37 @@
   "ingested": "2026-12-28T13:48:20Z"
  },
  {
+  "id": "x-a6dd9a094c3c47ee",
+  "title": "Suffolk Driver Pinned Under Overturned Car, Airlifted With Serious Injuries",
+  "summary": "Suffolk Driver Pinned Under Overturned Car, Airlifted With Serious Injuries Hoodline",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOGZJTmd2SE45RFd2OVJNTENucTEwR0pydWdLcF91UExNRHJVNUcyYVNkX2pDZHF6Y1c1UU5mUGdDVDZoMEdEb2VXNk5KTHhqRllnX3VzNTRHam90dmE5WFpYaG1ZYW5iM3BYSW9HV3V6dEYzckV6QkREd0xzNENEeE0xaGZVd29PaFlrZnI0dk1UcmhGb25JS21ZelhjTExXRXZVWTlQOA?oc=5",
+  "date": "2026-12-25T21:13:38Z",
+  "first_seen": "2026-12-25T21:42:43Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "pinned"
+  ],
+  "image": "https://img.hoodline.com/2026/12/suffolk-driver-pinned-under-overturned-car-airlifted-with-serious-injuries.webp",
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Suffolk Driver Pinned Under Overturned Car, Airlifted With Serious Injuries",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOGZJTmd2SE45RFd2OVJNTENucTEwR0pydWdLcF91UExNRHJVNUcyYVNkX2pDZHF6Y1c1UU5mUGdDVDZoMEdEb2VXNk5KTHhqRllnX3VzNTRHam90dmE5WFpYaG1ZYW5iM3BYSW9HV3V6dEYzckV6QkREd0xzNENEeE0xaGZVd29PaFlrZnI0dk1UcmhGb25JS21ZelhjTExXRXZVWTlQOA?oc=5",
+    "outlet": "Hoodline",
+    "lang": null,
+    "published": "2026-12-25T21:13:38Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-25T22:20:27Z"
+ },
+ {
   "id": "x-9b0a92d466289242",
   "title": "Two people trapped: Serious traffic accident between Ulfen and Breitau",
   "summary": "Two people trapped: Serious traffic accident between Ulfen and Breitau HNA",
@@ -13865,37 +14777,6 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-25T10:27:41Z"
- },
- {
-  "id": "x-a6dd9a094c3c47ee",
-  "title": "Suffolk Driver Pinned Under Overturned Car, Airlifted With Serious Injuries",
-  "summary": "A Suffolk crash left one driver pinned under their own car on Christmas morning. Crews freed them in under 30 minutes.",
-  "url": "https://hoodline.com/2026/12/suffolk-driver-pinned-under-overturned-car-airlifted-with-serious-injuries/",
-  "date": "2026-12-25T02:30:00Z",
-  "first_seen": "2026-12-25T21:42:43Z",
-  "country": "United States",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "pinned"
-  ],
-  "image": "https://img.hoodline.com/2026/12/suffolk-driver-pinned-under-overturned-car-airlifted-with-serious-injuries.webp",
-  "lang": "en",
-  "score": 7,
-  "sources": [
-   {
-    "title": "Suffolk Driver Pinned Under Overturned Car, Airlifted With Serious Injuries",
-    "url": "https://hoodline.com/2026/12/suffolk-driver-pinned-under-overturned-car-airlifted-with-serious-injuries/",
-    "outlet": "Hoodline",
-    "lang": "en",
-    "published": "2026-12-25T02:30:00Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-25T22:20:27Z"
  },
  {
   "id": "e-419",
@@ -22552,7 +23433,7 @@
   "title": "Tesla owner was decapitated in ‘Autopilot’ crash with semitruck, widow’s lawsuit says",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzlkWnVINTlFWTJMVTVlVHk5Y1Vtb0V4eHVKVTBwN1RsaGVUNUt0YUVHLWxOSEZkSEh4U05zRWswNzd3ZXNWQ0VtLVI0VmZaeHNQall0a2NZTjBkdUVNREhYZ1Zvd1B2OUNDX2Rkby1KSEJnUkRBUkJkT2NsbVlyWTVvUHJPYTJDVnVHOFNMZTZfRDlxdXY4anN3VWVmd0ZELTNOSmJ4YVFkUFJyUTV3NGlJRzhETzhrZUFz?oc=5",
   "date": "2026-12-21T19:10:31Z",
-  "last_update": "2026-12-29T01:35:33Z",
+  "last_update": "2027-01-01T04:31:04Z",
   "country": "United States",
   "category": "passenger EV",
   "types": [
@@ -23265,6 +24146,22 @@
     "outlet": "NewsBreak: Local News & Alerts",
     "lang": "en",
     "published": "2026-12-29T01:35:33Z"
+   },
+   {
+    "title": "NHTSA, 10명 사망한 테슬라 '오토파일럿' 사용 중 충돌사고 집중 조사",
+    "title_original": "NHTSA, 10명 사망한 테슬라 '오토파일럿' 사용 중 충돌사고 집중 조사",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96UXZ0d3VqSWY4OUpqanlhWXZPTHlScUM1VmdkQ3pMeTFkeFRpUmhqcGtVd01wVWxKSlIyZk96alowREpWM2RROTZJOVMxT01uRUlPWERreDBSVUgxbXc?oc=5",
+    "outlet": "다나와 자동차",
+    "lang": "ko",
+    "published": "2026-12-30T10:27:27Z"
+   },
+   {
+    "title": "미국 아이다호 비극적 사고로 테슬라 피소... 오토파일럿 기능 결함 및 안전 왜곡 주장",
+    "title_original": "미국 아이다호 비극적 사고로 테슬라 피소... 오토파일럿 기능 결함 및 안전 왜곡 주장",
+    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOTUtCV3hielFCT1VmMm1iYlNBMTBlQm1FUDA5OFViYTVLVDJsSWhkM0RtSFZsVmNPakV5N2gzS01Zbk1DQ2hHZURBSVBXXzdWaDMwQVdaYnItSUVhd2NPdHJFLVBwU0ttdk5DSm9wTFIydTlDVGJSOWk5cmNiNmxjdUhzcnVjbGJNc2RhT0g0WXNuem1DMEZvWFc2azlmcWlKbjVLejliQi00aHJqTmlzenRrRGFhWE9LQWJLRWNLd3A3c3hpSlRzei10VnFMZUVaSzZSMkxscHM1WldZLUlaMVE1TFEta0h1N3pIMDlxU2g5S3Z4cWZyZWJTOWViVG5mWGJRRzVKaDJob1l2VE5sM2p6aw?oc=5",
+    "outlet": "다나와 자동차",
+    "lang": "ko",
+    "published": "2027-01-01T04:31:04Z"
    }
   ],
   "feed": "ev",
