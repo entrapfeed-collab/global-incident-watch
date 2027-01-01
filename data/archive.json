@@ -1,5 +1,89 @@
 [
  {
+  "id": "x-17502dfe38991670",
+  "title": "Single-car rollover crash with person trapped, Alexandria VA",
+  "summary": "Single-car rollover crash with person trapped, Alexandria VA NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVThiSnlLZmdMc2FKUUt6UUpSbllOUkh5UThMQ0tXaGxFLTlkYWdHVDdJQWVYR2I1OHhGSWMtWUJwcEswTGx5ekNwQXM1Y3Mxd1lWYW0zc0ZuaVV2b2pNQ1B0bkhaanp2bDBNVXlQdmlfb2VQM0FnUi1qVThscVh4Vjh3R0FnYnN1NWpQZDB1RzFSZmxvUVo3NUFpZDU4TGp4NTFjXzFkVEFlRXR1WkR5bUFlUEV4T0E?oc=5",
+  "date": "2027-01-01T02:18:45Z",
+  "first_seen": "2027-01-01T03:46:20Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Single-car rollover crash with person trapped, Alexandria VA",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVThiSnlLZmdMc2FKUUt6UUpSbllOUkh5UThMQ0tXaGxFLTlkYWdHVDdJQWVYR2I1OHhGSWMtWUJwcEswTGx5ekNwQXM1Y3Mxd1lWYW0zc0ZuaVV2b2pNQ1B0bkhaanp2bDBNVXlQdmlfb2VQM0FnUi1qVThscVh4Vjh3R0FnYnN1NWpQZDB1RzFSZmxvUVo3NUFpZDU4TGp4NTFjXzFkVEFlRXR1WkR5bUFlUEV4T0E?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2027-01-01T02:18:45Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2027-01-01T04:03:56Z"
+ },
+ {
+  "id": "t-401",
+  "title": "Delivery van burned out in cycle tunnel under the N359 near Wommels",
+  "title_original": "Bestelbusje uitgebrand in fietstunnel onder N359 bij Wommels",
+  "url": "https://www.ad.nl/112-nieuws-sudwest-fryslan/bestelbusje-uitgebrand-in-fietstunnel-onder-n359-bij-wommels~acc44415/",
+  "date": "2026-12-31T16:00:00Z",
+  "last_update": "2026-12-31T16:00:00Z",
+  "country": "Netherlands",
+  "types": [
+   "fire"
+  ],
+  "lang": "nl",
+  "sources": [
+   {
+    "title": "Delivery van burned out in cycle tunnel under the N359 near Wommels",
+    "title_original": "Bestelbusje uitgebrand in fietstunnel onder N359 bij Wommels",
+    "url": "https://www.ad.nl/112-nieuws-sudwest-fryslan/bestelbusje-uitgebrand-in-fietstunnel-onder-n359-bij-wommels~acc44415/",
+    "outlet": "Algemeen Dagblad",
+    "lang": "nl",
+    "published": "2026-12-31T16:00:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2027-01-01T04:03:56Z",
+  "ingested": "2027-01-01T04:03:56Z"
+ },
+ {
+  "id": "t-400",
+  "title": "Firefighting services in the Tunnel: negotiations resume",
+  "title_original": "Servizi antincendio nel Tunnel, riparte la trattativa",
+  "url": "https://www.lavalleenotizie.it/economia/servizi-antincendio-nel-tunnel-riparte-la-trattativa/",
+  "date": "2026-12-31T15:05:00Z",
+  "last_update": "2026-12-31T15:05:00Z",
+  "country": "Italy",
+  "types": [
+   "fire"
+  ],
+  "lang": "it",
+  "sources": [
+   {
+    "title": "Firefighting services in the Tunnel: negotiations resume",
+    "title_original": "Servizi antincendio nel Tunnel, riparte la trattativa",
+    "url": "https://www.lavalleenotizie.it/economia/servizi-antincendio-nel-tunnel-riparte-la-trattativa/",
+    "outlet": "lavalleenotizie",
+    "lang": "it",
+    "published": "2026-12-31T15:05:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2027-01-01T04:03:56Z",
+  "ingested": "2027-01-01T04:03:56Z"
+ },
+ {
   "id": "e-527",
   "title": "Xiaomi sends influencer who staged SU7 collision to prison",
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMFg3SG45d2dhbzUwZ3gyQ0sxVWFLYk9XdlhSRFlJdjlnUU1Cal9jWHJIZzlmYVUySThRc0xEUzBJQ3ZlckZsakx3NnlybUVHcmNkb3YzaXFienVPNGFmQndsRFBjSS03OV9RMlRIUEpnWHhEUXNKZ0FBc1Y3R2ROdUJobkJwcUJqeExBaHA4THM0cGVUc2tXM1dnYTFFaklHSHp0Nmh3?oc=5",
@@ -29,6 +113,43 @@
   "ingested": "2026-12-31T22:51:30Z"
  },
  {
+  "id": "t-399",
+  "title": "One car overturned in a four-car accident in the SEKA Tunnel",
+  "title_original": "SEKA Tünelinde dört otomobilli kazada bir araç takla attı",
+  "url": "https://www.kocaelidenge.com/haber/29433131/seka-tunelinde-dort-otomobil-zincirleme-kaza-yapti-1-yarali",
+  "date": "2026-12-31T13:42:00Z",
+  "last_update": "2026-12-31T20:15:00Z",
+  "country": "Turkey",
+  "tunnel": "SEKA Tunnel",
+  "types": [
+   "crash"
+  ],
+  "injured": 1,
+  "lang": "tr",
+  "sources": [
+   {
+    "title": "Four cars involved in a pile-up in the SEKA Tunnel, 1 injured",
+    "title_original": "SEKA Tüneli'nde dört otomobil zincirleme kaza yaptı, 1 yaralı",
+    "url": "https://www.kocaelidenge.com/haber/29433131/seka-tunelinde-dort-otomobil-zincirleme-kaza-yapti-1-yarali",
+    "outlet": "Kocaeli Denge",
+    "lang": "tr",
+    "published": "2026-12-31T13:42:00Z"
+   },
+   {
+    "title": "One car overturned in a four-car accident in the SEKA Tunnel",
+    "title_original": "SEKA Tünelinde dört otomobilli kazada bir araç takla attı",
+    "url": "http://www.haberport.com/haber/seka-tunelinde-dort-otomobilli-kazada-bir-arac-takla-atti/98726",
+    "outlet": "haberport.com",
+    "lang": "tr",
+    "published": "2026-12-31T20:15:00Z"
+   }
+  ],
+  "feed": "tunnel",
+  "source_name": "Tunnel Incident Monitor",
+  "first_seen": "2027-01-01T04:03:56Z",
+  "ingested": "2027-01-01T04:03:56Z"
+ },
+ {
   "id": "e-520",
   "title": "Sa voiture prend feu pendant qu'elle roule, à Fontaine-l'Evêque",
   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRWtWalExMmJNRzRXS0V2Ul9jZmt6dkhOT0lJRVVnb3A3VXRVSEtFQ0dRNUpaa3JFY05DMy1RU09URmxSQzY3eEVoZi1FVWljM0doendCckZBRnM3aFZMM0xNUEF2aTF5TGhKU19LcmY3QmNOWkJUblhFUDdDMExxdkt0Q0lUSGk5bDlWNThBWXpOZmx0WlpoejJkU0h1cE9WN2dqY0ZOQzlDTUZoOXdwQVR5ZENhNVhJNWd0Nk1tTmtPZXNCNGlmbUlqYjBUQ2U3Qklzbw?oc=5",
@@ -55,6 +176,36 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-31T13:44:12Z",
   "ingested": "2026-12-31T13:44:12Z"
+ },
+ {
+  "id": "x-5ace208969ff4018",
+  "title": "Vehicle crash with fire and trapped person, Houston TX",
+  "summary": "Vehicle crash with fire and trapped person, Houston TX NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVjdUMlh3N0hfNjUxTUVnQkt2aWhITnlYY3FDejZNaWFVbmtOVVY3dWlrV2xZZks5cE5IUkl4MVRhOFVVd01vM0YzXzg3OGFEaVFraVlKYlQ2YWFGQTVpSVRBbWhUWHl2REZrTDdTemRjYUs5WHloeGpVWFNsNjZKRGhMYkJMMVpVanVMNkJld0tzTU1DUXJ4RmhFRGE2cGFFLU5UY0ZoajFnVTZZZ3pJSw?oc=5",
+  "date": "2026-12-31T11:47:45Z",
+  "first_seen": "2027-01-01T03:46:20Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Vehicle crash with fire and trapped person, Houston TX",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVjdUMlh3N0hfNjUxTUVnQkt2aWhITnlYY3FDejZNaWFVbmtOVVY3dWlrV2xZZks5cE5IUkl4MVRhOFVVd01vM0YzXzg3OGFEaVFraVlKYlQ2YWFGQTVpSVRBbWhUWHl2REZrTDdTemRjYUs5WHloeGpVWFNsNjZKRGhMYkJMMVpVanVMNkJld0tzTU1DUXJ4RmhFRGE2cGFFLU5UY0ZoajFnVTZZZ3pJSw?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-31T11:47:45Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2027-01-01T04:03:56Z"
  },
  {
   "id": "e-518",
@@ -231,6 +382,37 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-31T13:44:12Z",
   "ingested": "2026-12-31T13:44:12Z"
+ },
+ {
+  "id": "x-dbce749052f3f7f9",
+  "title": "D: Driver trapped after accident with car and tram in Bochum",
+  "summary": "BOCHUM (GERMANY): On December 31, 2026, at around 10:55 a.m., there was a serious accident on Castroper Hellweg in Bochum near the motorway entrance to the A 43.",
+  "url": "https://www.fireworld.at/2026/12/31/d-eingeklemmte-fahrerin-nach-unfall-mit-pkw-und-strassenbahn-in-bochum/",
+  "date": "2026-12-31T10:03:00Z",
+  "first_seen": "2027-01-01T03:46:28Z",
+  "country": "Austria",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "image": "https://www.fireworld.at/wp-content/uploads/2023/08/Symbol_Unfall.jpg",
+  "lang": "de",
+  "score": 7,
+  "sources": [
+   {
+    "title": "D: Driver trapped after accident with car and tram in Bochum",
+    "url": "https://www.fireworld.at/2026/12/31/d-eingeklemmte-fahrerin-nach-unfall-mit-pkw-und-strassenbahn-in-bochum/",
+    "outlet": "Fireworld.at",
+    "lang": "de",
+    "published": "2026-12-31T10:03:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2027-01-01T04:03:56Z"
  },
  {
   "id": "x-8075b9e67124afb3",
@@ -564,6 +746,37 @@
   "source_name": "EV Incident Monitor",
   "first_seen": "2026-12-31T22:51:30Z",
   "ingested": "2026-12-31T22:51:30Z"
+ },
+ {
+  "id": "x-6def8e92d2ec5961",
+  "title": "Auto extrication crash with one person trapped, Milwaukee WI",
+  "summary": "Auto extrication crash with one person trapped, Milwaukee WI NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJhbjUwSjVmbzhEZm5TSzFFNE1SOFlTa04xZlN0ejBwZDEtWGNMblp0VDROVXhpV0ZCajBjSmhlSklsZmF1VmFRT3lZTmIyUVFKbXpwQURsRGNOT0tzUEo2cE1ZWGlMbGF2Y3FIa2xINENONTBvSEZBRVlLbDJPcnVHblNNYWVtT0pOWURwYzF0VWJ3MFloQk1pSkdlZWF5bl9LV0VPTEF4cDhhcUVKdXAzS2piTEtO?oc=5",
+  "date": "2026-12-31T02:44:26Z",
+  "first_seen": "2027-01-01T03:46:20Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extrication",
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 11,
+  "sources": [
+   {
+    "title": "Auto extrication crash with one person trapped, Milwaukee WI",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJhbjUwSjVmbzhEZm5TSzFFNE1SOFlTa04xZlN0ejBwZDEtWGNMblp0VDROVXhpV0ZCajBjSmhlSklsZmF1VmFRT3lZTmIyUVFKbXpwQURsRGNOT0tzUEo2cE1ZWGlMbGF2Y3FIa2xINENONTBvSEZBRVlLbDJPcnVHblNNYWVtT0pOWURwYzF0VWJ3MFloQk1pSkdlZWF5bl9LV0VPTEF4cDhhcUVKdXAzS2piTEtO?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-31T02:44:26Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2027-01-01T04:03:56Z"
  },
  {
   "id": "x-f46a149127c00e26",
@@ -1064,6 +1277,36 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-30T18:20:21Z"
+ },
+ {
+  "id": "x-9bd1802cbe5bd039",
+  "title": "Three-vehicle crash with one person trapped, Anaheim CA",
+  "summary": "Three-vehicle crash with one person trapped, Anaheim CA NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbDgtcEZKVlA0QlNBaFZCMER2X1ZlT1VwLXJaTXhvQi1zUjlVVEhuZUtHRFNTNDFQZWhfN1ZhUnlKdml1M09Ta2gzb0IxcjZ0RDBVQzVBdnlycloxZWhrZ2k4NVFSSjNqWVJKdTA3NGZhSzdVMzVvQjNOcEdmS3VtNUlMMHEyaDgzOWpESnMyTnk5V3I2WGxpdkFpa1Jtck1jWGxteDF2eExXMVF4azNHZVh1SndlUQ?oc=5",
+  "date": "2026-12-30T17:27:17Z",
+  "first_seen": "2027-01-01T03:46:20Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Three-vehicle crash with one person trapped, Anaheim CA",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbDgtcEZKVlA0QlNBaFZCMER2X1ZlT1VwLXJaTXhvQi1zUjlVVEhuZUtHRFNTNDFQZWhfN1ZhUnlKdml1M09Ta2gzb0IxcjZ0RDBVQzVBdnlycloxZWhrZ2k4NVFSSjNqWVJKdTA3NGZhSzdVMzVvQjNOcEdmS3VtNUlMMHEyaDgzOWpESnMyTnk5V3I2WGxpdkFpa1Jtck1jWGxteDF2eExXMVF4azNHZVh1SndlUQ?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-30T17:27:17Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2027-01-01T04:03:56Z"
  },
  {
   "id": "e-509",
