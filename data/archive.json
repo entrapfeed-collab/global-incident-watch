@@ -1,8 +1,69 @@
 [
  {
+  "id": "x-4adc751e97090cfa",
+  "title": "Person trapped after car crashes into Greenville home",
+  "summary": "Person trapped after car crashes into Greenville home WRGB",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLU9iQ2hVQUNHczk5REdwVHVuMHhmUG56VkprQml3aHYtNkpLd25HaU9VdnV0OE1xQWxiUEZ0LU1EVEw0WVN1UXNFcjFMaWNhLVlEaUxEaXEyVGJ4U2c1TnFzMXRUOGxEc0tKSGFKRlZzUW5BaDBTZy1FOTQ1cWVUczh0SUVuQnNtZ3U2SnFTY0Y?oc=5",
+  "date": "2027-01-01T23:15:27Z",
+  "first_seen": "2027-01-02T01:57:57Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Person trapped after car crashes into Greenville home",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLU9iQ2hVQUNHczk5REdwVHVuMHhmUG56VkprQml3aHYtNkpLd25HaU9VdnV0OE1xQWxiUEZ0LU1EVEw0WVN1UXNFcjFMaWNhLVlEaUxEaXEyVGJ4U2c1TnFzMXRUOGxEc0tKSGFKRlZzUW5BaDBTZy1FOTQ1cWVUczh0SUVuQnNtZ3U2SnFTY0Y?oc=5",
+    "outlet": "WRGB",
+    "lang": "en",
+    "published": "2027-01-01T23:15:27Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2027-01-02T02:14:04Z"
+ },
+ {
+  "id": "x-1b174e8a8b10d204",
+  "title": "Car crashes into tree, trapping driver in vehicle",
+  "summary": "Car crashes into tree, driver trapped in vehicle 112Meldkamer.nl",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObXNXOGpzdnJBMUlDekRCc090LUd5b3o2M0JqZjlWNE5YcmVxeVF5U1djbThRbkNuTFhIY21HSXE2OFp2ejRrM1A1VzFFVG1fTWlxMjBmNmdDN0hFUDRCMi14Vy1DajM1ZkJVY1RrOWlUamw3M1VFd2JBSUExc3R0ZF8tcDd0dFFBTHk4WklDT19xV3RPLUE?oc=5",
+  "date": "2027-01-01T19:46:10Z",
+  "first_seen": "2027-01-02T01:58:16Z",
+  "country": "Netherlands",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "beknel",
+   "bekneld"
+  ],
+  "lang": "nl",
+  "score": 10,
+  "sources": [
+   {
+    "title": "Car crashes into tree, trapping driver in vehicle",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObXNXOGpzdnJBMUlDekRCc090LUd5b3o2M0JqZjlWNE5YcmVxeVF5U1djbThRbkNuTFhIY21HSXE2OFp2ejRrM1A1VzFFVG1fTWlxMjBmNmdDN0hFUDRCMi14Vy1DajM1ZkJVY1RrOWlUamw3M1VFd2JBSUExc3R0ZF8tcDd0dFFBTHk4WklDT19xV3RPLUE?oc=5",
+    "outlet": "112Meldkamer.nl",
+    "lang": "nl",
+    "published": "2027-01-01T19:46:10Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2027-01-02T02:14:04Z"
+ },
+ {
   "id": "x-bba21a918a44b9fe",
-  "title": "Auto knalt frontaal tegen boom, bestuurder raakt bekneld",
-  "summary": "DE HOEVE - Op de Vinkegavaartweg in De Hoeve heeft vrijdag vanavond een ernstig verkeersongeval plaatsgevonden. Een personenauto botste er frontaal tegen een…",
+  "title": "Car crashes head-on into tree, trapping driver",
+  "summary": "DE HOEVE - A serious traffic accident occurred on the Vinkegavaartweg in De Hoeve on Friday evening. A passenger car crashed head-on into a…",
   "url": "https://noordernieuws.nl/2027/01/auto-knalt-frontaal-tegen-boom-bestuurder-raakt-bekneld/",
   "date": "2027-01-01T19:45:53Z",
   "first_seen": "2027-01-01T20:51:15Z",
@@ -19,16 +80,17 @@
   "score": 10,
   "sources": [
    {
-    "title": "Auto knalt frontaal tegen boom, bestuurder raakt bekneld",
+    "title": "Car crashes head-on into tree, trapping driver",
     "url": "https://noordernieuws.nl/2027/01/auto-knalt-frontaal-tegen-boom-bestuurder-raakt-bekneld/",
     "outlet": "NoorderNieuws",
-    "lang": null,
+    "lang": "nl",
     "published": "2027-01-01T19:45:53Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2027-01-01T21:01:44Z"
+  "ingested": "2027-01-01T21:01:44Z",
+  "lang": "nl"
  },
  {
   "id": "x-9785488a7677a3b1",
@@ -52,13 +114,14 @@
     "title": "Firefighters rescue trapped driver after commercial vehicle overturns on I-84",
     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPakJFNWljYy1jZmIteWxLTlVXNVNtUE4xMEJ6dWlYYXJ6eWU0TzFOZkFkVHBJU0JVVzlyQUIyWWQ5amtkUkw5d2Q0MFhVbU1JMFNwX3NSTEI2NFNRT20tVmkzd04zbTZPZWJ3ZmZhTDVTT0RJVjYxUTZEc0VXVzdvRHdQdHd6STd0cVIzblhEbU51VmJ1ckVHYVl4ZThmVmtUc1U4eFUtMV9GcFVNTk9mVXRQUzBRaTFLY2E3czhlNE5nSjlLTEk5anBkR1V5bjdZT1ZkQzNaU0ljVWk5cktNXzQ4ZTJzSnJlRkliQVFQbWZLVkN3?oc=5",
     "outlet": "KTVB",
-    "lang": null,
+    "lang": "en",
     "published": "2027-01-01T18:22:00Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2027-01-01T21:01:44Z"
+  "ingested": "2027-01-01T21:01:44Z",
+  "lang": "en"
  },
  {
   "id": "e-539",
@@ -91,8 +154,8 @@
  },
  {
   "id": "x-42818d394b6ed69c",
-  "title": "Bitonto, camion dei rifiuti contro quattro auto in sosta nella notte di Capodanno operatore ecologico resta incastrato nell'abitacolo",
-  "summary": "Bitonto, camion dei rifiuti contro quattro auto in sosta nella notte di Capodanno operatore ecologico resta incastrato nell'abitacolo Corriere Bari",
+  "title": "Bitonto, waste truck against four parked cars on New Year's Eve, ecological operator remains stuck in the passenger compartment",
+  "summary": "Bitonto, waste truck against four parked cars on New Year's Eve, ecological operator remains stuck in the passenger compartment Corriere Bari",
   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQY1ItZ0t0M1o4Vlp0UHFFLXFadDNKUHVKRTk3b3BpMTVhYWZaaGpGVk1GZUVwR2ZFeGQyb2xLMXFTdFN4dTUwM1drM1c5VzM1bGRsbmMzRHdVRmpkVnBUQ0lGUVMtamZJQTRDQ2pIM2hORjkyaU9yaHJNUUJRQzVUTGx0TmJVbVRDdXk5bUptaXJROXRxVXBBaUVtWnVPekFKRHA0NUpGckNuaHIxUTBtZ2xGQ3NJdGR3QWVxTUMzMVd1SUk3UEpzMUM2cENfNnE1T3ItbG5jcmRNUzlKbFd3U0FkUEZZbmFQdzJDT0JCa2VqSVVWWXJjZk9hVURQTV9tSE9TTHgwRWZTWHRVRmVDRFh3STVRaUVLczhlM2dmNEp3TlI4RGt6WDNxamJsV1EyMnVPcTJEb0xRME9CX19ueVFR0gHHAkFVX3lxTE9hTThpZXNlWG4tdGphMlEtU3hlb3lwTVlrVl9vYXdrRTJ2TUxYQkNWS2tqOTRCSmF1RDg4Mksxd3VneDgxQ2RSVlZQbU9iLUl0U2Q2aFBLSzNfYlBGdEVsWDJjRmpVY3VVeTg3U0w3YUpxa0NzUG5QSEZtSkVvSmNkM21OOENhOHBTamRRSTA3ZGNaZ0FjUmxTMldCQkloaWk5cnhRLWdDVENET1N5WGlzcVdXbEp3QmtwOXc2Qk1wYkFweDIzRnY4b3B0TkVPQkx3MDN1UFhDcGRlcU9sSXF6bDc5bUhJekpmelZmdk9HbmxGWXhLTGlvZXBtRzRMcTVnV3lzbFNoR2NremlRVng0cm13TE5iRktDOWd0dHBXM1VKRjN3MlFoRWJwVUhQUndYN3V6TVVNTzBJUlZWMnVBY1g0MVY0SQ?oc=5",
   "date": "2027-01-01T12:45:10Z",
   "first_seen": "2027-01-01T20:51:18Z",
@@ -107,16 +170,17 @@
   "score": 6,
   "sources": [
    {
-    "title": "Bitonto, camion dei rifiuti contro quattro auto in sosta nella notte di Capodanno operatore ecologico resta incastrato nell'abitacolo",
+    "title": "Bitonto, waste truck against four parked cars on New Year's Eve, ecological operator remains stuck in the passenger compartment",
     "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQY1ItZ0t0M1o4Vlp0UHFFLXFadDNKUHVKRTk3b3BpMTVhYWZaaGpGVk1GZUVwR2ZFeGQyb2xLMXFTdFN4dTUwM1drM1c5VzM1bGRsbmMzRHdVRmpkVnBUQ0lGUVMtamZJQTRDQ2pIM2hORjkyaU9yaHJNUUJRQzVUTGx0TmJVbVRDdXk5bUptaXJROXRxVXBBaUVtWnVPekFKRHA0NUpGckNuaHIxUTBtZ2xGQ3NJdGR3QWVxTUMzMVd1SUk3UEpzMUM2cENfNnE1T3ItbG5jcmRNUzlKbFd3U0FkUEZZbmFQdzJDT0JCa2VqSVVWWXJjZk9hVURQTV9tSE9TTHgwRWZTWHRVRmVDRFh3STVRaUVLczhlM2dmNEp3TlI4RGt6WDNxamJsV1EyMnVPcTJEb0xRME9CX19ueVFR0gHHAkFVX3lxTE9hTThpZXNlWG4tdGphMlEtU3hlb3lwTVlrVl9vYXdrRTJ2TUxYQkNWS2tqOTRCSmF1RDg4Mksxd3VneDgxQ2RSVlZQbU9iLUl0U2Q2aFBLSzNfYlBGdEVsWDJjRmpVY3VVeTg3U0w3YUpxa0NzUG5QSEZtSkVvSmNkM21OOENhOHBTamRRSTA3ZGNaZ0FjUmxTMldCQkloaWk5cnhRLWdDVENET1N5WGlzcVdXbEp3QmtwOXc2Qk1wYkFweDIzRnY4b3B0TkVPQkx3MDN1UFhDcGRlcU9sSXF6bDc5bUhJekpmelZmdk9HbmxGWXhLTGlvZXBtRzRMcTVnV3lzbFNoR2NremlRVng0cm13TE5iRktDOWd0dHBXM1VKRjN3MlFoRWJwVUhQUndYN3V6TVVNTzBJUlZWMnVBY1g0MVY0SQ?oc=5",
     "outlet": "Corriere Bari",
-    "lang": null,
+    "lang": "it",
     "published": "2027-01-01T12:45:10Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2027-01-01T21:01:44Z"
+  "ingested": "2027-01-01T21:01:44Z",
+  "lang": "it"
  },
  {
   "id": "x-5446e1ce25ed273b",
@@ -180,8 +244,8 @@
  },
  {
   "id": "x-6e5670d210c17832",
-  "title": "Un accidente múltiple en Gijón obliga a cortar la A-66 y deja dos personas atrapadas",
-  "summary": "Tres vehículos se han visto implicados en el siniestro, que ha movilizado a los bomberos y a los servicios sanitarios ...",
+  "title": "A multiple accident in Gijón forces the A-66 to be cut and leaves two people trapped",
+  "summary": "Three vehicles have been involved in the accident, which has mobilized firefighters and health services...",
   "url": "https://migijon.com/accidente-a66-gijon-heridos-atrapados/",
   "date": "2027-01-01T11:41:00Z",
   "first_seen": "2027-01-01T20:51:17Z",
@@ -198,21 +262,22 @@
   "score": 9,
   "sources": [
    {
-    "title": "Un accidente múltiple en Gijón obliga a cortar la A-66 y deja dos personas atrapadas",
+    "title": "A multiple accident in Gijón forces the A-66 to be cut and leaves two people trapped",
     "url": "https://migijon.com/accidente-a66-gijon-heridos-atrapados/",
     "outlet": "miGijón",
-    "lang": null,
+    "lang": "es",
     "published": "2027-01-01T11:41:00Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2027-01-01T21:01:44Z"
+  "ingested": "2027-01-01T21:01:44Z",
+  "lang": "es"
  },
  {
   "id": "x-8f0b472fb5b4e7aa",
-  "title": "À Roquebrune-sur-Argens, les pompiers interviennent pour porter secours à cinq personnes blessées lors d’un accident entre deux voitures",
-  "summary": "Ce vendredi 1er janvier 2027, vers 18 heures, les sapeurs-pompiers du SDIS83 sont intervenus dans le secteur du col du Bougnon, à Roquebrune-sur-Argens (dans l’Est-Var) suite à un violent accident de circulation.",
+  "title": "In Roquebrune-sur-Argens, firefighters intervene to rescue five people injured in an accident between two cars",
+  "summary": "This Friday, January 1, 2027, around 6 p.m., firefighters from SDIS83 intervened in the Col du Bougnon sector, in Roquebrune-sur-Argens (in Eastern Var) following a violent traffic accident.",
   "url": "https://www.nicematin.com/faits-divers/a-roquebrune-sur-argens-les-pompiers-interviennent-pour-porter-secours-a-cinq-personnes-blessees-lors-d-un-accident-entre-deux-voitures-10784636",
   "date": "2027-01-01T11:33:00Z",
   "first_seen": "2027-01-01T20:51:14Z",
@@ -229,21 +294,22 @@
   "score": 9,
   "sources": [
    {
-    "title": "À Roquebrune-sur-Argens, les pompiers interviennent pour porter secours à cinq personnes blessées lors d’un accident entre deux voitures",
+    "title": "In Roquebrune-sur-Argens, firefighters intervene to rescue five people injured in an accident between two cars",
     "url": "https://www.nicematin.com/faits-divers/a-roquebrune-sur-argens-les-pompiers-interviennent-pour-porter-secours-a-cinq-personnes-blessees-lors-d-un-accident-entre-deux-voitures-10784636",
     "outlet": "Nice-Matin",
-    "lang": null,
+    "lang": "fr",
     "published": "2027-01-01T11:33:00Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2027-01-01T21:01:44Z"
+  "ingested": "2027-01-01T21:01:44Z",
+  "lang": "fr"
  },
  {
   "id": "x-134b546f0a12f29f",
-  "title": "Ceglie Messapica, auto fuori strada: conducente incastrato in abitacolo",
-  "summary": "Ceglie Messapica, auto fuori strada: conducente incastrato in abitacolo Antenna Sud",
+  "title": "Ceglie Messapica, car off the road: driver stuck in the passenger compartment",
+  "summary": "Ceglie Messapica, car off the road: driver stuck in the South Antenna cockpit",
   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWEpubEQxSFlHLUQ0QTNIdWZZYlVvbWV6LURwdlk0MmR2WDVxQUllZG11eEhuY0lndzlpN2Jhd1VpRnBwYXo2dWJvWW9qUS10Z1B5WENFVks1dDRvUmxrVXRqT2pfdDhmMHlmZTBxa0FpOHl1amZxNGJUZWtieWxYWVctWDFrTXpEc2w2aTBIdzBDOWNkb0tOa0R4QWdEVjc5X2c?oc=5",
   "date": "2027-01-01T11:03:00Z",
   "first_seen": "2027-01-01T20:51:18Z",
@@ -258,16 +324,17 @@
   "score": 6,
   "sources": [
    {
-    "title": "Ceglie Messapica, auto fuori strada: conducente incastrato in abitacolo",
+    "title": "Ceglie Messapica, car off the road: driver stuck in the passenger compartment",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWEpubEQxSFlHLUQ0QTNIdWZZYlVvbWV6LURwdlk0MmR2WDVxQUllZG11eEhuY0lndzlpN2Jhd1VpRnBwYXo2dWJvWW9qUS10Z1B5WENFVks1dDRvUmxrVXRqT2pfdDhmMHlmZTBxa0FpOHl1amZxNGJUZWtieWxYWVctWDFrTXpEc2w2aTBIdzBDOWNkb0tOa0R4QWdEVjc5X2c?oc=5",
     "outlet": "Antenna Sud",
-    "lang": null,
+    "lang": "it",
     "published": "2027-01-01T11:03:00Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2027-01-01T21:01:44Z"
+  "ingested": "2027-01-01T21:01:44Z",
+  "lang": "it"
  },
  {
   "id": "x-bc0344eb7db1a5c4",
@@ -407,13 +474,14 @@
     "title": "Firefighters rescue man trapped beneath overturned commercial vehicle",
     "url": "https://www.argusobserver.com/free_access/firefighters-rescue-man-trapped-beneath-overturned-commercial-vehicle/article_76776c4d-fbd4-4ac5-ad7c-24a3e3c04fa5.html",
     "outlet": "Argus Observer | Ontario, OR",
-    "lang": null,
+    "lang": "en",
     "published": "2027-01-01T09:18:00Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2027-01-01T21:01:44Z"
+  "ingested": "2027-01-01T21:01:44Z",
+  "lang": "en"
  },
  {
   "id": "t-419",
@@ -674,8 +742,8 @@
  },
  {
   "id": "x-cb56a59be3249bf7",
-  "title": "Silvesternacht: Feuerwehr zu Unfall auf A2 alarmiert",
-  "summary": "In der Nacht auf Neujahr kam es auf der A2 Südautobahn zu einem Verkehrsunfall im Bezirk Graz-Umgebung. Ein Wagen lag auf der Seite. Die Feuerwehr Lieboch wurde wegen einer möglicherweise eingeklemmten Person alarmiert.",
+  "title": "New Year's Eve: Fire brigade alerted to an accident on the A2",
+  "summary": "On the night of New Year's Day, there was a traffic accident on the A2 Südautobahn in the Graz area. A car was on its side. The Lieboch fire department was alerted about a person possibly trapped.",
   "url": "https://www.5min.at/steiermark/5202701011346/silvesternacht-feuerwehr-zu-unfall-auf-a2-alarmiert/",
   "date": "2027-01-01T05:46:00Z",
   "first_seen": "2027-01-01T20:51:10Z",
@@ -692,16 +760,17 @@
   "score": 9,
   "sources": [
    {
-    "title": "Silvesternacht: Feuerwehr zu Unfall auf A2 alarmiert",
+    "title": "New Year's Eve: Fire brigade alerted to an accident on the A2",
     "url": "https://www.5min.at/steiermark/5202701011346/silvesternacht-feuerwehr-zu-unfall-auf-a2-alarmiert/",
     "outlet": "5 Minuten",
-    "lang": null,
+    "lang": "de",
     "published": "2027-01-01T05:46:00Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2027-01-01T21:01:44Z"
+  "ingested": "2027-01-01T21:01:44Z",
+  "lang": "de"
  },
  {
   "id": "e-532",
@@ -982,9 +1051,9 @@
  },
  {
   "id": "t-412",
-  "title": "Bubenečský tunel je uzavřen: Srážka pěti osobních aut a požár",
-  "url": "https://prazsky.denik.cz/nehody/srazka-peti-osobnich-aut-a-pozar-bubenecsky-tunel-je-opet-otevren/",
-  "date": "2027-01-01T03:34:00Z",
+  "title": "Bubenečský tunel uzavřen: Srážka pěti aut!",
+  "url": "https://www.blesk.cz/clanek/regiony-praha/855900/bubenecsky-tunel-uzavren-srazka-peti-aut.html",
+  "date": "2027-01-01T03:22:00Z",
   "last_update": "2027-01-01T03:34:00Z",
   "country": "Czech Republic",
   "types": [
@@ -993,6 +1062,14 @@
   ],
   "lang": "cs",
   "sources": [
+   {
+    "title": "Bubenečský tunel uzavřen: Srážka pěti aut!",
+    "title_original": "Bubenečský tunel uzavřen: Srážka pěti aut!",
+    "url": "https://www.blesk.cz/clanek/regiony-praha/855900/bubenecsky-tunel-uzavren-srazka-peti-aut.html",
+    "outlet": "Blesk.cz",
+    "lang": "cs",
+    "published": "2027-01-01T03:22:00Z"
+   },
    {
     "title": "Srážka pěti osobních aut a požár: Bubenečský tunel je opět otevřen",
     "title_original": "Srážka pěti osobních aut a požár: Bubenečský tunel je opět otevřen",
@@ -1281,6 +1358,37 @@
   "ingested": "2027-01-01T13:14:37Z"
  },
  {
+  "id": "x-a8544679d3935c9c",
+  "title": "Driver extricated after crash near Antoine and Mitchelldale, Houston TX",
+  "summary": "Driver extricated after crash near Antoine and Mitchelldale, Houston TX NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa016Nlcyb0FpZG85ckhsbXE3ZF9xanEyNVdOVWIyQ2duZEwyUEp2eEphMkVSamFMN0V2Y3hXVmZiWGxZZ0FTVUctZFlOODdKMjdSOUF3bHJlaVhwbWZDbGxwRGxRMjNsR3Bmc0xsOXM1cVhycjhpcUhvd29xRVAwUG9EQTBTUy12NjJ3TzhMNTRoZmFyd1I2RmpvQ2x2SEQ1SUhkLTFCWkJNNHNIbE5qVFJ0cy1aTmc?oc=5",
+  "date": "2026-12-31T21:24:33Z",
+  "first_seen": "2027-01-02T01:58:06Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "lang": "en",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Driver extricated after crash near Antoine and Mitchelldale, Houston TX",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa016Nlcyb0FpZG85ckhsbXE3ZF9xanEyNVdOVWIyQ2duZEwyUEp2eEphMkVSamFMN0V2Y3hXVmZiWGxZZ0FTVUctZFlOODdKMjdSOUF3bHJlaVhwbWZDbGxwRGxRMjNsR3Bmc0xsOXM1cVhycjhpcUhvd29xRVAwUG9EQTBTUy12NjJ3TzhMNTRoZmFyd1I2RmpvQ2x2SEQ1SUhkLTFCWkJNNHNIbE5qVFJ0cy1aTmc?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-31T21:24:33Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2027-01-02T02:14:04Z"
+ },
+ {
   "id": "t-403",
   "title": "Carlin Tunnel on I-80 reopensed in both directions on December 12",
   "url": "https://www.2news.com/news/local/carlin-tunnel-on-i-80-reopensed-in-both-directions-on-december-12/article_1699c5fa-df15-427d-ac59-b6c267f8473b.html",
@@ -1338,8 +1446,8 @@
  },
  {
   "id": "x-e26bf25459dfa2a0",
-  "title": "Tödlicher Unfall auf der Fernpassstraße: Personen von Feuerwehr aus Fahrzeug befreit",
-  "summary": "Freitagfrüh gegen 8.50 Uhr kam es auf der Fernpassstraße bei Heiterwang zu einem schweren Verkehrsunfall. Aus noch unklarer Ursache war im Wannenbachtunnel ein Fahrzeug auf die Gegenfahrbahn geraten u ...",
+  "title": "Fatal accident on the Fernpass road: people freed from the vehicle by the fire department",
+  "summary": "On Friday morning around 8:50 a.m. there was a serious traffic accident on the Fernpass road near Heiterwang. For reasons that are still unclear, a vehicle crossed into the opposite lane in the Wannenbach Tunnel and...",
   "url": "https://www.tt.com/artikel/30950285/toedlicher-unfall-auf-der-fernpassstrasse-personen-von-feuerwehr-aus-fahrzeug-befreit",
   "date": "2026-12-31T17:03:00Z",
   "first_seen": "2027-01-01T20:51:12Z",
@@ -1356,16 +1464,17 @@
   "score": 8,
   "sources": [
    {
-    "title": "Tödlicher Unfall auf der Fernpassstraße: Personen von Feuerwehr aus Fahrzeug befreit",
+    "title": "Fatal accident on the Fernpass road: people freed from the vehicle by the fire department",
     "url": "https://www.tt.com/artikel/30950285/toedlicher-unfall-auf-der-fernpassstrasse-personen-von-feuerwehr-aus-fahrzeug-befreit",
     "outlet": "Tiroler Tageszeitung Online",
-    "lang": null,
+    "lang": "de",
     "published": "2026-12-31T17:03:00Z"
    }
   ],
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2027-01-01T21:01:44Z"
+  "ingested": "2027-01-01T21:01:44Z",
+  "lang": "de"
  },
  {
   "id": "t-401",
@@ -11050,6 +11159,37 @@
   "ingested": "2026-12-27T10:16:30Z"
  },
  {
+  "id": "x-6993c3249c008615",
+  "title": "Victim extricated in 2-car crash near 4000N and 9000W, Kankakee IL",
+  "summary": "Victim extricated in 2-car crash near 4000N and 9000W, Kankakee IL NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSjNBb2ZQUnc2dEwtcGlNcGhzaF9xQ0dvNmFObWw3YUJxZ0JRQnRISDc5VTZ0MDh4bXB1WEYxai1OWVJrR3hOM2tLYVRUa1EyUW5jLUhiMno2NGFmNUQtTm1Rcjl2S210WFlkeXdXTVA0amNCVDJhS1Rvd3c1R0E3dHlaT2VVSVZmQzVidDZiRVBXVlRiMWhtVmptM2lqd3oxZ3lqV1J1bnhaN1dLdTZXVVVhSVVSOVNwc1FTeXh4WDVjeFhVcEl2Szln?oc=5",
+  "date": "2026-12-26T22:48:24Z",
+  "first_seen": "2027-01-02T01:58:06Z",
+  "country": "Canada",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extricate",
+   "extricated"
+  ],
+  "lang": "en",
+  "score": 10,
+  "sources": [
+   {
+    "title": "Victim extricated in 2-car crash near 4000N and 9000W, Kankakee IL",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSjNBb2ZQUnc2dEwtcGlNcGhzaF9xQ0dvNmFObWw3YUJxZ0JRQnRISDc5VTZ0MDh4bXB1WEYxai1OWVJrR3hOM2tLYVRUa1EyUW5jLUhiMno2NGFmNUQtTm1Rcjl2S210WFlkeXdXTVA0amNCVDJhS1Rvd3c1R0E3dHlaT2VVSVZmQzVidDZiRVBXVlRiMWhtVmptM2lqd3oxZ3lqV1J1bnhaN1dLdTZXVVVhSVVSOVNwc1FTeXh4WDVjeFhVcEl2Szln?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2026-12-26T22:48:24Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2027-01-02T02:14:04Z"
+ },
+ {
   "id": "t-334",
   "title": "Car fire breaks out in Changshui Fanggu Tunnel... extinguished after 15 minutes",
   "title_original": "长水防谷隧道内发生轿车火灾……15分钟后被扑灭",
@@ -12540,6 +12680,39 @@
   "ingested": "2026-12-28T17:29:02Z"
  },
  {
+  "id": "x-22bd3455246fa4b7",
+  "title": "Firefighters free two people trapped in their vehicle after an accident on the A-23 in Sarrión",
+  "summary": "The members of the Teruel Provincial Council have had to free two of the five occupants of the vehicle that crashed at kilometer 78 of the highway...",
+  "url": "https://www.aragonplay.es/aragonnoticias/teruel/bomberos-excarcelan-dos-personas-atrapadas-vehiculo-accidente-23-sarrion.html",
+  "date": "2026-12-26T09:08:00Z",
+  "first_seen": "2026-12-26T16:43:41Z",
+  "country": "Spain",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "atrapad",
+   "bomberos",
+   "excarcel"
+  ],
+  "image": "https://imagenes.aragonplay.es/files/og_thumbnail/uploads/2026/12/26/6b2fdf7324b5f.png",
+  "lang": "es",
+  "score": 13,
+  "sources": [
+   {
+    "title": "Firefighters free two people trapped in their vehicle after an accident on the A-23 in Sarrión",
+    "url": "https://www.aragonplay.es/aragonnoticias/teruel/bomberos-excarcelan-dos-personas-atrapadas-vehiculo-accidente-23-sarrion.html",
+    "outlet": "Aragón Play",
+    "lang": "es",
+    "published": "2026-12-26T09:08:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2026-12-26T17:14:13Z"
+ },
+ {
   "id": "x-800b753c7cd10192",
   "title": "Serious accident on the A8 near Saarwellingen – fire brigade frees trapped 24-year-old",
   "summary": "Saarwellingen. On Boxing Day today (December 26th) a serious traffic accident occurred on the A8 near the Saarwellingen exit at around 1.30 p.m. A 24-year-old driver veered off the road to the right for reasons that are still unclear. His Toyota drove across the grass verge, rolled over and ended up crashing between trees and bushes...",
@@ -13619,39 +13792,6 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-26T18:12:23Z"
- },
- {
-  "id": "x-22bd3455246fa4b7",
-  "title": "Firefighters free two people trapped in their vehicle after an accident on the A-23 in Sarrión",
-  "summary": "The members of the Teruel Provincial Council have had to free two of the five occupants of the vehicle that crashed at kilometer 78 of the highway...",
-  "url": "https://www.aragonplay.es/aragonnoticias/teruel/bomberos-excarcelan-dos-personas-atrapadas-vehiculo-accidente-23-sarrion.html",
-  "date": "2026-12-25T19:09:00Z",
-  "first_seen": "2026-12-26T16:43:41Z",
-  "country": "Spain",
-  "country_note": "search region",
-  "types": [
-   "entrapment"
-  ],
-  "tags": [
-   "atrapad",
-   "bomberos",
-   "excarcel"
-  ],
-  "image": "https://imagenes.aragonplay.es/files/og_thumbnail/uploads/2026/12/26/6b2fdf7324b5f.png",
-  "lang": "es",
-  "score": 13,
-  "sources": [
-   {
-    "title": "Firefighters free two people trapped in their vehicle after an accident on the A-23 in Sarrión",
-    "url": "https://www.aragonplay.es/aragonnoticias/teruel/bomberos-excarcelan-dos-personas-atrapadas-vehiculo-accidente-23-sarrion.html",
-    "outlet": "Aragón Play",
-    "lang": "es",
-    "published": "2026-12-25T19:09:00Z"
-   }
-  ],
-  "feed": "extrication",
-  "source_name": "GVEI - Global MVC Entrapment Feed",
-  "ingested": "2026-12-26T17:14:13Z"
  },
  {
   "id": "x-fd55a7c8fa0def40",
