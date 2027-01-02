@@ -1,5 +1,155 @@
 [
  {
+  "id": "e-544",
+  "title": "西班牙港口大火燒毀逾250輛車 中國電動車安全面臨嚴審",
+  "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOUkE4YTBmamQ5MjFkaFVOeXhDLXpwdnNiZlI1MHVZemJFZ0kzdTdXdUJHX0QzUXRveXdyajBWdUFMTFpDU3BfdHNrcXhFcXdQaDl1MThMcUtwcnNvOTE2Znd5a3JwTjF4VTJOUmtlUlFzcUlrTTNVVk1RUHQ1SUNBdWMxdm4xWDUxWk9mRXZOTlZiblRjYzZHeE5yeXdIcl9iaGI1cmpoRVBXQjdVRmFOc01SOFNhOEd1Y0lFc3Yya3VVek5CR0E5TXAzSWxEZms4eGd2R0xZYnZKMFUxa3NrYTB6Z3Rjd1IwR1UtM0szMEM5cEUzS0M4dHpaQ3hrUWtod0VaU1dsZU9iU1dObFBTWFpQRXZmbkpKamZlSk83dkZtcy1ONVlFcW9xYU1SZzAwRFFjWERNZmhRcWJRMnZNem03T092QlBGaW9tbElRa0k1VFBuaEJkQ0NCWGNkZ0xwbzhaU3JXTWticlprWFF3WjBXUHNvQVFmazQzSnRMWQ?oc=5",
+  "date": "2027-01-02T04:27:18Z",
+  "last_update": "2027-01-02T04:27:18Z",
+  "country": "Taiwan",
+  "category": "micromobility",
+  "types": [
+   "fire (unspecified)"
+  ],
+  "primary_type": "fire (unspecified)",
+  "lang": "zh",
+  "sources": [
+   {
+    "title": "西班牙港口大火燒毀逾250輛車 中國電動車安全面臨嚴審",
+    "title_original": "西班牙港口大火燒毀逾250輛車 中國電動車安全面臨嚴審",
+    "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOUkE4YTBmamQ5MjFkaFVOeXhDLXpwdnNiZlI1MHVZemJFZ0kzdTdXdUJHX0QzUXRveXdyajBWdUFMTFpDU3BfdHNrcXhFcXdQaDl1MThMcUtwcnNvOTE2Znd5a3JwTjF4VTJOUmtlUlFzcUlrTTNVVk1RUHQ1SUNBdWMxdm4xWDUxWk9mRXZOTlZiblRjYzZHeE5yeXdIcl9iaGI1cmpoRVBXQjdVRmFOc01SOFNhOEd1Y0lFc3Yya3VVek5CR0E5TXAzSWxEZms4eGd2R0xZYnZKMFUxa3NrYTB6Z3Rjd1IwR1UtM0szMEM5cEUzS0M4dHpaQ3hrUWtod0VaU1dsZU9iU1dObFBTWFpQRXZmbkpKamZlSk83dkZtcy1ONVlFcW9xYU1SZzAwRFFjWERNZmhRcWJRMnZNem03T092QlBGaW9tbElRa0k1VFBuaEJkQ0NCWGNkZ0xwbzhaU3JXTWticlprWFF3WjBXUHNvQVFmazQzSnRMWQ?oc=5",
+    "outlet": "商傳媒 - SUN MEDIA",
+    "lang": "zh",
+    "published": "2027-01-02T04:27:18Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2027-01-02T09:37:46Z",
+  "ingested": "2027-01-02T09:37:46Z"
+ },
+ {
+  "id": "e-542",
+  "title": "Cybertruck crashes into Green Lake, driver not found",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdXRVbUlkdE9tMzJmb1FZaTMxY0FvN2F2YkdmMHlKSVluQ1c2aFpWYmY4dXZPNXJvTVdEck45d0hDWlZVNVJ6RlBqNUJwZVMwei1KOVRNOTdGd0QwZVE2ZXZicng1amhMNDFvVHZoTEdya2ZWcmVobFhtcmpXMlR6NXlLdWpjUkdxWkZ0b3Y5eDdYcmYzVlNIc0tiSTNqZ1RGTG9xclhoeHJZdHJGZkhTQUc5LUJIRDk1c2xYQldkNnA3bGJ1T2ptNi1iNURYUGpFQUNKQXcxLVlfaUo0U1Y0UFVKMUpkQQ?oc=5",
+  "date": "2027-01-02T04:17:00Z",
+  "last_update": "2027-01-02T04:17:00Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla Cybertruck",
+  "lang": "en",
+  "sources": [
+   {
+    "title": "Cybertruck crashes into Green Lake, driver not found",
+    "title_original": "Cybertruck crashes into Green Lake, driver not found",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdXRVbUlkdE9tMzJmb1FZaTMxY0FvN2F2YkdmMHlKSVluQ1c2aFpWYmY4dXZPNXJvTVdEck45d0hDWlZVNVJ6RlBqNUJwZVMwei1KOVRNOTdGd0QwZVE2ZXZicng1amhMNDFvVHZoTEdya2ZWcmVobFhtcmpXMlR6NXlLdWpjUkdxWkZ0b3Y5eDdYcmYzVlNIc0tiSTNqZ1RGTG9xclhoeHJZdHJGZkhTQUc5LUJIRDk1c2xYQldkNnA3bGJ1T2ptNi1iNURYUGpFQUNKQXcxLVlfaUo0U1Y0UFVKMUpkQQ?oc=5",
+    "outlet": "KING5.com",
+    "lang": "en",
+    "published": "2027-01-02T04:17:00Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2027-01-02T09:37:46Z",
+  "ingested": "2027-01-02T09:37:46Z"
+ },
+ {
+  "id": "x-8d088697fe64e0ee",
+  "title": "Ontario firefighters rescue driver trapped in overturned commercial vehicle on I-84",
+  "summary": "Ontario firefighters rescue driver trapped in overturned commercial vehicle on I-84 KBOI",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVmliXzBHOGFVN0NjYWNBYnFmZjFwNjVZSGJoWWhNUVZUOXJjN1NubmVNQTJTNWJrVzRrMjlEN19SWnZHWExobW9Bb0pZcVNLOFJqdkZIaDBfNnNCUEtLcjlWZUpFMnc1TVRfNHFPczc2OG5vMGwySmdaSnRtWkpiaVgtV0JlWmhaVWNCU3lNNk4yZGt4NGptLUo0U1RIYWdwNTA5d3MwdkJwalhkMGdfaktUWVk2ckU?oc=5",
+  "date": "2027-01-02T03:39:31Z",
+  "first_seen": "2027-01-02T09:04:02Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "firefighters",
+   "trapped"
+  ],
+  "lang": "en",
+  "score": 8,
+  "sources": [
+   {
+    "title": "Ontario firefighters rescue driver trapped in overturned commercial vehicle on I-84",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVmliXzBHOGFVN0NjYWNBYnFmZjFwNjVZSGJoWWhNUVZUOXJjN1NubmVNQTJTNWJrVzRrMjlEN19SWnZHWExobW9Bb0pZcVNLOFJqdkZIaDBfNnNCUEtLcjlWZUpFMnc1TVRfNHFPczc2OG5vMGwySmdaSnRtWkpiaVgtV0JlWmhaVWNCU3lNNk4yZGt4NGptLUo0U1RIYWdwNTA5d3MwdkJwalhkMGdfaktUWVk2ckU?oc=5",
+    "outlet": "KBOI",
+    "lang": "en",
+    "published": "2027-01-02T03:39:31Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2027-01-02T09:37:46Z"
+ },
+ {
+  "id": "x-742b3b3364643a34",
+  "title": "Collision between three cars in Diano Marina, one injured person stuck in the passenger compartment",
+  "summary": "The accident this morning in via Cesare Battisti, near the Q8 petrol station. Firefighters engaged in extrication operations...",
+  "url": "https://www.riviera24.it/2027/01/tamponamento-tra-tre-auto-a-diano-marina-un-ferito-incastrato-nellabitacolo-988966/",
+  "date": "2027-01-02T00:30:00Z",
+  "first_seen": "2027-01-02T09:04:24Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat",
+   "vigili del fuoco"
+  ],
+  "lang": "it",
+  "score": 9,
+  "sources": [
+   {
+    "title": "Collision between three cars in Diano Marina, one injured person stuck in the passenger compartment",
+    "url": "https://www.riviera24.it/2027/01/tamponamento-tra-tre-auto-a-diano-marina-un-ferito-incastrato-nellabitacolo-988966/",
+    "outlet": "Riviera24",
+    "lang": "it",
+    "published": "2027-01-02T00:30:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2027-01-02T09:37:46Z"
+ },
+ {
+  "id": "x-1cfbdbc1b82d6352",
+  "title": "Stuck in the vehicle after a collision in Diano Marina",
+  "summary": "Road accident this morning in Diano Marina, just before 8am, in via Cesare Battisti, after a collision between three cars. A person was stuck in his vehicle, they are ...",
+  "url": "https://www.rainews.it/tgr/liguria/articoli/2027/01/incastrato-nel-veicolo-dopo-un-tamponamento-a-catena-a-diano-marina-93d80ef5-d197-4e2e-b400-2baedd26876a.html",
+  "date": "2027-01-02T00:09:00Z",
+  "first_seen": "2027-01-02T09:04:24Z",
+  "country": "Italy",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "incastrat"
+  ],
+  "image": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/08/24/1787563594242_Ambulanza_archivio.jpg",
+  "lang": "it",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Stuck in the vehicle after a collision in Diano Marina",
+    "url": "https://www.rainews.it/tgr/liguria/articoli/2027/01/incastrato-nel-veicolo-dopo-un-tamponamento-a-catena-a-diano-marina-93d80ef5-d197-4e2e-b400-2baedd26876a.html",
+    "outlet": "RaiNews",
+    "lang": "it",
+    "published": "2027-01-02T00:09:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2027-01-02T09:37:46Z"
+ },
+ {
   "id": "x-4adc751e97090cfa",
   "title": "Person trapped after car crashes into Greenville home",
   "summary": "Person trapped after car crashes into Greenville home WRGB",
@@ -122,6 +272,38 @@
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2027-01-01T21:01:44Z",
   "lang": "en"
+ },
+ {
+  "id": "e-543",
+  "title": "\"Tesla Had 3 Business Days to React\": Boat Trailer Collision Reignites Defensive Driving Debate",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZkFfVTdjTTdVYjMxOWtmTGNJSEJ1Rk51bC1Dako5Y2liUFk1OXFuN05pUTlITmlCaDR5T2MxdkhrcjJ1LS1PUWxMdXFMQUlha0NSTFJ3bDdWQVVoMHBvOWgwd3Q3VUxEMGxuWmlpU0xCNTlKeEtVLWhPVV9OSXVERXBuakU1SjFIbkcybEtDaVlZTzBBbzNmYjlZUEt4VVJmX25KN2dzRXVvalZUTlVrZWV2UWR1aTBramlCc2h0OWZBbXhvMGt5enl4cllGNVo4bVVGZ05SS0JXdHhkNGRVLXhOSkQzc3dkZUpiLWlFVGNFT3E1?oc=5",
+  "date": "2027-01-01T15:41:41Z",
+  "last_update": "2027-01-01T15:41:41Z",
+  "country": "United States",
+  "category": "passenger EV",
+  "types": [
+   "crash (no fire reported)"
+  ],
+  "primary_type": "crash (no fire reported)",
+  "vehicle": "Tesla",
+  "suppression": [
+   "reignition: Reignites"
+  ],
+  "lang": "en",
+  "sources": [
+   {
+    "title": "\"Tesla Had 3 Business Days to React\": Boat Trailer Collision Reignites Defensive Driving Debate",
+    "title_original": "\"Tesla Had 3 Business Days to React\": Boat Trailer Collision Reignites Defensive Driving Debate",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZkFfVTdjTTdVYjMxOWtmTGNJSEJ1Rk51bC1Dako5Y2liUFk1OXFuN05pUTlITmlCaDR5T2MxdkhrcjJ1LS1PUWxMdXFMQUlha0NSTFJ3bDdWQVVoMHBvOWgwd3Q3VUxEMGxuWmlpU0xCNTlKeEtVLWhPVV9OSXVERXBuakU1SjFIbkcybEtDaVlZTzBBbzNmYjlZUEt4VVJmX25KN2dzRXVvalZUTlVrZWV2UWR1aTBramlCc2h0OWZBbXhvMGt5enl4cllGNVo4bVVGZ05SS0JXdHhkNGRVLXhOSkQzc3dkZUpiLWlFVGNFT3E1?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2027-01-01T15:41:41Z"
+   }
+  ],
+  "feed": "ev",
+  "source_name": "EV Incident Monitor",
+  "first_seen": "2027-01-02T09:37:46Z",
+  "ingested": "2027-01-02T09:37:46Z"
  },
  {
   "id": "e-539",
@@ -307,6 +489,39 @@
   "lang": "fr"
  },
  {
+  "id": "x-50dd21083f794497",
+  "title": "Fatal accident near Lermoos: 29-year-old dies under fallen car",
+  "summary": "Fatal accident in Lermoos: A tree fell over in strong winds at the ice skating rink in Lusspark. The fire department freed the trapped man.",
+  "url": "https://www.new-facts.eu/oesterreich/2027/01/02/toedlicher-unfall-lermoos/751155/",
+  "date": "2027-01-01T11:16:00Z",
+  "first_seen": "2027-01-02T09:04:19Z",
+  "country": "Switzerland",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "befreit",
+   "eingeklemmt",
+   "feuerwehr"
+  ],
+  "image": "https://www.new-facts.eu/wp-content/uploads/2024/09/20240902_A7_Woringen_Memmingen_Unfall_Motorrad_Poeppel_0960.jpg",
+  "lang": "de",
+  "score": 11,
+  "sources": [
+   {
+    "title": "Fatal accident near Lermoos: 29-year-old dies under fallen car",
+    "url": "https://www.new-facts.eu/oesterreich/2027/01/02/toedlicher-unfall-lermoos/751155/",
+    "outlet": "New-Facts.eu",
+    "lang": "de",
+    "published": "2027-01-01T11:16:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2027-01-02T09:37:46Z"
+ },
+ {
   "id": "x-134b546f0a12f29f",
   "title": "Ceglie Messapica, car off the road: driver stuck in the passenger compartment",
   "summary": "Ceglie Messapica, car off the road: driver stuck in the South Antenna cockpit",
@@ -366,6 +581,36 @@
   "feed": "extrication",
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2027-01-01T13:14:37Z"
+ },
+ {
+  "id": "x-a312bcab34382f96",
+  "title": "Vehicle crash with extrication on South Hamilton Road, Columbus OH",
+  "summary": "Vehicle crash with extrication on South Hamilton Road, Columbus OH NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTllmUkhNX1VKNW1FZl9hUjRVWkRtLW1pX01ZejJ3YTFmNzc2OHBfdUkzT1A1akpLd1hET0U1ZXFfaWlIb1h5djYzbG1RMms0clhWZUY2MkRoMDRVMV9JWi1OREtoM0g1TVhWWW91LXlmUEUzVkdYTm15VlVHZ3dpT0hMSHBjelluYTZEQk5FTmZuTlNyZjdkdGxrQzRQV1pvcG1BRXI1NzV2dzQ4UDFUV2trVDNoWUdmc3RQZEtlNFQxUUZ1cWNV?oc=5",
+  "date": "2027-01-01T10:36:07Z",
+  "first_seen": "2027-01-02T09:04:03Z",
+  "country": "United States",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "extrication"
+  ],
+  "lang": "en",
+  "score": 7,
+  "sources": [
+   {
+    "title": "Vehicle crash with extrication on South Hamilton Road, Columbus OH",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTllmUkhNX1VKNW1FZl9hUjRVWkRtLW1pX01ZejJ3YTFmNzc2OHBfdUkzT1A1akpLd1hET0U1ZXFfaWlIb1h5djYzbG1RMms0clhWZUY2MkRoMDRVMV9JWi1OREtoM0g1TVhWWW91LXlmUEUzVkdYTm15VlVHZ3dpT0hMSHBjelluYTZEQk5FTmZuTlNyZjdkdGxrQzRQV1pvcG1BRXI1NzV2dzQ4UDFUV2trVDNoWUdmc3RQZEtlNFQxUUZ1cWNV?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "lang": "en",
+    "published": "2027-01-01T10:36:07Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2027-01-02T09:37:46Z"
  },
  {
   "id": "t-421",
@@ -777,7 +1022,7 @@
   "title": "Marius Borg Høiby : malgré la suspension de son permis de conduire, sa Tesla détruite dans un accident \"mystérieux\"",
   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTXVPMDM3SlJ6V3ZjaGJTdUpGd2tpdkV5WEJTeGJfeHYtY280a3JvSHZXd1ZESHdkS3JMUjFTNlJFX09xa29wN1dyQjdTVEUyUDlYcW9ZUDBxcnRrQkRlZ1plM1dnS1VZcXhLT1RndTc5TVZyQUt1SWh3djJqNldfUThEbFVaTUlqNUl4UWt0a3pFT3V2MWVQeXJqeG56MEtYUXhsV0ZNcG1SbGdTeFpqMldhUmJIcVlGWkNILUdEUElLSzNuWUgtb2gtcGNuNmlNSWRwRTkxUGlJM3g0cWk4S1FEQVVaS3M?oc=5",
   "date": "2027-01-01T05:15:07Z",
-  "last_update": "2027-01-01T12:47:00Z",
+  "last_update": "2027-01-01T21:14:00Z",
   "country": "France",
   "category": "passenger EV",
   "types": [
@@ -802,6 +1047,14 @@
     "outlet": "Voici",
     "lang": "fr",
     "published": "2027-01-01T12:47:00Z"
+   },
+   {
+    "title": "Marius Borg Høiby : sa Tesla détruite dans un accident, alors qu'il est privé de permis",
+    "title_original": "Marius Borg Høiby : sa Tesla détruite dans un accident, alors qu'il est privé de permis",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeG1yRXlLbFZiZkNManBnOU5NRW9HaGdLbTc4MUF1eGc2R1owTThYS2lPX3VfTW1OT21BMkZZUS1JbHd0UGkyZmNPcGR1RTdpM1p3UmVCdWZvTkRuYlBjcm1kTTFRNFBBdDBCTXUzX1pGM1VINWdOVUhYN2NiU0FuOFZYQmFxakxvZVVMTFhyVlc0U25NSDVv?oc=5",
+    "outlet": "Head Topics",
+    "lang": "fr",
+    "published": "2027-01-01T21:14:00Z"
    }
   ],
   "feed": "ev",
@@ -2698,6 +2951,36 @@
   "source_name": "GVEI - Global MVC Entrapment Feed",
   "ingested": "2026-12-31T01:44:31Z",
   "lang": "en"
+ },
+ {
+  "id": "x-19d48395aea3d631",
+  "title": "Tractor driver is trapped and seriously injured in an accident with a truck",
+  "summary": "Tractor driver is trapped and seriously injured in an accident with a truck SWR",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWkhXWTdnY2szNGJxS2VJUTJ4YmtrS0dHRmQyLTdzRTVELUo3cGxyaE5uS091MFJQR2tmbWVKRU9KM1ByS1RNakZhZFMzT3ZpMFZJYWJ2Z3g2ZUZQUW5DTlFNT2thRk5pT0tIM3B4UmcxYzB1QXczS2FXVTRucnhtaHBWbEhxaS1WVDVzZVpmQ2VFelRwT1ZWMjIxanhZcFB2ZmlwZVV3?oc=5",
+  "date": "2026-12-30T23:00:00Z",
+  "first_seen": "2027-01-02T09:04:17Z",
+  "country": "Germany",
+  "country_note": "search region",
+  "types": [
+   "entrapment"
+  ],
+  "tags": [
+   "eingeklemmt"
+  ],
+  "lang": "de",
+  "score": 6,
+  "sources": [
+   {
+    "title": "Tractor driver is trapped and seriously injured in an accident with a truck",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWkhXWTdnY2szNGJxS2VJUTJ4YmtrS0dHRmQyLTdzRTVELUo3cGxyaE5uS091MFJQR2tmbWVKRU9KM1ByS1RNakZhZFMzT3ZpMFZJYWJ2Z3g2ZUZQUW5DTlFNT2thRk5pT0tIM3B4UmcxYzB1QXczS2FXVTRucnhtaHBWbEhxaS1WVDVzZVpmQ2VFelRwT1ZWMjIxanhZcFB2ZmlwZVV3?oc=5",
+    "outlet": "SWR",
+    "lang": "de",
+    "published": "2026-12-30T23:00:00Z"
+   }
+  ],
+  "feed": "extrication",
+  "source_name": "GVEI - Global MVC Entrapment Feed",
+  "ingested": "2027-01-02T09:37:46Z"
  },
  {
   "id": "t-396",
